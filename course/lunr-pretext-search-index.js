@@ -2761,7 +2761,7 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Day 8: Sections 3.1 and 3.2: The Derivative at a Point and the Derivative as a Function",
-  "body": " Day 8: Sections 3.1 and 3.2: The Derivative at a Point and the Derivative as a Function    Previously: So far we've learned about rates of change, how to find limits, and what we can learn about functions by exploring continuity, including discontinuity and the Intermediate Value Theorem.   Today: We want to revisit our questions from the beginning of the semester with the new tools limits give us.     Recall  We recall that:    The average rate of change (AROC) of over the interval is given by     We can not find an rate of change by using the formula for the AROC.    We can find an AROC over a small interval this gives us an of the instantaneous rate of change.    Now, limits and AROC together let us calculate instantaneous rates of change!     Definition: The Limit Definition of the Derivative  The instantaneous rate of change of at the point is given by    Notes:     The quantity is called the of at  .    We need to memorize this important definition frequent use will make it stick naturally.    The second version of the derivative is equivalent to the first one just make the substitution  . In most cases you can use whichever version you prefer but they often give you different algebra to do, so sometimes one ends up being a little easier.    Let's use the derivative to solve our problem.    Problem 1  Assume that a cyclist's position is given by . Write an expression for the cyclist's instantaneous velocity at using limits, and identify the algebraic technique that can be used to evaluate this limit.   Note: We leave the details as an exercise, as they provide good practice with the algebraic manipulation tool we covered in the Day 3 lecture.       Interpretations of the Derivative  You might notice we're using a few terms interchangeably let's write down something really important:    IS   IS    Right away, derivatives give us a few new ways to talk about functions and describe what they're doing.  Recall that the slope of a secant line tells us whether the line is increasing or decreasing:   If the slope is , the line is increasing, i.e., rising as we move from left to right.  If the slope is , the line is decreasing, i.e., descending as we move from left to right.   The slope of a tangent line does the same thing!   If is , then is at .  If is , then is at .   Algebraically, assume that :   If is , then   .  If is , then   .   Notice that a function might be increasing in some places and decreasing in others but looking at derivatives can tell us what's happening.    Problem 2  Here's another example.    Use Desmos, if necessary, to sketch the graph of the function and add a tangent line at . Do you think is positive or negative?    Find the instantaneous rate of change of at , where .   Reminder:  .        Problem 2 (cont.)   (c) Evaluate using part (b). Does your answer match your guess from part (a)?   (d) What happens to the tangent line to the curve at the point as changes? You may use Desmos and part (b) to help answer the question.   As approaches infinity or negative infinity, the tangent line gets close to the asymptote .  As approaches from the right or from the left, the tangent line gets close to the asymptote .  Otherwise, the tangent line exists with slope .   As we notice in Problem 2 parts (b d), we can describe using and even find infinitely derivatives all at once. That is, we want to write the derivative of as a .    Definition: The Derivative Function  The derivative of a function with respect to the variable is the  , given by   Finding derivatives of functions is powerful rather than choosing a single point and computing the derivative each time, we can find the derivative function once and then evaluate it at as many points as we like.    Problem 3  Find given that .  So we know how to find derivatives, but since they rely on limits, they don't exist. Moreover, since derivatives are , they are defined only on their . Let's explore!   If the limit that defines does not exist, or if the derivative function is not defined at , we say that is  at .  Similarly, if the limit that defines exists, or if is in the domain of the derivative function , we say that is at .  If is differentiable for all values of , we simply say that is .       Problem 4    Continuing with Problem 3, is differentiable at ? Why or why not?    Find for , or explain why it does not exist.   Reminder:  .  If does not exist, fill in the following blanks:   The derivative function is at .  That is, the function is at .      (Exercise) Find for , or explain why it does not exist.   Reminder:  .  If does not exist, fill in the following blanks:   The derivative function is at .  That is, the function is at .         Preview  Let's graph these functions to see if we can figure out what the problems are: Desmos .    Graph of f(x) = sqrt(x) starting at the origin with a vertical tangent at x = 0.    Graph of g(x) = |x| showing a sharp V-shaped corner at the origin.    Graph of k(x) = x^(1\/3) passing through the origin with a vertical tangent line.    So we can see that when we have or , the derivative doesn't exist.  This should make some sense, since the derivative at a point is the of the tangent line at that point we can't label this quantity in either of those cases.    Problem 5  Identify the 8 values of where the following function is not differentiable:    Graph of a piecewise function containing 8 points of nondifferentiability including corners, cusps, vertical tangents, and discontinuities.      Summary: When a Function Is Not Differentiable  When (at least) one of the following things is true, is not differentiable at :     Graph illustrating a corner at x = a where left-hand and right-hand secant slopes approach different finite values.   1. a , where the one-sided derivatives differ.     Graph illustrating a cusp at x = a where secant slopes approach infinity from one side and negative infinity from the other.   2. a , where the slope of approaches from one side and from the other.       Graph illustrating a vertical tangent at x = a where secant slopes approach negative infinity from both sides.   3. a , where the slope of approaches or from both sides (here, ).     Two graphs illustrating jump and removable discontinuities at x = a.   4. a : (two examples: jump (left) and removable (right) discontinuities).      Differentiability Implies Continuity   If is  at , then is  at .  If is at , then is at .  If is continuous at , then is necessarily differentiable at .     Increasing \/ Decreasing Functions  We can now use the derivative function to study the behavior of the graph of .   If is at every point on , then is on .  If is at every point on , then is on .     Graph of the cubic function f(x) = x^3 - 12x - 5 showing increasing intervals before x = -2 and after x = 2, and a decreasing interval between -2 and 2.      A function that is increasing or decreasing on an interval is said to be monotonic on the interval.    For example, the function is monotonic on three separate intervals: It is increasing on and , and decreasing on .        "
+  "body": " Day 8: Sections 3.1 and 3.2: The Derivative at a Point and the Derivative as a Function    Previously: So far we've learned about rates of change, how to find limits, and what we can learn about functions by exploring continuity, including discontinuity and the Intermediate Value Theorem.   Today: We want to revisit our questions from the beginning of the semester with the new tools limits give us.       Recall   We recall that:    The average rate of change (AROC) of over the interval is given by     We can not find an rate of change by using the formula for the AROC.    We can find an AROC over a small interval this gives us an of the instantaneous rate of change.    Now, limits and AROC together let us calculate instantaneous rates of change!      Definition: The Limit Definition of the Derivative   The instantaneous rate of change of at the point is given by    Notes:     The quantity is called the of at  .    We need to memorize this important definition frequent use will make it stick naturally.    The second version of the derivative is equivalent to the first one just make the substitution  . In most cases you can use whichever version you prefer but they often give you different algebra to do, so sometimes one ends up being a little easier.    Let's use the derivative to solve our problem.         Problem 1   Assume that a cyclist's position is given by . Write an expression for the cyclist's instantaneous velocity at using limits, and identify the algebraic technique that can be used to evaluate this limit.   Note: We leave the details as an exercise, as they provide good practice with the algebraic manipulation tool we covered in the Day 3 lecture.      Interpretations of the Derivative   You might notice we're using a few terms interchangeably let's write down something really important:    IS   IS    Right away, derivatives give us a few new ways to talk about functions and describe what they're doing.  Recall that the slope of a secant line tells us whether the line is increasing or decreasing:   If the slope is , the line is increasing, i.e., rising as we move from left to right.  If the slope is , the line is decreasing, i.e., descending as we move from left to right.   The slope of a tangent line does the same thing!   If is , then is at .  If is , then is at .   Algebraically, assume that :   If is , then   .  If is , then   .   Notice that a function might be increasing in some places and decreasing in others but looking at derivatives can tell us what's happening.         Problem 2   Here's another example.    Use Desmos, if necessary, to sketch the graph of the function and add a tangent line at . Do you think is positive or negative?    Find the instantaneous rate of change of at , where .   Reminder:  .    Evaluate using part (b). Does your answer match your guess from part (a)?    What happens to the tangent line to the curve at the point as changes? You may use Desmos and part (b) to help answer the question.   As approaches infinity or negative infinity, the tangent line gets close to the asymptote .  As approaches from the right or from the left, the tangent line gets close to the asymptote .  Otherwise, the tangent line exists with slope .     As we notice in Problem 2 parts (b d), we can describe using and even find infinitely derivatives all at once. That is, we want to write the derivative of as a .         Definition: The Derivative Function   The derivative of a function with respect to the variable is the  , given by   Finding derivatives of functions is powerful rather than choosing a single point and computing the derivative each time, we can find the derivative function once and then evaluate it at as many points as we like.     Problem 3   Find given that .  So we know how to find derivatives, but since they rely on limits, they don't exist. Moreover, since derivatives are , they are defined only on their . Let's explore!   If the limit that defines does not exist, or if the derivative function is not defined at , we say that is  at .  Similarly, if the limit that defines exists, or if is in the domain of the derivative function , we say that is at .  If is differentiable for all values of , we simply say that is .          Problem 4     Continuing with Problem 3, is differentiable at ? Why or why not?    Find for , or explain why it does not exist.   Reminder:  .  If does not exist, fill in the following blanks:   The derivative function is at .  That is, the function is at .      (Exercise) Find for , or explain why it does not exist.   Reminder:  .  If does not exist, fill in the following blanks:   The derivative function is at .  That is, the function is at .            Preview   Let's graph these functions to see if we can figure out what the problems are: Desmos .    Graph of f(x) = sqrt(x) starting at the origin with a vertical tangent at x = 0.    Graph of g(x) = |x| showing a sharp V-shaped corner at the origin.    Graph of k(x) = x^(1\/3) passing through the origin with a vertical tangent line.    So we can see that when we have or , the derivative doesn't exist.  This should make some sense, since the derivative at a point is the of the tangent line at that point we can't label this quantity in either of those cases.     Problem 5   Identify the 8 values of where the following function is not differentiable:    Graph of a piecewise function containing 8 points of nondifferentiability including corners, cusps, vertical tangents, and discontinuities.           Summary: When a Function Is Not Differentiable   When (at least) one of the following things is true, is not differentiable at :     Graph illustrating a corner at x = a where left-hand and right-hand secant slopes approach different finite values.   1. a , where the one-sided derivatives differ.     Graph illustrating a cusp at x = a where secant slopes approach infinity from one side and negative infinity from the other.   2. a , where the slope of approaches from one side and from the other.        Graph illustrating a vertical tangent at x = a where secant slopes approach negative infinity from both sides.   3. a , where the slope of approaches or from both sides (here, ).     Two graphs illustrating jump and removable discontinuities at x = a.   4. a : (two examples: jump (left) and removable (right) discontinuities).           Differentiability Implies Continuity    If is  at , then is  at .  If is at , then is at .  If is continuous at , then is necessarily differentiable at .      Increasing \/ Decreasing Functions   We can now use the derivative function to study the behavior of the graph of .   If is at every point on , then is on .  If is at every point on , then is on .     Graph of the cubic function f(x) = x^3 - 12x - 5 showing increasing intervals before x = -2 and after x = 2, and a decreasing interval between -2 and 2.      A function that is increasing or decreasing on an interval is said to be monotonic on the interval.    For example, the function is monotonic on three separate intervals: It is increasing on and , and decreasing on .         "
 },
 {
   "id": "day-8-notes-2-1",
@@ -2782,6 +2782,24 @@ var ptx_lunr_docs = [
   "body": "Today: "
 },
 {
+  "id": "p-recall-aroc-1",
+  "level": "2",
+  "url": "day-8-notes.html#p-recall-aroc-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Recall "
+},
+{
+  "id": "def-derivative-at-point-1",
+  "level": "2",
+  "url": "day-8-notes.html#def-derivative-at-point-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Definition: The Limit Definition of the Derivative "
+},
+{
   "id": "def-derivative-at-point-3",
   "level": "2",
   "url": "day-8-notes.html#def-derivative-at-point-3",
@@ -2789,6 +2807,105 @@ var ptx_lunr_docs = [
   "number": "",
   "title": "",
   "body": "Notes: "
+},
+{
+  "id": "prob-cyclist-velocity-1",
+  "level": "2",
+  "url": "day-8-notes.html#prob-cyclist-velocity-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 "
+},
+{
+  "id": "p-derivative-interpretations-1",
+  "level": "2",
+  "url": "day-8-notes.html#p-derivative-interpretations-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Interpretations of the Derivative "
+},
+{
+  "id": "prob-reciprocal-derivative-1",
+  "level": "2",
+  "url": "day-8-notes.html#prob-reciprocal-derivative-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 "
+},
+{
+  "id": "def-derivative-function-1",
+  "level": "2",
+  "url": "day-8-notes.html#def-derivative-function-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Definition: The Derivative Function "
+},
+{
+  "id": "prob-sqrt-derivative-1",
+  "level": "2",
+  "url": "day-8-notes.html#prob-sqrt-derivative-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 "
+},
+{
+  "id": "prob-nondifferentiability-examples-1",
+  "level": "2",
+  "url": "day-8-notes.html#prob-nondifferentiability-examples-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 "
+},
+{
+  "id": "p-preview-nondiff-1",
+  "level": "2",
+  "url": "day-8-notes.html#p-preview-nondiff-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Preview "
+},
+{
+  "id": "prob-identify-8-nondiff-1",
+  "level": "2",
+  "url": "day-8-notes.html#prob-identify-8-nondiff-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 5 "
+},
+{
+  "id": "p-summary-nondiff-1",
+  "level": "2",
+  "url": "day-8-notes.html#p-summary-nondiff-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Summary: When a Function Is Not Differentiable "
+},
+{
+  "id": "thm-differentiability-continuity-1",
+  "level": "2",
+  "url": "day-8-notes.html#thm-differentiability-continuity-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Differentiability Implies Continuity "
+},
+{
+  "id": "p-increasing-decreasing-1",
+  "level": "2",
+  "url": "day-8-notes.html#p-increasing-decreasing-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Increasing \/ Decreasing Functions "
 },
 {
   "id": "day-9-notes",
