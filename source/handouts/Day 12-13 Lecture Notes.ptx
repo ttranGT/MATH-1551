@@ -11,14 +11,17 @@
     </p>
   </introduction>
 
+  <!-- PAGE 1 -->
   <page>
-    <paragraphs xml:id="thm-extreme-value-theorem">
-      <title>The Extreme Value Theorem (EVT)</title>
-      <p>
+    <paragraphs xml:id="p-evt-exploration">
+      <p workspace="0.1in">
+        <term>The Extreme Value Theorem (EVT)</term>
+      </p>
+      <p workspace="0.1in">
         First, we examine the conditions sufficient for the existence of both absolute extrema.
       </p>
 
-      <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
+      <sidebyside widths="44% 44%" margins="3% 3%" valign="top">
         <stack>
           <image source="pictures/extremevaluetheorem1.png">
             <shortdescription>
@@ -42,89 +45,117 @@
         </stack>
       </sidebyside>
 
-      <p>
+      <p workspace="0.1in">
         We observe that:
       </p>
       <ul>
-        <li><p>Neither of the two graphs has both absolute extrema.</p></li>
-        <li><p>The function <m>f(x)</m> is not continuous on the closed interval <m>[-2, 2]</m>.</p></li>
-        <li><p>The function <m>g(x)</m> is continuous on <m>(-2, 2)</m>, but the interval <m>(-2, 2)</m> is not closed.</p></li>
+        <li workspace="0.08in"><p>Neither of the two graphs has both absolute extrema.</p></li>
+        <li workspace="0.08in"><p>The function <m>f(x)</m> is not continuous on the closed interval <m>[-2, 2]</m>.</p></li>
+        <li workspace="0.12in"><p>The function <m>g(x)</m> is continuous on <m>(-2, 2)</m>, but the interval <m>(-2, 2)</m> is not closed.</p></li>
       </ul>
       <p>
         To guarantee both absolute extrema, we can use the <fillin characters="22"/>, stated below.
       </p>
-      <p>
+    </paragraphs>
+    <p workspace="stretch"/>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="thm-extreme-value-theorem">
+      <p workspace="0.25in">
         <term>The Extreme Value Theorem (EVT):</term> If <m>f</m> is <fillin characters="24"/> on a <fillin characters="26"/> <m>[a, b]</m>, then <m>f</m> attains <em><fillin characters="8"/></em> an absolute maximum and an absolute minimum on <m>[a, b]</m>.
       </p>
     </paragraphs>
 
     <paragraphs xml:id="p-closed-interval-method">
-      <title>Closed Interval Method</title>
-      <p>
+      <p workspace="0.1in">
+        <term>Closed Interval Method</term>
+      </p>
+      <p workspace="0.08in">
         Now, how can we determine these absolute extreme values?
       </p>
-      <p>
+      <p workspace="0.1in">
         Recall that extreme values can only occur at <fillin characters="22"/> or <fillin characters="14"/>. Therefore, by the Extreme Value Theorem, we can apply the <em>Closed Interval Method</em> to find them.
       </p>
-      <p>
+      <p workspace="0.1in">
         <term>Closed Interval Method:</term> Suppose <m>f</m> is a continuous function on a closed interval <m>[a, b]</m>. To find the absolute maximum and minimum values of <m>f</m> on <m>[a, b]</m>:
       </p>
-      <p>
+      <p workspace="0.1in">
         <strong>Step 1)</strong> Find the values of <m>f</m> at all <fillin characters="24"/> in the open interval <m>(a, b)</m>.
       </p>
-      <p>
+      <p workspace="0.1in">
         <strong>Step 2)</strong> Find the values of <m>f</m> at the <fillin characters="24"/>.
       </p>
-      <p>
+      <p workspace="0.08in">
         <strong>Step 3)</strong> Compare these values from Steps 1) and 2):
       </p>
       <ul>
-        <li><p>the <fillin characters="10"/> value is the absolute <fillin characters="16"/> value,</p></li>
-        <li><p>and the <fillin characters="10"/> value is the absolute <fillin characters="16"/> value.</p></li>
+        <li workspace="0.08in"><p>the <fillin characters="10"/> value is the absolute <fillin characters="16"/> value,</p></li>
+        <li workspace="0.25in"><p>and the <fillin characters="10"/> value is the absolute <fillin characters="16"/> value.</p></li>
       </ul>
     </paragraphs>
 
-    <paragraphs xml:id="prob-evt-closed-vs-open">
-      <title>Problem 1</title>
+    <paragraphs xml:id="prob-evt-closed-vs-open-intro">
+      <p workspace="0.1in">
+        <term>Problem 1</term>
+      </p>
       <p>
         It can be verified that the following function has exactly one critical point at <m>r = 4</m> on the interval <m>[1, 8]</m>:
         <me>f(r) = 2\pi r^2 + \frac{256\pi}{r}.</me>
       </p>
-      <p workspace="1.2in">
+    </paragraphs>
+    <p workspace="stretch"/>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="prob-evt-closed-vs-open">
+      <p workspace="0.1in">
+        <term>Problem 1 (cont.)</term>
+      </p>
+      <p workspace="1.35in">
         <strong>Case 1:</strong> Does <m>f(r)</m> have an absolute maximum and absolute minimum on <m>[1, 8]</m>? If so, where? Note that <m>f(4) = 96\pi</m>, <m>f(1) = 258\pi</m>, and <m>f(8) = 160\pi</m>. <em>Hint: Is the function continuous on <m>[1, 8]</m>? Does the Extreme Value Theorem apply?</em>
       </p>
-      <p workspace="1.2in">
+      <p workspace="1.45in">
         <strong>Case 2:</strong> Next, does <m>f(r)</m> have an absolute maximum and absolute minimum on <m>(0, \infty)</m>? If so, where? Note that <m>\displaystyle f'(r) = 4\pi r - \frac{256\pi}{r^2} = \frac{4\pi r^3 - 256\pi}{r^2}</m>, <m>f'(4) = 0</m>, <m>f'(5) \gt 0</m>, and <m>f'(3) \lt 0</m>. <em>Hint: Is the function continuous on <m>(0, \infty)</m>? Does the Extreme Value Theorem apply?</em>
       </p>
     </paragraphs>
-  </page>
 
-  <page>
     <paragraphs xml:id="p-optimization-strategy-recap">
-      <title>Introduction to Optimization Problems</title>
-      <p>
+      <p workspace="0.1in">
+        <term>Introduction to Optimization Problems</term>
+      </p>
+      <p workspace="0.08in">
         Next, we will discuss optimization problems and explore the process of using optimization to solve applied problems.
       </p>
-      <p>
+      <p workspace="0.08in">
         First, let's recap our strategy for finding absolute extrema of a function <m>f</m> on a given domain in Problem 1.
       </p>
-      <p>
+      <p workspace="0.06in">
         <strong>Case 1:</strong> If the function is continuous on a closed interval:
       </p>
       <ol marker="a)">
-        <li><p>Find the critical points of <m>f</m>.</p></li>
-        <li><p>Find the endpoints of the interval.</p></li>
-        <li><p>Plug each point you found above into <m>f</m>. The largest <m>f</m>-value is the absolute maximum value, and the smallest <m>f</m>-value is the absolute minimum value.</p></li>
+        <li workspace="0.06in"><p>Find the critical points of <m>f</m>.</p></li>
+        <li workspace="0.06in"><p>Find the endpoints of the interval.</p></li>
+        <li workspace="0.12in"><p>Plug each point you found above into <m>f</m>. The largest <m>f</m>-value is the absolute maximum value, and the smallest <m>f</m>-value is the absolute minimum value.</p></li>
       </ol>
-      <p>
+      <p workspace="0.06in">
         <strong>Case 2:</strong> If the domain is not a closed interval:
       </p>
       <ol marker="a)">
-        <li><p>Find the critical points of <m>f</m>.</p></li>
-        <li><p>Use the First or Second Derivative Test at each critical point to determine any local extrema.</p></li>
+        <li workspace="0.06in"><p>Find the critical points of <m>f</m>.</p></li>
+        <li workspace="0.06in"><p>Use the First or Second Derivative Test at each critical point to determine any local extrema.</p></li>
         <li><p>Consider the behavior (increasing/decreasing or concavity) of the function over the domain, as well as its values or limits at critical points and endpoints, if applicable, to determine any absolute extrema.</p></li>
       </ol>
-      <p>
+    </paragraphs>
+    <p workspace="stretch"/>
+  </page>
+
+  <!-- PAGE 4 -->
+  <page>
+    <paragraphs xml:id="p-optimization-example-setup">
+      <p workspace="0.1in">
         Finding absolute extrema has practical applications in many areas of life. Here is an example:
       </p>
       <blockquote>
@@ -133,35 +164,39 @@
         </p>
       </blockquote>
       <ul>
-        <li><p>This is an example of an optimization word problem.</p></li>
-        <li>
-          <p>How do we approach this type of problem?</p>
+        <li workspace="0.1in"><p>This is an example of an optimization word problem.</p></li>
+        <li workspace="0.1in">
+          <p workspace="0.06in">How do we approach this type of problem?</p>
           <ul>
-            <li><p>Read through the problem carefully, ideally sentence by sentence.</p></li>
-            <li><p>Translate each statement into mathematical expressions.</p></li>
+            <li workspace="0.06in"><p>Read through the problem carefully, ideally sentence by sentence.</p></li>
+            <li workspace="0.06in"><p>Translate each statement into mathematical expressions.</p></li>
             <li><p>Identify the primary goal and apply calculus tools to solve it.</p></li>
           </ul>
         </li>
-        <li>
-          <p>While we already have the calculus tools to solve these problems, the key challenge lies in the setup:</p>
+        <li workspace="0.1in">
+          <p workspace="0.06in">While we already have the calculus tools to solve these problems, the key challenge lies in the setup:</p>
           <ul>
             <li><p>translating the given narrative into a single-variable objective function to be maximized or minimized.</p></li>
           </ul>
         </li>
         <li>
-          <p>It is helpful to keep a step-by-step strategy in mind and to get plenty of practice.</p>
+          <p workspace="0.06in">It is helpful to keep a step-by-step strategy in mind and to get plenty of practice.</p>
           <ul>
             <li><p>We will formalize this strategy after working through the example above.</p></li>
           </ul>
         </li>
       </ul>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 5 -->
   <page>
     <paragraphs xml:id="prob-soda-can-setup">
-      <title>Problem 2</title>
-      <p>
+      <p workspace="0.1in">
+        <term>Problem 2</term>
+      </p>
+      <p workspace="0.08in">
         Suppose we want to solve the following problem:
       </p>
       <blockquote>
@@ -170,78 +205,88 @@
         </p>
       </blockquote>
       <ol marker="i)">
-        <li workspace="0.6in">
+        <li workspace="0.55in">
           <p>What is your <em>goal</em> in this problem?</p>
         </li>
-        <li workspace="1in">
+        <li workspace="0.95in">
           <p>Draw a couple of different possible cans. What are some useful variables to label?</p>
         </li>
-        <li workspace="0.6in">
+        <li workspace="0.55in">
           <p>Write a formula for the quantity you're trying to optimize.</p>
         </li>
-        <li workspace="1.8in">
+        <li workspace="1.65in">
           <p>Identify a constraint in the problem to relate the variables. Then rewrite the formula to be optimized as a function of a single variable.</p>
         </li>
-        <li workspace="0.7in">
+        <li workspace="0.65in">
           <p>What is the domain of the function you wrote down in part iv), in the context of this problem?</p>
         </li>
       </ol>
-      <p>
+      <p workspace="0.12in">
         We have now set up the optimization problem: <fillin characters="10"/> the function <fillin characters="28"/> on the domain <fillin characters="14"/>.
       </p>
-      <p workspace="1.1in">
+      <p workspace="1.05in">
         <strong>vi)</strong> What dimensions should the soda company make their cans? <em>Hint: See Problem 1.</em>
       </p>
-      <p workspace="1in">
+      <p workspace="0.95in">
         Suppose the company's factory gets an upgrade so that it can now manufacture cans with any dimensions. How would that change your answers? <em>Hint: See Problem 1.</em>
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 6 -->
   <page>
     <paragraphs xml:id="p-six-step-optimization">
-      <title>6-Step Strategy to Solve Optimization Problems</title>
-      <p>
+      <p workspace="0.1in">
+        <term>6-Step Strategy to Solve Optimization Problems</term>
+      </p>
+      <p workspace="0.12in">
         We can extend the framework from Problem 2 to develop a <strong>6-Step Strategy to Solve Optimization Problems:</strong>
       </p>
-      <p>
+      <p workspace="0.15in">
         <strong>Step 1)</strong> Carefully read the problem, and identify the goal, i.e., the thing you need to optimize.
       </p>
-      <p>
+      <p workspace="0.15in">
         <strong>Step 2)</strong> Clearly define your variables. It's often really helpful to draw a picture to figure out which ones are important and how they're related.
       </p>
-      <p>
+      <p workspace="0.15in">
         <strong>Step 3)</strong> Write a formula for the thing you're optimizing. It's okay if multiple variables are involved.
       </p>
-      <p>
+      <p workspace="0.12in">
         <strong>Step 4)</strong> Express your formula from Step 3) in terms of a single-variable function.
       </p>
       <ul>
-        <li><p>This step usually involves using a relationship between variables, known as a <em>constraint equation</em>, to make a substitution.</p></li>
-        <li><p>The objective function and the constraint equation are fundamentally different.</p></li>
+        <li workspace="0.08in"><p>This step usually involves using a relationship between variables, known as a <em>constraint equation</em>, to make a substitution.</p></li>
+        <li workspace="0.15in"><p>The objective function and the constraint equation are fundamentally different.</p></li>
       </ul>
-      <p>
+      <p workspace="0.15in">
         <strong>Step 5)</strong> Find the domain of the function you're optimizing. It helps to think about what the independent variable in your function represents, and any physical or explicitly stated limitations.
       </p>
-      <p>
-        <strong>Step 6)</strong> Optimize your function from Step 4) over the domain in Step 5) using the correct method, either Case 1 or Case 2 shown on Page 2<mdash/>the strategy for finding absolute extrema of a function <m>f</m> on a given domain.
+      <p workspace="0.18in">
+        <strong>Step 6)</strong> Optimize your function from Step 4) over the domain in Step 5) using the correct method, either Case 1 or Case 2 shown on Page 3<mdash/>the strategy for finding absolute extrema of a function <m>f</m> on a given domain.
       </p>
       <p>
         The implementation of these steps will look slightly different in every problem, but the structure is always the same. Do lots of practice, keep your critical thinking skills handy, and don't be afraid to ask for help!
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
+  </page>
 
+  <!-- PAGE 7 -->
+  <page>
     <paragraphs xml:id="prob-optimization-practice-overview">
-      <title>Problem 3</title>
-      <p>
+      <p workspace="0.1in">
+        <term>Problem 3</term>
+      </p>
+      <p workspace="0.1in">
         <em>Notes:</em> Here are some additional optimization problems to practice using Steps 1 through 5. Step 6 (finding absolute extrema) will be part of your exercises, and the solutions for Step 6 will be posted later.
       </p>
       <ul>
-        <li><p>Steps 1<ndash/>5: For each problem: identify the goal, use a diagram to develop intuition and define your variables, then write a formula and use a substitution to express it as a single-variable function to optimize, including its domain.</p></li>
-        <li><p>Step 6: Determine which technique can be used to find the absolute extremum of the single-variable function on its domain. Refer to Problem 1 for details, and the solutions will be posted.</p></li>
+        <li workspace="0.1in"><p>Steps 1<ndash/>5: For each problem: identify the goal, use a diagram to develop intuition and define your variables, then write a formula and use a substitution to express it as a single-variable function to optimize, including its domain.</p></li>
+        <li workspace="0.25in"><p>Step 6: Determine which technique can be used to find the absolute extremum of the single-variable function on its domain. Refer to Problem 1 for details, and the solutions will be posted.</p></li>
       </ul>
       <ol marker="a)">
-        <li>
+        <li workspace="0.25in">
           <p>
             Sarah wants to fence in a play area in her backyard for her new puppy. She plans to use the house as one side of the rectangular area and buys 40 feet of fencing to make the other three sides. The side along the house cannot exceed the length of the house, which is 30 feet. In order for the puppy to have adequate space, each dimension of the rectangular play area must be at least 5 feet. What is the largest area she could have? Is there a smallest area she could have if she wants to use all 40 feet of fencing? Be sure to include units in your answers.
           </p>
@@ -260,12 +305,16 @@
         </li>
       </ol>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 8 -->
   <page>
     <paragraphs xml:id="prob-3a-worksheet">
-      <title>Problem 3a</title>
-      <p>
+      <p workspace="0.1in">
+        <term>Problem 3a</term>
+      </p>
+      <p workspace="0.12in">
         Sarah wants to fence in a play area in her backyard for her new puppy. She plans to use the house as one side of the rectangular area and buys 40 feet of fencing to make the other three sides. The side along the house cannot exceed the length of the house, which is 30 feet. In order for the puppy to have adequate space, each dimension of the rectangular play area must be at least 5 feet. What is the largest area she could have? Is there a smallest area she could have if she wants to use all 40 feet of fencing? Be sure to include units in your answers.
       </p>
       <p workspace="0.6in">
@@ -287,11 +336,15 @@
         <strong>Step 6)</strong> <fillin characters="10"/> your function from Step 4) over the domain in Step 5) using the correct method: <fillin characters="10"/>.
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 9 -->
   <page>
     <paragraphs xml:id="prob-3b-worksheet">
-      <title>Problem 3b</title>
+      <p workspace="0.1in">
+        <term>Problem 3b</term>
+      </p>
       <sidebyside widths="30% 66%" valign="top">
         <image source="pictures/sp25optimizepic1.jpg">
           <shortdescription>
@@ -321,5 +374,6 @@
         <strong>Step 6)</strong> <fillin characters="10"/> your function from Step 4) over the domain in Step 5) using the correct method: <fillin characters="10"/>.
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 </handout>
