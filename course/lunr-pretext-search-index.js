@@ -2914,7 +2914,7 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Day 9: Sections 3.3a, 3.6: Derivative Rules, Part I",
-  "body": " Day 9: Sections 3.3a, 3.6: Derivative Rules, Part I    Last Time: We learned how to find the derivative as a function, explored the concepts of differentiability and non-differentiability, and understood how the derivative function helps us analyze the behavior of a function.   Today: We want to spot patterns when finding derivatives! Some function families follow consistent rules, so learning these patterns saves effort compared to using the limit definition every time.     Notes    All the rules we're going to talk about today can be proved using the limit definition of the derivative. For example, we could prove the power rule by using the limit definition to differentiate the generic function (see the link below). For the sake of time, we won't do that but you should know that this careful limit framework is the thing that makes all of our rules work.    There are going to be lots of rules to memorize today (and more next time) you may find it helpful to organize them into a condensed cheat sheet to use as a quick reference guide while you're studying.    Let's start with the following table of derivatives. Do you see a pattern?                        The Power Rule and Constant Rule   The Power Rule:   , where is .  If you're happy to believe this rule holds based on our observations, that's great; if you want to see an actual proof of why it's true, there's a good one in Paul's Online Math Notes .  There is a special case of this rule that's particularly important because it tells us how to differentiate constants:   The Constant Rule:   for any constant .  This is true because  . Alternatively, the graph of the constant function is a line, which has a slope of .    The Constant Multiple Rule and Sum Rule  So now we know how to differentiate constants by themselves but what if they show up as coefficients? And what if we have multiple terms added together? The following two rules make these cases really easy to deal with.   The Constant Multiple Rule:     The Sum Rule:     Note: This works for subtraction too, since .      Problem 1  The constant multiple and sum\/subtraction rules basically work together to tell us that when we want to differentiate a complicated function, we can go one term at a time and any coefficients that show up can just be preserved as coefficients of our answer. These first 4 rules together tell us how to differentiate polynomials!    Find given that .    (Exercise) Find given that .      The Exponent Rule  So we know how to take the derivatives of power functions (things that look like ). What if we swap them to get an exponential function, i.e., ?   Remember: An exponential function is one of the form , like , , etc. Some exponent properties we need to remember:    The Exponent Rule: For any ,   There's a special case of this one we care about a lot too:       Problem 2  At this point, we have the tools we need to differentiate many functions and simple combinations of functions. What we have left are the things we get through more complicated ways of combining functions. We'll start with one today and finish next time.   Reminder: A composite function is a function of the form .  Identify the inner function and the outer function for each of the following composite functions.   (a)   (b)   (c)      The Chain Rule  Suppose and are both differentiable functions. Then   In Leibniz notation, if is a function of and is a function of , we can write that , where is evaluated at .    Problem 3  Let .    Find using the Chain Rule.    (Exercise) Find without using the Chain Rule. Hint: Expand the square.      Problem 4  Find the derivative of .      Problem 5 (Preview)  Find , where , by applying the Chain Rule twice.    The Chain Rule for Three Nested Functions  From Problem 5, we also have:   The Chain Rule for three nested functions:    Fill in the following blanks: where     "
+  "body": " Day 9: Sections 3.3a, 3.6: Derivative Rules, Part I    Last Time: We learned how to find the derivative as a function, explored the concepts of differentiability and non-differentiability, and understood how the derivative function helps us analyze the behavior of a function.   Today: We want to spot patterns when finding derivatives! Some function families follow consistent rules, so learning these patterns saves effort compared to using the limit definition every time.       Notes     All the rules we're going to talk about today can be proved using the limit definition of the derivative. For example, we could prove the power rule by using the limit definition to differentiate the generic function (see the link below). For the sake of time, we won't do that but you should know that this careful limit framework is the thing that makes all of our rules work.    There are going to be lots of rules to memorize today (and more next time) you may find it helpful to organize them into a condensed cheat sheet to use as a quick reference guide while you're studying.    Let's start with the following table of derivatives. Do you see a pattern?                          The Power Rule and Constant Rule    The Power Rule:   , where is .  If you're happy to believe this rule holds based on our observations, that's great; if you want to see an actual proof of why it's true, there's a good one in Paul's Online Math Notes .  There is a special case of this rule that's particularly important because it tells us how to differentiate constants:   The Constant Rule:   for any constant .  This is true because  . Alternatively, the graph of the constant function is a line, which has a slope of .         The Constant Multiple Rule and Sum Rule   So now we know how to differentiate constants by themselves but what if they show up as coefficients? And what if we have multiple terms added together? The following two rules make these cases really easy to deal with.   The Constant Multiple Rule:     The Sum Rule:     Note: This works for subtraction too, since .     Problem 1   The constant multiple and sum\/subtraction rules basically work together to tell us that when we want to differentiate a complicated function, we can go one term at a time and any coefficients that show up can just be preserved as coefficients of our answer. These first 4 rules together tell us how to differentiate polynomials!    Find given that .    (Exercise) Find given that .           The Exponent Rule   So we know how to take the derivatives of power functions (things that look like ). What if we swap them to get an exponential function, i.e., ?   Remember: An exponential function is one of the form , like , , etc. Some exponent properties we need to remember:    The Exponent Rule: For any ,   There's a special case of this one we care about a lot too:          Problem 2   At this point, we have the tools we need to differentiate many functions and simple combinations of functions. What we have left are the things we get through more complicated ways of combining functions. We'll start with one today and finish next time.   Reminder: A composite function is a function of the form .  Identify the inner function and the outer function for each of the following composite functions.   (a)   (b)   (c)        The Chain Rule   Suppose and are both differentiable functions. Then   In Leibniz notation, if is a function of and is a function of , we can write that , where is evaluated at .     Problem 3   Let .    Find using the Chain Rule.    (Exercise) Find without using the Chain Rule. Hint: Expand the square.        Problem 4   Find the derivative of .         Problem 5 (Preview)   Find , where , by applying the Chain Rule twice.     The Chain Rule for Three Nested Functions   From Problem 5, we also have:   The Chain Rule for three nested functions:    Fill in the following blanks: where      "
 },
 {
   "id": "day-9-notes-2-1",
@@ -2935,6 +2935,24 @@ var ptx_lunr_docs = [
   "body": "Today: "
 },
 {
+  "id": "p-day9-notes-1",
+  "level": "2",
+  "url": "day-9-notes.html#p-day9-notes-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Notes "
+},
+{
+  "id": "rule-power-and-constant-1",
+  "level": "2",
+  "url": "day-9-notes.html#rule-power-and-constant-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Power Rule and Constant Rule "
+},
+{
   "id": "rule-power-and-constant-2",
   "level": "2",
   "url": "day-9-notes.html#rule-power-and-constant-2",
@@ -2951,6 +2969,15 @@ var ptx_lunr_docs = [
   "number": "",
   "title": "",
   "body": "The Constant Rule: "
+},
+{
+  "id": "rule-constant-multiple-and-sum-1",
+  "level": "2",
+  "url": "day-9-notes.html#rule-constant-multiple-and-sum-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Constant Multiple Rule and Sum Rule "
 },
 {
   "id": "rule-constant-multiple-and-sum-3",
@@ -2980,6 +3007,24 @@ var ptx_lunr_docs = [
   "body": "Note: "
 },
 {
+  "id": "prob-polynomial-derivatives-1",
+  "level": "2",
+  "url": "day-9-notes.html#prob-polynomial-derivatives-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 "
+},
+{
+  "id": "rule-exponent-1",
+  "level": "2",
+  "url": "day-9-notes.html#rule-exponent-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Exponent Rule "
+},
+{
   "id": "rule-exponent-4",
   "level": "2",
   "url": "day-9-notes.html#rule-exponent-4",
@@ -2987,6 +3032,60 @@ var ptx_lunr_docs = [
   "number": "",
   "title": "",
   "body": "The Exponent Rule: "
+},
+{
+  "id": "prob-composite-inner-outer-1",
+  "level": "2",
+  "url": "day-9-notes.html#prob-composite-inner-outer-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 "
+},
+{
+  "id": "rule-chain-rule-1",
+  "level": "2",
+  "url": "day-9-notes.html#rule-chain-rule-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Chain Rule "
+},
+{
+  "id": "prob-chain-rule-square-1",
+  "level": "2",
+  "url": "day-9-notes.html#prob-chain-rule-square-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 "
+},
+{
+  "id": "prob-chain-rule-exponential-1",
+  "level": "2",
+  "url": "day-9-notes.html#prob-chain-rule-exponential-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 "
+},
+{
+  "id": "prob-chain-rule-nested-preview-1",
+  "level": "2",
+  "url": "day-9-notes.html#prob-chain-rule-nested-preview-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 5 (Preview) "
+},
+{
+  "id": "rule-chain-rule-three-nested-1",
+  "level": "2",
+  "url": "day-9-notes.html#rule-chain-rule-three-nested-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Chain Rule for Three Nested Functions "
 },
 {
   "id": "rule-chain-rule-three-nested-3",
