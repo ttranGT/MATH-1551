@@ -14,24 +14,24 @@
   <!-- PAGE 1 -->
   <page>
     <paragraphs xml:id="def-critical-points">
-      <p workspace="0.1in">
-        <term>Definition: Critical Points</term>
-      </p>
       <p workspace="0.08in">
         Often the first step is to check critical points.
       </p>
       <p workspace="0.08in">
-        <term>Definition:</term> Critical points are <fillin characters="14"/> points <m>c</m> in the <fillin characters="14"/> of <m>f(x)</m> where <fillin characters="14"/> or where <fillin characters="18"/>.
+        <term>Definition:</term> Critical points are <fillin characters="20"/> points <m>c</m> in the <fillin characters="14"/> of <m>f(x)</m> 
       </p>
       <p workspace="0.08in">
-        <term>Notes:</term> The only places, in the domain of <m>f(x)</m>, where the function can possibly have a(n) <fillin characters="14"/> value (local or absolute), if they exist, are at:
+       <m> \hspace{2in}</m> where <fillin characters="20"/> or where <fillin characters="25"/>.
+      </p>
+      <p workspace="0.08in">
+        <term>Notes:</term> The only places, in the domain of <m>f(x)</m>, where the function can possibly have an <fillin characters="20"/> value (local or absolute), if they exist, are at:
       </p>
       <ol marker="i)">
         <li workspace="0.08in">
-          <p><fillin characters="14"/> points</p>
+          <p><fillin characters="20"/> points</p>
         </li>
         <li workspace="0.25in">
-          <p><strong>OR</strong> at the <fillin characters="18"/>.</p>
+          <p><strong>OR</strong> at the <fillin characters="30"/>.</p>
         </li>
       </ol>
     </paragraphs>
@@ -41,50 +41,46 @@
         <term>Problem 1</term>
       </p>
       <p workspace="0.08in">
-        Let's look at the cubic function <m>f(x) = x^3 + 3x^2 + 1</m>.
+        Let's look at the cubic polynomial <m>f(x) = x^3 + 3x^2 + 1</m>.
       </p>
       <ol marker="a)">
         <li workspace="0.25in">
           <p workspace="0.08in">Find all critical points of <m>f</m>.</p>
-          <p workspace="0.5in"><strong>Step 1:</strong> Find <fillin characters="6"/>.</p>
-          <p workspace="0.5in"><strong>Step 2:</strong> Solve <fillin characters="10"/>.</p>
-          <p workspace="0.4in"><strong>Step 3:</strong> Determine where <fillin characters="18"/>.</p>
-          <p workspace="0.3in"><strong>Step 4:</strong> Understand the <fillin characters="10"/>, which may be given.</p>
-          <p workspace="0.3in"><strong>Step 5:</strong> Conclude the <fillin characters="18"/>.</p>
+          <p workspace="1in"><strong>Step 1:</strong> Find <fillin characters="6"/>.</p>
+          <p workspace="1in"><strong>Step 2:</strong> Solve <fillin characters="15"/>.</p>
+          <p workspace="0.5in"><strong>Step 3:</strong> Determine where <fillin characters="25"/>.</p>
+          <p workspace="0.5in"><strong>Step 4:</strong> Understand the <fillin characters="20"/> of <m>f(x)</m>, which may be given.</p>
+          <p workspace="0.5in"><strong>Step 5:</strong> Conclude the <fillin characters="25"/>.</p>
         </li>
-        <li workspace="1.8in">
+        <li workspace="1in">
           <p>
             Make a sign chart for <m>f'</m> and use this to decide whether each of the critical points you found is a local minimum, a local maximum, or neither. Recall that the values of <m>f'</m> are closely related to whether the function is increasing or decreasing.
           </p>
         </li>
       </ol>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 2 -->
   <page>
     <paragraphs xml:id="thm-first-derivative-test">
-      <p workspace="0.1in">
-        <term>First Derivative Test</term>
-      </p>
       <p workspace="0.08in">
         The process we just did in Problem 1(b) is called the <fillin characters="10"/> Derivative Test to decide whether a critical point is a <em>local</em> minimum, a <em>local</em> maximum, or <em>neither</em>. Let's study it here:
       </p>
       <p workspace="0.08in">
-        <term>First Derivative Test:</term> Suppose that <m>c</m> is a <fillin characters="22"/> of a continuous function <m>f(x)</m>, and that <m>f(x)</m> is differentiable at every point in some interval containing <m>c</m> except possibly at <m>c</m> itself.
+        <term>First Derivative Test:</term> Suppose that <m>c</m> is a <fillin characters="30"/> of a continuous function <m>f(x)</m>, and that <m>f(x)</m> is differentiable at every point in some interval containing <m>c</m> except possibly at <m>c</m> itself.
       </p>
       <p workspace="0.08in">
         Moving across this interval from left to right:
       </p>
       <p workspace="0.75in">
-        <strong>Case 1:</strong> If <m>f'(x)</m> changes sign from negative to positive at <m>x = c</m>, <m>f(x)</m> has a <fillin characters="6"/> <fillin characters="12"/> at <m>x = c</m>.
+        <strong>Case 1:</strong> If <m>f'(x)</m> changes sign from negative to positive at <m>x = c</m>, <m>f(x)</m> has a <fillin characters="10"/> <fillin characters="20"/> at <m>x = c</m>.
       </p>
       <p workspace="0.75in">
-        <strong>Case 2:</strong> If <m>f'(x)</m> changes sign from positive to negative at <m>x = c</m>, <m>f(x)</m> has a <fillin characters="6"/> <fillin characters="12"/> at <m>x = c</m>.
+        <strong>Case 2:</strong> If <m>f'(x)</m> changes sign from positive to negative at <m>x = c</m>, <m>f(x)</m> has a <fillin characters="10"/> <fillin characters="20"/> at <m>x = c</m>.
       </p>
       <p workspace="0.85in">
-        <strong>Case 3:</strong> If <m>f'(x)</m> goes from positive to positive or negative to negative, <m>f(x)</m> has <fillin characters="5"/> <fillin characters="6"/> <fillin characters="12"/> at <m>x = c</m>.
+        <strong>Case 3:</strong> If <m>f'(x)</m> goes from positive to positive or negative to negative, <m>f(x)</m> has <fillin characters="5"/> <fillin characters="10"/> <fillin characters="20"/> at <m>x = c</m>.
       </p>
     </paragraphs>
 
@@ -93,7 +89,7 @@
         <term>Problem 1 - Revisit</term>
       </p>
       <p workspace="0.08in">
-        Next we will see what the second derivative can tell you about local extrema. Let's look at the cubic function <m>f(x) = x^3 + 3x^2 + 1</m>.
+        Next we will see what the second derivative can tell you about local extrema. Let's revisit the cubic polynomial <m>f(x) = x^3 + 3x^2 + 1</m>.
       </p>
       <ol marker="a)">
         <li workspace="0.08in">
@@ -133,7 +129,7 @@
         Let <m>f(x) = x^5</m> and <m>g(x) = x^4</m>. The graphs of <m>f(x)</m> and <m>g(x)</m> are shown below.
       </p>
 
-      <sidebyside widths="42% 42%" margins="4% 4%" valign="top">
+      <sidebyside widths="35% 35%" margins="4% 4%" valign="top">
         <image source="pictures/sec4143p4.png">
           <shortdescription>Graph of f(x) = x^5 passing through the origin with a horizontal inflection point at x = 0.</shortdescription>
         </image>
@@ -146,8 +142,8 @@
         <li workspace="0.1in">
           <p workspace="0.06in">From the graphs, we observe the following:</p>
           <ul>
-            <li workspace="0.08in"><p><m>f(x)</m> has <fillin characters="6"/> <fillin characters="10"/> <fillin characters="18"/> at <m>x = 0</m>, while</p></li>
-            <li><p><m>g(x)</m> has <fillin characters="6"/> <fillin characters="10"/> <fillin characters="18"/> at <m>x = 0</m>.</p></li>
+            <li workspace="0.08in"><p><m>f(x)</m> has <fillin characters="6"/> <fillin characters="15"/> <fillin characters="25"/> at <m>x = 0</m>, while</p></li>
+            <li><p><m>g(x)</m> has <fillin characters="6"/> <fillin characters="15"/> <fillin characters="25"/> at <m>x = 0</m>.</p></li>
           </ul>
         </li>
         <li workspace="0.25in">
@@ -161,9 +157,6 @@
     </paragraphs>
 
     <paragraphs xml:id="thm-second-derivative-test">
-      <p workspace="0.1in">
-        <term>Second Derivative Test</term>
-      </p>
       <p workspace="0.08in">
         Let's summarize what we have learned about the <fillin characters="8"/> Derivative Test from Problems 1(c) and 2.
       </p>
@@ -171,16 +164,15 @@
         <term>Second Derivative Test:</term> Suppose <m>f''</m> is continuous on an open interval that contains <m>x = c</m>.
       </p>
       <p workspace="0.75in">
-        <strong>Case 1:</strong> If <m>f'(c) = 0</m> <strong>and</strong> <m>f''(c) \gt 0</m>, <m>f(x)</m> has a <fillin characters="8"/> <fillin characters="18"/> at <m>x = c</m>.
+        <strong>Case 1:</strong> If <m>f'(c) = 0</m> <strong>and</strong> <m>f''(c) \gt 0</m>, <m>f(x)</m> has a <fillin characters="10"/> <fillin characters="25"/> at <m>x = c</m>.
       </p>
       <p workspace="0.75in">
-        <strong>Case 2:</strong> If <m>f'(c) = 0</m> <strong>and</strong> <m>f''(c) \lt 0</m>, <m>f(x)</m> has a <fillin characters="8"/> <fillin characters="18"/> at <m>x = c</m>.
+        <strong>Case 2:</strong> If <m>f'(c) = 0</m> <strong>and</strong> <m>f''(c) \lt 0</m>, <m>f(x)</m> has a <fillin characters="10"/> <fillin characters="25"/> at <m>x = c</m>.
       </p>
       <p workspace="0.6in">
-        <strong>Case 3:</strong> If <m>f'(c) = 0</m> <strong>and</strong> <m>f''(c) = 0</m>, the test is <fillin characters="18"/>. That is, at <m>x = c</m>, <m>f(x)</m> may have <fillin characters="22"/>, <fillin characters="22"/>, or <fillin characters="10"/>.
+        <strong>Case 3:</strong> If <m>f'(c) = 0</m> <strong>and</strong> <m>f''(c) = 0</m>, the test is <fillin characters="25"/>. That is, at <m>x = c</m>, <m>f(x)</m> may have <fillin characters="30"/>, <fillin characters="30"/>, or <fillin characters="15"/>.
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 4 -->
@@ -197,23 +189,20 @@
       </p>
       <p workspace="1.3in"><strong>Step 1:</strong> Find <fillin characters="6"/>.</p>
       <p workspace="1.6in"><strong>Step 2:</strong> Solve <fillin characters="10"/>.</p>
-      <p workspace="1.3in"><strong>Step 3:</strong> Determine where <fillin characters="18"/>.</p>
-      <p workspace="0.7in"><strong>Step 4:</strong> Understand the <fillin characters="10"/>, which may be given.</p>
-      <p workspace="0.7in"><strong>Step 5:</strong> Conclude the <fillin characters="18"/>.</p>
-    </paragraphs>
+      <p workspace="1.3in"><strong>Step 3:</strong> Determine where <fillin characters="25"/>.</p>
+      <p workspace="0.7in"><strong>Step 4:</strong> Understand the <fillin characters="15"/> of <m>f(x)</m>, which may be given.</p>
+      <p workspace="0.7in"><strong>Step 5:</strong> Conclude the <fillin characters="25"/>.</p>
+   
+
+   <p workspace="1.6in">
+        Next, we apply the Second Derivative Test to determine local extrema, as requested.
+      </p>
+       </paragraphs>
     <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 5 -->
   <page>
-    <paragraphs xml:id="prob-second-deriv-test-ex-cont">
-      <p workspace="0.1in">
-        <term>Problem 3 (cont.)</term>
-      </p>
-      <p workspace="1.6in">
-        Next, we apply the Second Derivative Test to determine local extrema, as requested.
-      </p>
-    </paragraphs>
 
     <paragraphs xml:id="prob-first-vs-second-deriv-test">
       <p workspace="0.1in">
@@ -225,12 +214,12 @@
       <p workspace="0.1in">
         Recall the 5-step strategy for finding critical points:
       </p>
-      <p workspace="0.9in"><strong>Step 1:</strong> Find <fillin characters="6"/>.</p>
-      <p workspace="1.1in"><strong>Step 2:</strong> Solve <fillin characters="10"/>.</p>
-      <p workspace="0.9in"><strong>Step 3:</strong> Determine where <fillin characters="18"/>.</p>
-      <p workspace="0.45in"><strong>Step 4:</strong> Understand the <fillin characters="10"/>, which may be given.</p>
-      <p workspace="0.45in"><strong>Step 5:</strong> Conclude the <fillin characters="18"/>.</p>
-      <p workspace="1.4in">
+      <p workspace="1.3in"><strong>Step 1:</strong> Find <fillin characters="6"/>.</p>
+      <p workspace="1.6in"><strong>Step 2:</strong> Solve <fillin characters="10"/>.</p>
+      <p workspace="1.3in"><strong>Step 3:</strong> Determine where <fillin characters="25"/>.</p>
+      <p workspace="0.7in"><strong>Step 4:</strong> Understand the <fillin characters="15"/> of <m>f(x)</m>, which may be given.</p>
+      <p workspace="0.7in"><strong>Step 5:</strong> Conclude the <fillin characters="25"/>.</p>
+      <p workspace="1.6in">
         Now, which test should be used to determine local extrema in this case?
       </p>
     </paragraphs>
