@@ -44,12 +44,12 @@
         Recall that products represent areas; suppose our functions <m>f</m> and <m>g</m> give the side lengths of the inner rectangle below:
       </p>
 
-      <sidebyside width="40%" margins="0% auto">
-        <image source="pictures/Day_11.1.PNG">
-          <shortdescription>
-            Geometric area diagram showing a rectangle of side lengths f and g expanded by delta f and delta g to illustrate the Product Rule.
-          </shortdescription>
-        </image>
+      <sidebyside widths="42% 54%" margins="0% 0%" valign="middle">
+  <image source="pictures/Day_11.1.PNG">
+    <shortdescription>
+      Geometric area diagram showing a rectangle of side lengths f and g expanded by delta f and delta g to illustrate the Product Rule.
+    </shortdescription>
+  </image>
       </sidebyside>
 
       <p>
