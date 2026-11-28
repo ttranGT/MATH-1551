@@ -11,10 +11,13 @@
     </p>
   </introduction>
 
+  <!-- PAGE 1 -->
   <page>
     <paragraphs xml:id="thm-sandwich-recall">
-      <title>The Sandwich (or Squeeze) Theorem</title>
-      <p>
+      <p workspace="0.1in">
+        <term>The Sandwich (or Squeeze) Theorem</term>
+      </p>
+      <p workspace="0.1in">
         We recall <em>the Sandwich Theorem (or Squeeze Theorem):</em>
       </p>
 
@@ -25,24 +28,26 @@
           </shortdescription>
         </image>
         <stack>
-          <p>
+          <p workspace="0.1in">
             Suppose <m>g(x) \leq</m> <fillin characters="6"/> <m>\leq h(x)</m> on some interval containing <m>c</m> (except possibly at <m>c</m> itself). If
           </p>
-          <p>
+          <p workspace="0.1in">
             <m>\displaystyle \lim_{x \to c} g(x)</m> <fillin characters="4"/> <m>\displaystyle \lim_{x \to c} h(x)</m> <fillin characters="4"/> <m>L</m>,
           </p>
-          <p>
+          <p workspace="0.1in">
             then we must have <m>\displaystyle \lim_{x \to c} f(x) =</m> <fillin characters="6"/> also.
           </p>
-          <p>
-            <em>Note:</em> In the theorem, <m>c</m> can be finite or infinite.
+          <p workspace="0.25in">
+            <term>Note:</term> In the theorem, <m>c</m> can be finite or infinite.
           </p>
         </stack>
       </sidebyside>
     </paragraphs>
 
     <paragraphs xml:id="checkpoint-sandwich-exercise">
-      <title>Checkpoint (Exercise)</title>
+      <p workspace="0.1in">
+        <term>Checkpoint (Exercise)</term>
+      </p>
       <sidebyside widths="40% 56%" valign="top">
         <image source="pictures/sec25afa24pic1.png">
           <shortdescription>
@@ -56,10 +61,16 @@
         </stack>
       </sidebyside>
     </paragraphs>
+    <p workspace="stretch"/>
+  </page>
 
+  <!-- PAGE 2 -->
+  <page>
     <paragraphs xml:id="fact-sin-theta-over-theta">
-      <title>A Consequence of the Sandwich Theorem</title>
-      <p>
+      <p workspace="0.1in">
+        <term>A Consequence of the Sandwich Theorem</term>
+      </p>
+      <p workspace="0.1in">
         Applying the Sandwich Theorem, we have the following useful <em>fact</em>:
       </p>
 
@@ -73,14 +84,17 @@
           </shortdescription>
         </image>
       </sidebyside>
+      <p workspace="0.25in"/>
     </paragraphs>
 
     <paragraphs xml:id="checkpoint-sin-2x">
-      <title>Problem 1</title>
-      <p workspace="1.8in">
+      <p workspace="0.1in">
+        <term>Problem 1</term>
+      </p>
+      <p workspace="stretch">
         Find <m>\displaystyle \lim_{x \to 0} \frac{\sin(2x)}{x}</m>.
       </p>
-      <p>
+      <p workspace="0.1in">
         That's the end of evaluating limits<mdash/>we have all the building blocks we need to evaluate lots of things at this point.
       </p>
       <p>
@@ -89,33 +103,39 @@
     </paragraphs>
   </page>
 
+  <!-- PAGE 3 -->
   <page>
     <paragraphs xml:id="p-recall-limits-continuity">
-      <title>Continuity</title>
-      <p>
-        Before moving on from limits, let's revisit the relationship between one- and two-sided limits and what limits can—and cannot—tell us about functions.   </p>
-      <p>
+      <p workspace="0.1in">
+        <term>Continuity</term>
+      </p>
+      <p workspace="0.1in">
+        Before moving on from limits, let's revisit the relationship between one- and two-sided limits and what limits can<mdash/>and cannot<mdash/>tell us about functions.
+      </p>
+      <p workspace="0.1in">
         We recall that the two-sided limit <m>\displaystyle \lim_{x \to a} f(x)</m> <fillin characters="12"/> if and only if (exactly when):
       </p>
       <ol marker="1.">
-        <li>
+        <li workspace="0.08in">
           <p>The right-hand limit <m>\displaystyle \lim_{x \to a^+} f(x)</m> <fillin characters="12"/></p>
         </li>
-        <li>
+        <li workspace="0.08in">
           <p>AND The left-hand limit <m>\displaystyle \lim_{x \to a^-} f(x)</m> <fillin characters="12"/></p>
         </li>
-        <li>
+        <li workspace="0.1in">
           <p>AND <m>\displaystyle \lim_{x \to a^+} f(x)</m> <fillin characters="6"/> <m>\displaystyle \lim_{x \to a^-} f(x)</m></p>
         </li>
       </ol>
-      <p>
+      <p workspace="0.25in">
         We also recall that the existence of <m>\displaystyle \lim_{x \to a} f(x)</m> can <fillin characters="10"/> tell us what <m>f(a)</m> is, or whether this is even a point that exists. Let's look at some possibilities.
       </p>
     </paragraphs>
 
     <paragraphs xml:id="checkpoint-match-continuity-graphs">
-      <title>Problem 2</title>
-      <p>
+      <p workspace="0.1in">
+        <term>Problem 2</term>
+      </p>
+      <p workspace="0.1in">
         Match each of the following conditions to a graph that satisfies it:
       </p>
 
@@ -126,7 +146,7 @@
         <li><p><m>\displaystyle \lim_{x \to a} f(x)</m> does not exist but <m>f(a)</m> is defined</p></li>
       </ol>
 
-      <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
+      <sidebyside widths="44% 44%" margins="3% 3%" valign="top">
         <stack>
           <image source="pictures/continuity3.png">
             <shortdescription>Figure 1: Graph of a function at x = a illustrating one of the four limit and function value cases.</shortdescription>
@@ -159,49 +179,52 @@
         You probably said the <fillin characters="10"/> function<mdash/>what we've discovered here is the idea of <fillin characters="25"/>.
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 4 -->
   <page>
     <paragraphs xml:id="def-continuity-at-point">
-      <title>Definition</title>
-      <p>
-        A function <m>f(x)</m> is <em>continuous</em> at the point <m>x=a</m> if and only if (exactly when):
+      <p workspace="0.1in">
+        <term>Definition:</term> A function <m>f(x)</m> is <em>continuous</em> at the point <m>x=a</m> if and only if (exactly when):
       </p>
       <ol marker="1.">
-        <li>
+        <li workspace="0.08in">
           <p>The limit <fillin characters="20"/> exists</p>
         </li>
-        <li>
+        <li workspace="0.08in">
           <p>AND The value <fillin characters="15"/> is defined</p>
         </li>
-        <li>
+        <li workspace="0.1in">
           <p>AND <fillin characters="20"/> <m>=</m> <fillin characters="15"/>.</p>
         </li>
       </ol>
-      <p>
+      <p workspace="0.08in">
         <term>Notes:</term>
       </p>
       <ul>
-        <li>
+        <li workspace="0.08in">
           <p>To prove that <m>f</m> is continuous at <m>x=a</m>, we need to check that <fillin characters="14"/> conditions above are met.</p>
         </li>
-        <li>
+        <li workspace="0.08in">
           <p>To show <m>f</m> is <em>not</em> continuous at <m>x=a</m>, we need to check that <fillin characters="10"/> of the conditions is <em>not</em> met.</p>
         </li>
-        <li>
+        <li workspace="0.08in">
           <p>If <m>f(x)</m> is continuous at every point <m>x=a</m> in its domain, we say simply that <m>f</m> is <fillin characters="20"/>.</p>
         </li>
-        <li>
+        <li workspace="0.1in">
           <p>Intuitively, a continuous function is one you can sketch <fillin characters="15"/> lifting your pencil off the paper.</p>
         </li>
       </ul>
-      <p>
+      <p workspace="0.25in">
         Let's work together to practice using this definition:
       </p>
     </paragraphs>
 
     <paragraphs xml:id="checkpoint-rational-continuity">
-      <title>Problem 3</title>
+      <p workspace="0.1in">
+        <term>Problem 3</term>
+      </p>
       <p workspace="2.2in">
         Show that <m>f(t)=\dfrac{4}{t-5}</m> is continuous at <m>t=9</m>. Is this function continuous <em>everywhere</em> (i.e., at every point on the number line), or is there any point at which the function is not continuous?
       </p>
@@ -209,12 +232,16 @@
         For many functions (like this one), there may be some points where the function is continuous and others where it's not. There are some families of functions that are really nice and are continuous everywhere!
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 5 -->
   <page>
     <paragraphs xml:id="fact-continuous-families">
-      <title>Continuous Functions</title>
-      <p>
+      <p workspace="0.1in">
+        <term>Continuous Functions</term>
+      </p>
+      <p workspace="0.1in">
         The following functions are continuous at every point in their <fillin characters="16"/>:
       </p>
       <ul>
@@ -223,16 +250,18 @@
         <li><p>Logarithmic Functions</p></li>
         <li><p>Trig Functions (the 6 basic ones<mdash/>the domain is an important qualifier here!)</p></li>
         <li><p>Sums, differences, products, and compositions of continuous functions.</p></li>
-        <li><p>Quotients of continuous functions wherever the denominator is not <fillin characters="6"/>.</p></li>
+        <li workspace="0.1in"><p>Quotients of continuous functions wherever the denominator is not <fillin characters="6"/>.</p></li>
       </ul>
-      <p>
+      <p workspace="0.25in">
         We care about continuity because if we know a function is <fillin characters="20"/>, finding a limit is as simple as using <fillin characters="25"/><mdash/>just plug in the point!
       </p>
     </paragraphs>
 
     <paragraphs xml:id="checkpoint-piecewise-continuity-constant">
-      <title>Problem 4</title>
-      <p workspace="2.5in">
+      <p workspace="0.1in">
+        <term>Problem 4</term>
+      </p>
+      <p workspace="stretch">
         Let <m>a</m> be a constant. Find the value of <m>a</m> that makes the following function continuous on <m>(-\infty, \infty)</m>.
         <me>f(x)=\begin{cases}x^2\,2^x-e^x+2 \amp \text{if } x \lt 0\\ a\,\cos(x)-\ln(x+1) \amp \text{if } x \geq 0\end{cases}</me>
         <em>Hint: It suffices to find the value of <m>a</m> that makes <m>f(x)</m> continuous at <m>x=0</m>.</em>
