@@ -42,24 +42,21 @@
         </row>
         <row bottom="minor">
           <cell><m>x</m></cell>
-          <cell><m>1 =</m></cell>
+          <cell><m>1 =</m> <fillin characters="12"/> </cell>
         </row>
         <row bottom="minor">
           <cell><m>x^2</m></cell>
-          <cell><m>2x =</m></cell>
+          <cell><m>2x =</m> <fillin characters="12"/> </cell>
         </row>
         <row>
           <cell><m>x^3</m></cell>
-          <cell><m>3x^2 =</m></cell>
+          <cell><m>3x^2 =</m> <fillin characters="12"/> </cell>
         </row>
       </tabular>
       <p workspace="0.25in"/>
     </paragraphs>
 
     <paragraphs xml:id="rule-power-and-constant">
-      <p workspace="0.1in">
-        <term>The Power Rule and Constant Rule</term>
-      </p>
       <p workspace="0.1in">
         <term>The Power Rule:</term> <m>\displaystyle \frac{d}{dx} \, x^n =</m> <fillin characters="12"/>, where <m>n</m> is <fillin characters="20"/>.
       </p>
@@ -72,21 +69,23 @@
       <p workspace="0.1in">
         <term>The Constant Rule:</term> <m>\displaystyle \frac{d}{dx} \, c =</m> <fillin characters="6"/> for any constant <m>c</m>.
       </p>
-      <p>
-        This is true because <m>c =</m> <fillin characters="10"/>. Alternatively, the graph of the constant function <m>f(x) = c</m> is a <fillin characters="18"/> line, which has a slope of <fillin characters="6"/>.
+      <p workspace="0.1in">
+        This is true because <m>c =</m> <fillin characters="10"/>. Alternatively, the graph of the constant function <m>f(x) = c</m>
+      </p>
+       <p workspace="0.1in">
+        <m> \hspace{2in} </m> is a <fillin characters="18"/> line, which has a slope of <fillin characters="6"/>.
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 2 -->
   <page>
     <paragraphs xml:id="rule-constant-multiple-and-sum">
       <p workspace="0.1in">
-        <term>The Constant Multiple Rule and Sum Rule</term>
+        So now we know how to differentiate constants by themselves<mdash/>but what if they show up as <fillin characters="15"/>? And what if we have multiple terms added together? The following two rules make these cases really easy to deal with.
       </p>
       <p workspace="0.1in">
-        So now we know how to differentiate constants by themselves<mdash/>but what if they show up as coefficients? And what if we have multiple terms added together? The following two rules make these cases really easy to deal with.
+        And what if we have multiple terms <fillin characters="15"/> together? The following two rules make these cases really easy to deal with.
       </p>
       <p workspace="0.1in">
         <term>The Constant Multiple Rule:</term>
@@ -99,17 +98,25 @@
       <p workspace="0.25in">
         <term>Note:</term> This works for subtraction too, since <m>f(x) - g(x) = f(x) + (-1) \cdot g(x)</m>.
       </p>
+       <p workspace="0.1in">
+        <term>The Difference Rule:</term>
+        <me>\frac{d}{dx} \, [f(x) - g(x)] = \underline{\hspace{2in}}</me>
+      </p>
+      <p workspace="0.1in">
+        <term>Note:</term> The constant multiple and sum/difference rules basically work together to tell us that when we want to differentiate a complicated function, we can go one term at a time and any coefficients that show up can just be preserved as coefficients of our answer.
+      </p>
     </paragraphs>
+
+  <p workspace="0.1in">
+       These first 5 rules together tell us how to differentiate polynomials and power functions!
+      </p>
 
     <paragraphs xml:id="prob-polynomial-derivatives">
       <p workspace="0.1in">
         <term>Problem 1</term>
       </p>
-      <p workspace="0.1in">
-        The constant multiple and sum/subtraction rules basically work together to tell us that when we want to differentiate a complicated function, we can go one term at a time and any coefficients that show up can just be preserved as coefficients of our answer. These first 4 rules together tell us how to differentiate polynomials!
-      </p>
       <ol marker="i)">
-        <li workspace="2in">
+        <li workspace="4in">
           <p>Find <m>f'(x)</m> given that <m>\displaystyle f(x) = 2\,x^3 - 14\,x^{2/7} + x^e - \frac{5}{x} + 3\sqrt{x} - 4</m>.</p>
         </li>
         <li workspace="2in">
@@ -127,24 +134,24 @@
         <term>The Exponent Rule</term>
       </p>
       <p workspace="0.12in">
-        So we know how to take the derivatives of power functions (things that look like <m>\text{variable}^{\text{constant}}</m>). What if we swap them to get an exponential function, i.e., <m>\text{constant}^{\text{variable}}</m>?
-      </p>
+      So we know how to differentiate power functions (expressions of the form <m>x^n</m>, or <m>\text{variable}^{\text{constant}}</m>). What if we swap them to get an exponential function<mdash/>something of the form <m>a^x</m>, or <m>(\text{positive constant})^{\text{variable}}</m>?  </p>
       <p workspace="0.15in">
-        <em>Remember:</em> An exponential function is one of the form <m>\text{constant}^{\text{variable}}</m>, like <m>e^x</m>, <m>2^t</m>, etc. Some exponent properties we need to remember:
+        <em>Remember:</em> An exponential function is one of the form <m>\text{positive constant}^{\text{variable}}</m>, like <m>e^x</m>, <m>2^t</m>, etc. Some exponent properties we need to remember:
         <md>
           <mrow>(a^b)(a^c) \amp = \underline{\hspace{1in}}, \qquad \qquad \frac{a^b}{a^c} = \underline{\hspace{1in}}</mrow>
           <mrow>(a^b)^c \amp = \underline{\hspace{1in}}</mrow>
           <mrow>(a^b)(c^b) \amp = \underline{\hspace{1in}}, \qquad \qquad \frac{a^b}{c^b} = \underline{\hspace{1in}}</mrow>
+          <mrow> </mrow>
           <mrow>\text{However, } a^b + a^c \amp = \underline{\hspace{1in}}</mrow>
         </md>
       </p>
       <p workspace="0.15in">
-        <term>The Exponent Rule:</term> For any <m>a \gt 0</m>,
+        <term>The Exponent Rule:</term> For any <m>a \gt 0</m> with <m>a \neq 1</m>,
         <me>\frac{d}{dx} \, a^x = \underline{\hspace{1.5in}}.</me>
       </p>
       <p>
         There's a special case of this one we care about a lot too:
-        <me>\frac{d}{dx} \, e^x = \underline{\hspace{1in}}.</me>
+        <me>\frac{d}{dx} \, e^x = \underline{\hspace{2in}}.</me>
       </p>
     </paragraphs>
     <p workspace="stretch"/>
@@ -153,16 +160,18 @@
   <!-- PAGE 4 -->
   <page>
     <paragraphs xml:id="prob-composite-inner-outer">
+     
+        <p workspace="0.08in">
+  We now have the tools to differentiate basic functions, sums, and constant multiples. What remains are more complex combinations of functions<mdash/>we'll start with one today and finish the rest next time.
+</p>
+ 
+      <p workspace="0.08in">
+        <em>Recall:</em> A <em>composite</em> function is a function of the form <m>(f \circ g)(x) = f(g(x))</m>.
+      </p>
       <p workspace="0.1in">
         <term>Problem 2</term>
       </p>
-      <p workspace="0.08in">
-        At this point, we have the tools we need to differentiate many functions and simple combinations of functions. What we have left are the things we get through more complicated ways of combining functions. We'll start with one today and finish next time.
-      </p>
-      <p workspace="0.08in">
-        <em>Reminder:</em> A <em>composite</em> function is a function of the form <m>(f \circ g)(x) = f(g(x))</m>.
-      </p>
-      <p workspace="0.08in">
+      <p workspace="2in">
         Identify the <q>inner</q> function <m>g</m> and the <q>outer</q> function <m>f</m> for each of the following composite functions.
       </p>
 
@@ -171,7 +180,6 @@
         <p workspace="0.9in"><strong>(b)</strong> <m>s(t) = e^{4t - \pi}</m></p>
         <p workspace="0.9in"><strong>(c)</strong> <m>r(\theta) = \sin(2\theta + e^{\theta})</m></p>
       </sidebyside>
-      <p workspace="0.25in"/>
     </paragraphs>
 
     <paragraphs xml:id="rule-chain-rule">
@@ -195,14 +203,13 @@
         Let <m>h(x) = (3x - 4)^2</m>.
       </p>
       <ol marker="(a)">
-        <li workspace="0.95in">
+        <li workspace="2in">
           <p>Find <m>h'(x)</m> using the Chain Rule.</p>
         </li>
-        <li workspace="1.15in">
+        <li workspace="0.1in">
           <p><em>(Exercise)</em> Find <m>h'(x)</m> without using the Chain Rule. <em>Hint: Expand the square.</em></p>
         </li>
       </ol>
-      <p workspace="0.25in"/>
     </paragraphs>
 
     <paragraphs xml:id="prob-chain-rule-exponential">
@@ -222,21 +229,18 @@
       <p workspace="0.1in">
         <term>Problem 5 (Preview)</term>
       </p>
-      <p workspace="3.8in">
+      <p workspace="5in">
         Find <m>r'(x)</m>, where <m>\displaystyle r(x) = \left(e^{(x^{2/3} - \sqrt{x})} - 1\right)^3</m>, by applying the Chain Rule twice.
       </p>
     </paragraphs>
 
     <paragraphs xml:id="rule-chain-rule-three-nested">
-      <p workspace="0.1in">
-        <term>The Chain Rule for Three Nested Functions</term>
-      </p>
       <p workspace="0.08in">
         From Problem 5, we also have:
       </p>
       <p workspace="0.1in">
         <term>The Chain Rule for three nested functions:</term>
-        <me>\frac{d}{dx} (f \circ g \circ h)(x) = \frac{d}{dx} f\bigl(g(h(x))\bigr) = f'\bigl(g(h(x))\bigr) \cdot g'\bigl(h(x)\bigr) \cdot h'(x)</me>
+        <me>\frac{d}{dx} (f \circ g \circ h)(x) = \frac{d}{dx} f\bigl(f(g(h(x)))\bigr) = f'\bigl(<fillin characters="15"/>\bigr) \cdot g'\bigl(<fillin characters="10"/>\bigr) \cdot h'(x)</me>
       </p>
       <p>
         Fill in the following blanks:
@@ -244,11 +248,12 @@
         where
         <md>
           <mrow>f(x) \amp = \underline{\hspace{2in}}</mrow>
+          <mrow> </mrow>
           <mrow>g(x) \amp = \underline{\hspace{2in}}</mrow>
+          <mrow> </mrow>
           <mrow>h(x) \amp = \underline{\hspace{2in}}</mrow>
         </md>
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 </handout>
