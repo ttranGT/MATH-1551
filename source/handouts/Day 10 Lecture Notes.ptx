@@ -35,7 +35,7 @@
   <page>
     <paragraphs xml:id="rule-product-rule">
       <p workspace="0.1in">
-        <term>The Product Rule</term>
+        <term>The Product Rule and the Quotient Rule</term>
       </p>
       <p workspace="0.08in">
         We want to know how to differentiate products of functions, i.e., functions like <m>h(x) = f(x) \cdot g(x)</m>.
@@ -44,7 +44,7 @@
         Recall that products represent areas; suppose our functions <m>f</m> and <m>g</m> give the side lengths of the inner rectangle below:
       </p>
 
-      <sidebyside width="45%">
+      <sidebyside width="40%" margins="0% auto">
         <image source="pictures/Day_11.1.PNG">
           <shortdescription>
             Geometric area diagram showing a rectangle of side lengths f and g expanded by delta f and delta g to illustrate the Product Rule.
@@ -56,13 +56,13 @@
         <term>The Product Rule:</term> <m>\displaystyle \frac{d}{dx}\,\bigl(f(x) \cdot g(x)\bigr) =</m> <fillin characters="14"/> <m>+</m> <fillin characters="14"/>.
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
+
   </page>
 
   <!-- PAGE 2 -->
   <page>
     <paragraphs xml:id="prob-product-rule">
-      <p workspace="0.1in">
+      <p>
         <term>Problem 1</term>
       </p>
       <p workspace="2.1in">
@@ -81,7 +81,7 @@
         Now we can rearrange our terms to solve for <m>Q'(x)</m>!
       </p>
       <p workspace="0.25in">
-        <term>The Quotient Rule:</term> Where <m>g(x) \neq 0</m>, we have <m>\displaystyle \frac{d}{dx}\,\left(\frac{f(x)}{g(x)}\right) =</m> <fillin characters="24"/>.
+        <term>The Quotient Rule:</term> Where <m>g(x) \neq 0</m>, we have <m>\displaystyle \frac{d}{dx}\,\left(\frac{f(x)}{g(x)}\right) =</m> <fillin characters="30"/>.
       </p>
     </paragraphs>
 
@@ -107,16 +107,16 @@
       </p>
       <ul>
         <li workspace="0.08in">
-          <p>Always start by identifying <fillin characters="16"/> of the function you want to differentiate. Is it a product? Composition? Quotient? Are there multiple things happening? Making a plan will give you a direction.</p>
+          <p>Always start by identifying <fillin characters="20"/> of the function you want to differentiate. Is it a product? Composition? Quotient? Are there multiple things happening? Making a plan will give you a direction.</p>
         </li>
         <li workspace="0.08in">
-          <p>While differentiating, always work from the <fillin characters="16"/>!</p>
+          <p>While differentiating, always work from the <fillin characters="30"/>!</p>
         </li>
         <li workspace="0.08in">
-          <p>Stay really organized. Color code, put things in boxes, take derivatives of <fillin characters="8"/> of the function before plugging them into the <fillin characters="8"/>, whatever works for you! Just make sure your work is clear to anyone who looks at it.</p>
+          <p>Stay really organized. Color code, put things in boxes, take derivatives of <fillin characters="10"/> of the function before plugging them into the <fillin characters="15"/>, whatever works for you! Just make sure your work is clear to anyone who looks at it.</p>
         </li>
         <li workspace="0.25in">
-          <p>Make sure all <fillin characters="16"/> are correctly placed, as they affect the meaning of the expression. <em>Penalties apply to quizzes and exams.</em></p>
+          <p>Make sure all <fillin characters="30"/> are correctly placed, as they affect the meaning of the expression. <em>Penalties apply to quizzes and exams.</em></p>
         </li>
       </ul>
     </paragraphs>
@@ -131,7 +131,7 @@
       <ol marker="a)">
         <li workspace="2.5in">
           <p workspace="0.1in">
-            <m>\displaystyle f(x) = \frac{x e^x}{2x^2 - 3x + 9}</m> <mdash/> <em>Two big rules: <fillin characters="14"/> and <fillin characters="14"/></em>
+            <m>\displaystyle f(x) = \frac{x e^x}{2x^2 - 3x + 9}</m> <mdash/> <em>Two big rules: <fillin characters="20"/> and <fillin characters="20"/></em>
           </p>
           <p>
             <em>Answer:</em> <m>\displaystyle f'(x) = \frac{(e^x + x e^x)(2x^2 - 3x + 9) - x e^x(4x - 3)}{(2x^2 - 3x + 9)^2}</m>.
@@ -149,7 +149,7 @@
         <term>Problem 3 (cont.)</term>
       </p>
       <ol marker="a)" start="2">
-        <li workspace="2.5in">
+        <li workspace="4in">
           <p workspace="0.1in">
             <m>\displaystyle g(t) = \left(3t^4 - \frac{1}{t} + 2\right)\left(2t^3 - 3^t - \pi^2\right)^7</m> <mdash/> <em>Two big rules: <fillin characters="12"/> and <fillin characters="12"/></em>
           </p>
@@ -157,7 +157,7 @@
             <em>Answer:</em> <m>\displaystyle g'(t) = \left(12t^3 + \frac{1}{t^2}\right)\left(2t^3 - 3^t - \pi^2\right)^7 + \left(3t^4 - \frac{1}{t} + 2\right) \cdot 7\left(2t^3 - 3^t - \pi^2\right)^6 \left(6t^2 - 3^t \ln(3)\right)</m>.
           </p>
         </li>
-        <li workspace="1.3in">
+        <li>
           <p workspace="0.08in">
             <em>(Exercise)</em> <m>\displaystyle h(t) = \left[\left(3t^4 - \frac{1}{t} + 2\right)\left(2t^3 - 3^t - \pi^2\right)\right]^7</m> <mdash/> <em>Two big rules: <fillin characters="12"/> and <fillin characters="12"/></em>
           </p>
@@ -165,7 +165,7 @@
             <em>Answer:</em> <m>\displaystyle h'(t) = 7\left[\left(3t^4 - \frac{1}{t} + 2\right)\left(2t^3 - 3^t - \pi^2\right)\right]^6 \cdot \left[\left(12t^3 + \frac{1}{t^2}\right)\left(2t^3 - 3^t - \pi^2\right) + \left(3t^4 - \frac{1}{t} + 2\right)\left(6t^2 - 3^t \ln(3)\right)\right]</m>.
           </p>
         </li>
-        <li workspace="1.3in">
+        <li>
           <p workspace="0.08in">
             <em>(Exercise)</em> <m>\displaystyle r(x) = \frac{(19x - \sqrt[4]{x} + 27)^5}{6x^2 - \pi^e}</m> <mdash/> <em>Two big rules: <fillin characters="12"/> and <fillin characters="12"/></em>
           </p>
@@ -178,15 +178,11 @@
         <term>Note:</term> To find the derivative of <m>\displaystyle \frac{f(x)}{g(x)}</m>, we have <m>2</m> options here! We can also use the Product Rule and Chain Rule only, without using the Quotient Rule.
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 5 -->
   <page>
     <paragraphs xml:id="def-absolute-extrema">
-      <p workspace="0.1in">
-        <term>Preview and Definition: Absolute / Global Extrema</term>
-      </p>
       <p workspace="0.06in">
         <term>(Preview)</term> Next, we explore how derivatives can be used to determine the absolute/local maxima/minima of a function.
       </p>
@@ -197,7 +193,7 @@
         Latin lesson of the day: For the words <q>maximum,</q> <q>minimum,</q> and <q>extremum,</q> the ending <q>-um</q> is singular and the ending <q>-a</q> (for example, <q>minima</q>) is plural.
       </p>
       <p workspace="0.08in">
-        <term>Definition:</term> A function <m>f(x)</m> has an <em>absolute/global maximum (minimum)</em> value at <m>x = c</m> if <m>f(c)</m> is the largest (smallest) value of <m>f</m> anywhere <fillin characters="20"/>.
+        <term>Definition:</term> A function <m>f(x)</m> has an <em>absolute/global maximum (minimum)</em> value at <m>x = c</m> if <m>f(c)</m> is the largest (smallest) value of <m>f</m> anywhere <fillin characters="40"/>.
       </p>
       <p workspace="0.06in">
         That is,
@@ -205,18 +201,18 @@
       <ol marker="a)">
         <li workspace="0.08in">
           <p workspace="0.06in">
-            <m>f</m> has an <em>absolute/global <fillin characters="4"/>imum</em> value at <m>c</m> if <m>f(c)</m> <fillin characters="4"/> <m>f(x)</m> for <em>all <m>x</m> in the (given) <fillin characters="8"/> of</em> <m>f</m>.
+            <m>f</m> has an <em>absolute/global <fillin characters="10"/>imum</em> value at <m>c</m> if <m>f(c)</m> <fillin characters="4"/> <m>f(x)</m> for <em>all <m>x</m> in the (given) <fillin characters="10"/> of</em> <m>f</m>.
           </p>
           <p>
-            Graphically, this is the <fillin characters="8"/> point on the graph over its (given) <fillin characters="8"/>.
+            Graphically, this is the <fillin characters="15"/> point on the graph over its (given) <fillin characters="8"/>.
           </p>
         </li>
         <li workspace="0.2in">
           <p workspace="0.06in">
-            <m>f</m> has an <em>absolute/global <fillin characters="4"/>imum</em> value at <m>c</m> if <m>f(c)</m> <fillin characters="4"/> <m>f(x)</m> for <em>all <m>x</m> in the (given) <fillin characters="8"/> of</em> <m>f</m>.
+            <m>f</m> has an <em>absolute/global <fillin characters="10"/>imum</em> value at <m>c</m> if <m>f(c)</m> <fillin characters="4"/> <m>f(x)</m> for <em>all <m>x</m> in the (given) <fillin characters="10"/> of</em> <m>f</m>.
           </p>
           <p>
-            Graphically, this is the <fillin characters="8"/> point on the graph over its (given) <fillin characters="8"/>.
+            Graphically, this is the <fillin characters="15"/> point on the graph over its (given) <fillin characters="8"/>.
           </p>
         </li>
       </ol>
@@ -266,20 +262,17 @@
           <p>Finding the absolute maximum or minimum of a function can be a difficult task, especially algebraically.</p>
         </li>
         <li workspace="0.08in">
-          <p>Recall that <fillin characters="12"/> only tell us about the <fillin characters="8"/> behavior of a function <em>at a point</em>, so we <fillin characters="8"/> use them alone to find the absolute/global extrema of a function.</p>
+          <p>Recall that <fillin characters="20"/> only tell us about the <fillin characters="8"/> behavior of a function <em>at a point</em>, so we cannot use them alone to find the absolute/global extrema of a function.</p>
         </li>
         <li workspace="0.25in">
-          <p>However, <fillin characters="12"/> are very useful in finding <em><fillin characters="8"/></em> extrema, so this is often a great way to start.</p>
+          <p>However, <fillin characters="20"/> are very useful in finding <em><fillin characters="8"/></em> extrema, so this is often a great way to start.</p>
         </li>
       </ul>
     </paragraphs>
 
     <paragraphs xml:id="def-local-extrema">
-      <p workspace="0.1in">
-        <term>Definition: Local Extrema</term>
-      </p>
       <p workspace="0.08in">
-        A <em>local maximum (minimum)</em> point is a point which is at least as <fillin characters="8"/> (<fillin characters="8"/>) as the points <fillin characters="8"/>.
+       <term>Definition:</term> A <em>local maximum (minimum)</em> point is a point which is at least as <fillin characters="10"/> (<fillin characters="10"/>) as the points <fillin characters="15"/>.
       </p>
       <p workspace="0.06in">
         That is,
@@ -287,18 +280,18 @@
       <ol marker="a)">
         <li workspace="0.1in">
           <p workspace="0.06in">
-            <m>f</m> has a <em>local</em> maximum value at <m>c</m> if <m>f(c)</m> <fillin characters="4"/> <m>f(x)</m> <em>for <m>x</m> in some small open <fillin characters="8"/> containing</em> <m>c</m> (or a <fillin characters="8"/> interval, if <m>c</m> is an endpoint of a closed or half-open interval domain).
+            <m>f</m> has a <em>local</em> maximum value at <m>c</m> if <m>f(c)</m> <fillin characters="4"/> <m>f(x)</m> <em>for <m>x</m> in some small open <fillin characters="15"/> containing</em> <m>c</m> (or a <fillin characters="15"/> interval, if <m>c</m> is an endpoint of a closed or half-open interval domain).
           </p>
           <p>
-            Graphically, this corresponds to the <fillin characters="8"/> point inside a tall, narrow <fillin characters="12"/> that contains the point (or has it on its boundary).
+            Graphically, this corresponds to the <fillin characters="10"/> point inside a tall, narrow <fillin characters="20"/> that contains the point (or has it on its boundary).
           </p>
         </li>
         <li workspace="0.1in">
           <p workspace="0.06in">
-            <m>f</m> has a <em>local</em> minimum value at <m>c</m> if <m>f(c)</m> <fillin characters="4"/> <m>f(x)</m> <em>for <m>x</m> in some small open <fillin characters="8"/> containing</em> <m>c</m> (or a <fillin characters="8"/> interval, if <m>c</m> is an endpoint of a closed or half-open interval domain).
+            <m>f</m> has a <em>local</em> minimum value at <m>c</m> if <m>f(c)</m> <fillin characters="4"/> <m>f(x)</m> <em>for <m>x</m> in some small open <fillin characters="15"/> containing</em> <m>c</m> (or a <fillin characters="15"/> interval, if <m>c</m> is an endpoint of a closed or half-open interval domain).
           </p>
           <p>
-            Graphically, this corresponds to the <fillin characters="8"/> point inside a tall, narrow <fillin characters="12"/> that contains the point (or has it on its boundary).
+            Graphically, this corresponds to the <fillin characters="10"/> point inside a tall, narrow <fillin characters="20"/> that contains the point (or has it on its boundary).
           </p>
         </li>
       </ol>
@@ -322,6 +315,6 @@
         </image>
       </sidebyside>
     </paragraphs>
-    <p workspace="stretch"/>
+  
   </page>
 </handout>
