@@ -14,15 +14,14 @@
   <!-- PAGE 1 -->
   <page>
     <paragraphs xml:id="p-recall-aroc">
-      <p workspace="0.08in">
-        We recall that:
-      </p>
+        We recall that
       <ol marker="i)">
         <li workspace="0.2in">
-           <p workspace="0.05in"> </p>
           <p>
             The average rate of change (AROC) of <m>f(x)</m> over the interval <m>[x_1, x_2]</m> is given by
-             <p workspace="0.05in"> </p>
+    
+          </p>
+           <p>
             <me>\text{AROC} = \underline{\hspace{2in}} = \underline{\hspace{2in}}</me>
           </p>
         </li>
@@ -48,8 +47,9 @@
       </p>
       <p workspace="0.1in">
         The instantaneous rate of change of <m>f(x)</m> at the point <m>x = a</m> is given by
-         <p workspace="0.05in"> </p>
-        <me>f'(a) = \underline{\hspace{2in}} = \underline{\hspace{2in}} \qquad (\text{provided the limit exists.})</me>
+           </p>
+      <p workspace="0.1in">
+         <me>f'(a) = \underline{\hspace{2in}} = \underline{\hspace{2in}} \qquad (\text{provided the limit exists.})</me>
       </p>
       <p workspace="0.08in">
         <term>Notes:</term>
@@ -63,7 +63,7 @@
         </li>
         <li workspace="0.12in">
           <p>
-            The second version of the derivative is equivalent to the first one<mdash/>just make the substitution <m>h =</m> <fillin characters="10"/>. In most cases you can use whichever version you prefer<mdash/>but they often give you different algebra to do, so sometimes one ends up being a little easier.
+            The second version of the derivative is equivalent to the first one<mdash/>just make the substitution <fillin characters="20"/>. In most cases you can use whichever version you prefer<mdash/>but they often give you different algebra to do, so sometimes one ends up being a little easier.
           </p>
         </li>
       </ul>
@@ -71,7 +71,6 @@
         Let's use the derivative to solve our problem.
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 2 -->
@@ -89,10 +88,10 @@
     </paragraphs>
 
     <paragraphs xml:id="p-derivative-interpretations">
-      <p workspace="0.1in">
+      <p>
         <term>Interpretations of the Derivative at a Point</term>
       </p>
-      <p workspace="0.08in">
+      <p>
         You might notice we're using a few terms interchangeably<mdash/>let's write down something really important:
       </p>
       <ol marker="1.">
@@ -100,29 +99,29 @@
         <li workspace="0.1in"><p><strong>IS</strong> <fillin characters="56"/></p></li>
         <li workspace="0.1in"><p><strong>IS</strong> <fillin characters="56"/></p></li>
       </ol>
-      <p workspace="0.08in">
+      <p>
         Right away, derivatives give us a few new ways to talk about functions and describe what they're doing.
       </p>
-      <p workspace="0.06in">
+      <p>
         Recall that the slope of a secant line tells us whether the line is increasing or decreasing:
       </p>
       <ul>
         <li workspace="0.08in"><p>If the slope is <fillin characters="15"/>, the line is increasing, i.e., rising as we move from left to right.</p></li>
-        <li workspace="0.1in"><p>If the slope is <fillin characters="15"/>, the line is decreasing, i.e., descending as we move from left to right.</p></li>
+        <li workspace="0.08in"><p>If the slope is <fillin characters="15"/>, the line is decreasing, i.e., descending as we move from left to right.</p></li>
       </ul>
-      <p workspace="0.06in">
+      <p>
         The slope of a tangent line does the same thing!
       </p>
       <ul>
         <li workspace="0.08in"><p>If <m>f'(a)</m> is <fillin characters="15"/>, then <m>f(x)</m> is <fillin characters="26"/> at <m>x = a</m>.</p></li>
-        <li workspace="0.1in"><p>If <m>f'(a)</m> is <fillin characters="15"/>, then <m>f(x)</m> is <fillin characters="26"/> at <m>x = a</m>.</p></li>
+        <li workspace="0.08in"><p>If <m>f'(a)</m> is <fillin characters="15"/>, then <m>f(x)</m> is <fillin characters="26"/> at <m>x = a</m>.</p></li>
       </ul>
-      <p workspace="0.06in">
+      <p>
         Algebraically, assume that <m>x_1 \lt x_2</m>:
       </p>
       <ul>
         <li workspace="0.08in"><p>If <m>f</m> is <fillin characters="30"/>, then <m>f(x_1)</m> <fillin characters="4"/> <m>f(x_2)</m>.</p></li>
-        <li workspace="0.1in"><p>If <m>f</m> is <fillin characters="30"/>, then <m>f(x_1)</m> <fillin characters="4"/> <m>f(x_2)</m>.</p></li>
+        <li workspace="0.08in"><p>If <m>f</m> is <fillin characters="30"/>, then <m>f(x_1)</m> <fillin characters="4"/> <m>f(x_2)</m>.</p></li>
       </ul>
       <p>
         Notice that a function might be increasing in some places and decreasing in others<mdash/>but looking at derivatives can tell us what's happening.
@@ -140,12 +139,12 @@
         Here's another example.
       </p>
       <ol marker="(a)">
-        <li workspace="1.3in">
+        <li workspace="0.5in">
           <p>
             Use Desmos, if necessary, to sketch the graph of the function <m>\displaystyle f(x) = \frac{1}{x}</m> and add a tangent line at <m>x = 2</m>. Do you think <m>f'(2)</m> is positive or negative?
           </p>
         </li>
-        <li workspace="2.6in">
+        <li workspace="4in">
           <p workspace="0.08in">
             Find the instantaneous rate of change of <m>f(x)</m> at <m>x = a</m>, where <m>a \neq 0</m>.
           </p>
@@ -153,7 +152,7 @@
             <em>Reminder:</em> <m>\displaystyle f'(a) = \lim_{x \to a} \frac{f(x) - f(a)}{x - a} = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}</m>.
           </p>
         </li>
-        <li workspace="2.1in">
+        <li workspace="1in">
           <p>
             Evaluate <m>f'(2)</m> using part (b). Does your answer match your guess from part (a)?
           </p>
@@ -163,8 +162,8 @@
             What happens to the tangent line to the curve at the point <m>\left(a, \dfrac{1}{a}\right)</m> as <m>a</m> changes? You may use <url href="https://www.desmos.com/calculator/cyca18r1df" visual="desmos.com/calculator/cyca18r1df">Desmos</url> and part (b) to help answer the question.
           </p>
           <ul>
-            <li workspace="0.08in"><p>As <m>a</m> approaches infinity or negative infinity, the tangent line gets close to the <fillin characters="20"/> asymptote <fillin characters="10"/>.</p></li>
-            <li workspace="0.08in"><p>As <m>a</m> approaches <m>0</m> from the right or from the left, the tangent line gets close to the <fillin characters="15"/> asymptote <fillin characters="10"/>.</p></li>
+            <li workspace="0.08in"><p>As <m>a</m> approaches infinity or negative infinity, the tangent line gets close to the <fillin characters="25"/> asymptote <fillin characters="15"/>.</p></li>
+            <li workspace="0.08in"><p>As <m>a</m> approaches <m>0</m> from the right or from the left, the tangent line gets close to the <fillin characters="20"/> asymptote <fillin characters="15"/>.</p></li>
             <li workspace="0.1in"><p>Otherwise, the tangent line exists with slope <fillin characters="10"/>.</p></li>
           </ul>
         </li>
@@ -201,7 +200,10 @@
     <paragraphs xml:id="derivative-terms">
        <term>Differentiability - Nondifferentiability</term>
       <p workspace="0.1in">
-        So we know how to find derivatives, but since they rely on limits, they don't <fillin characters="20"/> exist. Moreover, since derivatives are <fillin characters="20"/>, they are defined only on their <fillin characters="15"/>. Let's explore!
+        So we know how to find derivatives, but since they rely on limits, they don't <fillin characters="20"/> exist. 
+       </p>
+       <p workspace="0.1in">
+        Moreover, since derivatives are <fillin characters="20"/>, they are defined only on their <fillin characters="15"/>. Let's explore!
       </p>
       <ul>
         <li workspace="0.1in"><p>If the limit that defines <m>f'(a)</m> does not exist, or if the derivative function <m>f'(x)</m> is not defined at <m>x = a</m>, we say that <m>f(x)</m> is <fillin characters="8"/> <fillin characters="30"/> at <m>x = a</m>.</p></li>
@@ -238,7 +240,7 @@
             <li><p>That is, the function <m>g(x)</m> is <fillin characters="24"/> at <m>x = 0</m>.</p></li>
           </ul>
         </li>
-        <li workspace="2.1in">
+        <li>
           <p workspace="0.08in">
             <em>(Exercise)</em> Find <m>k'(0)</m> for <m>k(x) = x^{1/3}</m>, or explain why it does not exist.
           </p>
@@ -294,7 +296,7 @@
       <p workspace="0.8in">
         Identify the 8 values of <m>x</m> where the following function is not differentiable:
       </p>
-      <sidebyside width="55%">
+      <sidebyside width="70%">
         <image source="pictures/Nondifferentibility.png">
           <shortdescription>
             Graph of a piecewise function containing 8 points of nondifferentiability including corners, cusps, vertical tangents, and discontinuities.
@@ -308,10 +310,10 @@
   <!-- PAGE 7 -->
   <page>
     <paragraphs xml:id="p-summary-nondiff">
-      <p workspace="0.1in">
+      <p>
         <term>Summary: When a Function Is Not Differentiable</term>
       </p>
-      <p workspace="0.1in">
+      <p>
         When (at least) one of the following things is true, <m>f</m> is <strong>not</strong> differentiable at <m>x = a</m>:
       </p>
 
@@ -330,8 +332,6 @@
           <p><strong>2.</strong> a <fillin characters="10"/>, where the slope of <m>PQ</m> approaches <m>\infty</m> from one side and <m>-\infty</m> from the other.</p>
         </stack>
       </sidebyside>
-
-      <p workspace="0.12in"/>
 
       <sidebyside widths="35% 43%" margins="6% 6%" valign="top">
         <stack>
