@@ -67,10 +67,10 @@
   <!-- PAGE 2 -->
   <page>
     <paragraphs xml:id="fact-sin-theta-over-theta">
-      <p workspace="0.1in">
+      <p>
         <term>A Consequence of the Sandwich Theorem</term>
       </p>
-      <p workspace="0.1in">
+      <p>
         Applying the Sandwich Theorem, we have the following useful <em>fact</em>:
       </p>
 
@@ -84,7 +84,6 @@
           </shortdescription>
         </image>
       </sidebyside>
-      <p workspace="0.25in"/>
     </paragraphs>
 
     <paragraphs xml:id="checkpoint-sin-2x">
@@ -94,7 +93,7 @@
       <p workspace="stretch">
         Find <m>\displaystyle \lim_{x \to 0} \frac{\sin(2x)}{x}</m>.
       </p>
-      <p workspace="0.1in">
+      <p workspace="1in">
         That's the end of evaluating limits<mdash/>we have all the building blocks we need to evaluate lots of things at this point.
       </p>
       <p>
@@ -178,7 +177,10 @@
         Of the functions above, which do you like best? Why? Which one is it easiest to find limits for?
       </p>
       <p>
-        You probably said the <fillin characters="10"/> function<mdash/>what we've discovered here is the idea of <fillin characters="25"/>.
+        You probably said the <fillin characters="10"/> figure<mdash/>what we've discovered here is the idea of <fillin characters="25"/>.
+      </p>
+       <p>
+        <m>\hspace{2in}</m> <fillin characters="25"/>.
       </p>
     </paragraphs>
     <p workspace="stretch"/>
