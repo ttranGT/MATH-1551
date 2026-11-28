@@ -256,7 +256,7 @@
           </p>
           <ul>
             <li workspace="0.08in"><p>The derivative function <m>k'(x)</m> is <fillin characters="16"/> at <m>x = 0</m>.</p></li>
-            <li><p>That is, the function <m>k(x)</m> is <fillin characters="24"/> at <m>x = 0</m>.</p></li>
+            <li><p>That is, the function <m>k(x)</m> is <fillin characters="40"/> at <m>x = 0</m>.</p></li>
           </ul>
         </li>
       </ol>
