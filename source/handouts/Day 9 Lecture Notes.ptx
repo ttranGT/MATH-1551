@@ -73,7 +73,7 @@
         This is true because <m>c =</m> <fillin characters="10"/>. Alternatively, the graph of the constant function <m>f(x) = c</m>
       </p>
        <p workspace="0.1in">
-        <m> \hspace{2in} </m> is a <fillin characters="18"/> line, which has a slope of <fillin characters="6"/>.
+        <m> \hspace{2in} </m> is a <fillin characters="25"/> line, which has a slope of <fillin characters="6"/>.
       </p>
     </paragraphs>
   </page>
@@ -82,10 +82,10 @@
   <page>
     <paragraphs xml:id="rule-constant-multiple-and-sum">
       <p workspace="0.1in">
-        So now we know how to differentiate constants by themselves<mdash/>but what if they show up as <fillin characters="15"/>? And what if we have multiple terms added together? The following two rules make these cases really easy to deal with.
+        So now we know how to differentiate constants<mdash/>but what if they show up as <fillin characters="25"/>? 
       </p>
       <p workspace="0.1in">
-        And what if we have multiple terms <fillin characters="15"/> together? The following two rules make these cases really easy to deal with.
+        And what if we have multiple terms <fillin characters="15"/> together? The following rules make these cases really easy to deal with.
       </p>
       <p workspace="0.1in">
         <term>The Constant Multiple Rule:</term>
@@ -112,29 +112,29 @@
       </p>
 
     <paragraphs xml:id="prob-polynomial-derivatives">
-      <p workspace="0.1in">
+      <p>
         <term>Problem 1</term>
       </p>
       <ol marker="i)">
-        <li workspace="4in">
+        <li workspace="3in">
           <p>Find <m>f'(x)</m> given that <m>\displaystyle f(x) = 2\,x^3 - 14\,x^{2/7} + x^e - \frac{5}{x} + 3\sqrt{x} - 4</m>.</p>
         </li>
-        <li workspace="2in">
+        <li>
           <p><em>(Exercise)</em> Find <m>g'(x)</m> given that <m>\displaystyle g(x) = x^{96} + 12\,x^{55.5} - 17\,x^{-4/3} + \frac{9}{x^2} - \sqrt[3]{x^2} - \pi^2</m>.</p>
         </li>
       </ol>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 3 -->
   <page>
     <paragraphs xml:id="rule-exponent">
       <p workspace="0.1in">
-        <term>The Exponent Rule</term>
-      </p>
-      <p workspace="0.12in">
-      So we know how to differentiate power functions (expressions of the form <m>x^n</m>, or <m>\text{variable}^{\text{constant}}</m>). What if we swap them to get an exponential function<mdash/>something of the form <m>a^x</m>, or <m>(\text{positive constant})^{\text{variable}}</m>?  </p>
+      So we know how to differentiate <fillin characters="15"/> functions (expressions of the form <m>x^n</m>, or <m>\text{variable}^{\text{constant}}</m>). </p>
+      <p workspace="0.1in">
+       What if we swap them to get an <fillin characters="25"/> function<mdash/>something of the form <m>a^x</m>, or <m>(\text{positive constant})^{\text{variable}}</m>?  </p>
+    
+      
       <p workspace="0.15in">
         <em>Remember:</em> An exponential function is one of the form <m>\text{positive constant}^{\text{variable}}</m>, like <m>e^x</m>, <m>2^t</m>, etc. Some exponent properties we need to remember:
         <md>
@@ -149,23 +149,23 @@
         <term>The Exponent Rule:</term> For any <m>a \gt 0</m> with <m>a \neq 1</m>,
         <me>\frac{d}{dx} \, a^x = \underline{\hspace{1.5in}}.</me>
       </p>
-      <p>
-        There's a special case of this one we care about a lot too:
-        <me>\frac{d}{dx} \, e^x = \underline{\hspace{2in}}.</me>
-      </p>
+    
+       <p>
+  A particularly important special case is the natural exponential function: For Euler's number <m>e \approx 2.718</m>,
+  <me>\frac{d}{dx} \, e^x = \underline{\hspace{2in}}.</me>
+</p>  
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 4 -->
   <page>
     <paragraphs xml:id="prob-composite-inner-outer">
      
-        <p workspace="0.08in">
+        <p workspace="0.01in">
   We now have the tools to differentiate basic functions, sums, and constant multiples. What remains are more complex combinations of functions<mdash/>we'll start with one today and finish the rest next time.
 </p>
  
-      <p workspace="0.08in">
+      <p workspace="0.01in">
         <em>Recall:</em> A <em>composite</em> function is a function of the form <m>(f \circ g)(x) = f(g(x))</m>.
       </p>
       <p workspace="0.1in">
@@ -220,7 +220,6 @@
         Find the derivative of <m>\displaystyle r(s) = 4^{\left(2s^3 + 7\sqrt{s} - \frac{3}{s} + 1\right)}</m>.
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 5 -->
@@ -240,7 +239,7 @@
       </p>
       <p workspace="0.1in">
         <term>The Chain Rule for three nested functions:</term>
-        <me>\frac{d}{dx} (f \circ g \circ h)(x) = \frac{d}{dx} f\bigl(f(g(h(x)))\bigr) = f'\bigl(<fillin characters="15"/>\bigr) \cdot g'\bigl(<fillin characters="10"/>\bigr) \cdot h'(x)</me>
+        <me>\frac{d}{dx} (f \circ g \circ h)(x) = \frac{d}{dx} f\bigl(f(g(h(x)))\bigr) = f'\bigl(<fillin characters="8"/>\bigr) \cdot g'\bigl(<fillin characters="3"/>\bigr) \cdot h'(x)</me>
       </p>
       <p>
         Fill in the following blanks:
