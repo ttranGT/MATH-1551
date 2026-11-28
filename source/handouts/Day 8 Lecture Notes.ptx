@@ -14,7 +14,9 @@
   <!-- PAGE 1 -->
   <page>
     <paragraphs xml:id="p-recall-aroc">
+      <p>
         We recall that
+      </p>  
       <ol marker="i)">
         <li workspace="0.2in">
           <p>
@@ -79,7 +81,7 @@
       <p workspace="0.1in">
         <term>Problem 1</term>
       </p>
-      <p workspace="1.8in">
+      <p workspace="0.05in">
         Assume that a cyclist's position is given by <m>f(t) = (t+1)^2 - 2</m>. Write an expression for the cyclist's instantaneous velocity at <m>t = 3</m> using limits, and identify the algebraic technique that can be used to evaluate this limit.
       </p>
       <p workspace="2in">
@@ -87,6 +89,8 @@
       </p>
     </paragraphs>
 
+</page>
+<page>
     <paragraphs xml:id="p-derivative-interpretations">
       <p>
         <term>Interpretations of the Derivative at a Point</term>
@@ -317,7 +321,7 @@
         When (at least) one of the following things is true, <m>f</m> is <strong>not</strong> differentiable at <m>x = a</m>:
       </p>
 
-      <sidebyside widths="38% 38%" margins="6% 6%" valign="top">
+      <sidebyside widths="30% 30%" margins="3% 3%" valign="top">
         <stack>
           <image source="pictures/sec31pic4.png">
             <shortdescription>Graph illustrating a corner at x = a where left-hand and right-hand secant slopes approach different finite values.</shortdescription>
@@ -333,7 +337,7 @@
         </stack>
       </sidebyside>
 
-      <sidebyside widths="35% 43%" margins="6% 6%" valign="top">
+      <sidebyside widths="25% 33%" margins="3% 3%" valign="top">
         <stack>
           <image source="pictures/sec31pic2.png">
             <shortdescription>Graph illustrating a vertical tangent at x = a where secant slopes approach negative infinity from both sides.</shortdescription>
