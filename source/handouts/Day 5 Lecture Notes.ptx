@@ -27,7 +27,7 @@
         <term>Definition:</term> A line <m>x=a</m> is a <fillin characters="15"/> asymptote of the graph of a function <m>f(x)</m> if either
       </p>
       <sidebyside widths="44% 8% 44%" valign="middle">
-        <p><m>\displaystyle \lim_{x \to a^+} f(x) =</m> <fillin characters="8"/></p>
+        <p><m>\hspace{1in}</m> <m>\displaystyle \lim_{x \to a^+} f(x) =</m> <fillin characters="8"/></p>
         <p>or</p>
         <p><m>\displaystyle \lim_{x \to a^-} f(x) =</m> <fillin characters="8"/></p>
       </sidebyside>
