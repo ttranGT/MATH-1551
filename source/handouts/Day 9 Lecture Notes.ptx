@@ -11,22 +11,25 @@
     </p>
   </introduction>
 
+  <!-- PAGE 1 -->
   <page>
     <paragraphs xml:id="p-day9-notes">
-      <title>Notes</title>
+      <p workspace="0.1in">
+        <term>Notes</term>
+      </p>
       <ul>
-        <li>
+        <li workspace="0.08in">
           <p>
             All the rules we're going to talk about today can be proved using the limit definition of the derivative. For example, we could prove the power rule by using the limit definition to differentiate the generic function <m>x^n</m> (see the link below). For the sake of time, we won't do that<mdash/>but you should know that this careful limit framework is the thing that makes all of our rules work.
           </p>
         </li>
-        <li>
+        <li workspace="0.1in">
           <p>
             There are going to be lots of rules to memorize today (and more next time)<mdash/>you may find it helpful to organize them into a condensed <q>cheat sheet</q> to use as a quick reference guide while you're studying.
           </p>
         </li>
       </ul>
-      <p>
+      <p workspace="0.1in">
         Let's start with the following table of derivatives. Do you see a pattern?
       </p>
 
@@ -50,68 +53,83 @@
           <cell><m>3x^2 =</m></cell>
         </row>
       </tabular>
+      <p workspace="0.25in"/>
     </paragraphs>
 
     <paragraphs xml:id="rule-power-and-constant">
-      <title>The Power Rule and Constant Rule</title>
-      <p>
+      <p workspace="0.1in">
+        <term>The Power Rule and Constant Rule</term>
+      </p>
+      <p workspace="0.1in">
         <term>The Power Rule:</term> <m>\displaystyle \frac{d}{dx} \, x^n =</m> <fillin characters="12"/>, where <m>n</m> is <fillin characters="20"/>.
       </p>
-      <p>
+      <p workspace="0.1in">
         If you're happy to believe this rule holds based on our observations, that's great; if you want to see an actual proof of why it's true, there's a good one in <url href="https://tutorial.math.lamar.edu/classes/calci/DerivativeProofs.aspx" visual="tutorial.math.lamar.edu/classes/calci/DerivativeProofs.aspx">Paul's Online Math Notes</url>.
       </p>
-      <p>
+      <p workspace="0.1in">
         There is a special case of this rule that's particularly important because it tells us how to differentiate constants:
       </p>
-      <p>
+      <p workspace="0.1in">
         <term>The Constant Rule:</term> <m>\displaystyle \frac{d}{dx} \, c =</m> <fillin characters="6"/> for any constant <m>c</m>.
       </p>
       <p>
         This is true because <m>c =</m> <fillin characters="10"/>. Alternatively, the graph of the constant function <m>f(x) = c</m> is a <fillin characters="18"/> line, which has a slope of <fillin characters="6"/>.
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
+  </page>
 
+  <!-- PAGE 2 -->
+  <page>
     <paragraphs xml:id="rule-constant-multiple-and-sum">
-      <title>The Constant Multiple Rule and Sum Rule</title>
-      <p>
+      <p workspace="0.1in">
+        <term>The Constant Multiple Rule and Sum Rule</term>
+      </p>
+      <p workspace="0.1in">
         So now we know how to differentiate constants by themselves<mdash/>but what if they show up as coefficients? And what if we have multiple terms added together? The following two rules make these cases really easy to deal with.
       </p>
-      <p>
+      <p workspace="0.1in">
         <term>The Constant Multiple Rule:</term>
         <me>\frac{d}{dx} \, [c \cdot f(x)] = \underline{\hspace{1.5in}}</me>
       </p>
-      <p>
+      <p workspace="0.1in">
         <term>The Sum Rule:</term>
         <me>\frac{d}{dx} \, [f(x) + g(x)] = \underline{\hspace{2in}}</me>
       </p>
-      <p>
+      <p workspace="0.25in">
         <term>Note:</term> This works for subtraction too, since <m>f(x) - g(x) = f(x) + (-1) \cdot g(x)</m>.
       </p>
     </paragraphs>
-  </page>
 
-  <page>
     <paragraphs xml:id="prob-polynomial-derivatives">
-      <title>Problem 1</title>
-      <p>
+      <p workspace="0.1in">
+        <term>Problem 1</term>
+      </p>
+      <p workspace="0.1in">
         The constant multiple and sum/subtraction rules basically work together to tell us that when we want to differentiate a complicated function, we can go one term at a time and any coefficients that show up can just be preserved as coefficients of our answer. These first 4 rules together tell us how to differentiate polynomials!
       </p>
       <ol marker="i)">
-        <li workspace="1.5in">
+        <li workspace="2in">
           <p>Find <m>f'(x)</m> given that <m>\displaystyle f(x) = 2\,x^3 - 14\,x^{2/7} + x^e - \frac{5}{x} + 3\sqrt{x} - 4</m>.</p>
         </li>
-        <li workspace="1.5in">
+        <li workspace="2in">
           <p><em>(Exercise)</em> Find <m>g'(x)</m> given that <m>\displaystyle g(x) = x^{96} + 12\,x^{55.5} - 17\,x^{-4/3} + \frac{9}{x^2} - \sqrt[3]{x^2} - \pi^2</m>.</p>
         </li>
       </ol>
     </paragraphs>
+    <p workspace="stretch"/>
+  </page>
 
+  <!-- PAGE 3 -->
+  <page>
     <paragraphs xml:id="rule-exponent">
-      <title>The Exponent Rule</title>
-      <p>
+      <p workspace="0.1in">
+        <term>The Exponent Rule</term>
+      </p>
+      <p workspace="0.12in">
         So we know how to take the derivatives of power functions (things that look like <m>\text{variable}^{\text{constant}}</m>). What if we swap them to get an exponential function, i.e., <m>\text{constant}^{\text{variable}}</m>?
       </p>
-      <p>
+      <p workspace="0.15in">
         <em>Remember:</em> An exponential function is one of the form <m>\text{constant}^{\text{variable}}</m>, like <m>e^x</m>, <m>2^t</m>, etc. Some exponent properties we need to remember:
         <md>
           <mrow>(a^b)(a^c) \amp = \underline{\hspace{1in}}, \qquad \qquad \frac{a^b}{a^c} = \underline{\hspace{1in}}</mrow>
@@ -120,7 +138,7 @@
           <mrow>\text{However, } a^b + a^c \amp = \underline{\hspace{1in}}</mrow>
         </md>
       </p>
-      <p>
+      <p workspace="0.15in">
         <term>The Exponent Rule:</term> For any <m>a \gt 0</m>,
         <me>\frac{d}{dx} \, a^x = \underline{\hspace{1.5in}}.</me>
       </p>
@@ -129,76 +147,94 @@
         <me>\frac{d}{dx} \, e^x = \underline{\hspace{1in}}.</me>
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 4 -->
   <page>
     <paragraphs xml:id="prob-composite-inner-outer">
-      <title>Problem 2</title>
-      <p>
+      <p workspace="0.1in">
+        <term>Problem 2</term>
+      </p>
+      <p workspace="0.08in">
         At this point, we have the tools we need to differentiate many functions and simple combinations of functions. What we have left are the things we get through more complicated ways of combining functions. We'll start with one today and finish next time.
       </p>
-      <p>
+      <p workspace="0.08in">
         <em>Reminder:</em> A <em>composite</em> function is a function of the form <m>(f \circ g)(x) = f(g(x))</m>.
       </p>
-      <p>
+      <p workspace="0.08in">
         Identify the <q>inner</q> function <m>g</m> and the <q>outer</q> function <m>f</m> for each of the following composite functions.
       </p>
 
       <sidebyside widths="30% 30% 34%" margins="2% 2%" valign="top">
-        <p workspace="1in"><strong>(a)</strong> <m>h(x) = (x^2 + 1)^3</m></p>
-        <p workspace="1in"><strong>(b)</strong> <m>s(t) = e^{4t - \pi}</m></p>
-        <p workspace="1in"><strong>(c)</strong> <m>r(\theta) = \sin(2\theta + e^{\theta})</m></p>
+        <p workspace="0.9in"><strong>(a)</strong> <m>h(x) = (x^2 + 1)^3</m></p>
+        <p workspace="0.9in"><strong>(b)</strong> <m>s(t) = e^{4t - \pi}</m></p>
+        <p workspace="0.9in"><strong>(c)</strong> <m>r(\theta) = \sin(2\theta + e^{\theta})</m></p>
       </sidebyside>
+      <p workspace="0.25in"/>
     </paragraphs>
 
     <paragraphs xml:id="rule-chain-rule">
-      <title>The Chain Rule</title>
-      <p>
+      <p workspace="0.1in">
+        <term>The Chain Rule</term>
+      </p>
+      <p workspace="0.08in">
         Suppose <m>f</m> and <m>g</m> are both differentiable functions. Then
         <me>\frac{d}{dx} \, (f \circ g)(x) = \frac{d}{dx} \, f(g(x)) = \underline{\hspace{1.5in}}.</me>
       </p>
-      <p>
+      <p workspace="0.25in">
         In Leibniz notation, if <m>y = f(u)</m> is a function of <m>u</m> and <m>u = g(x)</m> is a function of <m>x</m>, we can write that <m>\displaystyle \frac{dy}{dx} = \frac{dy}{du} \, \frac{du}{dx}</m>, where <m>dy/du</m> is evaluated at <m>u = g(x)</m>.
       </p>
     </paragraphs>
 
     <paragraphs xml:id="prob-chain-rule-square">
-      <title>Problem 3</title>
-      <p>
+      <p workspace="0.1in">
+        <term>Problem 3</term>
+      </p>
+      <p workspace="0.08in">
         Let <m>h(x) = (3x - 4)^2</m>.
       </p>
       <ol marker="(a)">
-        <li workspace="1in">
+        <li workspace="0.95in">
           <p>Find <m>h'(x)</m> using the Chain Rule.</p>
         </li>
-        <li workspace="1.3in">
+        <li workspace="1.15in">
           <p><em>(Exercise)</em> Find <m>h'(x)</m> without using the Chain Rule. <em>Hint: Expand the square.</em></p>
         </li>
       </ol>
+      <p workspace="0.25in"/>
     </paragraphs>
 
     <paragraphs xml:id="prob-chain-rule-exponential">
-      <title>Problem 4</title>
-      <p workspace="1.5in">
+      <p workspace="0.1in">
+        <term>Problem 4</term>
+      </p>
+      <p workspace="1.3in">
         Find the derivative of <m>\displaystyle r(s) = 4^{\left(2s^3 + 7\sqrt{s} - \frac{3}{s} + 1\right)}</m>.
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 5 -->
   <page>
     <paragraphs xml:id="prob-chain-rule-nested-preview">
-      <title>Problem 5 (Preview)</title>
+      <p workspace="0.1in">
+        <term>Problem 5 (Preview)</term>
+      </p>
       <p workspace="3.8in">
         Find <m>r'(x)</m>, where <m>\displaystyle r(x) = \left(e^{(x^{2/3} - \sqrt{x})} - 1\right)^3</m>, by applying the Chain Rule twice.
       </p>
     </paragraphs>
 
     <paragraphs xml:id="rule-chain-rule-three-nested">
-      <title>The Chain Rule for Three Nested Functions</title>
-      <p>
+      <p workspace="0.1in">
+        <term>The Chain Rule for Three Nested Functions</term>
+      </p>
+      <p workspace="0.08in">
         From Problem 5, we also have:
       </p>
-      <p>
+      <p workspace="0.1in">
         <term>The Chain Rule for three nested functions:</term>
         <me>\frac{d}{dx} (f \circ g \circ h)(x) = \frac{d}{dx} f\bigl(g(h(x))\bigr) = f'\bigl(g(h(x))\bigr) \cdot g'\bigl(h(x)\bigr) \cdot h'(x)</me>
       </p>
@@ -213,5 +249,6 @@
         </md>
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 </handout>
