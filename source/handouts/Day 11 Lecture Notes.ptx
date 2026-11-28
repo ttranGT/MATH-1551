@@ -169,10 +169,10 @@
       <p workspace="0.75in">
         <strong>Case 2:</strong> If <m>f'(c) = 0</m> <strong>and</strong> <m>f''(c) \lt 0</m>, <m>f(x)</m> has a <fillin characters="10"/> <fillin characters="25"/> at <m>x = c</m>.
       </p>
-      <p workspace="0.6in">
+      <p workspace="0.08in">
         <strong>Case 3:</strong> If <m>f'(c) = 0</m> <strong>and</strong> <m>f''(c) = 0</m>, the test is <fillin characters="25"/>. That is, at <m>x = c</m>, <m>f(x)</m> may 
      </p> 
-     <p workspace="0.6in">
+     <p>
        <m>\hspace{0.5in} </m> have <fillin characters="30"/>, <fillin characters="30"/>, or <fillin characters="15"/>.
       </p>
     </paragraphs>
