@@ -176,22 +176,22 @@
         Find all horizontal asymptotes of <m>f(x)=\dfrac{2^{3x} - 2^x + 5}{2^{2x}+7}</m>.
       </p>
 
-      <p workspace="0.1in">
+      <p workspace="0.15in">
         <em>Recall that:</em> <m>\dfrac{2^a}{2^b} = 2^{a-b} = \dfrac{1}{2^{b-a}}</m>.
       </p>
 
       <sidebyside widths="55% 40%" valign="top">
         <stack>
-          <p workspace="1.8in">
+          <p workspace="2.6in">
             <strong>(a)</strong> <em>(Exercise)</em> Consider <m>\displaystyle \lim_{x \to \infty} f(x)</m>
           </p>
           <p><em>Hint: Let's use the alternative approach.</em></p>
         </stack>
         <stack>
-          <p workspace="1.8in">
+          <p workspace="2.6in">
             <strong>(b)</strong> Consider <m>\displaystyle \lim_{x \to -\infty} f(x)</m>
           </p>
-          <p workspace="0.25in"><em>Hint: How the exponential function <m>2^x</m> behaves as <m>x</m> approaches negative infinity.</em></p>
+          <p workspace="0.3in"><em>Hint: How the exponential function <m>2^x</m> behaves as <m>x</m> approaches negative infinity.</em></p>
         </stack>
       </sidebyside>
     </paragraphs>
@@ -200,11 +200,15 @@
       <p workspace="0.1in">
         <term>Recap</term>
       </p>
-      <p workspace="0.25in">
+      <p>
         Whenever we find asymptotes, we look for infinite limits (<fillin characters="15"/> asymptotes) or limits at infinity (<fillin characters="20"/> asymptotes).
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
+  </page>
 
+  <!-- PAGE 5 -->
+  <page>
     <paragraphs xml:id="checkpoint-oscillating-asymptote">
       <p workspace="0.1in">
         <term>Problem 4</term>
@@ -236,21 +240,17 @@
         </image>
       </sidebyside>
 
-      <p workspace="1.1in">
+      <p workspace="1.2in">
         First, look at <m>\displaystyle \lim_{x \to -\infty} \dfrac{\cos(x)}{e^x}</m> (a graph might help<mdash/>you may use Desmos):
       </p>
       <p workspace="0.1in">
         So there is <fillin characters="6"/> horizontal asymptote in the negative <m>x</m>-direction.
       </p>
-      <p>
+      <p workspace="0.25in">
         This shows another way a limit fails to exist: If our function oscillates <fillin characters="15"/> getting infinitely close to a single number, the limit <fillin characters="10"/>.
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
-  </page>
 
-  <!-- PAGE 5 -->
-  <page>
     <paragraphs xml:id="p-oscillating-phenomena">
       <p workspace="0.1in">
         <term>Two Interesting Phenomena of Limits</term>
@@ -280,7 +280,13 @@
           </ul>
         </stack>
       </sidebyside>
+    </paragraphs>
+    <p workspace="stretch"/>
+  </page>
 
+  <!-- PAGE 6 -->
+  <page>
+    <paragraphs xml:id="p-bounded-oscillations-intro">
       <p workspace="0.1in">
         Now to make sure we have all horizontal asymptotes, we also check <m>\displaystyle \lim_{x \to \infty} f(x)</m>. Based on the graph, this limit appears to be <fillin characters="6"/>, but we need a careful algebraic method to confirm it.
       </p>
