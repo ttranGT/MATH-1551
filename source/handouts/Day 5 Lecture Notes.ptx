@@ -14,16 +14,16 @@
   <!-- PAGE 1 -->
   <page>
     <paragraphs xml:id="p-vertical-asymptotes">
-      <p workspace="0.1in">
+      <p workspace="0.05in">
         <term>Vertical Asymptotes</term>
       </p>
-      <p workspace="0.25in">
+      <p workspace="0.05in">
         We saw last time (Day 4) that when we have a vertical asymptote, we also get an <fillin characters="14"/> limit, which takes the form <m>\left(\dfrac{\text{nonzero \#}}{0}\right)</m> after direct substitution. This relationship is even closer than that<mdash/>we can use limits to prove the existence of vertical asymptotes.
       </p>
     </paragraphs>
 
     <paragraphs xml:id="def-vertical-asymptote">
-      <p workspace="0.1in">
+      <p workspace="0.05in">
         <term>Definition:</term> A line <m>x=a</m> is a <fillin characters="15"/> asymptote of the graph of a function <m>f(x)</m> if either
       </p>
       <sidebyside widths="44% 8% 44%" valign="middle">
@@ -31,11 +31,11 @@
         <p>or</p>
         <p><m>\displaystyle \lim_{x \to a^-} f(x) =</m> <fillin characters="8"/></p>
       </sidebyside>
-      <p workspace="0.25in"/>
+      <p workspace="0.05in"/>
     </paragraphs>
 
     <paragraphs xml:id="checkpoint-vertical-asymptotes">
-      <p workspace="0.1in">
+      <p>
         <term>Problem 1</term>
       </p>
       <p workspace="0.1in">
@@ -63,7 +63,7 @@
       </p>
       <p workspace="0.1in">
         Let's shift gears a little here: we have a decent understanding now of how to evaluate limits that end up being <em>equal to</em> <m>\pm \infty</m><mdash/>but what about limits <em>at</em> infinity? That is, how do we think about things of the form
-        <me>\displaystyle \lim_{x \to <fillin characters="6"/>} f(x) \qquad \text{or} \qquad \displaystyle \lim_{x \to <fillin characters="6"/>} f(x)?</me>
+        <me>\displaystyle \lim_{<fillin characters="6"/>} f(x) \qquad \text{or} \qquad \displaystyle \lim_{<fillin characters="6"/>} f(x)?</me>
       </p>
       <p workspace="0.25in">
         The <q>trick</q> here is that just like vertical asymptotes capture what's going on when our function gets arbitrarily large (positive or negative) in the <m>y</m> direction, <fillin characters="28"/> asymptotes are really giving us information about what happens to <m>f(x)</m> as <m>x</m> becomes arbitrarily large (positive or negative).
@@ -83,7 +83,7 @@
       <ul>
         <li workspace="0.08in">
           <p>
-            To find all possible horizontal asymptotes, we compute <fillin characters="6"/> <m>\displaystyle \lim_{x \to \infty} f(x)</m> and <m>\displaystyle \lim_{x \to -\infty} f(x)</m>.
+            To find all possible horizontal asymptotes, we compute <fillin characters="10"/> <m>\displaystyle \lim_{x \to \infty} f(x)</m> and <m>\displaystyle \lim_{x \to -\infty} f(x)</m>.
           </p>
         </li>
         <li workspace="0.1in">
@@ -136,7 +136,7 @@
             </shortdescription>
           </image>
           <p workspace="0.25in">
-            A hint for this problem: Recall the graph of <m>\dfrac{1}{x}</m>.
+            <em>Hint: Recall the graph of <m>\dfrac{1}{x}</m>.</em>
           </p>
         </stack>
       </sidebyside>
@@ -204,6 +204,18 @@
       <p>
         Whenever we find asymptotes, we look for infinite limits (<fillin characters="15"/> asymptotes) or limits at infinity (<fillin characters="20"/> asymptotes).
       </p>
+      <ul>
+        <li workspace="0.1in">
+          <p>
+            <term>we look for infinite limits to find <fillin characters="15"/> asymptotes.  </term>
+            </p>
+        </li>
+        <li workspace="0.1in">
+          <p>
+            <term> we look for limits at infinity to find <fillin characters="20"/> asymptotes.</term>
+          </p>
+        </li>
+      </ul>
     </paragraphs>
   </page>
 
