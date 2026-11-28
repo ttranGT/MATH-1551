@@ -14,16 +14,16 @@
   <!-- PAGE 1 -->
   <page>
     <paragraphs xml:id="p-vertical-asymptotes">
-      <p workspace="0.05in">
+      <p>
         <term>Vertical Asymptotes</term>
       </p>
-      <p workspace="0.05in">
+      <p>
         We saw last time (Day 4) that when we have a vertical asymptote, we also get an <fillin characters="14"/> limit, which takes the form <m>\left(\dfrac{\text{nonzero \#}}{0}\right)</m> after direct substitution. This relationship is even closer than that<mdash/>we can use limits to prove the existence of vertical asymptotes.
       </p>
     </paragraphs>
 
     <paragraphs xml:id="def-vertical-asymptote">
-      <p workspace="0.05in">
+      <p>
         <term>Definition:</term> A line <m>x=a</m> is a <fillin characters="15"/> asymptote of the graph of a function <m>f(x)</m> if either
       </p>
       <sidebyside widths="44% 8% 44%" valign="middle">
@@ -31,7 +31,6 @@
         <p>or</p>
         <p><m>\displaystyle \lim_{x \to a^-} f(x) =</m> <fillin characters="8"/></p>
       </sidebyside>
-      <p workspace="0.05in"/>
     </paragraphs>
 
     <paragraphs xml:id="checkpoint-vertical-asymptotes">
@@ -202,17 +201,16 @@
         <term>Recap</term>
       </p>
       <p>
-        Whenever we find asymptotes, we look for infinite limits (<fillin characters="15"/> asymptotes) or limits at infinity (<fillin characters="20"/> asymptotes).
-      </p>
+        Whenever we find asymptotes, we look for       </p>
       <ul>
         <li workspace="0.1in">
           <p>
-            <term>we look for infinite limits to find <fillin characters="15"/> asymptotes.  </term>
+            <term> infinite limits to find <fillin characters="20"/> asymptotes.  </term>
             </p>
         </li>
         <li workspace="0.1in">
           <p>
-            <term> we look for limits at infinity to find <fillin characters="20"/> asymptotes.</term>
+            <term> limits at infinity to find <fillin characters="30"/> asymptotes.</term>
           </p>
         </li>
       </ul>
