@@ -101,11 +101,8 @@
         We can start exploring how limits enable us to do many powerful things<mdash/>in some ways, limits are the machinery that actually makes calculus work.
       </p>
     </paragraphs>
-  </page>
 
-  <!-- PAGE 3 -->
-  <page>
-    <paragraphs xml:id="p-recall-limits-continuity">
+   <paragraphs xml:id="p-recall-limits-continuity">
       <p workspace="0.1in">
         <term>Continuity</term>
       </p>
@@ -130,6 +127,11 @@
         We also recall that the existence of <m>\displaystyle \lim_{x \to a} f(x)</m> can <fillin characters="10"/> tell us what <m>f(a)</m> is, or whether this is even a point that exists. Let's look at some possibilities.
       </p>
     </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+   
 
     <paragraphs xml:id="checkpoint-match-continuity-graphs">
       <p workspace="0.1in">
@@ -225,14 +227,13 @@
       <p workspace="0.1in">
         <term>Problem 3</term>
       </p>
-      <p workspace="2.2in">
+      <p workspace="stretch">
         Show that <m>f(t)=\dfrac{4}{t-5}</m> is continuous at <m>t=9</m>. Is this function continuous <em>everywhere</em> (i.e., at every point on the number line), or is there any point at which the function is not continuous?
       </p>
       <p>
         For many functions (like this one), there may be some points where the function is continuous and others where it's not. There are some families of functions that are really nice and are continuous everywhere!
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 5 -->
@@ -252,8 +253,10 @@
         <li><p>Sums, differences, products, and compositions of continuous functions.</p></li>
         <li workspace="0.1in"><p>Quotients of continuous functions wherever the denominator is not <fillin characters="6"/>.</p></li>
       </ul>
-      <p workspace="0.25in">
-        We care about continuity because if we know a function is <fillin characters="20"/>, finding a limit is as simple as using <fillin characters="25"/><mdash/>just plug in the point!
+      <p workspace="0.1in">
+        We care about continuity because if we know a function is <fillin characters="30"/>,  </p>
+      <p workspace="0.1in">
+        <m>\hspace{1in}</m> finding a limit is as simple as using <fillin characters="25"/><mdash/>just plug in the point!
       </p>
     </paragraphs>
 
