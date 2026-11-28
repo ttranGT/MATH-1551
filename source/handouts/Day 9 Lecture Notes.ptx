@@ -82,7 +82,7 @@
   <page>
     <paragraphs xml:id="rule-constant-multiple-and-sum">
       <p workspace="0.1in">
-        So now we know how to differentiate constants<mdash/>but what if they show up as <fillin characters="25"/>? 
+        So now we know how to differentiate constants<mdash/>but what if they show up as <fillin characters="22"/>? 
       </p>
       <p workspace="0.1in">
         And what if we have multiple terms <fillin characters="15"/> together? The following rules make these cases really easy to deal with.
@@ -108,7 +108,7 @@
     </paragraphs>
 
   <p workspace="0.1in">
-       These first 5 rules together tell us how to differentiate polynomials and power functions!
+       <term>Checkpoint:</term>These first 5 rules together tell us how to differentiate polynomials and power functions!
       </p>
 
     <paragraphs xml:id="prob-polynomial-derivatives">
@@ -149,12 +149,12 @@
         <term>The Exponent Rule:</term> For any <m>a \gt 0</m> with <m>a \neq 1</m>,
         <me>\frac{d}{dx} \, a^x = \underline{\hspace{1.5in}}.</me>
       </p>
-    
        <p>
-  A particularly important special case is the natural exponential function: For Euler's number <m>e \approx 2.718</m>,
+  A important special case is the natural exponential function: For Euler's number <m>e \approx 2.718</m>,
   <me>\frac{d}{dx} \, e^x = \underline{\hspace{2in}}.</me>
 </p>  
     </paragraphs>
+  <p workspace="stretch"> </p>
   </page>
 
   <!-- PAGE 4 -->
@@ -188,7 +188,7 @@
       </p>
       <p workspace="0.08in">
         Suppose <m>f</m> and <m>g</m> are both differentiable functions. Then
-        <me>\frac{d}{dx} \, (f \circ g)(x) = \frac{d}{dx} \, f(g(x)) = \underline{\hspace{1.5in}}.</me>
+        <me>\frac{d}{dx} \, (f \circ g)(x) = \frac{d}{dx} \, f(g(x)) = \underline{\hspace{2.5in}}.</me>
       </p>
       <p workspace="0.25in">
         In Leibniz notation, if <m>y = f(u)</m> is a function of <m>u</m> and <m>u = g(x)</m> is a function of <m>x</m>, we can write that <m>\displaystyle \frac{dy}{dx} = \frac{dy}{du} \, \frac{du}{dx}</m>, where <m>dy/du</m> is evaluated at <m>u = g(x)</m>.
