@@ -3319,7 +3319,7 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Day 11: Sections 4.3 and 4.4a: Absolute\/Local Extrema of Functions",
-  "body": " Day 11: Sections 4.3 and 4.4a: Absolute\/Local Extrema of Functions    Last Time: We finished learning about our derivative rules and started practicing combining them. We also studied absolute\/local extrema geometrically.   Today: We explore how derivatives can be used to determine the absolute\/local maxima\/minima of a function algebraically.     Definition: Critical Points  Often the first step is to check critical points.   Definition: Critical points are points in the of where or where .   Notes: The only places, in the domain of , where the function can possibly have a(n) value (local or absolute), if they exist, are at:    points    OR at the .      Problem 1  Let's look at the cubic function .    Find all critical points of .  Step 1: Find .  Step 2: Solve .  Step 3: Determine where .  Step 4: Understand the , which may be given.  Step 5: Conclude the .    Make a sign chart for and use this to decide whether each of the critical points you found is a local minimum, a local maximum, or neither. Recall that the values of are closely related to whether the function is increasing or decreasing.        First Derivative Test  The process we just did in Problem 1(b) is called the Derivative Test to decide whether a critical point is a local minimum, a local maximum, or neither . Let's study it here:   First Derivative Test: Suppose that is a of a continuous function , and that is differentiable at every point in some interval containing except possibly at itself.  Moving across this interval from left to right:   Case 1: If changes sign from negative to positive at , has a  at .   Case 2: If changes sign from positive to negative at , has a  at .   Case 3: If goes from positive to positive or negative to negative, has   at .    Problem 1 - Revisit  Next we will see what the second derivative can tell you about local extrema. Let's look at the cubic function .    Find all critical points of . Answer: Applying the 5-step strategy, has critical points at and .     Make a sign chart for and use this to decide whether each of the critical points you found is a local minimum, a local maximum, or neither. Answer: Using testing points on and increasing\/decreasing properties of ,     Sign chart for the first derivative f'(x) of f(x) = x^3 + 3x^2 + 1 showing critical points at x = -2 and x = 0 with positive, negative, and positive intervals.      Now, determine the signs of and . What do these signs indicate about the concavity of the function at those points?        Problem 2  Let and . The graphs of and are shown below.    Graph of f(x) = x^5 passing through the origin with a horizontal inflection point at x = 0.    Graph of g(x) = x^4 showing a U-shaped curve with a global and local minimum at the origin (0, 0).      From the graphs, we observe the following:   has   at , while  has   at .     Additionally,   b-i) What is ? ?  b-ii) What is ? ?       Second Derivative Test  Let's summarize what we have learned about the Derivative Test from Problems 1(c) and 2.   Second Derivative Test: Suppose is continuous on an open interval that contains .   Case 1: If  and  , has a  at .   Case 2: If  and  , has a  at .   Case 3: If  and  , the test is . That is, at , may have , , or .      Problem 3  Let . Find all critical points of , and determine whether each critical point is a local minimum, local maximum, or neither by using the Second Derivative Test.  Recall the 5-step strategy for finding critical points:  Step 1: Find .  Step 2: Solve .  Step 3: Determine where .  Step 4: Understand the , which may be given.  Step 5: Conclude the .  Next, we apply the Second Derivative Test to determine local extrema, as requested.    Problem 4  Let . Find all critical points of , and determine whether each critical point is a local minimum, local maximum, or neither.  Recall the 5-step strategy for finding critical points:  Step 1: Find .  Step 2: Solve .  Step 3: Determine where .  Step 4: Understand the , which may be given.  Step 5: Conclude the .  Now, which test should be used to determine local extrema in this case?    "
+  "body": " Day 11: Sections 4.3 and 4.4a: Absolute\/Local Extrema of Functions    Last Time: We finished learning about our derivative rules and started practicing combining them. We also studied absolute\/local extrema geometrically.   Today: We explore how derivatives can be used to determine the absolute\/local maxima\/minima of a function algebraically.       Definition: Critical Points   Often the first step is to check critical points.   Definition: Critical points are points in the of where or where .   Notes: The only places, in the domain of , where the function can possibly have a(n) value (local or absolute), if they exist, are at:    points    OR at the .       Problem 1   Let's look at the cubic function .    Find all critical points of .  Step 1: Find .  Step 2: Solve .  Step 3: Determine where .  Step 4: Understand the , which may be given.  Step 5: Conclude the .    Make a sign chart for and use this to decide whether each of the critical points you found is a local minimum, a local maximum, or neither. Recall that the values of are closely related to whether the function is increasing or decreasing.           First Derivative Test   The process we just did in Problem 1(b) is called the Derivative Test to decide whether a critical point is a local minimum, a local maximum, or neither . Let's study it here:   First Derivative Test: Suppose that is a of a continuous function , and that is differentiable at every point in some interval containing except possibly at itself.  Moving across this interval from left to right:   Case 1: If changes sign from negative to positive at , has a  at .   Case 2: If changes sign from positive to negative at , has a  at .   Case 3: If goes from positive to positive or negative to negative, has   at .     Problem 1 - Revisit   Next we will see what the second derivative can tell you about local extrema. Let's look at the cubic function .    Find all critical points of . Answer: Applying the 5-step strategy, has critical points at and .     Make a sign chart for and use this to decide whether each of the critical points you found is a local minimum, a local maximum, or neither. Answer: Using testing points on and increasing\/decreasing properties of ,     Sign chart for the first derivative f'(x) of f(x) = x^3 + 3x^2 + 1 showing critical points at x = -2 and x = 0 with positive, negative, and positive intervals.      Now, determine the signs of and . What do these signs indicate about the concavity of the function at those points?           Problem 2   Let and . The graphs of and are shown below.    Graph of f(x) = x^5 passing through the origin with a horizontal inflection point at x = 0.    Graph of g(x) = x^4 showing a U-shaped curve with a global and local minimum at the origin (0, 0).      From the graphs, we observe the following:   has   at , while  has   at .     Additionally,   b-i) What is ? ?  b-ii) What is ? ?        Second Derivative Test   Let's summarize what we have learned about the Derivative Test from Problems 1(c) and 2.   Second Derivative Test: Suppose is continuous on an open interval that contains .   Case 1: If  and  , has a  at .   Case 2: If  and  , has a  at .   Case 3: If  and  , the test is . That is, at , may have , , or .         Problem 3   Let . Find all critical points of , and determine whether each critical point is a local minimum, local maximum, or neither by using the Second Derivative Test.  Recall the 5-step strategy for finding critical points:  Step 1: Find .  Step 2: Solve .  Step 3: Determine where .  Step 4: Understand the , which may be given.  Step 5: Conclude the .         Problem 3 (cont.)   Next, we apply the Second Derivative Test to determine local extrema, as requested.     Problem 4   Let . Find all critical points of , and determine whether each critical point is a local minimum, local maximum, or neither.  Recall the 5-step strategy for finding critical points:  Step 1: Find .  Step 2: Solve .  Step 3: Determine where .  Step 4: Understand the , which may be given.  Step 5: Conclude the .  Now, which test should be used to determine local extrema in this case?     "
 },
 {
   "id": "day-11-notes-2-1",
@@ -3340,6 +3340,15 @@ var ptx_lunr_docs = [
   "body": "Today: "
 },
 {
+  "id": "def-critical-points-1",
+  "level": "2",
+  "url": "day-11-notes.html#def-critical-points-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Definition: Critical Points "
+},
+{
   "id": "def-critical-points-3",
   "level": "2",
   "url": "day-11-notes.html#def-critical-points-3",
@@ -3358,6 +3367,24 @@ var ptx_lunr_docs = [
   "body": "Notes: "
 },
 {
+  "id": "prob-cubic-extrema-1",
+  "level": "2",
+  "url": "day-11-notes.html#prob-cubic-extrema-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 "
+},
+{
+  "id": "thm-first-derivative-test-1",
+  "level": "2",
+  "url": "day-11-notes.html#thm-first-derivative-test-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "First Derivative Test "
+},
+{
   "id": "thm-first-derivative-test-3",
   "level": "2",
   "url": "day-11-notes.html#thm-first-derivative-test-3",
@@ -3367,6 +3394,33 @@ var ptx_lunr_docs = [
   "body": "First Derivative Test: "
 },
 {
+  "id": "prob-cubic-extrema-revisit-1",
+  "level": "2",
+  "url": "day-11-notes.html#prob-cubic-extrema-revisit-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 - Revisit "
+},
+{
+  "id": "prob-x5-x4-concavity-1",
+  "level": "2",
+  "url": "day-11-notes.html#prob-x5-x4-concavity-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 "
+},
+{
+  "id": "thm-second-derivative-test-1",
+  "level": "2",
+  "url": "day-11-notes.html#thm-second-derivative-test-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Second Derivative Test "
+},
+{
   "id": "thm-second-derivative-test-3",
   "level": "2",
   "url": "day-11-notes.html#thm-second-derivative-test-3",
@@ -3374,6 +3428,33 @@ var ptx_lunr_docs = [
   "number": "",
   "title": "",
   "body": "Second Derivative Test: "
+},
+{
+  "id": "prob-second-deriv-test-ex-1",
+  "level": "2",
+  "url": "day-11-notes.html#prob-second-deriv-test-ex-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 "
+},
+{
+  "id": "prob-second-deriv-test-ex-cont-1",
+  "level": "2",
+  "url": "day-11-notes.html#prob-second-deriv-test-ex-cont-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 (cont.) "
+},
+{
+  "id": "prob-first-vs-second-deriv-test-1",
+  "level": "2",
+  "url": "day-11-notes.html#prob-first-vs-second-deriv-test-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 "
 },
 {
   "id": "day-12-13-notes",
