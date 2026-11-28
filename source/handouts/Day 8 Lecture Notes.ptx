@@ -14,27 +14,26 @@
   <!-- PAGE 1 -->
   <page>
     <paragraphs xml:id="p-recall-aroc">
-      <p workspace="0.1in">
-        <term>Recall</term>
-      </p>
       <p workspace="0.08in">
         We recall that:
       </p>
       <ol marker="i)">
-        <li workspace="0.1in">
+        <li workspace="0.2in">
+           <p workspace="0.05in"> </p>
           <p>
             The average rate of change (AROC) of <m>f(x)</m> over the interval <m>[x_1, x_2]</m> is given by
+             <p workspace="0.05in"> </p>
             <me>\text{AROC} = \underline{\hspace{2in}} = \underline{\hspace{2in}}</me>
           </p>
         </li>
         <li workspace="0.1in">
           <p>
-            We can <strong>not</strong> find an <fillin characters="16"/> rate of change by using the formula for the AROC.
+            We can <strong>not</strong> find an <fillin characters="25"/> rate of change by using the formula for the AROC.
           </p>
         </li>
         <li workspace="0.12in">
           <p>
-            We <strong>can</strong> find an AROC over a small interval<mdash/>this gives us an <fillin characters="14"/> of the instantaneous rate of change.
+            We <strong>can</strong> find an AROC over a small interval<mdash/>this gives us an <fillin characters="20"/> of the instantaneous rate of change.
           </p>
         </li>
       </ol>
@@ -49,6 +48,7 @@
       </p>
       <p workspace="0.1in">
         The instantaneous rate of change of <m>f(x)</m> at the point <m>x = a</m> is given by
+         <p workspace="0.05in"> </p>
         <me>f'(a) = \underline{\hspace{2in}} = \underline{\hspace{2in}} \qquad (\text{provided the limit exists.})</me>
       </p>
       <p workspace="0.08in">
@@ -56,7 +56,7 @@
       </p>
       <ul>
         <li workspace="0.1in">
-          <p>The quantity <m>f'(a)</m> is called <em>the <fillin characters="14"/></em> of <fillin characters="6"/> at <m>x =</m> <fillin characters="4"/>.</p>
+          <p>The quantity <m>f'(a)</m> is called <em>the <fillin characters="25"/></em> of <fillin characters="6"/> at <m>x =</m> <fillin characters="4"/>.</p>
         </li>
         <li workspace="0.1in">
           <p>We need to memorize this important definition<mdash/>frequent use will make it stick naturally.</p>
@@ -83,22 +83,22 @@
       <p workspace="1.8in">
         Assume that a cyclist's position is given by <m>f(t) = (t+1)^2 - 2</m>. Write an expression for the cyclist's instantaneous velocity at <m>t = 3</m> using limits, and identify the algebraic technique that can be used to evaluate this limit.
       </p>
-      <p workspace="0.25in">
+      <p workspace="2in">
         <em>Note: We leave the details as an exercise, as they provide good practice with the algebraic manipulation tool we covered in the Day 3 lecture.</em>
       </p>
     </paragraphs>
 
     <paragraphs xml:id="p-derivative-interpretations">
       <p workspace="0.1in">
-        <term>Interpretations of the Derivative</term>
+        <term>Interpretations of the Derivative at a Point</term>
       </p>
       <p workspace="0.08in">
         You might notice we're using a few terms interchangeably<mdash/>let's write down something really important:
       </p>
       <ol marker="1.">
-        <li workspace="0.08in"><p><fillin characters="36"/></p></li>
-        <li workspace="0.08in"><p><strong>IS</strong> <fillin characters="36"/></p></li>
-        <li workspace="0.1in"><p><strong>IS</strong> <fillin characters="36"/></p></li>
+        <li workspace="0.1in"><p><fillin characters="56"/></p></li>
+        <li workspace="0.1in"><p><strong>IS</strong> <fillin characters="56"/></p></li>
+        <li workspace="0.1in"><p><strong>IS</strong> <fillin characters="56"/></p></li>
       </ol>
       <p workspace="0.08in">
         Right away, derivatives give us a few new ways to talk about functions and describe what they're doing.
@@ -107,37 +107,36 @@
         Recall that the slope of a secant line tells us whether the line is increasing or decreasing:
       </p>
       <ul>
-        <li workspace="0.08in"><p>If the slope is <fillin characters="12"/>, the line is increasing, i.e., rising as we move from left to right.</p></li>
-        <li workspace="0.1in"><p>If the slope is <fillin characters="12"/>, the line is decreasing, i.e., descending as we move from left to right.</p></li>
+        <li workspace="0.08in"><p>If the slope is <fillin characters="15"/>, the line is increasing, i.e., rising as we move from left to right.</p></li>
+        <li workspace="0.1in"><p>If the slope is <fillin characters="15"/>, the line is decreasing, i.e., descending as we move from left to right.</p></li>
       </ul>
       <p workspace="0.06in">
         The slope of a tangent line does the same thing!
       </p>
       <ul>
-        <li workspace="0.08in"><p>If <m>f'(a)</m> is <fillin characters="12"/>, then <m>f(x)</m> is <fillin characters="16"/> at <m>x = a</m>.</p></li>
-        <li workspace="0.1in"><p>If <m>f'(a)</m> is <fillin characters="12"/>, then <m>f(x)</m> is <fillin characters="16"/> at <m>x = a</m>.</p></li>
+        <li workspace="0.08in"><p>If <m>f'(a)</m> is <fillin characters="15"/>, then <m>f(x)</m> is <fillin characters="26"/> at <m>x = a</m>.</p></li>
+        <li workspace="0.1in"><p>If <m>f'(a)</m> is <fillin characters="15"/>, then <m>f(x)</m> is <fillin characters="26"/> at <m>x = a</m>.</p></li>
       </ul>
       <p workspace="0.06in">
         Algebraically, assume that <m>x_1 \lt x_2</m>:
       </p>
       <ul>
-        <li workspace="0.08in"><p>If <m>f</m> is <fillin characters="20"/>, then <m>f(x_1)</m> <fillin characters="4"/> <m>f(x_2)</m>.</p></li>
-        <li workspace="0.1in"><p>If <m>f</m> is <fillin characters="20"/>, then <m>f(x_1)</m> <fillin characters="4"/> <m>f(x_2)</m>.</p></li>
+        <li workspace="0.08in"><p>If <m>f</m> is <fillin characters="30"/>, then <m>f(x_1)</m> <fillin characters="4"/> <m>f(x_2)</m>.</p></li>
+        <li workspace="0.1in"><p>If <m>f</m> is <fillin characters="30"/>, then <m>f(x_1)</m> <fillin characters="4"/> <m>f(x_2)</m>.</p></li>
       </ul>
       <p>
         Notice that a function might be increasing in some places and decreasing in others<mdash/>but looking at derivatives can tell us what's happening.
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 3 -->
   <page>
     <paragraphs xml:id="prob-reciprocal-derivative">
-      <p workspace="0.1in">
+      <p>
         <term>Problem 2</term>
       </p>
-      <p workspace="0.08in">
+      <p>
         Here's another example.
       </p>
       <ol marker="(a)">
@@ -154,7 +153,7 @@
             <em>Reminder:</em> <m>\displaystyle f'(a) = \lim_{x \to a} \frac{f(x) - f(a)}{x - a} = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}</m>.
           </p>
         </li>
-        <li workspace="1.1in">
+        <li workspace="2.1in">
           <p>
             Evaluate <m>f'(2)</m> using part (b). Does your answer match your guess from part (a)?
           </p>
@@ -164,17 +163,15 @@
             What happens to the tangent line to the curve at the point <m>\left(a, \dfrac{1}{a}\right)</m> as <m>a</m> changes? You may use <url href="https://www.desmos.com/calculator/cyca18r1df" visual="desmos.com/calculator/cyca18r1df">Desmos</url> and part (b) to help answer the question.
           </p>
           <ul>
-            <li workspace="0.08in"><p>As <m>a</m> approaches infinity or negative infinity, the tangent line gets close to the <fillin characters="10"/> asymptote <fillin characters="10"/>.</p></li>
-            <li workspace="0.08in"><p>As <m>a</m> approaches <m>0</m> from the right or from the left, the tangent line gets close to the <fillin characters="10"/> asymptote <fillin characters="10"/>.</p></li>
+            <li workspace="0.08in"><p>As <m>a</m> approaches infinity or negative infinity, the tangent line gets close to the <fillin characters="20"/> asymptote <fillin characters="10"/>.</p></li>
+            <li workspace="0.08in"><p>As <m>a</m> approaches <m>0</m> from the right or from the left, the tangent line gets close to the <fillin characters="15"/> asymptote <fillin characters="10"/>.</p></li>
             <li workspace="0.1in"><p>Otherwise, the tangent line exists with slope <fillin characters="10"/>.</p></li>
           </ul>
         </li>
       </ol>
       <p>
-        As we notice in Problem 2<mdash/>parts (b<ndash/>d), we can describe <fillin characters="12"/> using <fillin characters="12"/> and even find infinitely <fillin characters="8"/> derivatives all at once. That is, we want to write the derivative of <m>f</m> as a <fillin characters="16"/>.
-      </p>
+       <term>Key Takeaway:</term> As we noticed in Problem 2<mdash/>parts (b<ndash/>d), we can find infinitely <fillin characters="10"/> derivatives all at once. That is, we want to write the derivative of <m>f</m> as a <fillin characters="16"/> and plug in points to find the derivative at each point.    </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 4 -->
@@ -196,19 +193,22 @@
       <p workspace="0.1in">
         <term>Problem 3</term>
       </p>
-      <p workspace="2.3in">
+      <p workspace="4.3in">
         Find <m>f'(x)</m> given that <m>f(x) = \sqrt{x}</m>.
       </p>
+      </paragraphs>
+
+    <paragraphs xml:id="derivative-terms">
+       <term>Differentiability - Nondifferentiability</term>
       <p workspace="0.1in">
-        So we know how to find derivatives, but since they rely on limits, they don't <fillin characters="10"/> exist. Moreover, since derivatives are <fillin characters="12"/>, they are defined only on their <fillin characters="10"/>. Let's explore!
+        So we know how to find derivatives, but since they rely on limits, they don't <fillin characters="20"/> exist. Moreover, since derivatives are <fillin characters="20"/>, they are defined only on their <fillin characters="15"/>. Let's explore!
       </p>
       <ul>
-        <li workspace="0.1in"><p>If the limit that defines <m>f'(a)</m> does not exist, or if the derivative function <m>f'(x)</m> is not defined at <m>x = a</m>, we say that <m>f(x)</m> is <fillin characters="8"/> <fillin characters="20"/> at <m>x = a</m>.</p></li>
-        <li workspace="0.1in"><p>Similarly, if the limit that defines <m>f'(a)</m> exists, or if <m>x = a</m> is in the domain of the derivative function <m>f'(x)</m>, we say that <m>f(x)</m> is <fillin characters="20"/> at <m>x = a</m>.</p></li>
+        <li workspace="0.1in"><p>If the limit that defines <m>f'(a)</m> does not exist, or if the derivative function <m>f'(x)</m> is not defined at <m>x = a</m>, we say that <m>f(x)</m> is <fillin characters="8"/> <fillin characters="30"/> at <m>x = a</m>.</p></li>
+        <li workspace="0.1in"><p>Similarly, if the limit that defines <m>f'(a)</m> exists, or if <m>x = a</m> is in the domain of the derivative function <m>f'(x)</m>, we say that <m>f(x)</m> is <fillin characters="30"/> at <m>x = a</m>.</p></li>
         <li><p>If <m>f(x)</m> is differentiable for all values of <m>x</m>, we simply say that <m>f(x)</m> is <fillin characters="20"/>.</p></li>
       </ul>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 5 -->
@@ -230,7 +230,7 @@
           <p workspace="0.08in">
             <em>Reminder:</em> <m>\displaystyle g'(a) = \lim_{x \to a} \frac{g(x) - g(a)}{x - a} = \lim_{h \to 0} \frac{g(a+h) - g(a)}{h}</m>.
           </p>
-          <p workspace="0.06in">
+          <p workspace="3in">
             If <m>g'(0)</m> does not exist, fill in the following blanks:
           </p>
           <ul>
@@ -255,7 +255,6 @@
         </li>
       </ol>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 6 -->
@@ -281,10 +280,10 @@
       </sidebyside>
 
       <p workspace="0.1in">
-        So we can see that when we have <fillin characters="16"/> or <fillin characters="16"/>, the derivative doesn't exist.
+        So we can see that when we have <fillin characters="20"/> or <fillin characters="40"/>, the derivative doesn't exist.
       </p>
       <p workspace="0.25in">
-        This should make some sense, since <em>the derivative at a point is the <fillin characters="10"/> of the tangent line at that point</em><mdash/>we can't label this quantity in either of those cases.
+        This should make some sense, since <em>the derivative at a point is the <fillin characters="10"/> of the tangent line at that point</em><mdash/>we can't find the slope in either of those cases.
       </p>
     </paragraphs>
 
@@ -339,18 +338,17 @@
           <image source="pictures/sec31pic2.png">
             <shortdescription>Graph illustrating a vertical tangent at x = a where secant slopes approach negative infinity from both sides.</shortdescription>
           </image>
-          <p><strong>3.</strong> a <fillin characters="18"/>, where the slope of <m>PQ</m> approaches <m>\infty</m> or <m>-\infty</m> from both sides (here, <m>-\infty</m>).</p>
+          <p><strong>3.</strong> a <fillin characters="28"/>, where the slope of <m>PQ</m> approaches <m>\infty</m> or <m>-\infty</m> from both sides (here, <m>-\infty</m>).</p>
         </stack>
 
         <stack>
           <image source="pictures/sec31pic3.png">
             <shortdescription>Two graphs illustrating jump and removable discontinuities at x = a.</shortdescription>
           </image>
-          <p><strong>4.</strong> a <fillin characters="14"/>: (two examples: jump (left) and removable (right) discontinuities).</p>
+          <p><strong>4.</strong> a <fillin characters="28"/>: (two examples: jump (left) and removable (right) discontinuities).</p>
         </stack>
       </sidebyside>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 8 -->
@@ -360,11 +358,13 @@
         <term>Differentiability Implies Continuity</term>
       </p>
       <ul>
-        <li workspace="0.1in"><p>If <m>f(x)</m> is <fillin characters="6"/> <fillin characters="12"/> at <m>x = a</m>, then <m>f(x)</m> is <fillin characters="6"/> <fillin characters="12"/> at <m>x = a</m>.</p></li>
-        <li workspace="0.1in"><p>If <m>f(x)</m> is <fillin characters="16"/> at <m>x = a</m>, then <m>f(x)</m> is <fillin characters="16"/> at <m>x = a</m>.</p></li>
+        <li workspace="0.1in"><p>If <m>f(x)</m> is <fillin characters="6"/> <fillin characters="20"/> at <m>x = a</m>, then <m>f(x)</m> is <fillin characters="6"/> <fillin characters="20"/> at <m>x = a</m>.</p></li>
+        <li workspace="0.1in"><p>If <m>f(x)</m> is <fillin characters="20"/> at <m>x = a</m>, then <m>f(x)</m> is <fillin characters="20"/> at <m>x = a</m>.</p></li>
         <li workspace="0.25in"><p>If <m>f(x)</m> is continuous at <m>x = a</m>, then <m>f(x)</m> is <fillin characters="8"/> necessarily differentiable at <m>x = a</m>.</p></li>
       </ul>
     </paragraphs>
+
+    <p workspace="stretch"/>
 
     <paragraphs xml:id="p-increasing-decreasing">
       <p workspace="0.1in">
@@ -398,6 +398,6 @@
         </stack>
       </sidebyside>
     </paragraphs>
-    <p workspace="stretch"/>
+  
   </page>
 </handout>
