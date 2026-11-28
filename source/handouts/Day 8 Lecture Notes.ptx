@@ -229,18 +229,18 @@
             Continuing with Problem 3, is <m>f(x)</m> differentiable at <m>x = 0</m>? Why or why not?
           </p>
         </li>
-        <li workspace="2.1in">
+        <li>
           <p workspace="0.08in">
             Find <m>g'(0)</m> for <m>g(x) = |x|</m>, or explain why it does not exist.
           </p>
           <p workspace="0.08in">
             <em>Reminder:</em> <m>\displaystyle g'(a) = \lim_{x \to a} \frac{g(x) - g(a)}{x - a} = \lim_{h \to 0} \frac{g(a+h) - g(a)}{h}</m>.
           </p>
-          <p workspace="3in">
+          <p workspace="4in">
             If <m>g'(0)</m> does not exist, fill in the following blanks:
           </p>
           <ul>
-            <li workspace="0.08in"><p>The derivative function <m>g'(x)</m> is <fillin characters="16"/> at <m>x = 0</m>.</p></li>
+            <li><p>The derivative function <m>g'(x)</m> is <fillin characters="16"/> at <m>x = 0</m>.</p></li>
             <li><p>That is, the function <m>g(x)</m> is <fillin characters="24"/> at <m>x = 0</m>.</p></li>
           </ul>
         </li>
@@ -321,7 +321,7 @@
         When (at least) one of the following things is true, <m>f</m> is <strong>not</strong> differentiable at <m>x = a</m>:
       </p>
 
-      <sidebyside widths="30% 30%" margins="3% 3%" valign="top">
+      <sidebyside widths="32% 32%" margins="4% 4%" valign="top">
         <stack>
           <image source="pictures/sec31pic4.png">
             <shortdescription>Graph illustrating a corner at x = a where left-hand and right-hand secant slopes approach different finite values.</shortdescription>
@@ -337,7 +337,7 @@
         </stack>
       </sidebyside>
 
-      <sidebyside widths="25% 33%" margins="3% 3%" valign="top">
+      <sidebyside widths="30% 36%" margins="4% 4%" valign="top">
         <stack>
           <image source="pictures/sec31pic2.png">
             <shortdescription>Graph illustrating a vertical tangent at x = a where secant slopes approach negative infinity from both sides.</shortdescription>
@@ -362,9 +362,9 @@
         <term>Differentiability Implies Continuity</term>
       </p>
       <ul>
-        <li workspace="0.1in"><p>If <m>f(x)</m> is <fillin characters="6"/> <fillin characters="20"/> at <m>x = a</m>, then <m>f(x)</m> is <fillin characters="6"/> <fillin characters="20"/> at <m>x = a</m>.</p></li>
-        <li workspace="0.1in"><p>If <m>f(x)</m> is <fillin characters="20"/> at <m>x = a</m>, then <m>f(x)</m> is <fillin characters="20"/> at <m>x = a</m>.</p></li>
-        <li workspace="0.25in"><p>If <m>f(x)</m> is continuous at <m>x = a</m>, then <m>f(x)</m> is <fillin characters="8"/> necessarily differentiable at <m>x = a</m>.</p></li>
+        <li workspace="0.1in"><p>If <m>f</m> is <fillin characters="6"/> <fillin characters="20"/> at <m>x = a</m>, then <m>f</m> is <fillin characters="6"/> <fillin characters="20"/> at <m>x = a</m>.</p></li>
+        <li workspace="0.1in"><p>If <m>f</m> is <fillin characters="20"/> at <m>x = a</m>, then <m>f(x)</m> is <fillin characters="20"/> at <m>x = a</m>.</p></li>
+        <li workspace="0.25in"><p>If <m>f</m> is continuous at <m>x = a</m>, then <m>f(x)</m> is <fillin characters="8"/> necessarily differentiable at <m>x = a</m>.</p></li>
       </ul>
     </paragraphs>
 
