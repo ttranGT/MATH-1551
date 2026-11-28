@@ -173,7 +173,7 @@
         <strong>Case 3:</strong> If <m>f'(c) = 0</m> <strong>and</strong> <m>f''(c) = 0</m>, the test is <fillin characters="25"/>. That is, at <m>x = c</m>, <m>f(x)</m> may 
      </p> 
      <p workspace="0.6in">
-       <m>\hspace{2in} </m> have <fillin characters="30"/>, <fillin characters="30"/>, or <fillin characters="15"/>.
+       <m>\hspace{0.5in} </m> have <fillin characters="30"/>, <fillin characters="30"/>, or <fillin characters="15"/>.
       </p>
     </paragraphs>
   </page>
