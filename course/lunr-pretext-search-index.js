@@ -3094,7 +3094,7 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Day 10: Sections 3.3b and 4.1a: Derivative Rules (Part II) and Introduction to Absolute and Local Extrema",
-  "body": " Day 10: Sections 3.3b and 4.1a: Derivative Rules (Part II) and Introduction to Absolute and Local Extrema    Last Time: We started looking at some derivative rules to help us take derivatives without the limit definition. In particular, we talked about the following rules:   The Power Rule:   . The Constant Rule:   .   The Constant Multiple Rule:   .   The Sum\/Subtraction Rule:   .   The Exponent Rule:   . Particularly,  .   The Chain Rule: Suppose and are both differentiable functions. Then  .  By applying the Chain Rule twice, we obtain    Today: We want to talk about our other two big rules, the Product Rule and the Quotient Rule, and do some more practice using rules in combination. We will also begin exploring applications of derivatives, starting with absolute and local extrema.     The Product Rule  We want to know how to differentiate products of functions, i.e., functions like .  Recall that products represent areas; suppose our functions and give the side lengths of the inner rectangle below:    Geometric area diagram showing a rectangle of side lengths f and g expanded by delta f and delta g to illustrate the Product Rule.     The Product Rule:     .    Problem 1  Find , given that .      The Quotient Rule  The Product Rule also tells us how to deal with quotients of functions! Suppose we want to find when . We don't know how to do this, but we do know how to find the derivative of :  Now we can rearrange our terms to solve for !   The Quotient Rule: Where , we have  .    Problem 2  Find .    Differentiation Strategy  To finish up the day, let's spend some time talking about strategy and doing a few more examples. Here are some strategy points to remember:    Always start by identifying of the function you want to differentiate. Is it a product? Composition? Quotient? Are there multiple things happening? Making a plan will give you a direction.    While differentiating, always work from the !    Stay really organized. Color code, put things in boxes, take derivatives of of the function before plugging them into the , whatever works for you! Just make sure your work is clear to anyone who looks at it.    Make sure all are correctly placed, as they affect the meaning of the expression. Penalties apply to quizzes and exams.        Problem 3  Now we can practice the Derivative Rules we've studied with the following functions. For each function, identify the rules to apply, in order. Feel free to work out the details and double-check against the provided answers.       Two big rules: and    Answer:  .       Two big rules: and    Answer:  .     (Exercise)    Two big rules: and    Answer:  .     (Exercise)    Two big rules: and    Answer:  .     Note: To find the derivative of , we have options here! We can also use the Product Rule and Chain Rule only, without using the Quotient Rule.      Preview and Definition: Absolute \/ Global Extrema   (Preview) Next, we explore how derivatives can be used to determine the absolute\/local maxima\/minima of a function.  We use the word extremum to refer to a maximum or minimum without specifying which it is.  Latin lesson of the day: For the words maximum,  minimum, and extremum, the ending -um is singular and the ending -a (for example, minima ) is plural.   Definition: A function has an absolute\/global maximum (minimum) value at if is the largest (smallest) value of anywhere .  That is,     has an absolute\/global imum value at if   for all in the (given) of  .  Graphically, this is the point on the graph over its (given) .     has an absolute\/global imum value at if   for all in the (given) of  .  Graphically, this is the point on the graph over its (given) .      Problem 4   Note: This problem has three parts. For each part, two of the graphs are assigned as exercises.    For each graph, does have an absolute minimum and an absolute maximum on ? If so, where?    Series of four graphs on the interval from a to b showing different endpoint behaviors, interior peaks, valleys, and discontinuities for analyzing extrema.      For each graph, does have an absolute minimum and an absolute maximum on ? If so, where?    Series of four graphs on the open interval (a, b) showing different endpoint behaviors, interior peaks, valleys, and discontinuities for analyzing extrema.        Notes    Finding the absolute maximum or minimum of a function can be a difficult task, especially algebraically.    Recall that only tell us about the behavior of a function at a point , so we use them alone to find the absolute\/global extrema of a function.    However, are very useful in finding extrema, so this is often a great way to start.        Definition: Local Extrema   Definition: A local maximum (minimum) point is a point which is at least as ( ) as the points .  That is,     has a local maximum value at if    for in some small open containing  (or a interval, if is an endpoint of a closed or half-open interval domain).  Graphically, this corresponds to the point inside a tall, narrow that contains the point (or has it on its boundary).     has a local minimum value at if    for in some small open containing  (or a interval, if is an endpoint of a closed or half-open interval domain).  Graphically, this corresponds to the point inside a tall, narrow that contains the point (or has it on its boundary).     Note: Absolute\/global extrema are also local extrema, but the reverse is not necessarily true.    Problem 4 (cont.)   iii) For each graph, mark the points that are local maxima and local minima on the interval .    Series of four graphs on the interval [a, b] for marking all local maxima and local minima.      "
+  "body": " Day 10: Sections 3.3b and 4.1a: Derivative Rules (Part II) and Introduction to Absolute and Local Extrema    Last Time: We started looking at some derivative rules to help us take derivatives without the limit definition. In particular, we talked about the following rules:   The Power Rule:   . The Constant Rule:   .   The Constant Multiple Rule:   .   The Sum\/Difference Rules:   .   The Exponent Rule:   . Particularly,  .   The Chain Rule: Suppose and are both differentiable functions. Then  .  By applying the Chain Rule twice, we obtain    Today: We want to talk about our other two big rules, the Product Rule and the Quotient Rule, and do some more practice using rules in combination. We will also begin exploring applications of derivatives, starting with absolute and local extrema.       The Product Rule   We want to know how to differentiate products of functions, i.e., functions like .  Recall that products represent areas; suppose our functions and give the side lengths of the inner rectangle below:    Geometric area diagram showing a rectangle of side lengths f and g expanded by delta f and delta g to illustrate the Product Rule.     The Product Rule:     .         Problem 1   Find , given that .     The Quotient Rule   The Product Rule also tells us how to deal with quotients of functions! Suppose we want to find when . We don't know how to do this yet, but we do know how to find the derivative of :  Now we can rearrange our terms to solve for !   The Quotient Rule: Where , we have  .     Problem 2   Find .         Differentiation Strategy   To finish up derivative rules, let's spend some time talking about strategy and doing a few more examples. Here are some strategy points to remember:    Always start by identifying of the function you want to differentiate. Is it a product? Composition? Quotient? Are there multiple things happening? Making a plan will give you a direction.    While differentiating, always work from the !    Stay really organized. Color code, put things in boxes, take derivatives of of the function before plugging them into the , whatever works for you! Just make sure your work is clear to anyone who looks at it.    Make sure all are correctly placed, as they affect the meaning of the expression. Penalties apply to quizzes and exams.       Problem 3   Now we can practice the Derivative Rules we've studied with the following functions. For each function, identify the rules to apply, in order. Feel free to work out the details and double-check against the provided answers.       Two big rules: and    Answer:  .           Problem 3 (cont.)        Two big rules: and    Answer:  .     (Exercise)    Two big rules: and    Answer:  .     (Exercise)    Two big rules: and    Answer:  .     Note: To find the derivative of , we have options here! We can also use the Product Rule and Chain Rule only, without using the Quotient Rule.         Preview and Definition: Absolute \/ Global Extrema    (Preview) Next, we explore how derivatives can be used to determine the absolute\/local maxima\/minima of a function.  We use the word extremum to refer to a maximum or minimum without specifying which it is.  Latin lesson of the day: For the words maximum,  minimum, and extremum, the ending -um is singular and the ending -a (for example, minima ) is plural.   Definition: A function has an absolute\/global maximum (minimum) value at if is the largest (smallest) value of anywhere .  That is,     has an absolute\/global imum value at if   for all in the (given) of  .  Graphically, this is the point on the graph over its (given) .     has an absolute\/global imum value at if   for all in the (given) of  .  Graphically, this is the point on the graph over its (given) .       Problem 4    Note: This problem has three parts. For each part, two of the graphs are assigned as exercises.    For each graph, does have an absolute minimum and an absolute maximum on ? If so, where?    Series of four graphs on the interval from a to b showing different endpoint behaviors, interior peaks, valleys, and discontinuities for analyzing extrema.      For each graph, does have an absolute minimum and an absolute maximum on ? If so, where?    Series of four graphs on the open interval (a, b) showing different endpoint behaviors, interior peaks, valleys, and discontinuities for analyzing extrema.             Notes     Finding the absolute maximum or minimum of a function can be a difficult task, especially algebraically.    Recall that only tell us about the behavior of a function at a point , so we use them alone to find the absolute\/global extrema of a function.    However, are very useful in finding extrema, so this is often a great way to start.       Definition: Local Extrema   A local maximum (minimum) point is a point which is at least as ( ) as the points .  That is,     has a local maximum value at if    for in some small open containing  (or a interval, if is an endpoint of a closed or half-open interval domain).  Graphically, this corresponds to the point inside a tall, narrow that contains the point (or has it on its boundary).     has a local minimum value at if    for in some small open containing  (or a interval, if is an endpoint of a closed or half-open interval domain).  Graphically, this corresponds to the point inside a tall, narrow that contains the point (or has it on its boundary).     Note: Absolute\/global extrema are also local extrema, but the reverse is not necessarily true.     Problem 4 (cont.)    iii) For each graph, mark the points that are local maxima and local minima on the interval .    Series of four graphs on the interval [a, b] for marking all local maxima and local minima.       "
 },
 {
   "id": "day-10-notes-2-1",
@@ -3130,7 +3130,7 @@ var ptx_lunr_docs = [
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
-  "body": "The Sum\/Subtraction Rule: "
+  "body": "The Sum\/Difference Rules: "
 },
 {
   "id": "day-10-notes-2-5",
@@ -3160,6 +3160,15 @@ var ptx_lunr_docs = [
   "body": "Today: "
 },
 {
+  "id": "rule-product-rule-1",
+  "level": "2",
+  "url": "day-10-notes.html#rule-product-rule-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Product Rule "
+},
+{
   "id": "rule-product-rule-5",
   "level": "2",
   "url": "day-10-notes.html#rule-product-rule-5",
@@ -3169,6 +3178,24 @@ var ptx_lunr_docs = [
   "body": "The Product Rule: "
 },
 {
+  "id": "prob-product-rule-1",
+  "level": "2",
+  "url": "day-10-notes.html#prob-product-rule-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 "
+},
+{
+  "id": "rule-quotient-rule-1",
+  "level": "2",
+  "url": "day-10-notes.html#rule-quotient-rule-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Quotient Rule "
+},
+{
   "id": "rule-quotient-rule-4",
   "level": "2",
   "url": "day-10-notes.html#rule-quotient-rule-4",
@@ -3176,6 +3203,60 @@ var ptx_lunr_docs = [
   "number": "",
   "title": "",
   "body": "The Quotient Rule: "
+},
+{
+  "id": "prob-quotient-rule-1",
+  "level": "2",
+  "url": "day-10-notes.html#prob-quotient-rule-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 "
+},
+{
+  "id": "p-differentiation-strategy-1",
+  "level": "2",
+  "url": "day-10-notes.html#p-differentiation-strategy-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Differentiation Strategy "
+},
+{
+  "id": "prob-derivative-rules-practice-1",
+  "level": "2",
+  "url": "day-10-notes.html#prob-derivative-rules-practice-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 "
+},
+{
+  "id": "prob-derivative-rules-practice-cont-1",
+  "level": "2",
+  "url": "day-10-notes.html#prob-derivative-rules-practice-cont-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 (cont.) "
+},
+{
+  "id": "prob-derivative-rules-practice-cont-3",
+  "level": "2",
+  "url": "day-10-notes.html#prob-derivative-rules-practice-cont-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Note: "
+},
+{
+  "id": "def-absolute-extrema-1",
+  "level": "2",
+  "url": "day-10-notes.html#def-absolute-extrema-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Preview and Definition: Absolute \/ Global Extrema "
 },
 {
   "id": "def-absolute-extrema-2",
@@ -3196,13 +3277,31 @@ var ptx_lunr_docs = [
   "body": "Definition: "
 },
 {
-  "id": "def-local-extrema-2",
+  "id": "prob-extrema-graphs-1",
   "level": "2",
-  "url": "day-10-notes.html#def-local-extrema-2",
+  "url": "day-10-notes.html#prob-extrema-graphs-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
-  "body": "Definition: "
+  "body": "Problem 4 "
+},
+{
+  "id": "p-day10-notes-1",
+  "level": "2",
+  "url": "day-10-notes.html#p-day10-notes-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Notes "
+},
+{
+  "id": "def-local-extrema-1",
+  "level": "2",
+  "url": "day-10-notes.html#def-local-extrema-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Definition: Local Extrema "
 },
 {
   "id": "def-local-extrema-5",
@@ -3212,6 +3311,15 @@ var ptx_lunr_docs = [
   "number": "",
   "title": "",
   "body": "Note: "
+},
+{
+  "id": "prob-extrema-graphs-cont-1",
+  "level": "2",
+  "url": "day-10-notes.html#prob-extrema-graphs-cont-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 (cont.) "
 },
 {
   "id": "day-11-notes",

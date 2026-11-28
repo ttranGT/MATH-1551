@@ -286,7 +286,7 @@ eBookConfig.enable_chatcodes =  false;
 <dfn class="terminology">The Constant Multiple Rule:</dfn> <span class="process-math">\(\displaystyle \frac{d}{dx}\,[c \cdot f(x)] =\)</span> <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-10-notes-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="day-10-notes-2-4">
-<dfn class="terminology">The Sum/Subtraction Rule:</dfn> <span class="process-math">\(\displaystyle \frac{d}{dx}\,[f(x) \pm g(x)] =\)</span> <span class="fillin underline" role="img" aria-label="16-character blank" style="width: 7.272727272727272em;"></span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-10-notes-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<dfn class="terminology">The Sum/Difference Rules:</dfn> <span class="process-math">\(\displaystyle \frac{d}{dx}\,[f(x) \pm g(x)] =\)</span> <span class="fillin underline" role="img" aria-label="16-character blank" style="width: 7.272727272727272em;"></span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-10-notes-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="day-10-notes-2-5">
 <dfn class="terminology">The Exponent Rule:</dfn> <span class="process-math">\(\displaystyle \frac{d}{dx}\,a^x =\)</span> <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span>. Particularly, <span class="process-math">\(\displaystyle \frac{d}{dx}\,e^x =\)</span> <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-10-notes-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -306,10 +306,16 @@ eBookConfig.enable_chatcodes =  false;
 <div class="para" id="day-10-notes-2-8">
 <dfn class="terminology">Today:</dfn> We want to talk about our other two big rules, the Product Rule and the Quotient Rule, and do some more practice using rules in combination. We will also begin exploring applications of derivatives, starting with absolute and local extrema.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-10-notes-2-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div></section><section class="onepage" id="day-10-notes-3">
-<section class="paragraphs" id="rule-product-rule"><h2 class="heading"><span class="title">The Product Rule.</span></h2>
-<div class="para" id="rule-product-rule-2">We want to know how to differentiate products of functions, i.e., functions like <span class="process-math">\(h(x) = f(x) \cdot g(x)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#rule-product-rule-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<section class="paragraphs" id="rule-product-rule">
+<div class="para" id="rule-product-rule-1">
+<dfn class="terminology">The Product Rule</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#rule-product-rule-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="rule-product-rule-3">Recall that products represent areas; suppose our functions <span class="process-math">\(f\)</span> and <span class="process-math">\(g\)</span> give the side lengths of the inner rectangle below:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#rule-product-rule-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="rule-product-rule-2">We want to know how to differentiate products of functions, i.e., functions like <span class="process-math">\(h(x) = f(x) \cdot g(x)\text{.}\)</span><div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#rule-product-rule-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="rule-product-rule-3">Recall that products represent areas; suppose our functions <span class="process-math">\(f\)</span> and <span class="process-math">\(g\)</span> give the side lengths of the inner rectangle below:<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#rule-product-rule-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="sidebyside">
 <div class="sbsrow" style="margin-left:27.5%;margin-right:27.5%;grid-template-columns:100%;column-gap:0%;">
@@ -319,159 +325,236 @@ eBookConfig.enable_chatcodes =  false;
 <div class="para" id="rule-product-rule-5">
 <dfn class="terminology">The Product Rule:</dfn> <span class="process-math">\(\displaystyle \frac{d}{dx}\,\bigl(f(x) \cdot g(x)\bigr) =\)</span> <span class="fillin underline" role="img" aria-label="14-character blank" style="width: 6.363636363636363em;"></span> <span class="process-math">\(+\)</span> <span class="fillin underline" role="img" aria-label="14-character blank" style="width: 6.363636363636363em;"></span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#rule-product-rule-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: The Product Rule"><a tabindex="-1" href="#rule-product-rule" title="Copy heading and permalink for Paragraphs: The Product Rule" aria-label="Copy heading and permalink for Paragraphs: The Product Rule">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#rule-product-rule" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
 </section>
-<section class="paragraphs" id="prob-product-rule"><h2 class="heading"><span class="title">Problem 1.</span></h2>
-<div class="para" id="prob-product-rule-2">Find <span class="process-math">\(f'(x)\text{,}\)</span> given that <span class="process-math">\(\displaystyle f(x) = \left(x^2 + \frac{4}{x} - 5\right)\left(3\sqrt{x} - 2^x + \pi\right)\text{.}\)</span><div class="workspace" data-space="1.6in"></div>
+<div class="para" id="day-10-notes-3-2">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-10-notes-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="day-10-notes-4">
+<section class="paragraphs" id="prob-product-rule">
+<div class="para" id="prob-product-rule-1">
+<dfn class="terminology">Problem 1</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-product-rule-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-product-rule-2">Find <span class="process-math">\(f'(x)\text{,}\)</span> given that <span class="process-math">\(\displaystyle f(x) = \left(x^2 + \frac{4}{x} - 5\right)\left(3\sqrt{x} - 2^x + \pi\right)\text{.}\)</span><div class="workspace" data-space="2.1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-product-rule-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Problem 1"><a tabindex="-1" href="#prob-product-rule" title="Copy heading and permalink for Paragraphs: Problem 1" aria-label="Copy heading and permalink for Paragraphs: Problem 1">🔗</a></div>
-</section></section><section class="onepage" id="day-10-notes-4">
-<section class="paragraphs" id="rule-quotient-rule"><h2 class="heading"><span class="title">The Quotient Rule.</span></h2>
-<div class="para" id="rule-quotient-rule-2">The Product Rule also tells us how to deal with quotients of functions! Suppose we want to find <span class="process-math">\(Q'(x)\)</span> when <span class="process-math">\(\displaystyle Q(x) = \frac{f(x)}{g(x)}\text{.}\)</span> We don’t know how to do this, but we do know how to find the derivative of <span class="process-math">\(f(x) = Q(x) \cdot g(x)\text{:}\)</span><div class="workspace" data-space="0.8in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#prob-product-rule" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<section class="paragraphs" id="rule-quotient-rule">
+<div class="para" id="rule-quotient-rule-1">
+<dfn class="terminology">The Quotient Rule</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#rule-quotient-rule-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="rule-quotient-rule-2">The Product Rule also tells us how to deal with quotients of functions! Suppose we want to find <span class="process-math">\(Q'(x)\)</span> when <span class="process-math">\(\displaystyle Q(x) = \frac{f(x)}{g(x)}\text{.}\)</span> We don’t know how to do this yet, but we do know how to find the derivative of <span class="process-math">\(f(x) = Q(x) \cdot g(x)\text{:}\)</span><div class="workspace" data-space="0.9in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#rule-quotient-rule-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="rule-quotient-rule-3">Now we can rearrange our terms to solve for <span class="process-math">\(Q'(x)\text{!}\)</span><div class="workspace" data-space="1.6in"></div>
+<div class="para" id="rule-quotient-rule-3">Now we can rearrange our terms to solve for <span class="process-math">\(Q'(x)\text{!}\)</span><div class="workspace" data-space="2.1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#rule-quotient-rule-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="rule-quotient-rule-4">
-<dfn class="terminology">The Quotient Rule:</dfn> Where <span class="process-math">\(g(x) \neq 0\text{,}\)</span> we have <span class="process-math">\(\displaystyle \frac{d}{dx}\,\left(\frac{f(x)}{g(x)}\right) =\)</span> <span class="fillin underline" role="img" aria-label="24-character blank" style="width: 10.9090909090909em;"></span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#rule-quotient-rule-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<dfn class="terminology">The Quotient Rule:</dfn> Where <span class="process-math">\(g(x) \neq 0\text{,}\)</span> we have <span class="process-math">\(\displaystyle \frac{d}{dx}\,\left(\frac{f(x)}{g(x)}\right) =\)</span> <span class="fillin underline" role="img" aria-label="24-character blank" style="width: 10.9090909090909em;"></span>.<div class="workspace" data-space="0.25in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#rule-quotient-rule-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: The Quotient Rule"><a tabindex="-1" href="#rule-quotient-rule" title="Copy heading and permalink for Paragraphs: The Quotient Rule" aria-label="Copy heading and permalink for Paragraphs: The Quotient Rule">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#rule-quotient-rule" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
 </section>
-<section class="paragraphs" id="prob-quotient-rule"><h2 class="heading"><span class="title">Problem 2.</span></h2>
-<div class="para" id="prob-quotient-rule-2">Find <span class="process-math">\(\displaystyle \frac{d}{dx}\,\left(\frac{e^x - 2x^5 + 5\sqrt[3]{x} + 4}{\dfrac{1}{x^2} + e^{\pi}}\right)\text{.}\)</span><div class="workspace" data-space="2.2in"></div>
+<section class="paragraphs" id="prob-quotient-rule">
+<div class="para" id="prob-quotient-rule-1">
+<dfn class="terminology">Problem 2</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-quotient-rule-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-quotient-rule-2">Find <span class="process-math">\(\displaystyle \frac{d}{dx}\,\left(\frac{e^x - 2x^5 + 5\sqrt[3]{x} + 4}{\dfrac{1}{x^2} + e^{\pi}}\right)\text{.}\)</span><div class="workspace" data-space="2.4in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-quotient-rule-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Problem 2"><a tabindex="-1" href="#prob-quotient-rule" title="Copy heading and permalink for Paragraphs: Problem 2" aria-label="Copy heading and permalink for Paragraphs: Problem 2">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#prob-quotient-rule" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
 </section>
-<section class="paragraphs" id="p-differentiation-strategy"><h2 class="heading"><span class="title">Differentiation Strategy.</span></h2>
-<div class="para" id="p-differentiation-strategy-2">To finish up the day, let’s spend some time talking about strategy and doing a few more examples. Here are some strategy points to remember:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-differentiation-strategy-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="day-10-notes-4-4">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-10-notes-4-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="day-10-notes-5">
+<section class="paragraphs" id="p-differentiation-strategy">
+<div class="para" id="p-differentiation-strategy-1">
+<dfn class="terminology">Differentiation Strategy</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-differentiation-strategy-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-differentiation-strategy-2">To finish up derivative rules, let’s spend some time talking about strategy and doing a few more examples. Here are some strategy points to remember:<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-differentiation-strategy-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <ul class="disc" id="p-differentiation-strategy-3">
 <li id="p-differentiation-strategy-3-1">
 <div class="para" id="p-differentiation-strategy-3-1-1">Always start by identifying <span class="fillin underline" role="img" aria-label="16-character blank" style="width: 7.272727272727272em;"></span> of the function you want to differentiate. Is it a product? Composition? Quotient? Are there multiple things happening? Making a plan will give you a direction.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-differentiation-strategy-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.08in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-differentiation-strategy-3-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="p-differentiation-strategy-3-2">
 <div class="para" id="p-differentiation-strategy-3-2-1">While differentiating, always work from the <span class="fillin underline" role="img" aria-label="16-character blank" style="width: 7.272727272727272em;"></span>!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-differentiation-strategy-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.08in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-differentiation-strategy-3-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="p-differentiation-strategy-3-3">
 <div class="para" id="p-differentiation-strategy-3-3-1">Stay really organized. Color code, put things in boxes, take derivatives of <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> of the function before plugging them into the <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span>, whatever works for you! Just make sure your work is clear to anyone who looks at it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-differentiation-strategy-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.08in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-differentiation-strategy-3-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="p-differentiation-strategy-3-4">
 <div class="para" id="p-differentiation-strategy-3-4-1">Make sure all <span class="fillin underline" role="img" aria-label="16-character blank" style="width: 7.272727272727272em;"></span> are correctly placed, as they affect the meaning of the expression. <em class="emphasis">Penalties apply to quizzes and exams.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-differentiation-strategy-3-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.25in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-differentiation-strategy-3-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 </ul>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Differentiation Strategy"><a tabindex="-1" href="#p-differentiation-strategy" title="Copy heading and permalink for Paragraphs: Differentiation Strategy" aria-label="Copy heading and permalink for Paragraphs: Differentiation Strategy">🔗</a></div>
-</section></section><section class="onepage" id="day-10-notes-5">
-<section class="paragraphs" id="prob-derivative-rules-practice"><h2 class="heading"><span class="title">Problem 3.</span></h2>
-<div class="para" id="prob-derivative-rules-practice-2">Now we can practice the Derivative Rules we’ve studied with the following functions. For each function, identify the rules to apply, in order. Feel free to work out the details and double-check against the provided answers.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#p-differentiation-strategy" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<section class="paragraphs" id="prob-derivative-rules-practice">
+<div class="para" id="prob-derivative-rules-practice-1">
+<dfn class="terminology">Problem 3</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-derivative-rules-practice-2">Now we can practice the Derivative Rules we’ve studied with the following functions. For each function, identify the rules to apply, in order. Feel free to work out the details and double-check against the provided answers.<div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <ol class="lower-alpha" style="list-style: ptx-marker-1;" id="prob-derivative-rules-practice-3">
 <li id="prob-derivative-rules-practice-3-1">
 <div class="para" id="prob-derivative-rules-practice-3-1-1">
-<span class="process-math">\(\displaystyle f(x) = \frac{x e^x}{2x^2 - 3x + 9}\)</span> — <em class="emphasis">Two big rules: <span class="fillin underline" role="img" aria-label="14-character blank" style="width: 6.363636363636363em;"></span> and <span class="fillin underline" role="img" aria-label="14-character blank" style="width: 6.363636363636363em;"></span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(\displaystyle f(x) = \frac{x e^x}{2x^2 - 3x + 9}\)</span> — <em class="emphasis">Two big rules: <span class="fillin underline" role="img" aria-label="14-character blank" style="width: 6.363636363636363em;"></span> and <span class="fillin underline" role="img" aria-label="14-character blank" style="width: 6.363636363636363em;"></span></em><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="prob-derivative-rules-practice-3-1-2">
 <em class="emphasis">Answer:</em> <span class="process-math">\(\displaystyle f'(x) = \frac{(e^x + x e^x)(2x^2 - 3x + 9) - x e^x(4x - 3)}{(2x^2 - 3x + 9)^2}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-3-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="workspace" data-space="1.1in"></div>
+<div class="workspace" data-space="2.5in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#prob-derivative-rules-practice-3-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
 </li>
-<li id="prob-derivative-rules-practice-3-2">
-<div class="para" id="prob-derivative-rules-practice-3-2-1">
-<span class="process-math">\(\displaystyle g(t) = \left(3t^4 - \frac{1}{t} + 2\right)\left(2t^3 - 3^t - \pi^2\right)^7\)</span> — <em class="emphasis">Two big rules: <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span> and <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#prob-derivative-rules-practice" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<div class="para" id="day-10-notes-5-3">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-10-notes-5-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="day-10-notes-6">
+<section class="paragraphs" id="prob-derivative-rules-practice-cont">
+<div class="para" id="prob-derivative-rules-practice-cont-1">
+<dfn class="terminology">Problem 3 (cont.)</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-cont-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="prob-derivative-rules-practice-3-2-2">
-<em class="emphasis">Answer:</em> <span class="process-math">\(\displaystyle g'(t) = \left(12t^3 + \frac{1}{t^2}\right)\left(2t^3 - 3^t - \pi^2\right)^7 + \left(3t^4 - \frac{1}{t} + 2\right) \cdot 7\left(2t^3 - 3^t - \pi^2\right)^6 \left(6t^2 - 3^t \ln(3)\right)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="prob-derivative-rules-practice-cont-2">
+<li id="prob-derivative-rules-practice-cont-2-1">
+<div class="para" id="prob-derivative-rules-practice-cont-2-1-1">
+<span class="process-math">\(\displaystyle g(t) = \left(3t^4 - \frac{1}{t} + 2\right)\left(2t^3 - 3^t - \pi^2\right)^7\)</span> — <em class="emphasis">Two big rules: <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span> and <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span></em><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-cont-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="workspace" data-space="1.1in"></div>
-<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#prob-derivative-rules-practice-3-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+<div class="para" id="prob-derivative-rules-practice-cont-2-1-2">
+<em class="emphasis">Answer:</em> <span class="process-math">\(\displaystyle g'(t) = \left(12t^3 + \frac{1}{t^2}\right)\left(2t^3 - 3^t - \pi^2\right)^7 + \left(3t^4 - \frac{1}{t} + 2\right) \cdot 7\left(2t^3 - 3^t - \pi^2\right)^6 \left(6t^2 - 3^t \ln(3)\right)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-cont-2-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="2.5in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#prob-derivative-rules-practice-cont-2-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
 </li>
-<li id="prob-derivative-rules-practice-3-3">
-<div class="para" id="prob-derivative-rules-practice-3-3-1">
-<em class="emphasis">(Exercise)</em> <span class="process-math">\(\displaystyle h(t) = \left[\left(3t^4 - \frac{1}{t} + 2\right)\left(2t^3 - 3^t - \pi^2\right)\right]^7\)</span> — <em class="emphasis">Two big rules: <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span> and <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="prob-derivative-rules-practice-cont-2-2">
+<div class="para" id="prob-derivative-rules-practice-cont-2-2-1">
+<em class="emphasis">(Exercise)</em> <span class="process-math">\(\displaystyle h(t) = \left[\left(3t^4 - \frac{1}{t} + 2\right)\left(2t^3 - 3^t - \pi^2\right)\right]^7\)</span> — <em class="emphasis">Two big rules: <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span> and <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span></em><div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-cont-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="prob-derivative-rules-practice-3-3-2">
-<em class="emphasis">Answer:</em> <span class="process-math">\(\displaystyle h'(t) = 7\left[\left(3t^4 - \frac{1}{t} + 2\right)\left(2t^3 - 3^t - \pi^2\right)\right]^6 \cdot \left[\left(12t^3 + \frac{1}{t^2}\right)\left(2t^3 - 3^t - \pi^2\right) + \left(3t^4 - \frac{1}{t} + 2\right)\left(6t^2 - 3^t \ln(3)\right)\right]\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-3-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="prob-derivative-rules-practice-cont-2-2-2">
+<em class="emphasis">Answer:</em> <span class="process-math">\(\displaystyle h'(t) = 7\left[\left(3t^4 - \frac{1}{t} + 2\right)\left(2t^3 - 3^t - \pi^2\right)\right]^6 \cdot \left[\left(12t^3 + \frac{1}{t^2}\right)\left(2t^3 - 3^t - \pi^2\right) + \left(3t^4 - \frac{1}{t} + 2\right)\left(6t^2 - 3^t \ln(3)\right)\right]\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-cont-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="workspace" data-space="1.1in"></div>
-<div class="autopermalink" aria-hidden="true" data-description="Item c"><a tabindex="-1" href="#prob-derivative-rules-practice-3-3" title="Copy heading and permalink for Item c" aria-label="Copy heading and permalink for Item c">🔗</a></div>
+<div class="workspace" data-space="1.3in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#prob-derivative-rules-practice-cont-2-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
 </li>
-<li id="prob-derivative-rules-practice-3-4">
-<div class="para" id="prob-derivative-rules-practice-3-4-1">
-<em class="emphasis">(Exercise)</em> <span class="process-math">\(\displaystyle r(x) = \frac{(19x - \sqrt[4]{x} + 27)^5}{6x^2 - \pi^e}\)</span> — <em class="emphasis">Two big rules: <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span> and <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-3-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="prob-derivative-rules-practice-cont-2-3">
+<div class="para" id="prob-derivative-rules-practice-cont-2-3-1">
+<em class="emphasis">(Exercise)</em> <span class="process-math">\(\displaystyle r(x) = \frac{(19x - \sqrt[4]{x} + 27)^5}{6x^2 - \pi^e}\)</span> — <em class="emphasis">Two big rules: <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span> and <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span></em><div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-cont-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="prob-derivative-rules-practice-3-4-2">
-<em class="emphasis">Answer:</em> <span class="process-math">\(\displaystyle r'(x) = \frac{5(19x - x^{1/4} + 27)^4 \left(19 - \frac{1}{4}x^{-3/4}\right)(6x^2 - \pi^e) - (19x - x^{1/4} + 27)^5(12x)}{(6x^2 - \pi^e)^2}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-3-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="prob-derivative-rules-practice-cont-2-3-2">
+<em class="emphasis">Answer:</em> <span class="process-math">\(\displaystyle r'(x) = \frac{5(19x - x^{1/4} + 27)^4 \left(19 - \frac{1}{4}x^{-3/4}\right)(6x^2 - \pi^e) - (19x - x^{1/4} + 27)^5(12x)}{(6x^2 - \pi^e)^2}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-cont-2-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="workspace" data-space="1.1in"></div>
-<div class="autopermalink" aria-hidden="true" data-description="Item d"><a tabindex="-1" href="#prob-derivative-rules-practice-3-4" title="Copy heading and permalink for Item d" aria-label="Copy heading and permalink for Item d">🔗</a></div>
+<div class="workspace" data-space="1.3in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item c"><a tabindex="-1" href="#prob-derivative-rules-practice-cont-2-3" title="Copy heading and permalink for Item c" aria-label="Copy heading and permalink for Item c">🔗</a></div>
 </li>
 </ol>
-<div class="para" id="prob-derivative-rules-practice-4">
-<em class="emphasis">Note:</em> To find the derivative of <span class="process-math">\(\displaystyle \frac{f(x)}{g(x)}\text{,}\)</span> we have <span class="process-math">\(2\)</span> options here! We can also use the Product Rule and Chain Rule only, without using the Quotient Rule.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="prob-derivative-rules-practice-cont-3">
+<dfn class="terminology">Note:</dfn> To find the derivative of <span class="process-math">\(\displaystyle \frac{f(x)}{g(x)}\text{,}\)</span> we have <span class="process-math">\(2\)</span> options here! We can also use the Product Rule and Chain Rule only, without using the Quotient Rule.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-derivative-rules-practice-cont-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Problem 3"><a tabindex="-1" href="#prob-derivative-rules-practice" title="Copy heading and permalink for Paragraphs: Problem 3" aria-label="Copy heading and permalink for Paragraphs: Problem 3">🔗</a></div>
-</section></section><section class="onepage" id="day-10-notes-6">
-<section class="paragraphs" id="def-absolute-extrema"><h2 class="heading"><span class="title">Preview and Definition: Absolute / Global Extrema.</span></h2>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#prob-derivative-rules-practice-cont" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<div class="para" id="day-10-notes-6-2">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-10-notes-6-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="day-10-notes-7">
+<section class="paragraphs" id="def-absolute-extrema">
+<div class="para" id="def-absolute-extrema-1">
+<dfn class="terminology">Preview and Definition: Absolute / Global Extrema</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 <div class="para" id="def-absolute-extrema-2">
-<dfn class="terminology">(Preview)</dfn> Next, we explore how derivatives can be used to determine the absolute/local maxima/minima of a function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<dfn class="terminology">(Preview)</dfn> Next, we explore how derivatives can be used to determine the absolute/local maxima/minima of a function.<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="def-absolute-extrema-3">We use the word <em class="emphasis">extremum</em> to refer to a maximum or minimum without specifying which it is.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="def-absolute-extrema-3">We use the word <em class="emphasis">extremum</em> to refer to a maximum or minimum without specifying which it is.<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="def-absolute-extrema-4">Latin lesson of the day: For the words “maximum,” “minimum,” and “extremum,” the ending “-um” is singular and the ending “-a” (for example, “minima”) is plural.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="def-absolute-extrema-4">Latin lesson of the day: For the words “maximum,” “minimum,” and “extremum,” the ending “-um” is singular and the ending “-a” (for example, “minima”) is plural.<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="def-absolute-extrema-5">
-<dfn class="terminology">Definition:</dfn> A function <span class="process-math">\(f(x)\)</span> has an <em class="emphasis">absolute/global maximum (minimum)</em> value at <span class="process-math">\(x = c\)</span> if <span class="process-math">\(f(c)\)</span> is the largest (smallest) value of <span class="process-math">\(f\)</span> anywhere <span class="fillin underline" role="img" aria-label="20-character blank" style="width: 9.090909090909092em;"></span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<dfn class="terminology">Definition:</dfn> A function <span class="process-math">\(f(x)\)</span> has an <em class="emphasis">absolute/global maximum (minimum)</em> value at <span class="process-math">\(x = c\)</span> if <span class="process-math">\(f(c)\)</span> is the largest (smallest) value of <span class="process-math">\(f\)</span> anywhere <span class="fillin underline" role="img" aria-label="20-character blank" style="width: 9.090909090909092em;"></span>.<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="def-absolute-extrema-6">That is,<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="def-absolute-extrema-6">That is,<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <ol class="lower-alpha" style="list-style: ptx-marker-1;" id="def-absolute-extrema-7">
 <li id="def-absolute-extrema-7-1">
 <div class="para" id="def-absolute-extrema-7-1-1">
-<span class="process-math">\(f\)</span> has an <em class="emphasis">absolute/global <span class="fillin underline" role="img" aria-label="4-character blank" style="width: 1.818181818181818em;"></span>imum</em> value at <span class="process-math">\(c\)</span> if <span class="process-math">\(f(c)\)</span> <span class="fillin underline" role="img" aria-label="4-character blank" style="width: 1.818181818181818em;"></span> <span class="process-math">\(f(x)\)</span> for <em class="emphasis">all <span class="process-math">\(x\)</span> in the (given) <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> of</em> <span class="process-math">\(f\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(f\)</span> has an <em class="emphasis">absolute/global <span class="fillin underline" role="img" aria-label="4-character blank" style="width: 1.818181818181818em;"></span>imum</em> value at <span class="process-math">\(c\)</span> if <span class="process-math">\(f(c)\)</span> <span class="fillin underline" role="img" aria-label="4-character blank" style="width: 1.818181818181818em;"></span> <span class="process-math">\(f(x)\)</span> for <em class="emphasis">all <span class="process-math">\(x\)</span> in the (given) <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> of</em> <span class="process-math">\(f\text{.}\)</span><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="def-absolute-extrema-7-1-2">Graphically, this is the <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> point on the graph over its (given) <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-7-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.08in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#def-absolute-extrema-7-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
 </li>
 <li id="def-absolute-extrema-7-2">
 <div class="para" id="def-absolute-extrema-7-2-1">
-<span class="process-math">\(f\)</span> has an <em class="emphasis">absolute/global <span class="fillin underline" role="img" aria-label="4-character blank" style="width: 1.818181818181818em;"></span>imum</em> value at <span class="process-math">\(c\)</span> if <span class="process-math">\(f(c)\)</span> <span class="fillin underline" role="img" aria-label="4-character blank" style="width: 1.818181818181818em;"></span> <span class="process-math">\(f(x)\)</span> for <em class="emphasis">all <span class="process-math">\(x\)</span> in the (given) <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> of</em> <span class="process-math">\(f\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(f\)</span> has an <em class="emphasis">absolute/global <span class="fillin underline" role="img" aria-label="4-character blank" style="width: 1.818181818181818em;"></span>imum</em> value at <span class="process-math">\(c\)</span> if <span class="process-math">\(f(c)\)</span> <span class="fillin underline" role="img" aria-label="4-character blank" style="width: 1.818181818181818em;"></span> <span class="process-math">\(f(x)\)</span> for <em class="emphasis">all <span class="process-math">\(x\)</span> in the (given) <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> of</em> <span class="process-math">\(f\text{.}\)</span><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="def-absolute-extrema-7-2-2">Graphically, this is the <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> point on the graph over its (given) <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-absolute-extrema-7-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.2in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#def-absolute-extrema-7-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
 </li>
 </ol>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Preview and Definition: Absolute / Global Extrema"><a tabindex="-1" href="#def-absolute-extrema" title="Copy heading and permalink for Paragraphs: Preview and Definition: Absolute / Global Extrema" aria-label="Copy heading and permalink for Paragraphs: Preview and Definition: Absolute / Global Extrema">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#def-absolute-extrema" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
 </section>
-<section class="paragraphs" id="prob-extrema-graphs"><h2 class="heading"><span class="title">Problem 4.</span></h2>
+<section class="paragraphs" id="prob-extrema-graphs">
+<div class="para" id="prob-extrema-graphs-1">
+<dfn class="terminology">Problem 4</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-extrema-graphs-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 <div class="para" id="prob-extrema-graphs-2">
-<em class="emphasis">Note:</em> This problem has three parts. For each part, two of the graphs are assigned as exercises.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-extrema-graphs-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<em class="emphasis">Note:</em> This problem has three parts. For each part, two of the graphs are assigned as exercises.<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-extrema-graphs-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <ol class="lower-roman" style="list-style: ptx-marker-4;" id="prob-extrema-graphs-3">
 <li id="prob-extrema-graphs-3-1">
-<div class="para" id="prob-extrema-graphs-3-1-1">For each graph, does <span class="process-math">\(f(x)\)</span> have an absolute minimum and an absolute maximum on <span class="process-math">\([a,b]\text{?}\)</span> If so, where?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-extrema-graphs-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="prob-extrema-graphs-3-1-1">For each graph, does <span class="process-math">\(f(x)\)</span> have an absolute minimum and an absolute maximum on <span class="process-math">\([a,b]\text{?}\)</span> If so, where?<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-extrema-graphs-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="sidebyside">
 <div class="sbsrow" style="margin-left:2.5%;margin-right:2.5%;grid-template-columns:100%;column-gap:0%;">
 <div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/pictures/maxminpic1.png" class="contained" alt="Series of four graphs on the interval from a to b showing different endpoint behaviors, interior peaks, valleys, and discontinuities for analyzing extrema."></div></div>
 </div>
 </div>
+<div class="workspace" data-space="0.2in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#prob-extrema-graphs-3-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
 </li>
 <li id="prob-extrema-graphs-3-2">
-<div class="para" id="prob-extrema-graphs-3-2-1">For each graph, does <span class="process-math">\(f(x)\)</span> have an absolute minimum and an absolute maximum on <span class="process-math">\((a,b)\text{?}\)</span> If so, where?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-extrema-graphs-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="prob-extrema-graphs-3-2-1">For each graph, does <span class="process-math">\(f(x)\)</span> have an absolute minimum and an absolute maximum on <span class="process-math">\((a,b)\text{?}\)</span> If so, where?<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-extrema-graphs-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="sidebyside">
 <div class="sbsrow" style="margin-left:2.5%;margin-right:2.5%;grid-template-columns:100%;column-gap:0%;">
@@ -481,67 +564,97 @@ eBookConfig.enable_chatcodes =  false;
 <div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#prob-extrema-graphs-3-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
 </li>
 </ol>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Problem 4"><a tabindex="-1" href="#prob-extrema-graphs" title="Copy heading and permalink for Paragraphs: Problem 4" aria-label="Copy heading and permalink for Paragraphs: Problem 4">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#prob-extrema-graphs" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
 </section>
-<section class="paragraphs" id="p-day10-notes"><h2 class="heading"><span class="title">Notes.</span></h2>
+<div class="para" id="day-10-notes-7-3">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-10-notes-7-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="day-10-notes-8">
+<section class="paragraphs" id="p-day10-notes">
+<div class="para" id="p-day10-notes-1">
+<dfn class="terminology">Notes</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-day10-notes-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 <ul class="disc" id="p-day10-notes-2">
 <li id="p-day10-notes-2-1">
 <div class="para" id="p-day10-notes-2-1-1">Finding the absolute maximum or minimum of a function can be a difficult task, especially algebraically.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-day10-notes-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.08in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-day10-notes-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="p-day10-notes-2-2">
 <div class="para" id="p-day10-notes-2-2-1">Recall that <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span> only tell us about the <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> behavior of a function <em class="emphasis">at a point</em>, so we <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> use them alone to find the absolute/global extrema of a function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-day10-notes-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.08in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-day10-notes-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="p-day10-notes-2-3">
 <div class="para" id="p-day10-notes-2-3-1">However, <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span> are very useful in finding <em class="emphasis"><span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span></em> extrema, so this is often a great way to start.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-day10-notes-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.25in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-day10-notes-2-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 </ul>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Notes"><a tabindex="-1" href="#p-day10-notes" title="Copy heading and permalink for Paragraphs: Notes" aria-label="Copy heading and permalink for Paragraphs: Notes">🔗</a></div>
-</section></section><section class="onepage" id="day-10-notes-7">
-<section class="paragraphs" id="def-local-extrema"><h2 class="heading"><span class="title">Definition: Local Extrema.</span></h2>
-<div class="para" id="def-local-extrema-2">
-<dfn class="terminology">Definition:</dfn> A <em class="emphasis">local maximum (minimum)</em> point is a point which is at least as <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> (<span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span>) as the points <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-local-extrema-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#p-day10-notes" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<section class="paragraphs" id="def-local-extrema">
+<div class="para" id="def-local-extrema-1">
+<dfn class="terminology">Definition: Local Extrema</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-local-extrema-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="def-local-extrema-3">That is,<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-local-extrema-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="def-local-extrema-2">A <em class="emphasis">local maximum (minimum)</em> point is a point which is at least as <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> (<span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span>) as the points <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span>.<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-local-extrema-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="def-local-extrema-3">That is,<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-local-extrema-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <ol class="lower-alpha" style="list-style: ptx-marker-1;" id="def-local-extrema-4">
 <li id="def-local-extrema-4-1">
 <div class="para" id="def-local-extrema-4-1-1">
-<span class="process-math">\(f\)</span> has a <em class="emphasis">local</em> maximum value at <span class="process-math">\(c\)</span> if <span class="process-math">\(f(c)\)</span> <span class="fillin underline" role="img" aria-label="4-character blank" style="width: 1.818181818181818em;"></span> <span class="process-math">\(f(x)\)</span> <em class="emphasis">for <span class="process-math">\(x\)</span> in some small open <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> containing</em> <span class="process-math">\(c\)</span> (or a <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> interval, if <span class="process-math">\(c\)</span> is an endpoint of a closed or half-open interval domain).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-local-extrema-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(f\)</span> has a <em class="emphasis">local</em> maximum value at <span class="process-math">\(c\)</span> if <span class="process-math">\(f(c)\)</span> <span class="fillin underline" role="img" aria-label="4-character blank" style="width: 1.818181818181818em;"></span> <span class="process-math">\(f(x)\)</span> <em class="emphasis">for <span class="process-math">\(x\)</span> in some small open <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> containing</em> <span class="process-math">\(c\)</span> (or a <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> interval, if <span class="process-math">\(c\)</span> is an endpoint of a closed or half-open interval domain).<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-local-extrema-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="def-local-extrema-4-1-2">Graphically, this corresponds to the <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> point inside a tall, narrow <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span> that contains the point (or has it on its boundary).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-local-extrema-4-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#def-local-extrema-4-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
 </li>
 <li id="def-local-extrema-4-2">
 <div class="para" id="def-local-extrema-4-2-1">
-<span class="process-math">\(f\)</span> has a <em class="emphasis">local</em> minimum value at <span class="process-math">\(c\)</span> if <span class="process-math">\(f(c)\)</span> <span class="fillin underline" role="img" aria-label="4-character blank" style="width: 1.818181818181818em;"></span> <span class="process-math">\(f(x)\)</span> <em class="emphasis">for <span class="process-math">\(x\)</span> in some small open <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> containing</em> <span class="process-math">\(c\)</span> (or a <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> interval, if <span class="process-math">\(c\)</span> is an endpoint of a closed or half-open interval domain).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-local-extrema-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<span class="process-math">\(f\)</span> has a <em class="emphasis">local</em> minimum value at <span class="process-math">\(c\)</span> if <span class="process-math">\(f(c)\)</span> <span class="fillin underline" role="img" aria-label="4-character blank" style="width: 1.818181818181818em;"></span> <span class="process-math">\(f(x)\)</span> <em class="emphasis">for <span class="process-math">\(x\)</span> in some small open <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> containing</em> <span class="process-math">\(c\)</span> (or a <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> interval, if <span class="process-math">\(c\)</span> is an endpoint of a closed or half-open interval domain).<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-local-extrema-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="def-local-extrema-4-2-2">Graphically, this corresponds to the <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> point inside a tall, narrow <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span> that contains the point (or has it on its boundary).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-local-extrema-4-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#def-local-extrema-4-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
 </li>
 </ol>
 <div class="para" id="def-local-extrema-5">
-<dfn class="terminology">Note:</dfn> Absolute/global extrema are also local extrema, but the reverse is not necessarily true.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-local-extrema-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<dfn class="terminology">Note:</dfn> Absolute/global extrema are also local extrema, but the reverse is not necessarily true.<div class="workspace" data-space="0.25in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-local-extrema-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Definition: Local Extrema"><a tabindex="-1" href="#def-local-extrema" title="Copy heading and permalink for Paragraphs: Definition: Local Extrema" aria-label="Copy heading and permalink for Paragraphs: Definition: Local Extrema">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#def-local-extrema" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
 </section>
-<section class="paragraphs" id="prob-extrema-graphs-cont"><h2 class="heading"><span class="title">Problem 4 (cont.).</span></h2>
-<div class="para" id="prob-extrema-graphs-cont-2">iii) For each graph, mark the points that are local maxima and local minima on the interval <span class="process-math">\([a,b]\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-extrema-graphs-cont-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<section class="paragraphs" id="prob-extrema-graphs-cont">
+<div class="para" id="prob-extrema-graphs-cont-1">
+<dfn class="terminology">Problem 4 (cont.)</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-extrema-graphs-cont-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-extrema-graphs-cont-2">iii) For each graph, mark the points that are local maxima and local minima on the interval <span class="process-math">\([a,b]\text{.}\)</span><div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-extrema-graphs-cont-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="sidebyside">
 <div class="sbsrow" style="margin-left:2.5%;margin-right:2.5%;grid-template-columns:100%;column-gap:0%;">
 <div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/pictures/maxminpic1.png" class="contained" alt="Series of four graphs on the interval [a, b] for marking all local maxima and local minima."></div></div>
 </div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Problem 4 (cont.)"><a tabindex="-1" href="#prob-extrema-graphs-cont" title="Copy heading and permalink for Paragraphs: Problem 4 (cont.)" aria-label="Copy heading and permalink for Paragraphs: Problem 4 (cont.)">🔗</a></div>
-</section></section><div class="autopermalink" aria-hidden="true" data-description="Handout: Day 10: Sections 3.3b and 4.1a: Derivative Rules (Part II) and Introduction to Absolute and Local Extrema"><a tabindex="-1" href="#day-10-notes" title="Copy heading and permalink for Handout: Day 10: Sections 3.3b and 4.1a: Derivative Rules (Part II) and Introduction to Absolute and Local Extrema" aria-label="Copy heading and permalink for Handout: Day 10: Sections 3.3b and 4.1a: Derivative Rules (Part II) and Introduction to Absolute and Local Extrema">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#prob-extrema-graphs-cont" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<div class="para" id="day-10-notes-8-4">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-10-notes-8-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><div class="autopermalink" aria-hidden="true" data-description="Handout: Day 10: Sections 3.3b and 4.1a: Derivative Rules (Part II) and Introduction to Absolute and Local Extrema"><a tabindex="-1" href="#day-10-notes" title="Copy heading and permalink for Handout: Day 10: Sections 3.3b and 4.1a: Derivative Rules (Part II) and Introduction to Absolute and Local Extrema" aria-label="Copy heading and permalink for Handout: Day 10: Sections 3.3b and 4.1a: Derivative Rules (Part II) and Introduction to Absolute and Local Extrema">🔗</a></div>
 </section>
 </div>
 <div id="ptx-content-footer" class="ptx-content-footer">
