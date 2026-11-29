@@ -14,14 +14,17 @@
   <!-- PAGE 1 -->
   <page>
     <paragraphs xml:id="p-antiderivative-definition">
-      <p workspace="0.08in">
-        <term>Definition: Antiderivative</term>
+      <p workspace="0.12in">
+        <term>Definition: </term> A function <m>F(x)</m> is an <term>antiderivative</term> of <m>f(x)</m> if <m>\displaystyle \frac{d}{dx}\bigl(</m><fillin characters="6"/><m>\bigr) =</m> <fillin characters="6"/>.
       </p>
       <p workspace="0.12in">
-        A function <m>F(x)</m> is an <term>antiderivative</term> of <m>f(x)</m> if <m>\displaystyle \frac{d}{dx}\bigl(</m><fillin characters="6"/><m>\bigr) =</m> <fillin characters="6"/>.
+        <term>Question: </term> Is an antiderivative  of <m>f(x)</m> unqiue? If not, can we find all of them?
+      </p>
+       <p workspace="0.12in">
+        <term>Answer: </term> No, for an example, <m>F(x)+2</m> is also antiderivative of <m>f(x)</m>. Based on Corollary 2 of the Mean Value Theorem, all antiderivatives of <m>f(x)</m> are differ by a constant.
       </p>
       <p workspace="0.12in">
-        We use the notation <q><m>\displaystyle \int f(x)\,dx</m></q> to represent <q><fillin characters="6"/> antiderivatives of <m>f(x)</m></q> or <q><fillin characters="16"/> antiderivative of <m>f(x)</m></q>. This is also called the <fillin characters="22"/> of <m>f(x)</m>.
+        <term>Definition: </term>: We use the notation <q><m>\displaystyle \int f(x)\,dx</m></q> to represent <q><fillin characters="6"/> antiderivatives of <m>f(x)</m></q> or <q><fillin characters="16"/> antiderivative of <m>f(x)</m></q>. This is also called the <fillin characters="22"/> of <m>f(x)</m>.
       </p>
       <p workspace="0.2in">
         In light of the definition and notation above, we have:
@@ -60,13 +63,13 @@
   <page>
     <paragraphs xml:id="prob-useful-antiderivative-formulas-p1">
       <p workspace="0.08in">
-        <term>Problem 2 (Useful Formulas)</term>
+        <term>Useful Indefinite Integral Formulas</term>
       </p>
       <p workspace="0.12in">
         The following problem covers the basic indefinite integrals<mdash/>you should know these! And you probably already do: just ask yourself which function you know whose derivative equals the given function.
       </p>
       <p workspace="0.12in">
-        Find the following antiderivatives (1) through (12). <em>Pro tip: Differentiate to CHECK your answer<mdash/>it should match the original function!</em>
+        <term>Problem 2:</term> Find the following antiderivatives (1) through (12). <em>Pro tip: Differentiate to CHECK your answer<mdash/>it should match the original function!</em>
       </p>
       <p workspace="0.15in">
         <term>(1) Reversing the Power Rule for derivatives:</term> For <m>n \neq -1</m>, find <m>\displaystyle \int x^n\,dx =</m> <fillin characters="12"/> by answering the following questions:
@@ -91,13 +94,13 @@
   <page>
     <paragraphs xml:id="prob-useful-antiderivative-formulas-p2">
       <p workspace="0.04in">
-        <term>Problem 2 (Useful Formulas, cont.)</term>
+        <term>Useful Integral Formulas (cont.)</term>
       </p>
       <p workspace="0.05in">
         <term>(1)</term> So, for <m>n \neq -1</m>, <m>\displaystyle \int x^n\,dx =</m> <fillin characters="12"/>.
       </p>
       <p workspace="0.06in">
-        <term>Differentiation</term> gives <m>\displaystyle \frac{d}{dx}\bigl(F(x)\bigr) = f(x)</m>, while <term>antidifferentiation</term> reverses it: <m>\displaystyle \int f(x)\,dx = F(x) + C</m>.
+        <term>Differentiation</term> gives <m>\displaystyle \frac{d}{dx}F(x) = f(x)</m>, while <term>antidifferentiation</term> reverses it: <m>\displaystyle \int f(x)\,dx = F(x) + C</m>.
       </p>
       <p workspace="0.05in">
         <term>(2)</term> Recall that <m>\displaystyle \frac{d}{dx}\,e^x =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int e^x\,dx =</m> <fillin characters="12"/>.
@@ -134,11 +137,15 @@
       </p>
     </paragraphs>
 
+  </page>
+
+  <page>
+
     <paragraphs xml:id="prob-kx-substitution-proof">
       <p workspace="0.04in">
         <term>Problem 3</term>
       </p>
-      <p workspace="0.7in">
+      <p workspace="3in">
         Assume that <m>F(x)</m> is an antiderivative of <m>f(x)</m> and <m>k \neq 0</m> is a constant. Show that
         <me>\int f(kx)\,dx = \frac{F(kx)}{k} + C.</me>
       </p>
@@ -164,7 +171,6 @@
         </md>
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 4 -->
@@ -190,6 +196,10 @@
       </p>
     </paragraphs>
 
+  </page>
+
+  <page>
+
     <paragraphs xml:id="p-linearity-rules-antiderivatives">
       <p workspace="0.06in">
         <term>Some Antiderivative Rules</term>
@@ -199,14 +209,14 @@
       </p>
       <ol marker="i)">
         <li>
-          <p workspace="0.55in">Then <m>F(x) \pm G(x)</m> is an antiderivative of <m>f(x) \pm g(x)</m>. Indeed,</p>
+          <p workspace="3in">Then <m>F(x) \pm G(x)</m> is an antiderivative of <m>f(x) \pm g(x)</m>. Indeed,</p>
           <p workspace="0.08in">
             In indefinite integral notation,
             <me>\int \bigl(f(x) \pm g(x)\bigr)\,dx = \underline{\hspace{3.2in}}</me>
           </p>
         </li>
         <li>
-          <p workspace="0.55in">Then <m>c \cdot F(x)</m> is an antiderivative of <m>c \cdot f(x)</m>. Indeed,</p>
+          <p workspace="3in">Then <m>c \cdot F(x)</m> is an antiderivative of <m>c \cdot f(x)</m>. Indeed,</p>
           <p workspace="0.08in">
             In indefinite integral notation,
             <me>\int c \cdot f(x)\,dx = \underline{\hspace{2.4in}}</me>
@@ -249,17 +259,16 @@
       </p>
       <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
         <stack>
-          <p workspace="1.25in"><term>a)</term> <m>\displaystyle \int u\sqrt{u}\,du</m></p>
-          <p workspace="1.25in"><term>c)</term> <m>\displaystyle \int \frac{5}{7x}\,dx</m></p>
-          <p workspace="1.25in"><term>e)</term> <m>\displaystyle \int \left(\cos(6t) + \frac{3}{1+4t^2}\right)\,dt</m></p>
+          <p workspace="2in"><term>a)</term> <m>\displaystyle \int u\sqrt{u}\,du</m></p>
+          <p workspace="2in"><term>c)</term> <m>\displaystyle \int \frac{5}{7x}\,dx</m></p>
+          <p workspace="2in"><term>e)</term> <m>\displaystyle \int \left(\cos(6t) + \frac{3}{1+4t^2}\right)\,dt</m></p>
         </stack>
         <stack>
-          <p workspace="1.25in"><term>b)</term> <m>\displaystyle \int (3e^u - e^{6u} + 5)\,du</m></p>
-          <p workspace="1.25in"><term>d)</term> <m>\displaystyle \int (\pi + x)\sqrt{x}\,dx</m></p>
-          <p workspace="1.25in"><term>f)</term> <m>\displaystyle \int \left(\frac{e}{t^2} + 2^t \cdot 3^t\right)\,dt</m></p>
+          <p workspace="2in"><term>b)</term> <m>\displaystyle \int (3e^u - e^{6u} + 5)\,du</m></p>
+          <p workspace="2in"><term>d)</term> <m>\displaystyle \int (\pi + x)\sqrt{x}\,dx</m></p>
+          <p workspace="2in"><term>f)</term> <m>\displaystyle \int \left(\frac{e}{t^2} + 2^t \cdot 3^t\right)\,dt</m></p>
         </stack>
       </sidebyside>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 </handout>
