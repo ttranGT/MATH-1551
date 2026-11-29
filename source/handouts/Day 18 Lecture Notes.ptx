@@ -15,9 +15,12 @@
   <page>
   <exercise xml:id="prob-related-rates-warmup">
   <title>Problem 1 (Warm-Up)</title>
+  <introduction>
     <p>
       Let's start with a quick warm-up problem to remind ourselves how implicit differentiation works. <em>(We may skip this problem if it was already discussed.)</em>
     </p>
+  </introduction>
+    
   <task workspace="2in">
   <statement>
    <p>
