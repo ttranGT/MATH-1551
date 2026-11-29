@@ -179,7 +179,7 @@
         Rolle's Theorem only <em>guarantees</em> a number <m>c</m> in <m>(a, b)</m> where <m>f'(c) = 0</m> when all three conditions hold. If even one condition fails, that guarantee disappears<mdash/><em>meaning there might be no such <m>c</m>, or one might still exist anyway</em>!
       </p>
 
-      <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
+      <sidebyside widths="40% 40%" margins="2% 2%" valign="top">
         <stack>
           <image>
             <shortdescription>V-shaped absolute value graph from (-1, 1) to (0, 0) to (1, 1) with a sharp corner at x = 0.</shortdescription>
@@ -223,7 +223,7 @@
 
       <p workspace="0.2in"/>
 
-      <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
+      <sidebyside widths="40% 40%" margins="2% 2%" valign="top">
         <stack>
           <image>
             <shortdescription>Straight increasing line segment from (-1, 0.3) to an open circle at (1, 1.3) with a filled endpoint dot at (1, 0.3), showing a jump discontinuity at x = 1.</shortdescription>
@@ -312,7 +312,7 @@
       <ul>
         <li workspace="0.18in">
           <p>
-            In fact, we can draw a straight line connecting <em>any</em> two points, and the line does <em><fillin characters="6"/></em> need to be horizontal; that is, its slope does <em><fillin characters="6"/></em> need to be zero.
+            In fact, we can draw a straight line connecting <em>any</em> two points, and the line does <em><fillin characters="10"/></em> need to be horizontal; that is, its slope does <em><fillin characters="10"/></em> need to be zero.
           </p>
           <p>
             If we drop the third condition, <m>f(a) = f(b)</m>, we obtain the <em>Mean Value Theorem</em>.
@@ -352,10 +352,10 @@
         Geometrically, under these two conditions, there must be at least one number <m>c</m> inside the interval
       </p>
       <p workspace="0.15in">
-        where the <fillin characters="6"/> of the <fillin characters="30"/> is equal to 
+        where the <fillin characters="10"/> of the <fillin characters="30"/> is equal to 
       </p>
       <p workspace="0.15in">
-         the <fillin characters="6"/> of the <fillin characters="30"/> passing through the endpoints.
+         the <fillin characters="10"/> of the <fillin characters="30"/> passing through the endpoints.
       </p>
     </paragraphs>
     <p workspace="stretch"/>
