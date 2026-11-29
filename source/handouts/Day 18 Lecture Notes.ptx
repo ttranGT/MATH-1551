@@ -21,12 +21,12 @@
         Let's start with a quick warm-up problem to remind ourselves how implicit differentiation works. <em>(We may skip this problem if it was already discussed.)</em>
       </p>
       <ol marker="a)">
-        <li workspace="2in">
+        <li workspace="3in">
           <p>
             Differentiate both sides of the equation <m>\displaystyle V = \frac{3\pi}{25}\,h^3</m> with respect to <m>t</m>, where <m>V(t)</m> and <m>h(t)</m> are functions of <m>t</m>.
           </p>
         </li>
-        <li workspace="2in">
+        <li workspace="3in">
           <p>
             Find <m>\displaystyle \frac{d}{dt}\left(\tan(\theta) = \frac{300}{x}\right)</m>, where <m>\theta</m> and <m>x</m> are functions of <m>t</m>.
           </p>
@@ -35,10 +35,10 @@
     </paragraphs>
 
     <paragraphs xml:id="p-related-rates-intro">
-      <p workspace="0.06in">
+      <p workspace="0.01in">
         <term>What Are Related Rates Problems?</term>
       </p>
-      <p workspace="0.08in">
+      <p workspace="0.01in">
         <term>Related Rates</term> problems are application problems that involve <fillin characters="22"/>.
       </p>
       <ul>
@@ -52,13 +52,13 @@
             In particular, let's remember that any derivative <m>dy/dx</m> measures the (instantaneous) rate of change of <m>y</m> with respect to <m>x</m>, so finding rates of change is really just finding <fillin characters="14"/>.
           </p>
         </li>
-        <li workspace="0.08in">
+        <li workspace="0.06in">
           <p>
            We'll mostly find rates of change over time—that is, derivatives with respect to <fillin characters="6"/>.   </p>
         </li>
       </ul>
       <p workspace="0.06in">
-        Here's an example of a problem we might look at: As a metal cube is heated, its side length expands at a constant rate of <m>0.5~\text{in/min}</m>. How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?
+        Here's an example: As a metal cube is heated, its side length expands at a constant rate of <m>0.5~\text{in/min}</m>. How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?
      
       </p>
     </paragraphs>
@@ -68,10 +68,10 @@
         <term>Identify the Type of Problem Checkpoint</term>
       </p>
      
-      <p workspace="0.08in">
+      <p workspace="0.01in">
   Select either Option 1 or Option 2 below. Based on the context of the problem and its question, <q>How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?</q>, we aim to:
 </p>  
-      <p workspace="0.08in">
+      <p>
         <term>Option 1:</term> Find the volume when its side length is <m>5~\text{in.}</m>
       </p>
       <p>
