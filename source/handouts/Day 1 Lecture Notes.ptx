@@ -17,7 +17,7 @@
   <!-- PAGE 1 -->
   <page>
     <paragraphs xml:id="p-math-in-community">
-      <p workspace="0.1in">
+      <p>
         <term>Math in Community</term>
       </p>
       <p workspace="stretch">
@@ -131,10 +131,10 @@
         <term>Checkpoint</term>
       </p>
       <ol marker="a)">
-        <li workspace=".45in">
+        <li workspace="1in">
           <p>How would you describe the circle algebraically?</p>
         </li>
-        <li workspace="1.5in">
+        <li workspace="3in">
           <p>How would you describe the upper half of the circle algebraically?</p>
         </li>
       </ol>
@@ -167,7 +167,7 @@
       <p>
         <term>Problem 1</term>
       </p>
-      <p workspace="3in">
+      <p workspace="6in">
         Find the domains of <m>f(x)=\ln(x+1)</m> and <m>g(x) = \dfrac{1}{\sqrt{4-x^2}}</m>.
       </p>
     </paragraphs>
@@ -451,10 +451,7 @@
   <page>
     <paragraphs xml:id="p-function-transformations">
       <p>
-        <term>(Self-Review) Function Transformations</term>
-      </p>
-      <p>
-        We can stretch functions and move them around in the coordinate plane by making changes to their equations.
+       <term>(Self-Review) Function Transformations:</term> We can stretch functions and move them around in the coordinate plane by making changes to their equations.
       </p>
 
       <p><term>Shift Formulas:</term> Given the graph of <m>y=f(x)</m>. Then,</p>
@@ -508,10 +505,7 @@
 
     <paragraphs xml:id="checkpoint-function-transformations">
       <p >
-        <term>Checkpoint</term>
-      </p>
-      <p >
-        Let <m>a</m> be a positive constant and <m>c \gt 1</m>. Match the descriptive and algebraic changes below (you might find it helpful to look at some of the equations above in a graphing calculator like <url href="https://www.desmos.com/calculator" visual="desmos.com/calculator">Desmos.com</url>).
+        <term>Checkpoint:</term>  Let <m>a</m> be a positive constant and <m>c \gt 1</m>. Match the descriptive and algebraic changes below (you might find it helpful to look at some of the equations above in a graphing calculator like <url href="https://www.desmos.com/calculator" visual="desmos.com/calculator">Desmos.com</url>).
       </p>
       <sidebyside widths="52% 44%" valign="top">
         <ol marker="1.">
