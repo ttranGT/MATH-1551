@@ -31,7 +31,7 @@
       <p workspace="1.3in">
   Find the tangent line to <m>f(x)</m> at <m>\bigl(a, f(a)\bigr)</m>, assuming <m>f'(a)</m> exists.
 </p>      </p>
-      <sidebyside widths="42% 54%" margins="0% 0%" valign="middle">
+      <sidebyside widths="50% 54%" margins="0% 0%" valign="middle">
         <image source="pictures/sec311p2.png">
           <shortdescription>
             Graph of a smooth curve y = f(x) with its tangent line L(x) drawn at the point (a, f(a)), showing how L(x) approximates f(x) near x = a.
@@ -127,13 +127,13 @@
   <!-- PAGE 4 -->
   <page>
     <paragraphs xml:id="p-concavity-and-estimates">
-      <p workspace="0.1in">
+      <p>
         <term>Concavity and Over/Underestimates</term>
       </p>
-      <p workspace="0.1in">
+      <p >
         Let's take a quick detour based on this last question: we can always graph a function and its linearization to answer questions about what kind of estimate we've found. But there's a better way!
       </p>
-      <p workspace="0.08in">
+      <p >
         Remember that:
       </p>
       <ul>
@@ -141,13 +141,13 @@
           <p>The first derivative <m>f'(x)</m> tells you whether <m>f(x)</m> is <fillin characters="20"/> or <fillin characters="20"/>.</p>
         </li>
         <li workspace="0.2in">
-          <p workspace="2in">
+          <p>
             The <fillin characters="10"/> derivative, <fillin characters="8"/>, tells you about the function's <em>concavity</em>, that is, which way the graph curves. This information also helps you decide whether the linearization <m>L(x)</m> is an under- or over-approximation of <m>f(x)</m>. In particular:
           </p>
-          <p workspace="2in">
+          <p workspace="3in">
             <strong>Case 1:</strong> If <m>f''(a) \gt 0</m>, <m>f</m> is <fillin characters="25"/>, and therefore <m>f(x) \gt L(x)</m> for <m>x</m> near <m>a</m>. In this case <m>L(x)</m> yields an <fillin characters="22"/>.
           </p>
-          <p workspace="2in">
+          <p workspace="3in">
             <strong>Case 2:</strong> If <m>f''(a) \lt 0</m>, <m>f</m> is <fillin characters="25"/>, and therefore <m>f(x) \lt L(x)</m> for <m>x</m> near <m>a</m>. In this case <m>L(x)</m> yields an <fillin characters="22"/>.
           </p>
           <p>
