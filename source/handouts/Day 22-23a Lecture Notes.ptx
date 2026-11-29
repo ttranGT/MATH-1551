@@ -365,7 +365,7 @@
   <page>
     <paragraphs xml:id="prob-trucker-speeding-mvt">
       <p workspace="0.08in">
-        <term>Application: How Can We Use the MVT in Real Life? (Problem 2)</term>
+        <term>Application: How Can We Use the MVT in Real Life?</term>
       </p>
       <p workspace="0.12in">
         The following is a simple application of the MVT, but it's powerful<mdash/>it is the exact math behind automated toll-road and highway speeding tickets!
@@ -373,7 +373,7 @@
 
       <sidebyside widths="50% 44%" margins="1% 1%" valign="top">
         <p>
-          A trucker drives west a distance of <m>244</m> miles, stopping only once to get gas. She begins the trip parked at a truck stop and ends the trip parked at another truck stop. The trip takes her <m>4</m> hours. Let <m>s(t)</m> be the truck's position (in miles west of the starting truck stop) after <m>t</m> hours, as shown in the graph.
+          <term>Problem 2:</term> A trucker drives west a distance of <m>244</m> miles, stopping only once to get gas. She begins the trip parked at a truck stop and ends the trip parked at another truck stop. The trip takes her <m>4</m> hours. Let <m>s(t)</m> be the truck's position (in miles west of the starting truck stop) after <m>t</m> hours, as shown in the graph.
         </p>
 
         <image>
