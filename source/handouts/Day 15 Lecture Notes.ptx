@@ -205,11 +205,11 @@
           <ul>
             <li workspace="0.08in"><p>Given <m>x_0</m>, use Newton's Method to approximate a root of <m>f(x)</m> or a solution of the equation <fillin characters="15"/>.</p></li>
             <li workspace="0.08in">
-              <p workspace="0.08in">
+              <p workspace="0.5in">
                 Suppose we've found several approximations, <m>x_1, x_2, \ldots, x_n</m>, with <m>x_n</m> being the most recent. The tangent line to <m>f(x)</m> at <m>x = x_n</m> is:
                 
               </p>
-              <p workspace="0.08in">
+              <p workspace="0.5in">
                  <me>y = \underline{\hspace{2.5in}}</me>
               </p>
             </li>
@@ -280,7 +280,7 @@
         </stack>
       </sidebyside>
 
-      <sidebyside widths="44%" valign="top">
+      <sidebyside widths="30%" valign="top">
         <stack>
           <p>
             <term>Case 2:</term> When <m>x_n = x_k</m> for <m>n \neq k</m>, we get stuck in a loop!
@@ -294,7 +294,7 @@
         
       </sidebyside>
 
-      <sidebyside widths="44%" valign="top">
+      <sidebyside widths="60%" valign="top">
        <stack>
           <p>
             <term>Case 3:</term> We may miss the root we want.
@@ -348,19 +348,19 @@
           </shortdescription>
         </image>
         <stack>
-          <p workspace="3in">
+          <p workspace="1in">
             <strong>a)</strong> What are the velocity and acceleration of the rock at any time <m>t</m> during its flight (after the blast)?
           </p>
-          <p workspace="5in">
+          <p workspace="2in">
             <strong>b)</strong> When does the rock reach its highest point, and how high does it go?
           </p>
         </stack>
       </sidebyside>
 
-      <p workspace="5in">
+      <p workspace="3in">
         <strong>c)</strong> What are the velocity and speed of the rock when it is 16 ft above the ground on the way up? On the way down?
       </p>
-      <p workspace="0.9in">
+      <p>
         <strong>d)</strong> When does the rock hit the ground again?
       </p>
     </paragraphs>
