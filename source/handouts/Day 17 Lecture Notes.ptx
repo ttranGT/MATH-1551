@@ -82,10 +82,10 @@
       <p workspace="0.1in">
         <term>Problem 1 (cont.)</term>
       </p>
-      <p workspace="0.1in">
+      <p>
         A circle is a simple, symmetric shape, so it would be nice if we could find a single equation for the slope of the tangent line at any point on the circle, <fillin characters="20"/> having to split it into top and bottom halves.
       </p>
-      <p workspace="0.1in">
+      <p>
         <fillin characters="50"/> lets us do exactly that!
       </p>
       <p workspace="3in">
@@ -169,7 +169,7 @@
       <p workspace="0.1in">
         <term>Derivatives and Properties of Logarithmic Functions</term>
       </p>
-      <p workspace="0.12in">
+      <p workspace="0.1in">
         The number <m>2</m> was not special here (but <m>e</m> is special): In general, for <m>0 \lt a</m>, where <m>a \neq 1</m>,
         <me>\frac{d}{dx}\log_a(x) = \underline{\hspace{1.5in}} \qquad \text{and} \qquad \frac{d}{dx}\ln(x) = \underline{\hspace{1.5in}}.</me>
       </p>
@@ -192,7 +192,7 @@
         <term>Problem 4</term>
       </p>
       <p workspace="0.08in">
-        Simplify the function using logarithmic properties before find its derivative, assuming <m>x \gt 4</m>: <m>\displaystyle f(x) = \ln\left(\frac{(x^2+1)(2x-3)}{x^3+x-6}\right)</m>.
+        Simplify the function using logarithmic properties before find its derivative, assuming <m>x \gt 4</m>:
       </p>
       <p workspace="6in">
         <m> \hspace{2in} \displaystyle f(x) = \ln\left(\frac{(x^2+1)(2x-3)}{x^3+x-6}\right)</m>.
