@@ -11,126 +11,143 @@
     </p>
   </introduction>
 
+  <!-- PAGE 1 -->
   <page>
     <paragraphs xml:id="p-antiderivative-definition">
-      <title>Definition: Antiderivative</title>
-      <p>
-        A function <m>F(x)</m> is an <strong>antiderivative</strong> of <m>f(x)</m> if <m>\displaystyle \frac{d}{dx}\bigl(</m><fillin characters="6"/><m>\bigr) =</m> <fillin characters="6"/>.
+      <p workspace="0.08in">
+        <term>Definition: Antiderivative</term>
       </p>
-      <p>
+      <p workspace="0.12in">
+        A function <m>F(x)</m> is an <term>antiderivative</term> of <m>f(x)</m> if <m>\displaystyle \frac{d}{dx}\bigl(</m><fillin characters="6"/><m>\bigr) =</m> <fillin characters="6"/>.
+      </p>
+      <p workspace="0.12in">
         We use the notation <q><m>\displaystyle \int f(x)\,dx</m></q> to represent <q><fillin characters="6"/> antiderivatives of <m>f(x)</m></q> or <q><fillin characters="16"/> antiderivative of <m>f(x)</m></q>. This is also called the <fillin characters="22"/> of <m>f(x)</m>.
       </p>
-      <p>
+      <p workspace="0.2in">
         In light of the definition and notation above, we have:
         <me>\int f(x)\,dx = \underline{\hspace{0.5in}} + C, \quad \text{where } C \text{ is an arbitrary constant.}</me>
       </p>
     </paragraphs>
 
     <paragraphs xml:id="prob-antiderivative-checkpoint">
-      <title>Problem 1 (Definition Checkpoint)</title>
-      <p>
+      <p workspace="0.08in">
+        <term>Problem 1 (Definition Checkpoint)</term>
+      </p>
+      <p workspace="0.12in">
         Given a function <m>f(x)</m>, match each question in the first column with its corresponding answer in the second column.
       </p>
 
       <sidebyside widths="50% 46%" margins="1% 1%" valign="top">
         <ol marker="1)">
-          <li><p>How many antiderivatives does <m>f(x)</m> have?</p></li>
-          <li><p>How do they all differ?</p></li>
-          <li><p>What do they all have in common?</p></li>
+          <li workspace="0.12in"><p>How many antiderivatives does <m>f(x)</m> have?</p></li>
+          <li workspace="0.12in"><p>How do they all differ?</p></li>
+          <li workspace="0.12in"><p>What do they all have in common?</p></li>
           <li><p>What does this mean in terms of the graph?</p></li>
         </ol>
 
         <ol marker="A)">
-          <li><p>By a constant</p></li>
-          <li><p>The same derivative</p></li>
-          <li><p>Infinitely many</p></li>
+          <li workspace="0.12in"><p>By a constant</p></li>
+          <li workspace="0.12in"><p>The same derivative</p></li>
+          <li workspace="0.12in"><p>Infinitely many</p></li>
           <li><p>A vertical (upward/downward) shift</p></li>
         </ol>
       </sidebyside>
     </paragraphs>
+    <p workspace="stretch"/>
+  </page>
 
+  <!-- PAGE 2 -->
+  <page>
     <paragraphs xml:id="prob-useful-antiderivative-formulas-p1">
-      <title>Problem 2 (Useful Formulas)</title>
-      <p>
+      <p workspace="0.08in">
+        <term>Problem 2 (Useful Formulas)</term>
+      </p>
+      <p workspace="0.12in">
         The following problem covers the basic indefinite integrals<mdash/>you should know these! And you probably already do: just ask yourself which function you know whose derivative equals the given function.
       </p>
-      <p>
+      <p workspace="0.12in">
         Find the following antiderivatives (1) through (12). <em>Pro tip: Differentiate to CHECK your answer<mdash/>it should match the original function!</em>
       </p>
-      <p>
-        <strong>(1) Reversing the Power Rule for derivatives:</strong> For <m>n \neq -1</m>, find <m>\displaystyle \int x^n\,dx =</m> <fillin characters="12"/> by answering the following questions:
+      <p workspace="0.15in">
+        <term>(1) Reversing the Power Rule for derivatives:</term> For <m>n \neq -1</m>, find <m>\displaystyle \int x^n\,dx =</m> <fillin characters="12"/> by answering the following questions:
       </p>
       <ol marker="i)">
-        <li workspace="1.3in">
-          <p>
+        <li>
+          <p workspace="2.2in">
             Choose <m>n = 2</m>. Guess a power function whose derivative contains <m>x^2</m>, then differentiate your guess and adjust the coefficient so the derivative equals <m>x^2</m>. Repeat the process for <m>n = 3</m>.
           </p>
         </li>
-        <li workspace="0.8in">
-          <p>
+        <li>
+          <p workspace="1.8in">
             Pay attention to the powers and coefficients of the <m>x</m>-terms to generalize to an antiderivative of <m>x^n</m>. Don't forget to add the arbitrary constant <m>C</m> to your final answer!
           </p>
         </li>
       </ol>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 3 -->
   <page>
     <paragraphs xml:id="prob-useful-antiderivative-formulas-p2">
-      <title>Problem 2 (Useful Formulas, cont.)</title>
-      <p>
-        <strong>(1)</strong> So, for <m>n \neq -1</m>, <m>\displaystyle \int x^n\,dx =</m> <fillin characters="12"/>.
+      <p workspace="0.04in">
+        <term>Problem 2 (Useful Formulas, cont.)</term>
       </p>
-      <p>
-        <strong>Differentiation</strong> gives <m>\displaystyle \frac{d}{dx}\bigl(F(x)\bigr) = f(x)</m>, while <strong>antidifferentiation</strong> reverses it: <m>\displaystyle \int f(x)\,dx = F(x) + C</m>.
+      <p workspace="0.05in">
+        <term>(1)</term> So, for <m>n \neq -1</m>, <m>\displaystyle \int x^n\,dx =</m> <fillin characters="12"/>.
       </p>
-      <p workspace="0.25in">
-        <strong>(2)</strong> Recall that <m>\displaystyle \frac{d}{dx}\,e^x =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int e^x\,dx =</m> <fillin characters="12"/>.
+      <p workspace="0.06in">
+        <term>Differentiation</term> gives <m>\displaystyle \frac{d}{dx}\bigl(F(x)\bigr) = f(x)</m>, while <term>antidifferentiation</term> reverses it: <m>\displaystyle \int f(x)\,dx = F(x) + C</m>.
       </p>
-      <p workspace="0.25in">
-        <strong>(3)</strong> Recall that for <m>0 \lt b \neq 1</m>, <m>\displaystyle \frac{d}{dx}\,b^x =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int b^x\,dx =</m> <fillin characters="12"/>.
+      <p workspace="0.05in">
+        <term>(2)</term> Recall that <m>\displaystyle \frac{d}{dx}\,e^x =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int e^x\,dx =</m> <fillin characters="12"/>.
       </p>
-      <p workspace="0.25in">
-        <strong>(4)</strong> Recall that for <m>x \gt 0</m>, <m>\displaystyle \frac{d}{dx}\,\ln(x) =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int \frac{1}{x}\,dx =</m> <fillin characters="12"/>.
+      <p workspace="0.05in">
+        <term>(3)</term> Recall that for <m>0 \lt b \neq 1</m>, <m>\displaystyle \frac{d}{dx}\,b^x =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int b^x\,dx =</m> <fillin characters="12"/>.
       </p>
-      <p workspace="0.25in">
-        <strong>(5)</strong> Recall that <m>\displaystyle \frac{d}{dx}\,\sin(x) =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int \cos(x)\,dx =</m> <fillin characters="12"/>.
+      <p workspace="0.05in">
+        <term>(4)</term> Recall that for <m>x \gt 0</m>, <m>\displaystyle \frac{d}{dx}\,\ln(x) =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int \frac{1}{x}\,dx =</m> <fillin characters="12"/>.
       </p>
-      <p workspace="0.25in">
-        <strong>(6)</strong> Recall that <m>\displaystyle \frac{d}{dx}\,\cos(x) =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int \sin(x)\,dx =</m> <fillin characters="12"/>.
+      <p workspace="0.05in">
+        <term>(5)</term> Recall that <m>\displaystyle \frac{d}{dx}\,\sin(x) =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int \cos(x)\,dx =</m> <fillin characters="12"/>.
       </p>
-      <p workspace="0.25in">
-        <strong>(7)</strong> Recall that <m>\displaystyle \frac{d}{dx}\,\tan(x) =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int \sec^2(x)\,dx =</m> <fillin characters="12"/>.
+      <p workspace="0.05in">
+        <term>(6)</term> Recall that <m>\displaystyle \frac{d}{dx}\,\cos(x) =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int \sin(x)\,dx =</m> <fillin characters="12"/>.
       </p>
-      <p workspace="0.25in">
-        <strong>(8)</strong> Recall that <m>\displaystyle \frac{d}{dx}\,\cot(x) =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int \csc^2(x)\,dx =</m> <fillin characters="12"/>.
+      <p workspace="0.05in">
+        <term>(7)</term> Recall that <m>\displaystyle \frac{d}{dx}\,\tan(x) =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int \sec^2(x)\,dx =</m> <fillin characters="12"/>.
       </p>
-      <p workspace="0.25in">
-        <strong>(9)</strong> Recall that <m>\displaystyle \frac{d}{dx}\,\sec(x) =</m> <fillin characters="16"/>. Then, <m>\displaystyle \int \sec(x)\tan(x)\,dx =</m> <fillin characters="12"/>.
+      <p workspace="0.05in">
+        <term>(8)</term> Recall that <m>\displaystyle \frac{d}{dx}\,\cot(x) =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int \csc^2(x)\,dx =</m> <fillin characters="12"/>.
       </p>
-      <p workspace="0.25in">
-        <strong>(10)</strong> Recall that <m>\displaystyle \frac{d}{dx}\,\csc(x) =</m> <fillin characters="16"/>. Then, <m>\displaystyle \int \csc(x)\cot(x)\,dx =</m> <fillin characters="12"/>.
+      <p workspace="0.05in">
+        <term>(9)</term> Recall that <m>\displaystyle \frac{d}{dx}\,\sec(x) =</m> <fillin characters="16"/>. Then, <m>\displaystyle \int \sec(x)\tan(x)\,dx =</m> <fillin characters="12"/>.
       </p>
-      <p workspace="0.25in">
-        <strong>(11)</strong> Recall that <m>\displaystyle \frac{d}{dx}\,\arctan(x) =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int \frac{1}{1+x^2}\,dx =</m> <fillin characters="12"/>.
+      <p workspace="0.05in">
+        <term>(10)</term> Recall that <m>\displaystyle \frac{d}{dx}\,\csc(x) =</m> <fillin characters="16"/>. Then, <m>\displaystyle \int \csc(x)\cot(x)\,dx =</m> <fillin characters="12"/>.
       </p>
-      <p workspace="0.25in">
-        <strong>(12)</strong> Recall that <m>\displaystyle \frac{d}{dx}\,\arcsin(x) =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int \frac{1}{\sqrt{1-x^2}}\,dx =</m> <fillin characters="12"/>.
+      <p workspace="0.05in">
+        <term>(11)</term> Recall that <m>\displaystyle \frac{d}{dx}\,\arctan(x) =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int \frac{1}{1+x^2}\,dx =</m> <fillin characters="12"/>.
+      </p>
+      <p workspace="0.08in">
+        <term>(12)</term> Recall that <m>\displaystyle \frac{d}{dx}\,\arcsin(x) =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int \frac{1}{\sqrt{1-x^2}}\,dx =</m> <fillin characters="12"/>.
       </p>
     </paragraphs>
-  </page>
 
-  <page>
     <paragraphs xml:id="prob-kx-substitution-proof">
-      <title>Problem 3</title>
-      <p workspace="1.3in">
+      <p workspace="0.04in">
+        <term>Problem 3</term>
+      </p>
+      <p workspace="0.7in">
         Assume that <m>F(x)</m> is an antiderivative of <m>f(x)</m> and <m>k \neq 0</m> is a constant. Show that
         <me>\int f(kx)\,dx = \frac{F(kx)}{k} + C.</me>
       </p>
     </paragraphs>
 
     <paragraphs xml:id="prob-kx-antiderivative-table">
-      <title>Problem 4</title>
+      <p workspace="0.04in">
+        <term>Problem 4</term>
+      </p>
       <p>
         Based on Problem 3, fill in the blanks (assume <m>k \neq 0</m> is a constant):
         <md>
@@ -147,12 +164,16 @@
         </md>
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 4 -->
   <page>
     <paragraphs xml:id="p-kx-antiderivative-summary">
-      <title>Summary of <m>kx</m>-Generalized Antiderivatives</title>
-      <p>
+      <p workspace="0.06in">
+        <term>Summary of <m>kx</m>-Generalized Antiderivatives</term>
+      </p>
+      <p workspace="0.12in">
         In summary, it is useful to remember the following <m>kx</m>-generalized antiderivatives, where <m>k</m> is a non-zero constant:
         <md>
           <mrow>\int e^{x}\,dx = e^{x} + C \qquad \amp\Longrightarrow \qquad \int e^{kx}\,dx = \frac{e^{kx}}{k} + C</mrow>
@@ -170,68 +191,75 @@
     </paragraphs>
 
     <paragraphs xml:id="p-linearity-rules-antiderivatives">
-      <title>Some Antiderivative Rules</title>
-      <p>
+      <p workspace="0.06in">
+        <term>Some Antiderivative Rules</term>
+      </p>
+      <p workspace="0.08in">
         Let's spend a few minutes thinking about some basic antiderivative rules. Assume that <m>F(x)</m> is an antiderivative of <m>f(x)</m>, <m>G(x)</m> is an antiderivative of <m>g(x)</m>, and <m>c</m> is a constant.
       </p>
       <ol marker="i)">
         <li>
-          <p workspace="0.6in">Then <m>F(x) \pm G(x)</m> is an antiderivative of <m>f(x) \pm g(x)</m>. Indeed,</p>
-          <p>
+          <p workspace="0.55in">Then <m>F(x) \pm G(x)</m> is an antiderivative of <m>f(x) \pm g(x)</m>. Indeed,</p>
+          <p workspace="0.08in">
             In indefinite integral notation,
             <me>\int \bigl(f(x) \pm g(x)\bigr)\,dx = \underline{\hspace{3.2in}}</me>
           </p>
         </li>
         <li>
-          <p workspace="0.6in">Then <m>c \cdot F(x)</m> is an antiderivative of <m>c \cdot f(x)</m>. Indeed,</p>
-          <p>
+          <p workspace="0.55in">Then <m>c \cdot F(x)</m> is an antiderivative of <m>c \cdot f(x)</m>. Indeed,</p>
+          <p workspace="0.08in">
             In indefinite integral notation,
             <me>\int c \cdot f(x)\,dx = \underline{\hspace{2.4in}}</me>
           </p>
         </li>
       </ol>
       <p>
-        <term>Note:</term> The basic derivative rules for sums, differences, and constant multiples carry over directly to antiderivatives. Notice, however, that we do <strong>not</strong> have a simple Product Rule or Quotient Rule for antiderivatives<mdash/>more advanced integration techniques will be covered in MATH 1552.
+        <term>Note:</term> The basic derivative rules for sums, differences, and constant multiples carry over directly to antiderivatives. Notice, however, that we do <term>not</term> have a simple Product Rule or Quotient Rule for antiderivatives<mdash/>more advanced integration techniques will be covered in MATH 1552.
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 5 -->
   <page>
     <paragraphs xml:id="prob-evaluating-antiderivatives">
-      <title>Problem 5</title>
-      <p>
+      <p workspace="0.06in">
+        <term>Problem 5</term>
+      </p>
+      <p workspace="0.08in">
         Evaluate the following integrals. Additional practice may be assigned as exercises.
       </p>
       <ol marker="i)">
-        <li workspace="1in">
-          <p><m>\displaystyle \int (4x^2 + 2)\,dx</m></p>
+        <li>
+          <p workspace="1.1in"><m>\displaystyle \int (4x^2 + 2)\,dx</m></p>
         </li>
         <li>
-          <p>
+          <p workspace="0.06in">
             Find <m>\displaystyle \int (3 e^\pi + e x + \pi^x)\,dx</m>. Choose one of the following options:
           </p>
-          <p><strong>Option 1:</strong> <m>\displaystyle 3e^\pi\,x + e\,\frac{x^2}{2} + \frac{\pi^x}{\ln(\pi)}</m></p>
-          <p><strong>Option 2:</strong> <m>\displaystyle 3e^\pi\,x + e\,\frac{x^2}{2} + \frac{\pi^x}{\ln(\pi)} + C</m></p>
-          <p><strong>Option 3:</strong> <m>\displaystyle 3e^\pi\,x + e\,\frac{x^2}{2} + \pi^x + C</m></p>
-          <p><strong>Option 4:</strong> <m>\displaystyle 3e^\pi + e\,x^2 + \pi^x\,\ln(\pi) + C</m></p>
+          <p workspace="0.04in"><term>Option 1:</term> <m>\displaystyle 3e^\pi\,x + e\,\frac{x^2}{2} + \frac{\pi^x}{\ln(\pi)}</m></p>
+          <p workspace="0.04in"><term>Option 2:</term> <m>\displaystyle 3e^\pi\,x + e\,\frac{x^2}{2} + \frac{\pi^x}{\ln(\pi)} + C</m></p>
+          <p workspace="0.04in"><term>Option 3:</term> <m>\displaystyle 3e^\pi\,x + e\,\frac{x^2}{2} + \pi^x + C</m></p>
+          <p workspace="0.15in"><term>Option 4:</term> <m>\displaystyle 3e^\pi + e\,x^2 + \pi^x\,\ln(\pi) + C</m></p>
         </li>
       </ol>
 
-      <p>
+      <p workspace="0.1in">
         <term>Additional practice:</term>
       </p>
       <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
         <stack>
-          <p workspace="1in"><strong>a)</strong> <m>\displaystyle \int u\sqrt{u}\,du</m></p>
-          <p workspace="1in"><strong>c)</strong> <m>\displaystyle \int \frac{5}{7x}\,dx</m></p>
-          <p workspace="1in"><strong>e)</strong> <m>\displaystyle \int \left(\cos(6t) + \frac{3}{1+4t^2}\right)\,dt</m></p>
+          <p workspace="1.25in"><term>a)</term> <m>\displaystyle \int u\sqrt{u}\,du</m></p>
+          <p workspace="1.25in"><term>c)</term> <m>\displaystyle \int \frac{5}{7x}\,dx</m></p>
+          <p workspace="1.25in"><term>e)</term> <m>\displaystyle \int \left(\cos(6t) + \frac{3}{1+4t^2}\right)\,dt</m></p>
         </stack>
         <stack>
-          <p workspace="1in"><strong>b)</strong> <m>\displaystyle \int (3e^u - e^{6u} + 5)\,du</m></p>
-          <p workspace="1in"><strong>d)</strong> <m>\displaystyle \int (\pi + x)\sqrt{x}\,dx</m></p>
-          <p workspace="1in"><strong>f)</strong> <m>\displaystyle \int \left(\frac{e}{t^2} + 2^t \cdot 3^t\right)\,dt</m></p>
+          <p workspace="1.25in"><term>b)</term> <m>\displaystyle \int (3e^u - e^{6u} + 5)\,du</m></p>
+          <p workspace="1.25in"><term>d)</term> <m>\displaystyle \int (\pi + x)\sqrt{x}\,dx</m></p>
+          <p workspace="1.25in"><term>f)</term> <m>\displaystyle \int \left(\frac{e}{t^2} + 2^t \cdot 3^t\right)\,dt</m></p>
         </stack>
       </sidebyside>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 </handout>
