@@ -4714,7 +4714,7 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Day 20: Section 4.4b: Curve Sketching (Part I)",
-  "body": " Day 20: Section 4.4b: Curve Sketching (Part I)    Last Time: We learned our last bit of differentiation theory: how to use logarithmic differentiation to tackle challenging functions, including inverse trigonometric functions.   Today: We cover derivatives of inverse trigonometric functions (refer to Day 19). We will then revisit concavity to study inflection points and review how to extract important features of graphs from first and second derivatives. Next week, we will also pick up another valuable tool: the idea of symmetry .       Problem 1 (Warm-Up)   Suppose you want to sketch the graph of a function . Match each mathematical property on the left with its corresponding graphical feature on the right.    Mathematical Property   Point(s) where  The point where and  Sign of on an interval  Sign of on an interval  or  or     Graphical Feature   Concave Up \/ Concave Down  -intercept  Horizontal asymptote ( )  -intercept(s) (root(s))  Increasing \/ Decreasing  Vertical asymptote ( )        Inflection Points   Also, the derivative allows us to locate points the candidates for extrema. We then classify each critical point as a local maximum, local minimum, or neither using the Test.  Now, the derivative allows us to locate candidates for points.   Definition: A point where the graph of has and where or is a point of inflection .   Examples:     Example graph showing a smooth inflection point where concavity changes from concave down to concave up with a non-vertical tangent line.    Example graph showing an inflection point with a vertical tangent line where concavity changes across the point.    Example graph showing a corner or cusp where concavity changes, illustrating a point that is not an inflection point because no unique tangent line exists.           Problem 2   In the graphs below, identify the critical points and points of inflection (as well as the roots) if they exist.    First curve-sketching graph for identifying roots, critical points, and points of inflection.    Second curve-sketching graph for identifying roots, critical points, and points of inflection.       Algebraic Steps for Finding Inflection Points   While it can be helpful to start by identifying these features on a given graph, we usually want to describe them algebraically first, then use that knowledge to sketch a graph.  By definition, a point where the graph of has a unique tangent line and where concavity changes is a point of inflection . Algebraically, to find the inflection points of a function, we follow these steps:   Step 1: Find all values in the domain of where or .   Step 2: Construct a sign chart for using these candidate points from Step 1.   Step 3: Identify points where the sign of .   Step 4: Confirm that either  or the graph has a vertical tangent line at (i.e., is continuous at and the limit of as approaches is infinite).         Problem 3   Let .    What is the -intercept of ? Is it easy to find the -intercept?    (Exercise) What are the critical points of ? On what intervals is increasing\/decreasing? Identify any local extrema. Does it have any vertical or horizontal asymptotes?    On what intervals is concave up\/down? Where are the inflection points?    (Preview) Make a rough sketch of on .    Coordinate grid on the interval (-6, 4) for sketching the graph of f(x) = (1\/72)x^5 + (5\/72)x^4 + 2.    Recall the previous results:   Increasing:   Decreasing:   Local max at  Local min at  Asymptotes: None  Concave up:  Concave down:  Inflection Point(s):       Can you determine how many roots has?       "
+  "body": " Day 20: Section 4.4b: Curve Sketching (Part I)    Last Time: We learned our last bit of differentiation theory: how to use logarithmic differentiation to tackle challenging functions, including inverse trigonometric functions.   Today: We cover derivatives of inverse trigonometric functions (refer to Day 19). We will then revisit concavity to study inflection points and review how to extract important features of graphs from first and second derivatives. Next week, we will also pick up another valuable tool: the idea of symmetry .       Problem 1 (Warm-Up): Suppose you want to sketch the graph of a function . Match each mathematical property on the left with its corresponding graphical feature on the right.    Mathematical Property   Point(s) where  The point where and  Sign of on an interval  Sign of on an interval  or  or     Graphical Feature   Concave Up \/ Concave Down  -intercept  Horizontal asymptote ( )  -intercept(s) (root(s))  Increasing \/ Decreasing  Vertical asymptote ( )       Also, the derivative allows us to locate points the candidates for extrema. We then classify each critical point as a local maximum, local minimum, or neither using the Test.  Now, the derivative allows us to locate candidates for points.   Definition: A point where the graph of has and where is a point of inflection .   Examples:     Example graph showing a smooth inflection point where concavity changes from concave down to concave up with a non-vertical tangent line.    Example graph showing an inflection point with a vertical tangent line where concavity changes across the point.    Example graph showing a corner or cusp where concavity changes, illustrating a point that is not an inflection point because no unique tangent line exists.          Problem 2: In the graphs below, identify the critical points and points of inflection (as well as the roots) if they exist.    First curve-sketching graph for identifying roots, critical points, and points of inflection.    Second curve-sketching graph for identifying roots, critical points, and points of inflection.      While it can be helpful to start by identifying these features on a given graph, we usually want to describe them algebraically first, then use that knowledge to sketch a graph.   Algebraic Steps for Finding Inflection Points   By definition, a point where the graph of has a unique tangent line and where concavity changes is a point of inflection . Algebraically, to find the inflection points of a function, we follow these steps:   Step 1: Find all values in the domain of where or .   Step 2: Construct a sign chart for using these candidate points from Step 1.   Step 3: Identify points where the sign of .   Step 4: Confirm that either  or the graph has a vertical tangent line at (i.e., is continuous at and the limit of as approaches is infinite).        Problem 3: Let .    What is the -intercept of ? Is it easy to find the -intercept?    (Exercise) What are the critical points of ? On what intervals is increasing\/decreasing? Identify any local extrema. Does it have any vertical or horizontal asymptotes?    On what intervals is concave up\/down? Where are the inflection points?    (Preview) Make a rough sketch of on .    Coordinate grid on the interval (-6, 4) for sketching the graph of f(x) = (1\/72)x^5 + (5\/72)x^4 + 2.    Recall the previous results:   Increasing:   Decreasing:   Local max at  Local min at  Asymptotes: None  Concave up:  Concave down:  Inflection Point(s):       Can you determine how many roots has?      "
 },
 {
   "id": "day-20-notes-2-1",
@@ -4741,48 +4741,39 @@ var ptx_lunr_docs = [
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
-  "body": "Problem 1 (Warm-Up) "
+  "body": "Problem 1 (Warm-Up): "
 },
 {
-  "id": "prob-graph-matching-warmup-3-1-1",
+  "id": "prob-graph-matching-warmup-2-1-1",
   "level": "2",
-  "url": "day-20-notes.html#prob-graph-matching-warmup-3-1-1",
+  "url": "day-20-notes.html#prob-graph-matching-warmup-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "Mathematical Property "
 },
 {
-  "id": "prob-graph-matching-warmup-3-2-1",
+  "id": "prob-graph-matching-warmup-2-2-1",
   "level": "2",
-  "url": "day-20-notes.html#prob-graph-matching-warmup-3-2-1",
+  "url": "day-20-notes.html#prob-graph-matching-warmup-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "Graphical Feature "
 },
 {
-  "id": "p-inflection-points-definition-1",
+  "id": "p-inflection-points-definition-3",
   "level": "2",
-  "url": "day-20-notes.html#p-inflection-points-definition-1",
-  "type": "Paragraph (with a defined term)",
-  "number": "",
-  "title": "",
-  "body": "Inflection Points "
-},
-{
-  "id": "p-inflection-points-definition-4",
-  "level": "2",
-  "url": "day-20-notes.html#p-inflection-points-definition-4",
+  "url": "day-20-notes.html#p-inflection-points-definition-3",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "Definition: "
 },
 {
-  "id": "p-inflection-points-definition-5",
+  "id": "p-inflection-points-definition-4",
   "level": "2",
-  "url": "day-20-notes.html#p-inflection-points-definition-5",
+  "url": "day-20-notes.html#p-inflection-points-definition-4",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -4795,12 +4786,12 @@ var ptx_lunr_docs = [
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
-  "body": "Problem 2 "
+  "body": "Problem 2: "
 },
 {
-  "id": "p-finding-inflection-points-steps-1",
+  "id": "p-finding-inflection-points-steps-2",
   "level": "2",
-  "url": "day-20-notes.html#p-finding-inflection-points-steps-1",
+  "url": "day-20-notes.html#p-finding-inflection-points-steps-2",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -4849,12 +4840,12 @@ var ptx_lunr_docs = [
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
-  "body": "Problem 3 "
+  "body": "Problem 3: "
 },
 {
-  "id": "prob-quintic-workthrough-3-4-1",
+  "id": "prob-quintic-workthrough-2-4-1",
   "level": "2",
-  "url": "day-20-notes.html#prob-quintic-workthrough-3-4-1",
+  "url": "day-20-notes.html#prob-quintic-workthrough-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
