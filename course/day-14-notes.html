@@ -282,24 +282,35 @@ eBookConfig.enable_chatcodes =  false;
 <div class="para" id="day-14-notes-2-2">
 <dfn class="terminology">Today:</dfn> We continue our exploration of the applications of derivatives, focusing on tangent lines and their uses.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-14-notes-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div></section><section class="onepage" id="day-14-notes-3">
-<section class="paragraphs" id="p-linearization-intro"><h2 class="heading"><span class="title">Linearization.</span></h2>
-<div class="para" id="p-linearization-intro-2">At the beginning of the semester, our discovery of derivatives was motivated by the idea that we wanted <em class="emphasis">exact</em> instantaneous rates of change, not just approximations. Today we’re going in the opposite direction: sometimes a careful estimate is sufficient and easier to compute.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-intro-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<section class="paragraphs" id="p-linearization-intro">
+<div class="para" id="p-linearization-intro-1">
+<dfn class="terminology">Linearization</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-intro-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-linearization-intro-2">At the beginning of the semester, our discovery of derivatives was motivated by the idea that we wanted <em class="emphasis">exact</em> instantaneous rates of change, not just approximations. Today we’re going in the opposite direction: sometimes a careful estimate is sufficient and easier to compute.<div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-intro-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="p-linearization-intro-3">
-<dfn class="terminology">Goal:</dfn> Learn how to use derivatives to approximate a function <span class="process-math">\(f\)</span> near a specific point <span class="process-math">\(a\text{,}\)</span> using the technique of linearization.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-intro-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<dfn class="terminology">Goal:</dfn> Learn how to use derivatives to approximate a function <span class="process-math">\(f\)</span> near a specific point <span class="process-math">\(a\text{,}\)</span> using the technique of linearization.<div class="workspace" data-space="0.25in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-intro-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Linearization"><a tabindex="-1" href="#p-linearization-intro" title="Copy heading and permalink for Paragraphs: Linearization" aria-label="Copy heading and permalink for Paragraphs: Linearization">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#p-linearization-intro" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
 </section>
-<section class="paragraphs" id="prob-tangent-line-equation"><h2 class="heading"><span class="title">Problem 1.</span></h2>
-<div class="para" id="prob-tangent-line-equation-2">Find an equation for the line tangent to <span class="process-math">\(f(x)\)</span> at the point <span class="process-math">\(\bigl(a, f(a)\bigr)\)</span> (assuming <span class="process-math">\(f\)</span> is differentiable at <span class="process-math">\(a\)</span>).<div class="workspace" data-space="1.2in"></div>
+<section class="paragraphs" id="prob-tangent-line-equation">
+<div class="para" id="prob-tangent-line-equation-1">
+<dfn class="terminology">Problem 1</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-tangent-line-equation-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-tangent-line-equation-2">Find an equation for the line tangent to <span class="process-math">\(f(x)\)</span> at the point <span class="process-math">\(\bigl(a, f(a)\bigr)\)</span> (assuming <span class="process-math">\(f\)</span> is differentiable at <span class="process-math">\(a\)</span>).<div class="workspace" data-space="1.3in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-tangent-line-equation-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="sidebyside">
-<div class="sbsrow" style="margin-left:25%;margin-right:25%;grid-template-columns:100%;column-gap:0%;">
+<div class="sbsrow" style="margin-left:26%;margin-right:26%;grid-template-columns:100%;column-gap:0%;">
 <div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/pictures/sec311p2.png" class="contained" alt="Graph of a smooth curve y = f(x) with its tangent line L(x) drawn at the point (a, f(a)), showing how L(x) approximates f(x) near x = a."></div></div>
 </div>
 </div>
-<div class="para" id="prob-tangent-line-equation-4">This general tangent line we’ve just found has a name:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-tangent-line-equation-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="prob-tangent-line-equation-4">This general tangent line we’ve just found has a name:<div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-tangent-line-equation-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="prob-tangent-line-equation-5">
 <div class="para">
@@ -309,37 +320,51 @@ eBookConfig.enable_chatcodes =  false;
 L(x) = \underline{\hspace{2in}}.
 \end{equation*}
 </div>
+<div class="workspace" data-space="0.1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-tangent-line-equation-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="prob-tangent-line-equation-6">Knowing this equation is one of your important takeaways from today. You can use it to find <em class="emphasis">any</em> tangent line for the rest of the semester!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-tangent-line-equation-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Problem 1"><a tabindex="-1" href="#prob-tangent-line-equation" title="Copy heading and permalink for Paragraphs: Problem 1" aria-label="Copy heading and permalink for Paragraphs: Problem 1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#prob-tangent-line-equation" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
 </section>
-<section class="paragraphs" id="p-why-linearizations"><h2 class="heading"><span class="title">Why Do We Care?</span></h2>
-<div class="para" id="p-why-linearizations-2">Linearizations are useful in many contexts and fields. For example:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-why-linearizations-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="day-14-notes-3-3">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-14-notes-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="day-14-notes-4">
+<section class="paragraphs" id="p-why-linearizations">
+<div class="para" id="p-why-linearizations-1">
+<dfn class="terminology">Why Do We Care?</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-why-linearizations-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-why-linearizations-2">Linearizations are useful in many contexts and fields. For example:<div class="workspace" data-space="0.12in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-why-linearizations-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <ol class="decimal" style="list-style: ptx-marker-6;" id="p-why-linearizations-3">
 <li id="p-why-linearizations-3-1">
 <div class="para logical" id="p-why-linearizations-3-1-1">
-<div class="para">Math: If we don’t have a general formula for <span class="process-math">\(f(x)\)</span> but can find a tangent line, or have <span class="process-math">\(f(x)\)</span> but evaluating it requires many calculations and we only need an approximation, we can use the fact that <span class="process-math">\(f(x) \approx L(x)\)</span> as long as <span class="process-math">\(x\)</span> and <span class="process-math">\(a\)</span> are <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> together. That is, we have the useful <em class="emphasis">standard linear approximation</em> of <span class="process-math">\(f\)</span> by <span class="process-math">\(L\text{:}\)</span>
+<div class="para">
+<dfn class="terminology">Math:</dfn> If we don’t have a general formula for <span class="process-math">\(f(x)\)</span> but can find a tangent line, or have <span class="process-math">\(f(x)\)</span> but evaluating it requires many calculations and we only need an approximation, we can use the fact that <span class="process-math">\(f(x) \approx L(x)\)</span> as long as <span class="process-math">\(x\)</span> and <span class="process-math">\(a\)</span> are <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> together. That is, we have the useful <em class="emphasis">standard linear approximation</em> of <span class="process-math">\(f\)</span> by <span class="process-math">\(L\text{:}\)</span>
 </div>
-<div class="displaymath process-math" id="p-why-linearizations-3-1-1-10">
+<div class="displaymath process-math" id="p-why-linearizations-3-1-1-11">
 \begin{equation*}
 f(x) \approx L(x) = \underline{\hspace{2in}},
 \end{equation*}
 </div>
 <div class="para">where <span class="process-math">\(x = a\)</span> is <em class="emphasis">the <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> of the approximation</em>.</div>
+<div class="workspace" data-space="0.1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-why-linearizations-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <ul class="disc" id="p-why-linearizations-3-1-2">
 <li id="p-why-linearizations-3-1-2-1">
 <div class="para" id="p-why-linearizations-3-1-2-1-1">At <span class="process-math">\(x = a\text{:}\)</span> <span class="process-math">\(f(a)\)</span> <span class="fillin underline" role="img" aria-label="4-character blank" style="width: 1.818181818181818em;"></span> <span class="process-math">\(L(a)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-why-linearizations-3-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.08in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-why-linearizations-3-1-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="p-why-linearizations-3-1-2-2">
 <div class="para" id="p-why-linearizations-3-1-2-2-1">The approximation is most accurate <span class="fillin underline" role="img" aria-label="10-character blank" style="width: 4.545454545454546em;"></span> the center.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-why-linearizations-3-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.08in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-why-linearizations-3-1-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="p-why-linearizations-3-1-2-3">
@@ -348,83 +373,112 @@ f(x) \approx L(x) = \underline{\hspace{2in}},
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-why-linearizations-3-1-2-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 </ul>
+<div class="workspace" data-space="0.25in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#p-why-linearizations-3-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
 </li>
 <li id="p-why-linearizations-3-2">
-<div class="para" id="p-why-linearizations-3-2-1">Gaussian Optics: We can use paraxial approximation (linear approximation applied to trig functions) to simplify parameters enough to make functionally useful imaging systems.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-why-linearizations-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="p-why-linearizations-3-2-1">
+<dfn class="terminology">Gaussian Optics:</dfn> We can use paraxial approximation (linear approximation applied to trig functions) to simplify parameters enough to make functionally useful imaging systems.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-why-linearizations-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.25in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#p-why-linearizations-3-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
 </li>
 <li id="p-why-linearizations-3-3">
-<div class="para" id="p-why-linearizations-3-3-1">Oscillation: The mathematical expressions describing movement of pendulums that take local gravity into consideration are really complicated, but when the pendulum is only making small swings we can get <em class="emphasis">really</em> good approximations since the variation is so small. Linearization allows us to make those approximations, which helps pendulums practically be useful for things like keeping time.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-why-linearizations-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="p-why-linearizations-3-3-1">
+<dfn class="terminology">Oscillation:</dfn> The mathematical expressions describing movement of pendulums that take local gravity into consideration are really complicated, but when the pendulum is only making small swings we can get <em class="emphasis">really</em> good approximations since the variation is so small. Linearization allows us to make those approximations, which helps pendulums practically be useful for things like keeping time.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-why-linearizations-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.25in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#p-why-linearizations-3-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
 </li>
 <li id="p-why-linearizations-3-4">
-<div class="para" id="p-why-linearizations-3-4-1">Electrical Resistivity: Similarly, electrical resistivity (which depends on temperature) is difficult to calculate. In the case where temperature is well controlled, a simple linear approximation is quite sufficient and much easier.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-why-linearizations-3-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="p-why-linearizations-3-4-1">
+<dfn class="terminology">Electrical Resistivity:</dfn> Similarly, electrical resistivity (which depends on temperature) is difficult to calculate. In the case where temperature is well controlled, a simple linear approximation is quite sufficient and much easier.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-why-linearizations-3-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#p-why-linearizations-3-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
 </li>
 </ol>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Why Do We Care?"><a tabindex="-1" href="#p-why-linearizations" title="Copy heading and permalink for Paragraphs: Why Do We Care?" aria-label="Copy heading and permalink for Paragraphs: Why Do We Care?">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#p-why-linearizations" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
 </section>
-<section class="paragraphs" id="prob-sqrt-linearization"><h2 class="heading"><span class="title">Problem 2.</span></h2>
-<div class="para" id="prob-sqrt-linearization-2">We’ll focus on the first of these uses of linear approximation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-sqrt-linearization-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="day-14-notes-4-2">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-14-notes-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="day-14-notes-5">
+<section class="paragraphs" id="prob-sqrt-linearization">
+<div class="para" id="prob-sqrt-linearization-1">
+<dfn class="terminology">Problem 2</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-sqrt-linearization-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-sqrt-linearization-2">We’ll focus on the first of these uses of linear approximation.<div class="workspace" data-space="0.12in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-sqrt-linearization-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <ol class="lower-alpha" style="list-style: ptx-marker-1;" id="prob-sqrt-linearization-3">
 <li id="prob-sqrt-linearization-3-1">
 <div class="para" id="prob-sqrt-linearization-3-1-1">Find the linearization of <span class="process-math">\(f(x) = \sqrt{x}\)</span> with the center of approximation <span class="process-math">\(4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-sqrt-linearization-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="workspace" data-space="1.5in"></div>
+<div class="workspace" data-space="1.8in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#prob-sqrt-linearization-3-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
 </li>
 <li id="prob-sqrt-linearization-3-2">
 <div class="para" id="prob-sqrt-linearization-3-2-1">Use your linearization to approximate <span class="process-math">\(\sqrt{4.5}\text{.}\)</span> Note that <span class="process-math">\(\sqrt{4.5} \approx 2.1213\ldots\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-sqrt-linearization-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="workspace" data-space="1in"></div>
+<div class="workspace" data-space="1.2in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#prob-sqrt-linearization-3-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
 </li>
 <li id="prob-sqrt-linearization-3-3">
-<div class="para" id="prob-sqrt-linearization-3-3-1">Sketch a graph of <span class="process-math">\(\sqrt{x}\)</span> and use it to explain what you’re doing in parts (a) and (b).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-sqrt-linearization-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="prob-sqrt-linearization-3-3-1">Sketch a graph of <span class="process-math">\(\sqrt{x}\)</span> and use it to explain what you’re doing in parts (a) and (b).<div class="workspace" data-space="1.8in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-sqrt-linearization-3-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="prob-sqrt-linearization-3-3-2">c-i) Is your approximation an overestimate or underestimate of <span class="process-math">\(\sqrt{4.5}\text{?}\)</span> Why or why not?<div class="workspace" data-space="0.8in"></div>
+<div class="para" id="prob-sqrt-linearization-3-3-2">c-i) Is your approximation an overestimate or underestimate of <span class="process-math">\(\sqrt{4.5}\text{?}\)</span> Why or why not?<div class="workspace" data-space="1.0in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-sqrt-linearization-3-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="prob-sqrt-linearization-3-3-3">c-ii) Is your linearization useful in approximating <span class="process-math">\(\sqrt{25.5}\text{?}\)</span> Why or why not?<div class="workspace" data-space="0.8in"></div>
+<div class="para" id="prob-sqrt-linearization-3-3-3">c-ii) Is your linearization useful in approximating <span class="process-math">\(\sqrt{25.5}\text{?}\)</span> Why or why not?<div class="workspace" data-space="1.0in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-sqrt-linearization-3-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="workspace" data-space="1.4in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item c"><a tabindex="-1" href="#prob-sqrt-linearization-3-3" title="Copy heading and permalink for Item c" aria-label="Copy heading and permalink for Item c">🔗</a></div>
 </li>
 </ol>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Problem 2"><a tabindex="-1" href="#prob-sqrt-linearization" title="Copy heading and permalink for Paragraphs: Problem 2" aria-label="Copy heading and permalink for Paragraphs: Problem 2">🔗</a></div>
-</section></section><section class="onepage" id="day-14-notes-4">
-<section class="paragraphs" id="p-concavity-and-estimates"><h2 class="heading"><span class="title">Concavity and Over/Underestimates.</span></h2>
-<div class="para" id="p-concavity-and-estimates-2">Let’s take a quick detour based on this last question: we can always graph a function and its linearization to answer questions about what kind of estimate we’ve found. But there’s a better way!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-concavity-and-estimates-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#prob-sqrt-linearization" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<div class="para" id="day-14-notes-5-2">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-14-notes-5-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="day-14-notes-6">
+<section class="paragraphs" id="p-concavity-and-estimates">
+<div class="para" id="p-concavity-and-estimates-1">
+<dfn class="terminology">Concavity and Over/Underestimates</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-concavity-and-estimates-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="p-concavity-and-estimates-3">Remember that:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-concavity-and-estimates-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="p-concavity-and-estimates-2">Let’s take a quick detour based on this last question: we can always graph a function and its linearization to answer questions about what kind of estimate we’ve found. But there’s a better way!<div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-concavity-and-estimates-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-concavity-and-estimates-3">Remember that:<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-concavity-and-estimates-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <ul class="disc" id="p-concavity-and-estimates-4">
 <li id="p-concavity-and-estimates-4-1">
 <div class="para" id="p-concavity-and-estimates-4-1-1">The first derivative <span class="process-math">\(f'(x)\)</span> tells you whether <span class="process-math">\(f(x)\)</span> is <span class="fillin underline" role="img" aria-label="14-character blank" style="width: 6.363636363636363em;"></span> or <span class="fillin underline" role="img" aria-label="14-character blank" style="width: 6.363636363636363em;"></span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-concavity-and-estimates-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-concavity-and-estimates-4-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="p-concavity-and-estimates-4-2">
-<div class="para" id="p-concavity-and-estimates-4-2-1">The <span class="fillin underline" role="img" aria-label="10-character blank" style="width: 4.545454545454546em;"></span> derivative, <span class="fillin underline" role="img" aria-label="5-character blank" style="width: 2.272727272727273em;"></span>, tells you about the function’s <em class="emphasis">concavity</em>, that is, which way the graph curves. This information also helps you decide whether the linearization <span class="process-math">\(L(x)\)</span> is an under- or over-approximation of <span class="process-math">\(f(x)\text{.}\)</span> In particular:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-concavity-and-estimates-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="p-concavity-and-estimates-4-2-1">The <span class="fillin underline" role="img" aria-label="10-character blank" style="width: 4.545454545454546em;"></span> derivative, <span class="fillin underline" role="img" aria-label="5-character blank" style="width: 2.272727272727273em;"></span>, tells you about the function’s <em class="emphasis">concavity</em>, that is, which way the graph curves. This information also helps you decide whether the linearization <span class="process-math">\(L(x)\)</span> is an under- or over-approximation of <span class="process-math">\(f(x)\text{.}\)</span> In particular:<div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-concavity-and-estimates-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="p-concavity-and-estimates-4-2-2">Case 1: If <span class="process-math">\(f''(a) \gt 0\text{,}\)</span> <span class="process-math">\(f\)</span> is <span class="fillin underline" role="img" aria-label="22-character blank" style="width: 10em;"></span>, and therefore <span class="process-math">\(f(x) \gt L(x)\)</span> for <span class="process-math">\(x\)</span> near <span class="process-math">\(a\text{.}\)</span> In this case <span class="process-math">\(L(x)\)</span> yields an <span class="fillin underline" role="img" aria-label="22-character blank" style="width: 10em;"></span>.<div class="workspace" data-space="0.7in"></div>
+<div class="para" id="p-concavity-and-estimates-4-2-2">Case 1: If <span class="process-math">\(f''(a) \gt 0\text{,}\)</span> <span class="process-math">\(f\)</span> is <span class="fillin underline" role="img" aria-label="22-character blank" style="width: 10em;"></span>, and therefore <span class="process-math">\(f(x) \gt L(x)\)</span> for <span class="process-math">\(x\)</span> near <span class="process-math">\(a\text{.}\)</span> In this case <span class="process-math">\(L(x)\)</span> yields an <span class="fillin underline" role="img" aria-label="22-character blank" style="width: 10em;"></span>.<div class="workspace" data-space="0.75in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-concavity-and-estimates-4-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="p-concavity-and-estimates-4-2-3">Case 2: If <span class="process-math">\(f''(a) \lt 0\text{,}\)</span> <span class="process-math">\(f\)</span> is <span class="fillin underline" role="img" aria-label="22-character blank" style="width: 10em;"></span>, and therefore <span class="process-math">\(f(x) \lt L(x)\)</span> for <span class="process-math">\(x\)</span> near <span class="process-math">\(a\text{.}\)</span> In this case <span class="process-math">\(L(x)\)</span> yields an <span class="fillin underline" role="img" aria-label="22-character blank" style="width: 10em;"></span>.<div class="workspace" data-space="0.7in"></div>
+<div class="para" id="p-concavity-and-estimates-4-2-3">Case 2: If <span class="process-math">\(f''(a) \lt 0\text{,}\)</span> <span class="process-math">\(f\)</span> is <span class="fillin underline" role="img" aria-label="22-character blank" style="width: 10em;"></span>, and therefore <span class="process-math">\(f(x) \lt L(x)\)</span> for <span class="process-math">\(x\)</span> near <span class="process-math">\(a\text{.}\)</span> In this case <span class="process-math">\(L(x)\)</span> yields an <span class="fillin underline" role="img" aria-label="22-character blank" style="width: 10em;"></span>.<div class="workspace" data-space="0.75in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-concavity-and-estimates-4-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="p-concavity-and-estimates-4-2-4">Case 3: If <span class="process-math">\(f''(a) = 0\text{,}\)</span> we can’t determine the concavity at <span class="process-math">\(a\)</span> just from the second derivative. We’ll need to use other tools to figure out what’s happening.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-concavity-and-estimates-4-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.2in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-concavity-and-estimates-4-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 </ul>
-<div class="para" id="p-concavity-and-estimates-5">Let’s not forget that <span class="process-math">\(f''(x)\)</span> is the derivative of <span class="process-math">\(f'(x)\text{,}\)</span> and so tells us something about whether <span class="process-math">\(f'\)</span> is increasing or decreasing—all three functions are closely related. Here’s a helpful table to keep track!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-concavity-and-estimates-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="p-concavity-and-estimates-5">Let’s not forget that <span class="process-math">\(f''(x)\)</span> is the derivative of <span class="process-math">\(f'(x)\text{,}\)</span> and so tells us something about whether <span class="process-math">\(f'\)</span> is increasing or decreasing—all three functions are closely related. Here’s a helpful table to keep track!<div class="workspace" data-space="0.15in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-concavity-and-estimates-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="tabular-box natural-width"><table class="tabular">
 <tr>
@@ -460,14 +514,24 @@ f(x) \approx L(x) = \underline{\hspace{2in}},
 </table></div>
 <div class="para" id="p-concavity-and-estimates-7">And so on—to read this table, remember that the facts in each row are equivalent (X’s stand for no relevant information).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-concavity-and-estimates-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Concavity and Over/Underestimates"><a tabindex="-1" href="#p-concavity-and-estimates" title="Copy heading and permalink for Paragraphs: Concavity and Over/Underestimates" aria-label="Copy heading and permalink for Paragraphs: Concavity and Over/Underestimates">🔗</a></div>
-</section></section><section class="onepage" id="day-14-notes-5">
-<section class="paragraphs" id="prob-fractional-power-linearization"><h2 class="heading"><span class="title">Problem 3.</span></h2>
-<div class="para" id="prob-fractional-power-linearization-2">Answer the following:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-fractional-power-linearization-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#p-concavity-and-estimates" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<div class="para" id="day-14-notes-6-2">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-14-notes-6-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="day-14-notes-7">
+<section class="paragraphs" id="prob-fractional-power-linearization">
+<div class="para" id="prob-fractional-power-linearization-1">
+<dfn class="terminology">Problem 3</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-fractional-power-linearization-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-fractional-power-linearization-2">Answer the following:<div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-fractional-power-linearization-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <ol class="lower-alpha" style="list-style: ptx-marker-1;" id="prob-fractional-power-linearization-3">
 <li id="prob-fractional-power-linearization-3-1">
-<div class="para" id="prob-fractional-power-linearization-3-1-1">Find the linear approximation of <span class="process-math">\((8.01)^{4/3}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-fractional-power-linearization-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="prob-fractional-power-linearization-3-1-1">Find the linear approximation of <span class="process-math">\((8.01)^{4/3}\text{.}\)</span><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-fractional-power-linearization-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <ol class="lower-roman" style="list-style: ptx-marker-4;" id="prob-fractional-power-linearization-3-1-2">
 <li id="prob-fractional-power-linearization-3-1-2-1">
@@ -486,7 +550,7 @@ f(x) \approx L(x) = \underline{\hspace{2in}},
 <div class="para" id="prob-fractional-power-linearization-3-1-2-3-1">
 <em class="emphasis">(Exercise)</em> Find the linearization <span class="process-math">\(L(x)\)</span> of <span class="process-math">\(f(x)\)</span> at <span class="process-math">\(a\text{.}\)</span> <em class="emphasis">Hint: Use the formula for <span class="process-math">\(L(x)\text{.}\)</span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-fractional-power-linearization-3-1-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="workspace" data-space="1.8in"></div>
+<div class="workspace" data-space="1.9in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item a.iii"><a tabindex="-1" href="#prob-fractional-power-linearization-3-1-2-3" title="Copy heading and permalink for Item a.iii" aria-label="Copy heading and permalink for Item a.iii">🔗</a></div>
 </li>
 <li id="prob-fractional-power-linearization-3-1-2-4">
@@ -497,6 +561,7 @@ f(x) \approx L(x) = \underline{\hspace{2in}},
 <div class="autopermalink" aria-hidden="true" data-description="Item a.iv"><a tabindex="-1" href="#prob-fractional-power-linearization-3-1-2-4" title="Copy heading and permalink for Item a.iv" aria-label="Copy heading and permalink for Item a.iv">🔗</a></div>
 </li>
 </ol>
+<div class="workspace" data-space="0.25in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#prob-fractional-power-linearization-3-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
 </li>
 <li id="prob-fractional-power-linearization-3-2">
@@ -507,8 +572,12 @@ f(x) \approx L(x) = \underline{\hspace{2in}},
 <div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#prob-fractional-power-linearization-3-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
 </li>
 </ol>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Problem 3"><a tabindex="-1" href="#prob-fractional-power-linearization" title="Copy heading and permalink for Paragraphs: Problem 3" aria-label="Copy heading and permalink for Paragraphs: Problem 3">🔗</a></div>
-</section></section><div class="autopermalink" aria-hidden="true" data-description="Handout: Day 14: Section 3.11: Linear Approximation"><a tabindex="-1" href="#day-14-notes" title="Copy heading and permalink for Handout: Day 14: Section 3.11: Linear Approximation" aria-label="Copy heading and permalink for Handout: Day 14: Section 3.11: Linear Approximation">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#prob-fractional-power-linearization" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<div class="para" id="day-14-notes-7-2">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-14-notes-7-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><div class="autopermalink" aria-hidden="true" data-description="Handout: Day 14: Section 3.11: Linear Approximation"><a tabindex="-1" href="#day-14-notes" title="Copy heading and permalink for Handout: Day 14: Section 3.11: Linear Approximation" aria-label="Copy heading and permalink for Handout: Day 14: Section 3.11: Linear Approximation">🔗</a></div>
 </section>
 </div>
 <div id="ptx-content-footer" class="ptx-content-footer">
