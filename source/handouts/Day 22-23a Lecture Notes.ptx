@@ -20,15 +20,15 @@
       </p>
       
 
-      <sidebyside widths="54% 42%" margins="1% 1%" valign="top">
+      <sidebyside widths="54% 35%" margins="1% 1%" valign="top">
         <ol marker="i)">
-          <li workspace="0.2in">
+          <li workspace="1in">
             <p>The <fillin characters="10"/> of the secant line is the <fillin characters="20"/> rate of change.</p>
           </li>
-          <li workspace="0.2in">
+          <li workspace="1in">
             <p>The <fillin characters="10"/> of the tangent line is the <fillin characters="25"/> rate of change.</p>
           </li>
-          <li workspace="0.2in">
+          <li workspace="1in">
             <p>The <fillin characters="10"/> of the average rate of change is the instantaneous rate of change.</p>
           </li>
         </ol>
@@ -41,7 +41,7 @@
       </sidebyside>
 
       <p workspace="0.1in">
-        Today we want to see how secant and tangent lines relate to each other on the graph of a continuous and differentiable function. Let's start with a simple case and suppose <m>f(x)</m> is a function defined on <m>[a, b]</m> satisfying the following:
+        Today we want to see how secant and tangent lines relate to each other on the graph of a continuous and differentiable function. Suppose <m>f(x)</m> is a function defined on <m>[a, b]</m> satisfying the following:
       </p>
       <p workspace="0.08in"><term>Condition 1:</term> <m>f</m> is <fillin characters="30"/> on the closed interval <m>[a, b]</m>,</p>
       <p workspace="0.08in"><term>Condition 2:</term> <m>f</m> is <fillin characters="30"/> on the open interval <m>(a, b)</m>, and</p>
@@ -352,7 +352,10 @@
         Geometrically, under these two conditions, there must be at least one number <m>c</m> inside the interval
       </p>
       <p workspace="0.15in">
-        where the <fillin characters="6"/> of the <fillin characters="25"/> is equal to the <fillin characters="6"/> of the <fillin characters="25"/> passing through the endpoints.
+        where the <fillin characters="6"/> of the <fillin characters="30"/> is equal to 
+      </p>
+      <p workspace="0.15in">
+         the <fillin characters="6"/> of the <fillin characters="30"/> passing through the endpoints.
       </p>
     </paragraphs>
     <p workspace="stretch"/>
