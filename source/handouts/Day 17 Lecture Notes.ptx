@@ -17,27 +17,18 @@
       <p workspace="0.08in">
         <term>Explicit vs. Implicit Differentiation</term>
       </p>
-      <p workspace="0.06in">
-        What are we doing when we take derivatives?
-      </p>
-      <p workspace="1.15in">
-        We differentiate functions that look like <m>y = f(x)</m> to find <m>\displaystyle \frac{dy}{dx}</m> (equivalently written as <m>\displaystyle \frac{d}{dx} y</m>, <m>\displaystyle \frac{d}{dx} f(x)</m>, <m>f'(x)</m>, or <m>y'</m>). For example: Find <m>\displaystyle \frac{dy}{dx}</m>, where <m>y = f(x) = 2^x - x^2 + 1</m>.
-      </p>
-    </paragraphs>
-
-    <paragraphs xml:id="prob-chain-rule-unspecified-fn">
-      <p workspace="0.08in">
-        <term>Problem 1</term>
-      </p>
-      <p workspace="1.15in">
-        Use the Chain Rule to find <m>g'(x)</m>, where <m>g(x) = \bigl(f(x)\bigr)^3</m> for an unspecified differentiable function <m>f(x)</m>.
-      </p>
-      <p workspace="1.05in">
-        But what if we treat <m>y</m> as a function of <m>x</m>, so <m>y = f(x)</m>? Then this problem is equivalent to finding <m>\displaystyle \frac{d}{dx}(y^3)</m>. Let's re-examine the problem using this notation.
-      </p>
-      <p workspace="0.18in">
-        This is really the idea of <fillin characters="24"/>: We want to find the <fillin characters="26"/> (or derivative) of an expression, but one variable is NOT written <fillin characters="16"/> as a function of the other variable. For example:
-      </p>
+      <ul>
+        <li workspace="1.05in">
+          <p>
+            <term>Explicit Function:</term> When an equation is solved for <m>y</m>, such as <m>y = f(x) = 2^x - x^2 + 1</m>, <m>y</m> is defined <em>explicitly</em> in terms of <m>x</m>, and we differentiate directly to find <m>\displaystyle \frac{dy}{dx}</m>.
+          </p>
+        </li>
+        <li workspace="0.15in">
+          <p>
+            <term>Implicit Relation:</term> When <m>y</m> is not isolated—such as in <m>x^2 + y^2 = 25</m>—the equation defines <m>y</m> <em>implicitly</em> in terms of <m>x</m> (locally near a point). Finding <m>\displaystyle \frac{dy}{dx}</m> in this setting is called <fillin characters="24"/>.
+          </p>
+        </li>
+      </ul>
     </paragraphs>
 
     <paragraphs xml:id="prob-circle-tangent">
