@@ -126,13 +126,12 @@
               \end{tikzpicture}
             </latex-image>
           </image>
-          <p workspace="1in"><term><fillin characters="10"/> Function:</term></p>
-          <p workspace="1in">Geometrically: Symmetric about </p>
-             <p workspace="1in"> <m>\hspace{1in}</m> <fillin characters="20"/>. </p>
-    
-          <p>Algebraically: Satisfies </p>
-            <p>Algebraically: <m>f(-x) =</m> <fillin characters="6"/>. Indeed,</p>
-        </stack>
+         <p workspace="0.5in"><term><fillin characters="6"/> Function:</term></p>
+          <p workspace="0.5in">Geometrically: Symmetric about </p>
+            <p> <m>\hspace{0.5in}</m> <fillin characters="20"/>. </p>
+           <p workspace="0.5in">Algebraically: Satisfies </p>
+            <p><m>f(-x) =</m> <fillin characters="8"/>. Indeed,</p>
+            </stack>
 
         <stack>
           <image>
@@ -154,11 +153,11 @@
               \end{tikzpicture}
             </latex-image>
           </image>
-          <p workspace="1in"><term><fillin characters="6"/> Function:</term></p>
-          <p workspace="1in">Geometrically: Symmetric about </p>
-            <p workspace="1in"> <m>\hspace{1in}</m> <fillin characters="20"/>. </p>
-           <p>Algebraically: Satisfies </p>
-            <p>Algebraically: <m>f(-x) =</m> <fillin characters="6"/>. Indeed,</p>
+          <p workspace="0.5in"><term><fillin characters="6"/> Function:</term></p>
+          <p workspace="0.5in">Geometrically: Symmetric about </p>
+            <p> <m>\hspace{0.5in}</m> <fillin characters="20"/>. </p>
+           <p workspace="0.5in">Algebraically: Satisfies </p>
+            <p><m>f(-x) =</m> <fillin characters="8"/>. Indeed,</p>
         </stack>
       </sidebyside>
     </paragraphs>
@@ -265,10 +264,10 @@
   <!-- PAGE 4 -->
   <page>
     <paragraphs xml:id="prob-symmetry-sketch-cont">
-<p workspace="0.08in">
-        <term>Curve Sketching Procedure:</term> Before completing part c), let's recap the procedure for sketching <m>y = f(x)</m>:
-    
-      </p>
+       <p workspace="0.01in">
+  <term>Curve Sketching Procedure:</term> Before part c), let's recap how to sketch <m>y = f(x)</m>:
+</p>
+      
        <p workspace="0.04in"><term>Step 1:</term> Identify the domain of <m>f</m> and any symmetries the curve may have.</p>
       <p workspace="0.04in"><term>Step 2:</term> Use <m>f'</m> to find critical points, where <m>f</m> increases or decreases, and local extrema.</p>
       <p workspace="0.04in"><term>Step 3:</term> Use <m>f''</m> to find inflection points and where <m>f</m> is concave up or down.</p>
