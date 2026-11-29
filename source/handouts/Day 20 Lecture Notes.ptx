@@ -48,10 +48,10 @@
     <paragraphs xml:id="p-inflection-points-definition">
      
       <p workspace="0.01in">
-        Also, the <fillin characters="10"/> derivative allows us to locate <fillin characters="15"/> points<mdash/>the candidates for <fillin characters="15"/> extrema. We then classify each critical point as a local maximum, local minimum, or neither using the <fillin characters="55"/> Test.
+        Also, the <fillin characters="6"/> derivative allows us to locate <fillin characters="15"/> points<mdash/>the candidates for <fillin characters="15"/> extrema. We then classify each critical point as a local maximum, local minimum, or neither using the <fillin characters="55"/> Test.
       </p>
       <p workspace="0.01in">
-        Now, the <fillin characters="10"/> derivative allows us to locate candidates for <fillin characters="30"/> points.
+        Now, the <fillin characters="6"/> derivative allows us to locate candidates for <fillin characters="28"/> points.
       </p>
       <p workspace="0.01in">
         <term>Definition:</term> A point <m>\bigl(c, f(c)\bigr)</m> where the graph of <m>f(x)</m> has <fillin characters="40"/> <m>\hspace{2in}</m> and where <fillin characters="40"/> is a <em>point of inflection</em>.
@@ -88,7 +88,7 @@
      
       </p>
     
-      <sidebyside widths="35% 40%" margins="2% 2%" valign="top">
+      <sidebyside widths="35% 45%" margins="2% 2%" valign="top">
         <image source="pictures/sec44pic7.png">
           <shortdescription>
             First curve-sketching graph for identifying roots, critical points, and points of inflection.
