@@ -4138,7 +4138,7 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Day 18: Section 3.10: Related Rates",
-  "body": " Day 18: Section 3.10: Related Rates    Last Time: We learned how to use implicit differentiation to differentiate with respect to different variables, particularly to find the derivatives of logarithmic functions.   Today: We want to use implicit differentiation to solve related rates problems.       Problem 1 (Warm-Up)   Let's start with a quick warm-up problem to remind ourselves how implicit differentiation works. (We may skip this problem if it was already discussed on Monday.)     Differentiate both sides of the equation with respect to , where and are functions of .    Find , where and are functions of .       What Are Related Rates Problems?    Related Rates problems are application problems that involve .    Solving a related rates problem relies heavily on after setting up the problem using algebra, geometry, trigonometry, etc.    In particular, let's remember that any derivative measures the (instantaneous) rate of change of with respect to , so finding rates of change is really just finding .    We'll deal almost entirely with finding rates of change as time passes, or derivatives with respect to .    Here's an example of a problem we might look at:   Problem 2: As a metal cube is heated, its side length expands at a constant rate of . How fast is the volume of the cube increasing when its side length is ?     Identify the Type of Problem Checkpoint   Select either Option 1 or Option 2 below. The problem asks: How fast is the volume of the cube increasing when its side length is ? Does this mean:   Option 1: Find the volume when its side length is    Option 2: Find the rate of change of the volume when its side length is          Problem 2   As a metal cube is heated, its side length expands at a constant rate of . How fast is the volume of the cube increasing when its side length is ?     Related Rates Strategy   Before we dive in, let's write down a general strategy for solving this type of problem there tend to be a lot of steps, so staying organized is key.   Step 1) Draw a of the overall situation. Label quantities with numbers and changing over time quantities with .   Step 2) Identify your (finding the rate of change of which at a instant) and any rates of change in the problem.   Step 3) Write an that relates the variables  we really want . You should not include any rates in this step!     3.1 (Useful Hint): You may have to combine two or more equations to get a single equation that relates the variable whose rate to the variables whose rates .     Step 4)   your equation from Step 3) with respect to  to find an equation involving rates.   Step 5)  the given information, including any values from the specific instant, and for the unknown rate! Include units in your answer.          Problem 2 (Walkthrough)   Let's work through these steps in Problem 2. Here's the statement again:  As a metal cube is heated, its side length expands at a constant rate of . How fast is the volume of the cube increasing when its side length is ?   Step 1: Draw a and label and .   Step 2: Identify your :   Find when .  Given rate(s) of change in the problem:    Step 3: Relate the variable whose rate to the variable(s) whose rate(s) are .   Step 4: Implicitly differentiate with respect to .   Step 5: Plug in and solve! Include units in your answer.   There are different pictures that will show up in different related rates problems, and different formulas we'll need to use for the setup this is where being careful in our physical interpretation of the problem is really important. The best way to get good at these is to do lots of practice until the strategy and steps become your own! Let's try a few more.         Problem 3   Ryan is parked feet away from the side of I-75 with their radar gun, patrolling for speeding cars. A Tesla zips by quickly in the left lane, and the batteries in Ryan's radar gun die so they can't get a reading of the car's speed. Using the dashboard camera, they can determine that a few seconds later, the angle between Ryan, the Tesla, and the straight road is and changing at a rate of radians per minute. How fast is the Tesla driving at this instant?   Step 1: Draw a and label and .   Step 2: Identify your :   Find when .  Given rate(s) of change in the problem:    Step 3: Relate the variable whose rate to the variable(s) whose rate(s) are .   Step 4: Implicitly differentiate with respect to .   Step 5: Plug in and solve! Include units in your answer.          Problem 4 (Preview)   An oil tank in the shape of an inverted cone has a height of m and a radius of m. When the oil is m deep, the tank is leaking oil from the tip at a rate of per day. How quickly is the depth of the oil in the tank decreasing at this moment?   Step 1: Draw a and label and .   Step 2: Identify your :   Find when .  Given rate(s) of change in the problem:    Step 3: Relate the variable whose rate to the variable(s) whose rate(s) are .   Step 4: Implicitly differentiate with respect to .   Step 5: Plug in and solve! Include units in your answer.   Remember, these problems take practice! Keep working on them and looking for patterns they all follow the same basic framework, which is the 5-step strategy.     "
+  "body": " Day 18: Section 3.10: Related Rates    Last Time: We learned how to use implicit differentiation to differentiate with respect to different variables, particularly to find the derivatives of logarithmic functions.   Today: We want to use implicit differentiation to solve related rates problems.       Problem 1 (Warm-Up)   Let's start with a quick warm-up problem to remind ourselves how implicit differentiation works. (We may skip this problem if it was already discussed.)     Differentiate both sides of the equation with respect to , where and are functions of .    Find , where and are functions of .       What Are Related Rates Problems?    Related Rates problems are application problems that involve .    Solving a related rates problem relies heavily on after setting up the problem using algebra, geometry, trigonometry, etc.    In particular, let's remember that any derivative measures the (instantaneous) rate of change of with respect to , so finding rates of change is really just finding .    We'll deal almost entirely with finding rates of change as time passes, or derivatives with respect to .    Here's an example of a problem we might look at:   Problem 2: As a metal cube is heated, its side length expands at a constant rate of . How fast is the volume of the cube increasing when its side length is ?     Identify the Type of Problem Checkpoint   Select either Option 1 or Option 2 below. Based on the context of the problem and its question: How fast is the volume of the cube increasing when its side length is ? We aim to   Option 1: Find the volume when its side length is    Option 2: Find the rate of change of the volume with respect to time when its side length is         Problem 2   As a metal cube is heated, its side length expands at a constant rate of . How fast is the volume of the cube increasing when its side length is ?  Previously, we identified Problem 2 as an example of Related Rates. Now, to solve the problem, it will be helpful to keep in mind a step-by-step strategy below, as we have seen many of similar strategies in other topics throughout the course.     Related Rates Strategy    Step 1) Draw a of the situation. Label quantities with numbers and changing over time quantities with .   Step 2) Identify your (finding the rate of change of which at a instant) and any rates of change in the problem. Use the derivative notation here.   Step 3) Write an that relates the variables  . You should not include any rates in this step!     3.1 (Useful Hint): You may have to combine two equations to get a single equation that relates the variable whose rate to the variables whose rates .     Step 4)   your equation from Step 3) with respect to  to find an equation involving rates.   Step 5)  the given information, including any values from the specific instant, and for the unknown rate! Include units in your answer.          Problem 2 (Walkthrough)   Let's work through these 5-step strategy in Problem 2. Here's the statement again:  As a metal cube is heated, its side length expands at a constant rate of . How fast is the volume of the cube increasing when its side length is ?   Step 1: Draw an picture and label and .   Step 2: Identify your . Use the derivative notation here.:   Find when .  Given rate(s) of change in the problem:    Step 3: Relate the variable whose rate to the variable(s) whose rate(s) are .   Step 4:  . differentiate with respect to .   Step 5: Plug in and .! Include units in your answer.   There are different pictures that will show up in different related rates problems, and different formulas we'll need to use for the setup this is where being careful in our physical interpretation of the problem is really important.  The best way to get good at these is to do lots of practice until the strategy and steps become your own! Let's try a few more.        Problem 3   Ryan is parked feet away from the side of I-75 with their radar gun, patrolling for speeding cars. A Tesla zips by quickly in the left lane, and the batteries in Ryan's radar gun die so they can't get a reading of the car's speed. Using the dashboard camera, they can determine that a few seconds later, the angle between Ryan, the Tesla, and the straight road is and changing at a rate of radians per minute. How fast is the Tesla driving at this instant?   Step 1: Draw an picture and label and .   Step 2: Identify your . Use derivative notation here:   Find when .  Given rate(s) of change in the problem:    Step 3: Relate the variable whose rate to the variable(s) whose rate(s) are .   Step 4:  differentiate with respect to .   Step 5: Plug in and ! Include units in your answer.          Problem 4 (Preview)   An oil tank in the shape of an inverted cone has a height of m and a radius of m. When the oil is m deep, the tank is leaking oil from the tip at a rate of per day. How quickly is the depth of the oil in the tank decreasing at this moment?   Step 1: Draw an picture and label and .   Step 2: Identify your . Use derivative notation here:   Find when .  Given rate(s) of change in the problem:    Step 3: Relate the variable whose rate to the variable(s) whose rate(s) are .   Step 4:  differentiate with respect to .   Step 5: Plug in and ! Include units in your answer.   Remember, these problems take practice! Keep working on them and looking for patterns they all follow the same basic framework, which is the 5-step strategy.    "
 },
 {
   "id": "day-18-notes-2-1",
@@ -4240,13 +4240,22 @@ var ptx_lunr_docs = [
   "body": "Related Rates Strategy "
 },
 {
+  "id": "p-related-rates-strategy-2",
+  "level": "2",
+  "url": "day-18-notes.html#p-related-rates-strategy-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 1) "
+},
+{
   "id": "p-related-rates-strategy-3",
   "level": "2",
   "url": "day-18-notes.html#p-related-rates-strategy-3",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
-  "body": "Step 1) "
+  "body": "Step 2) "
 },
 {
   "id": "p-related-rates-strategy-4",
@@ -4255,39 +4264,30 @@ var ptx_lunr_docs = [
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
-  "body": "Step 2) "
-},
-{
-  "id": "p-related-rates-strategy-5",
-  "level": "2",
-  "url": "day-18-notes.html#p-related-rates-strategy-5",
-  "type": "Paragraph (with a defined term)",
-  "number": "",
-  "title": "",
   "body": "Step 3) "
 },
 {
-  "id": "p-related-rates-strategy-6-1-1",
+  "id": "p-related-rates-strategy-5-1-1",
   "level": "2",
-  "url": "day-18-notes.html#p-related-rates-strategy-6-1-1",
+  "url": "day-18-notes.html#p-related-rates-strategy-5-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "3.1 (Useful Hint): "
 },
 {
-  "id": "p-related-rates-strategy-7",
+  "id": "p-related-rates-strategy-6",
   "level": "2",
-  "url": "day-18-notes.html#p-related-rates-strategy-7",
+  "url": "day-18-notes.html#p-related-rates-strategy-6",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "Step 4) "
 },
 {
-  "id": "p-related-rates-strategy-8",
+  "id": "p-related-rates-strategy-7",
   "level": "2",
-  "url": "day-18-notes.html#p-related-rates-strategy-8",
+  "url": "day-18-notes.html#p-related-rates-strategy-7",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
