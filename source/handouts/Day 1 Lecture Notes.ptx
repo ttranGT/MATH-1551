@@ -137,6 +137,8 @@
         <li workspace="3in">
           <p>How would you describe the upper half of the circle algebraically?</p>
         </li>
+         <li workspace="3in">
+            </li>
       </ol>
     </paragraphs>
 
@@ -170,10 +172,11 @@
       <p workspace="6in">
         Find the domains of <m>f(x)=\ln(x+1)</m> and <m>g(x) = \dfrac{1}{\sqrt{4-x^2}}</m>.
       </p>
+      <p workspace="6in">   </p>
     </paragraphs>
 
     <paragraphs xml:id="p-ranges-and-graphs">
-      <p workspace="0.1in">
+      <p>
         <term>Ranges and Graphs</term>
       </p>
       <ol marker="i)">
@@ -289,7 +292,7 @@
               Graph of an S-shaped cubic curve passing through (-1,-1), the origin (0,0) with a horizontal inflection point, and (1,1), decreasing into quadrant three and increasing into quadrant one.
             </shortdescription>
             <latex-image>
-              \begin{tikzpicture}[scale=0.35]
+              \begin{tikzpicture}[scale=0.3]
                 \draw[very thin, gray!30] (-2,-2.5) grid (2,2.5);
                 \draw[->, thick] (-2.3,0) -- (2.3,0) node[right, font=\scriptsize] {$x$};
                 \draw[->, thick] (0,-2.8) -- (0,2.8) node[above, font=\scriptsize] {$y$};
