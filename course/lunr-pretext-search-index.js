@@ -3976,7 +3976,7 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Day 17: Section 3.7: Implicit Differentiation",
-  "body": " Day 17: Section 3.7: Implicit Differentiation    Last Time: We learned how to differentiate trigonometric functions, and got a sneak peek of derivatives showing up in a non-mathematical context.   Today: We want to learn about implicit differentiation, how it's used, and how it helps us differentiate logarithmic functions.     Explicit vs. Implicit Differentiation  What are we doing when we take derivatives?  We differentiate functions that look like to find (equivalently written as , , , or ). For example: Find , where .    Problem 1  Use the Chain Rule to find , where for an unspecified differentiable function .  But what if we treat as a function of , so ? Then this problem is equivalent to finding . Let's re-examine the problem using this notation.  This is really the idea of : We want to find the (or derivative) of an expression, but one variable is NOT written as a function of the other variable. For example:    Problem 2  Consider the circle , pictured below. Find the equation of the tangent line to the circle at the point .    Circle of radius 5 centered at the origin (x^2 + y^2 = 25) with the point (4, -3) marked in the fourth quadrant and its tangent line drawn.      We can set up the equation using the point-slope formula:    We can finish this problem using the tools we already have. The function that gives us the lower half of the circle is Using the Chain Rule to differentiate, we can then find the slope of the tangent line.        But is there an easier way?        Problem 2 (cont.)  A circle is a simple, symmetric shape, so it would be nice if we could find a single equation for the slope of the tangent line at any point on the circle, without having to split it into top and bottom halves.   lets us do exactly that!  We can differentiate both sides of the equation with respect to , remembering that because is an function of , we must apply the whenever acts as the function of a composition.  Now, by plugging in our point , we can quickly find the slope of the tangent line and complete the problem.    Steps for Implicit Differentiation  So the main takeaway of implicit differentiation is that we can find the slopes of tangent lines to any curve, even if it is not the graph of a function! We just follow these steps:   Step 1: Choose to differentiate with respect to ; that is, choose the independent variable (like ) that appears in the denominator of the derivative operator (like ).   Step 2: Differentiate (both sides!) with respect to the chosen independent variable. Apply standard derivative rules (Product, Quotient, Chain), treating every dependent variable (like ) as an function and multiplying by its whenever it is differentiated.  Next, depending on what the problem asks for:    General Derivative Expression: Solve algebraically for the corresponding derivative symbol (like ).    Slope at a Specific Point: Substitute the given coordinates into your equation from Step 2 and solve for the slope (you do not need to isolate first!).      Problem 3    Graph of the Folium of Descartes x^3 + y^3 = (9\/2)xy showing its loop in the first quadrant and the point (1, 2) on the curve.    The curve , called the Folium of Descartes , was defined by Descartes in a doomed attempt to find a function his rival Fermat couldn't differentiate. Find the slope of the tangent line to this curve at .        Problem 4  The other thing implicit differentiation allows us to do is find the derivative of logarithmic functions. For example:  Find the derivative of .  We don't know how to differentiate this directly yet, but we can rewrite it exponentially as  .  Now differentiate implicitly with respect to !    Derivatives and Properties of Logarithmic Functions  The number was not special here (but is special): In general, for any constant base , where and ,   Since we are using logarithms, let's review a few key properties that help us rewrite logarithmic expressions:       However,      Problem 5 (Exercise)  Find the derivative of .    First approach: Use derivative rules directly.    Second approach: Simplify the function using logarithmic properties before applying derivative rules.        Problem 6  One other huge reason we care about implicit differentiation is that it helps us explore situations where we have equations that model quantities that change over time.  Let's practice differentiating some of those functions today, and we'll see next time where they come from.    Differentiate both sides of the equation with respect to , where and are functions of .    Find , where and are functions of .      "
+  "body": " Day 17: Section 3.7: Implicit Differentiation    Last Time: We learned how to differentiate trigonometric functions, and got a sneak peek of derivatives showing up in a non-mathematical context.   Today: We want to learn about implicit differentiation, how it's used, and how it helps us differentiate logarithmic functions.       Explicit vs. Implicit Differentiation   What are we doing when we take derivatives?  We differentiate functions that look like to find (equivalently written as , , , or ). For example: Find , where .     Problem 1   Use the Chain Rule to find , where for an unspecified differentiable function .  But what if we treat as a function of , so ? Then this problem is equivalent to finding . Let's re-examine the problem using this notation.  This is really the idea of : We want to find the (or derivative) of an expression, but one variable is NOT written as a function of the other variable. For example:     Problem 2   Consider the circle , pictured below. Find the equation of the tangent line to the circle at the point .    Circle of radius 5 centered at the origin (x^2 + y^2 = 25) with the point (4, -3) marked in the fourth quadrant and its tangent line drawn.      We can set up the equation using the point-slope formula:    We can finish this problem using the tools we already have. The function that gives us the lower half of the circle is Using the Chain Rule to differentiate, we can then find the slope of the tangent line.        But is there an easier way?           Problem 2 (cont.)   A circle is a simple, symmetric shape, so it would be nice if we could find a single equation for the slope of the tangent line at any point on the circle, without having to split it into top and bottom halves.   lets us do exactly that!  We can differentiate both sides of the equation with respect to , remembering that because is an function of , we must apply the whenever acts as the function of a composition.  Now, by plugging in our point , we can quickly find the slope of the tangent line and complete the problem.     Steps for Implicit Differentiation   So the main takeaway of implicit differentiation is that we can find the slopes of tangent lines to any curve, even if it is not the graph of a function! We just follow these steps:   Step 1: Choose to differentiate with respect to ; that is, choose the independent variable (like ) that appears in the denominator of the derivative operator (like ).   Step 2: Differentiate (both sides!) with respect to the chosen independent variable. Apply standard derivative rules (Product, Quotient, Chain), treating every dependent variable (like ) as an function and multiplying by its whenever it is differentiated.  Next, depending on what the problem asks for:    General Derivative Expression: Solve algebraically for the corresponding derivative symbol (like ).    Slope at a Specific Point: Substitute the given coordinates into your equation from Step 2 and solve for the slope (you do not need to isolate first!).           Problem 3     Graph of the Folium of Descartes x^3 + y^3 = (9\/2)xy showing its loop in the first quadrant and the point (1, 2) on the curve.    The curve , called the Folium of Descartes , was defined by Descartes in a doomed attempt to find a function his rival Fermat couldn't differentiate. Find the slope of the tangent line to this curve at .       Problem 4   The other thing implicit differentiation allows us to do is find the derivative of logarithmic functions. For example:  Find the derivative of .  We don't know how to differentiate this directly yet, but we can rewrite it exponentially as  .  Now differentiate implicitly with respect to !     Derivatives and Properties of Logarithmic Functions   The number was not special here (but is special): In general, for any constant base , where and ,   Since we are using logarithms, let's review a few key properties that help us rewrite logarithmic expressions:       However,           Problem 5 (Exercise)   Find the derivative of .    First approach: Use derivative rules directly.    Second approach: Simplify the function using logarithmic properties before applying derivative rules.       Problem 6   One other huge reason we care about implicit differentiation is that it helps us explore situations where we have equations that model quantities that change over time.  Let's practice differentiating some of those functions today, and we'll see next time where they come from.    Differentiate both sides of the equation with respect to , where and are functions of .    Find , where and are functions of .       "
 },
 {
   "id": "day-17-notes-2-1",
@@ -3995,6 +3995,132 @@ var ptx_lunr_docs = [
   "number": "",
   "title": "",
   "body": "Today: "
+},
+{
+  "id": "p-explicit-vs-implicit-intro-1",
+  "level": "2",
+  "url": "day-17-notes.html#p-explicit-vs-implicit-intro-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Explicit vs. Implicit Differentiation "
+},
+{
+  "id": "prob-chain-rule-unspecified-fn-1",
+  "level": "2",
+  "url": "day-17-notes.html#prob-chain-rule-unspecified-fn-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 "
+},
+{
+  "id": "prob-circle-tangent-1",
+  "level": "2",
+  "url": "day-17-notes.html#prob-circle-tangent-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 "
+},
+{
+  "id": "prob-circle-tangent-cont-1",
+  "level": "2",
+  "url": "day-17-notes.html#prob-circle-tangent-cont-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 (cont.) "
+},
+{
+  "id": "p-implicit-differentiation-steps-1",
+  "level": "2",
+  "url": "day-17-notes.html#p-implicit-differentiation-steps-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Steps for Implicit Differentiation "
+},
+{
+  "id": "p-implicit-differentiation-steps-3",
+  "level": "2",
+  "url": "day-17-notes.html#p-implicit-differentiation-steps-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 1: "
+},
+{
+  "id": "p-implicit-differentiation-steps-4",
+  "level": "2",
+  "url": "day-17-notes.html#p-implicit-differentiation-steps-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 2: "
+},
+{
+  "id": "p-implicit-differentiation-steps-6-1-1",
+  "level": "2",
+  "url": "day-17-notes.html#p-implicit-differentiation-steps-6-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "General Derivative Expression: "
+},
+{
+  "id": "p-implicit-differentiation-steps-6-2-1",
+  "level": "2",
+  "url": "day-17-notes.html#p-implicit-differentiation-steps-6-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Slope at a Specific Point: "
+},
+{
+  "id": "prob-folium-of-descartes-1",
+  "level": "2",
+  "url": "day-17-notes.html#prob-folium-of-descartes-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 "
+},
+{
+  "id": "prob-log-derivative-proof-1",
+  "level": "2",
+  "url": "day-17-notes.html#prob-log-derivative-proof-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 "
+},
+{
+  "id": "rule-logarithmic-derivatives-1",
+  "level": "2",
+  "url": "day-17-notes.html#rule-logarithmic-derivatives-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Derivatives and Properties of Logarithmic Functions "
+},
+{
+  "id": "prob-log-properties-differentiation-1",
+  "level": "2",
+  "url": "day-17-notes.html#prob-log-properties-differentiation-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 5 (Exercise) "
+},
+{
+  "id": "prob-time-dependent-implicit-1",
+  "level": "2",
+  "url": "day-17-notes.html#prob-time-dependent-implicit-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 6 "
 },
 {
   "id": "day-18-notes",
