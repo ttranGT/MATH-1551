@@ -93,8 +93,8 @@
       </p>
 
        <p workspace="0.2in">
-        Previously, we identified Problem 2 as an example of Related Rates. Now, to solve the problem, it will be helpful to keep in mind a step-by-step strategy below, as we have seen many of similar strategies in other topics throughout the course.   </p>
-    </paragraphs>
+  Previously, we identified Problem 2 as an example of Related Rates. Now, to solve the problem, it will be helpful to follow the step-by-step strategy below, just as we have used similar strategies in other topics throughout the course.
+</p>  </paragraphs>
 
     <paragraphs xml:id="p-related-rates-strategy">
       <p workspace="0.08in">
@@ -102,10 +102,10 @@
       </p>
      
       <p workspace="0.22in">
-        <term>Step 1)</term> Draw a <fillin characters="15"/> of the <fillin characters="10"/> situation. Label <fillin characters="15"/> quantities with numbers and changing over time quantities with <fillin characters="20"/>.
+        <term>Step 1)</term> Draw an <fillin characters="15"/> picture of the physical situation. Label <fillin characters="15"/> quantities with numbers and changing over time quantities with <fillin characters="20"/>.
       </p>
       <p workspace="0.22in">
-        <term>Step 2)</term> Identify your <fillin characters="10"/> (finding the rate of change of which <fillin characters="15"/> at a <fillin characters="15"/> instant) and any rates of change <fillin characters="12"/> in the problem. Use the derivative notation here.
+        <term>Step 2)</term> Identify your <fillin characters="10"/> (finding the rate of change of which <fillin characters="15"/> at a <fillin characters="15"/> instant) and any rates of change <fillin characters="12"/> in the problem. Use derivative notation here.
       </p>
       <p workspace="0.12in">
         <term>Step 3)</term> Write an <fillin characters="20"/> that relates <em>the variables</em> <fillin characters="30"/>. You should <em>not</em> include any rates in this step!
@@ -118,7 +118,7 @@
         </li>
       </ul>
       <p workspace="0.22in">
-        <term>Step 4)</term> <fillin characters="20"/> <fillin characters="30"/> your equation from Step 3) <em>with respect to</em> <fillin characters="14"/> to find an equation involving rates.
+        <term>Step 4)</term> <fillin characters="20"/> differentiate your equation from Step 3) <em>with respect to</em> <fillin characters="14"/> to find an equation involving rates.
       </p>
       <p>
         <term>Step 5)</term> <fillin characters="20"/> the given information, including any values from the specific instant, and <fillin characters="10"/> for the unknown rate! <em>Include units in your answer.</em>
@@ -140,10 +140,10 @@
         As a metal cube is heated, its side length expands at a constant rate of <m>0.5~\text{in/min}</m>. How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?
       </p>
       <p workspace="3in">
-        <term>Step 1:</term> Draw an <fillin characters="10"/> picture and label <fillin characters="14"/> and <fillin characters="14"/>.
+        <term>Step 1:</term> Draw an <fillin characters="10"/> picture and label <fillin characters="20"/> and <fillin characters="20"/>.
       </p>
       <p workspace="0.06in">
-        <term>Step 2:</term> Identify your <fillin characters="10"/>. Use the derivative notation here.:
+        <term>Step 2:</term> Identify your <fillin characters="10"/>. Use derivative notation here.:
       </p>
       <ul>
         <li workspace="0.08in"><p>Find <fillin characters="15"/> when <fillin characters="15"/>.</p></li>
@@ -153,7 +153,7 @@
         <term>Step 3:</term> Relate the variable <fillin characters="6"/> whose rate <fillin characters="30"/> to the variable(s) <fillin characters="6"/> whose rate(s) are <fillin characters="15"/>.
       </p>
       <p workspace="2in">
-        <term>Step 4:</term> <fillin characters="15"/>. differentiate with respect to <fillin characters="10"/>.
+        <term>Step 4:</term> <fillin characters="20"/> differentiate with respect to <fillin characters="10"/>.
       </p>
       <p workspace="3in">
         <term>Step 5:</term> Plug in and <fillin characters="10"/>.! <em>Include units in your answer.</em>
@@ -161,8 +161,8 @@
       <p>
         There are different pictures that will show up in different related rates problems, and different formulas we'll need to use for the setup<mdash/>this is where being careful in our physical interpretation of the problem is really important. 
       </p>
-       <p>
-        The best way to get good at these is to do lots of practice until the strategy and steps become your own! Let's try a few more.
+      <p>
+        Remember, these problems take practice! Keep working on them and looking for patterns<mdash/>they all follow the same basic framework, which is the 5-step strategy.
       </p>
     </paragraphs>
    
@@ -228,9 +228,7 @@
       <p workspace="1.1in">
         <term>Step 5:</term> Plug in and <fillin characters="15"/>! <em>Include units in your answer.</em>
       </p>
-      <p>
-        Remember, these problems take practice! Keep working on them and looking for patterns<mdash/>they all follow the same basic framework, which is the 5-step strategy.
-      </p>
+      
     </paragraphs>
   </page>
 </handout>
