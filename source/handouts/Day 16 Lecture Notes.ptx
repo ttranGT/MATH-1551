@@ -49,9 +49,18 @@
             There are also a few identities that will be helpful to remember:
             <md>
               <mrow>\sin^2(\theta) + \cos^2(\theta) \amp = \underline{\hspace{0.5in}}</mrow>
+              <mrow> </mrow>
+              <mrow> </mrow>
               <mrow>\tan^2(\theta) + 1 \amp = \underline{\hspace{1in}}</mrow>
-              <mrow>\tan(\theta) \amp = \frac{\underline{\hspace{1in}}}{\underline{\hspace{1in}}}, \quad \cot(\theta) = \frac{\underline{\hspace{1in}}}{\underline{\hspace{1in}}}</mrow>
-              <mrow>\csc(\theta) \amp = \frac{\underline{\hspace{1in}}}{\underline{\hspace{1in}}}, \quad \sec(\theta) = \frac{\underline{\hspace{1in}}}{\underline{\hspace{1in}}}</mrow>
+              <mrow> </mrow>
+              <mrow>\tan(\theta) \amp = \frac{\underline{\hspace{1in}}}{\underline{\hspace{1in}}}</mrow>
+              <mrow> </mrow>
+             <mrow>\cot(\theta) = \frac{\underline{\hspace{1in}}}{\underline{\hspace{1in}}}</mrow>
+              <mrow> </mrow>
+              <mrow>\csc(\theta) \amp = \frac{\underline{\hspace{1in}}}{\underline{\hspace{1in}}}</mrow>
+           <mrow> </mrow>
+              <mrow> \sec(\theta) = \frac{\underline{\hspace{1in}}}{\underline{\hspace{1in}}}</mrow>
+          
             </md>
           </p>
         </stack>
@@ -63,9 +72,11 @@
   <!-- PAGE 2 -->
   <page>
     <paragraphs xml:id="p-trig-unit-circle-review">
+       <term>Trigonometric  (cont.)</term>
       <p workspace="0.15in">
-        The unit circle, special triangles, and the ASTC (<q>All Students Take Calculus</q>) rule shown below can help organize and recall common values of <m>\sin(\theta)</m> and <m>\cos(\theta)</m>. We recommend reviewing these topics. While you are expected to know trigonometric values at key angles, you don't need to memorize the whole unit circle.
+        The unit circle, special triangles, and the ASTC (<q>All Students Take Calculus</q>) rule shown below can help organize and recall common values of <m>\sin(\theta)</m> and <m>\cos(\theta)</m>. 
       </p>
+
 
       <sidebyside widths="31% 31% 30%" valign="top">
         <image source="pictures/sec13pic7.png">
@@ -78,6 +89,12 @@
           <shortdescription>Four-quadrant ASTC chart indicating where All, Sine, Tangent, and Cosine functions are positive.</shortdescription>
         </image>
       </sidebyside>
+
+      <p workspace="0.15in">
+        We recommend reviewing these topics. While you are expected to know trigonometric values at key angles, you don't need to memorize the whole unit circle.
+      </p>
+
+
     </paragraphs>
     <p workspace="stretch"/>
   </page>
@@ -129,16 +146,16 @@
         </stack>
 
         <stack>
-          <p workspace="0.4in"><strong>a)</strong> Where is <m>\sin(x)</m> increasing/decreasing?</p>
-          <p workspace="0.4in"><strong>b)</strong> Where is <m>\cos(x)</m> positive/negative?</p>
-          <p workspace="0.4in"><strong>c)</strong> Where is <m>\sin(x)</m> concave up/concave down?</p>
-          <p workspace="0.4in"><strong>d)</strong> Where is <m>\cos(x)</m> increasing/decreasing?</p>
+          <p workspace="1in"><strong>a)</strong> Where is <m>\sin(x)</m> increasing/decreasing?</p>
+          <p workspace="1in"><strong>b)</strong> Where is <m>\cos(x)</m> positive/negative?</p>
+          <p workspace="1in"><strong>c)</strong> Where is <m>\sin(x)</m> concave up/concave down?</p>
+          <p workspace="1in"><strong>d)</strong> Where is <m>\cos(x)</m> increasing/decreasing?</p>
         </stack>
       </sidebyside>
 
       <sidebyside widths="48% 48%" valign="top">
-        <p workspace="0.4in"><strong>e)</strong> Where does <m>\sin(x)</m> have horizontal tangent lines?</p>
-        <p workspace="0.4in"><strong>f)</strong> Where does <m>\cos(x)</m> have roots?</p>
+        <p workspace="1in"><strong>e)</strong> Where does <m>\sin(x)</m> have horizontal tangent lines?</p>
+        <p workspace="1in"><strong>f)</strong> Where does <m>\cos(x)</m> have roots?</p>
       </sidebyside>
 
       <p workspace="0.08in">
@@ -146,18 +163,20 @@
       </p>
       <p>
         Let's use the limit definition of the derivative to do that:
-        <me>\frac{d}{dx}\sin(x) = \lim_{h \to 0}\frac{\underline{\hspace{2in}}}{\underline{\hspace{2in}}}</me>
+        <me>\frac{d}{dx}\sin(x) = </me> <fillin characters="30"/>
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 4 -->
   <page>
     <paragraphs xml:id="p-sin-cos-tan-derivation">
+      <p workspace="0.08in">
+        <term>Derivatives of Sine/Cosine/Tangent</term>
+      </p>
       <p workspace="0.1in">
         Evaluating this limit relies on the following trigonometric identity and special limits:
-        <me>\sin(A+B) = \sin(A)\cos(B) + \cos(A)\sin(B), \quad \lim_{x \to 0} \frac{\cos(x)-1}{x} = 0, \quad \text{and} \quad \lim_{x \to 0} \frac{\sin(x)}{x} = 1.</me>
+        <me>\sin(A+B) = \sin(A)\cos(B) + \cos(A)\sin(B), \lim_{x \to 0} \frac{\cos(x)-1}{x} = 0, \text{and} \lim_{x \to 0} \frac{\sin(x)}{x} = 1.</me>
       </p>
       <p workspace="0.1in">
         (The full algebraic proof is omitted. You do not need to know how to carry out this derivation on assessments.)
@@ -172,16 +191,15 @@
         We previously know that <m>\sin(x)</m> and <m>\cos(x)</m> have a wave-like shape. By applying transformations, such as shifting by <m>\pi/2</m> and reflecting over the <m>x</m>-axis, we get the following:
         <me>\cos(x) = \sin(x+\pi/2) \quad \text{and} \quad \sin(x) = -\cos(x+\pi/2)</me>
         Using the derivative of <m>\sin(x)</m> and the Chain Rule, we obtain
-        <me>\frac{d}{dx}\cos(x) = \underline{\hspace{3.5in}}.</me>
+        <me>\frac{d}{dx}\cos(x) = \underline{\hspace{5in}}.</me>
       </p>
-      <p workspace="1.8in">
+      <p workspace="4in">
         Knowing the derivatives of <m>\sin(x)</m> and <m>\cos(x)</m>, we can use the Quotient Rule to find the derivative of <m>\tan(x)</m>!
       </p>
       <p>
         The remaining three trigonometric functions (<m>\cot(x)</m>, <m>\sec(x)</m>, and <m>\csc(x)</m>) can also be written in terms of <m>\sin(x)</m> and <m>\cos(x)</m>, so we can find their derivatives using similar strategies (we'll omit that work for the sake of time, but it's a GREAT thing to try to work out if you want more practice<mdash/>you can do it!).
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 5 -->
@@ -227,7 +245,7 @@
         </row>
       </tabular>
 
-      <sidebyside widths="22% 22% 26% 24%" valign="top">
+      <sidebyside widths="25% 25%" valign="top">
         <tabular top="minor" left="minor" right="minor" bottom="minor">
           <col width="45%" halign="center"/>
           <col width="55%" halign="center"/>
@@ -261,6 +279,15 @@
             <cell><m>-\csc^2(x)</m></cell>
           </row>
         </tabular>
+
+      
+
+        
+      </sidebyside>
+
+      <sidebyside widths="30% 30%" valign="top">
+       
+
 
         <tabular top="minor" left="minor" right="minor" bottom="minor">
           <col width="42%" halign="center"/>
@@ -309,59 +336,60 @@
   </page>
 
   <!-- PAGE 6 -->
-  <page>
-    <paragraphs xml:id="p-rates-of-change-day16">
+    <page>
+    <paragraphs xml:id="d-rates-of-change-intro">
       <p workspace="0.08in">
-        <term>Derivatives as Rates of Change</term>
+        <term>(Preview) Derivatives as Rates of Change</term>
       </p>
       <p workspace="0.06in">
         Let's finish today by taking a step back and thinking about an application of derivatives. The big idea here is that derivatives model the rates at which things change.
       </p>
-      <p workspace="0.08in">
+      <p workspace="0.06in">
         One of the real-world reasons people care about derivatives is that they help us relate tons of things to each other. For example, position, velocity, and acceleration:
         <md>
           <mrow>s(t) \amp \text{ gives an object's position at time } t</mrow>
+          <mrow> </mrow>
           <mrow>s'(t) = v(t) \amp \text{ gives the object's velocity at time } t</mrow>
+          <mrow> </mrow>
           <mrow>s''(t) = v'(t) = a(t) \amp \text{ gives the object's acceleration at time } t</mrow>
         </md>
       </p>
-      <p workspace="0.18in">
+      <p workspace="0.15in">
         <term>Notes:</term> Velocity is speed with direction. That is, <m>\text{speed} = \lvert\text{velocity}\rvert</m>, and the sign of a velocity tells you which direction your object is traveling.
       </p>
     </paragraphs>
 
-    <paragraphs xml:id="prob-dynamite-blast-day16">
+    <paragraphs xml:id="d-prob-dynamite-blast">
       <p workspace="0.08in">
-        <term>Problem 1</term>
+        <term>Problem 3</term>
       </p>
-      <p workspace="0.1in">
-        <em>(Note: This problem may have already been discussed on Monday.)</em> A dynamite blast blows a heavy rock straight up with an initial velocity of <m>10\text{ ft/s}</m>. It reaches a height of <m>s = 10t - t^2\text{ ft}</m> after <m>t</m> seconds.
+      <p workspace="0.08in">
+        A dynamite blast blows a heavy rock straight up with an initial velocity of <m>10\text{ ft/s}</m>. It reaches a height of <m>s = 10t - t^2\text{ ft}</m> after <m>t</m> seconds.
       </p>
 
-      <sidebyside widths="20% 74%" valign="top">
+      <sidebyside widths="18% 76%" valign="top">
         <image source="pictures/sec34fa24pic1.png">
           <shortdescription>
             Vertical trajectory diagram of a rock launched straight up from the ground, reaching a maximum height before falling back down.
           </shortdescription>
         </image>
         <stack>
-          <p workspace="1.35in">
+          <p workspace="2in">
             <strong>a)</strong> What are the velocity and acceleration of the rock at any time <m>t</m> during its flight (after the blast)?
           </p>
-          <p workspace="1.35in">
+          <p workspace="3in">
             <strong>b)</strong> When does the rock reach its highest point, and how high does it go?
           </p>
         </stack>
       </sidebyside>
 
-      <p workspace="1.5in">
+      <p workspace="3in">
         <strong>c)</strong> What are the velocity and speed of the rock when it is 16 ft above the ground on the way up? On the way down?
       </p>
-      <p workspace="1.2in">
+      <p>
         <strong>d)</strong> When does the rock hit the ground again?
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 7 -->
