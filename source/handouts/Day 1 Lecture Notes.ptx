@@ -213,89 +213,89 @@
         <li><p><m>y=|x|</m></p></li>
       </ol>
 
-      <sidebyside widths="40% 40%" margins="1% 1%">
-        <!-- Left Column: Graphs 1 (x^2) & 5 (ln(x)) -->
-        <stack>
-          <p>
-            <strong>Graph 1:</strong> <fillin characters="6"/><br/>
-            Domain: <fillin characters="14"/><br/>
-            Range: <fillin characters="14"/>
-          </p>
-          <image>
-            <shortdescription>
-              Graph of an upward-opening parabola with vertex at the origin (0,0) passing through (-1,1), (1,1), (-2,4), and (2,4).
-            </shortdescription>
-            <latex-image>
-              \begin{tikzpicture}[scale=0.25]
-                \draw[very thin, gray!30] (-3,-1) grid (3,4);
-                \draw[->, thin] (-3,0) -- (3,0);
-                \draw[->, thin] (0,-1) -- (0,4);
-                \draw[thick, blue!80!black, domain=-2:2, samples=60] plot (\x, {\x*\x});
-              \end{tikzpicture}
-            </latex-image>
-          </image>
+     <sidebyside widths="30% 30%" margins="6% 6%">
+  <!-- Left Column: Graphs 1 (x^2) & 5 (ln(x)) -->
+  <stack>
+    <p>
+      <strong>Graph 1:</strong> <fillin characters="6"/><br/>
+      Domain: <fillin characters="14"/><br/>
+      Range: <fillin characters="14"/>
+    </p>
+    <image>
+      <shortdescription>
+        Graph of an upward-opening parabola with vertex at the origin (0,0) passing through (-1,1), (1,1), (-2,4), and (2,4).
+      </shortdescription>
+      <latex-image>
+        \begin{tikzpicture}[scale=0.18]
+          \draw[very thin, gray!30] (-3,-1) grid (3,4);
+          \draw[->, thin] (-3,0) -- (3,0);
+          \draw[->, thin] (0,-1) -- (0,4);
+          \draw[thick, blue!80!black, domain=-2:2, samples=60] plot (\x, {\x*\x});
+        \end{tikzpicture}
+      </latex-image>
+    </image>
 
-          <p>
-            <strong>Graph 5:</strong> <fillin characters="6"/><br/>
-            Domain: <fillin characters="14"/><br/>
-            Range: <fillin characters="14"/>
-          </p>
-          <image>
-            <shortdescription>
-              Graph of an increasing curve staying entirely to the right of the y-axis, passing through (1,0) and (e,1), with a vertical asymptote along the negative y-axis.
-            </shortdescription>
-            <latex-image>
-              \begin{tikzpicture}[scale=0.25]
-                \draw[very thin, gray!30] (-1,-3) grid (4,2);
-                \draw[->, thin] (-1,0) -- (4,0);
-                \draw[->, thin] (0,-3) -- (0,2);
-                \draw[thick, blue!80!black, domain=0.06:4, samples=80] plot (\x, {ln(\x)});
-              \end{tikzpicture}
-            </latex-image>
-          </image>
-        </stack>
+    <p>
+      <strong>Graph 5:</strong> <fillin characters="6"/><br/>
+      Domain: <fillin characters="14"/><br/>
+      Range: <fillin characters="14"/>
+    </p>
+    <image>
+      <shortdescription>
+        Graph of an increasing curve staying entirely to the right of the y-axis, passing through (1,0) and (e,1), with a vertical asymptote along the negative y-axis.
+      </shortdescription>
+      <latex-image>
+        \begin{tikzpicture}[scale=0.18]
+          \draw[very thin, gray!30] (-1,-3) grid (4,2);
+          \draw[->, thin] (-1,0) -- (4,0);
+          \draw[->, thin] (0,-3) -- (0,2);
+          \draw[thick, blue!80!black, domain=0.05:4, samples=80] plot (\x, {ln(\x)});
+        \end{tikzpicture}
+      </latex-image>
+    </image>
+  </stack>
 
-        <!-- Right Column: Graphs 3 (e^x) & 7 (x^3) -->
-        <stack>
-          <p>
-            <strong>Graph 3:</strong> <fillin characters="6"/><br/>
-            Domain: <fillin characters="14"/><br/>
-            Range: <fillin characters="14"/>
-          </p>
-          <image>
-            <shortdescription>
-              Graph of an increasing exponential curve staying entirely above the x-axis, passing through (0,1) and (1,e), with a horizontal asymptote along the negative x-axis.
-            </shortdescription>
-            <latex-image>
-              \begin{tikzpicture}[scale=0.25]
-                \draw[very thin, gray!30] (-3,-1) grid (2,4);
-                \draw[->, thin] (-3,0) -- (2,0);
-                \draw[->, thin] (0,-1) -- (0,4);
-                \draw[thick, blue!80!black, domain=-3:1.4, samples=80] plot (\x, {exp(\x)});
-              \end{tikzpicture}
-            </latex-image>
-          </image>
+  <!-- Right Column: Graphs 3 (e^x) & 7 (x^3) -->
+  <stack>
+    <p>
+      <strong>Graph 3:</strong> <fillin characters="6"/><br/>
+      Domain: <fillin characters="14"/><br/>
+      Range: <fillin characters="14"/>
+    </p>
+    <image>
+      <shortdescription>
+        Graph of an increasing exponential curve staying entirely above the x-axis, passing through (0,1) and (1,e), with a horizontal asymptote along the negative x-axis.
+      </shortdescription>
+      <latex-image>
+        \begin{tikzpicture}[scale=0.18]
+          \draw[very thin, gray!30] (-3,-1) grid (2,4);
+          \draw[->, thin] (-3,0) -- (2,0);
+          \draw[->, thin] (0,-1) -- (0,4);
+          \draw[thick, blue!80!black, domain=-3:1.38, samples=80] plot (\x, {exp(\x)});
+        \end{tikzpicture}
+      </latex-image>
+    </image>
 
-          <p>
-            <strong>Graph 7:</strong> <fillin characters="6"/><br/>
-            Domain: <fillin characters="14"/><br/>
-            Range: <fillin characters="14"/>
-          </p>
-          <image>
-            <shortdescription>
-              Graph of an S-shaped cubic curve passing through (-1,-1), the origin (0,0) with a horizontal inflection point, and (1,1), decreasing into quadrant three and increasing into quadrant one.
-            </shortdescription>
-            <latex-image>
-              \begin{tikzpicture}[scale=0.2]
-                \draw[very thin, gray!30] (-2,-2.5) grid (2,2);
-                \draw[->, thin] (-2,0) -- (2,0);
-                \draw[->, thin] (0,-2.5) -- (0,2);
-                \draw[thick, blue!80!black, domain=-1.36:1.36, samples=80] plot (\x, {\x*\x*\x});
-              \end{tikzpicture}
-            </latex-image>
-          </image>
-        </stack>
-      </sidebyside>
+    <p>
+      <strong>Graph 7:</strong> <fillin characters="6"/><br/>
+      Domain: <fillin characters="14"/><br/>
+      Range: <fillin characters="14"/>
+    </p>
+    <image>
+      <shortdescription>
+        Graph of an S-shaped cubic curve passing through (-1,-1), the origin (0,0) with a horizontal inflection point, and (1,1), decreasing into quadrant three and increasing into quadrant one.
+      </shortdescription>
+      <latex-image>
+        \begin{tikzpicture}[scale=0.18]
+          \draw[very thin, gray!30] (-2,-2) grid (2,2);
+          \draw[->, thin] (-2,0) -- (2,0);
+          \draw[->, thin] (0,-2) -- (0,2);
+          \draw[thick, blue!80!black, domain=-1.26:1.26, samples=80] plot (\x, {\x*\x*\x});
+        \end{tikzpicture}
+      </latex-image>
+    </image>
+  </stack>
+</sidebyside>
     </paragraphs>
   </page>
   <!-- PAGE 5: Remaining Graphs 2 (sqrt(x)), 6 (cos(x)), 4 (|x|), 8 (sin(x)) & Problem 3 -->
