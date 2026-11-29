@@ -13,24 +13,22 @@
 
   <!-- PAGE 1 -->
   <page>
-    <paragraphs xml:id="p-antiderivative-definition">
-      <p workspace="0.12in">
-        <term>Definition: </term> A function <m>F(x)</m> is an <term>antiderivative</term> of <m>f(x)</m> if <m>\displaystyle \frac{d}{dx}\bigl(</m><fillin characters="6"/><m>\bigr) =</m> <fillin characters="6"/>.
-      </p>
-      <p workspace="0.12in">
-        <term>Question: </term> Is an antiderivative  of <m>f(x)</m> unqiue? If not, can we find all of them?
-      </p>
-       <p workspace="0.12in">
-        <term>Answer: </term> No, for an example, <m>F(x)+2</m> is also antiderivative of <m>f(x)</m>. Based on Corollary 2 of the Mean Value Theorem, all antiderivatives of <m>f(x)</m> are differ by a constant.
-      </p>
-      <p workspace="0.12in">
-        <term>Definition: </term>: We use the notation <q><m>\displaystyle \int f(x)\,dx</m></q> to represent <q><fillin characters="6"/> antiderivatives of <m>f(x)</m></q> or <q><fillin characters="16"/> antiderivative of <m>f(x)</m></q>. This is also called the <fillin characters="22"/> of <m>f(x)</m>.
-      </p>
-      <p workspace="0.2in">
-        In light of the definition and notation above, we have:
-        <me>\int f(x)\,dx = \underline{\hspace{0.5in}} + C, \quad \text{where } C \text{ is an arbitrary constant.}</me>
-      </p>
-    </paragraphs>
+    <p workspace="0.12in">
+  <term>Definition:</term> A function <m>F(x)</m> is an <term>antiderivative</term> of <m>f(x)</m> on an interval <m>I</m> if <m>\displaystyle \frac{d}{dx}\bigl(</m><fillin characters="6"/><m>\bigr) =</m> <fillin characters="6"/> for all <m>x</m> in <m>I</m>.
+</p>
+<p workspace="0.12in">
+  <term>Question:</term> Is an antiderivative of <m>f(x)</m> unique? If not, can we find all of them?
+</p>
+<p workspace="0.12in">
+  <term>Answer:</term> <fillin characters="6"/>—for example, if <fillin characters="6"/> is an antiderivative of <m>f(x)</m>, then <m>F(x) + 2</m> is also an antiderivative. By Corollary 2 of the Mean Value Theorem, any two antiderivatives of <m>f(x)</m> on an interval differ by a constant.
+</p>
+<p workspace="0.12in">
+  <term>Definition:</term> We use the notation <q><m>\displaystyle \int f(x)\,dx</m></q> to represent <q><fillin characters="6"/> antiderivatives of <m>f(x)</m></q> or <q><fillin characters="16"/> antiderivative of <m>f(x)</m></q>. This is also called the <fillin characters="22"/> of <m>f(x)</m>.
+</p>
+<p workspace="0.2in">
+  In light of the definition and notation above, we have:
+  <me>\int f(x)\,dx = \underline{\hspace{0.5in}} + C, \quad \text{where } C \text{ is an arbitrary constant.}</me>
+</p>
 
     <paragraphs xml:id="prob-antiderivative-checkpoint">
       <p workspace="0.08in">
