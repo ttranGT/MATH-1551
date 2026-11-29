@@ -4858,7 +4858,7 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Day 21: Curve Sketching (Part II)",
-  "body": " Day 21: Curve Sketching (Part II)    Last Time: We revisited concavity to study inflection points and reviewed how to extract important features of graphs from first and second derivatives.   Today: We will also pick up another tool that can be really helpful when it applies: the idea of symmetry .       Definition: A mathematical object has a symmetry if it remains after undergoing a transformation, such as a reflection or a rotation. For example,     Symmetric isosceles triangle centered on a vertical axis of reflection, illustrating that reflecting across the axis maps the triangle directly back onto itself.     Figure 1: Reflecting across the axis maps the object directly back onto itself.      Asymmetric triangle to the left of a vertical axis of reflection mapped to a dashed mirror-image triangle on the right, showing a distinct object in a different position.     Figure 2: Reflecting across the axis creates a distinct object in a different position.            Even\/Odd Functions and Their Symmetries   Applying these geometric ideas to functions, there are two primary symmetries a function's graph can have:    An even function  satisfies the algebraic condition  .  Graphically, its graph is unchanged under reflection across . That is, it is symmetric about .    An odd function  satisfies the algebraic condition  .  Graphically, its graph is unchanged after a rotation about . That is, it is symmetric about .       Graph of y = x^2 showing symmetric points (-x, y) and (x, y) reflected across the y-axis.    Function:  Geometrically: Symmetric about .  Algebraically: Satisfies  . Indeed,     Graph of y = x^3 showing symmetric points (-x, -y) and (x, y) rotated 180 degrees about the origin.    Function:  Geometrically: Symmetric about .  Algebraically: Satisfies  . Indeed,           Why Is Symmetry Helpful in Curve Sketching?   Identifying whether a function is even or odd streamlines the entire curve sketching process:     Cuts the work in half: You can just sketch the left or right half of the graph and then reflect it across the -axis (even) or rotate it about the origin (odd) to complete the curve.       Graph of y = x^2 with a solid curve for x greater than or equal to 0 and a dashed reflected curve for x less than 0.    Even Function     Graph of y = x^3 with a solid curve for x greater than or equal to 0 and a dashed rotated curve for x less than 0.    Odd Function     Domain and Symmetry:    A function's domain is about if is in the domain whenever is.  If the domain is symmetric about (e.g., or ), the function is .      Problem 1: We'd like to get an accurate graph of . Use the steps below to analyze and sketch its graph.    What is the domain of ?    Does have any useful symmetry?    Now analyze the function on and sketch that half of the graph, and then use symmetry to complete the rest.          Before completing part c), let's recap the procedure for sketching :  Step 1: Identify the domain of and any symmetries the curve may have.  Step 2: Use to find critical points, where increases or decreases, and local extrema.  Step 3: Use to find inflection points and where is concave up or down.  Step 4: Identify any asymptotes and - and -intercepts.  Step 5: Sketch the curve (using symmetry from Step 1 if applicable).   Problem 1c (cont.)   We'd like to get an accurate graph of .   c) Now analyze the function on and sketch that half of the graph, and then use symmetry to complete the rest.   Step 2: Use to find critical points, where increases or decreases, and local extrema.   Step 3: Use to find inflection points and where is concave up or down.   Step 4: Identify any asymptotes and - and -intercepts.   Step 5: Sketch the curve on the next page (using symmetry from Step 1 if applicable).         Problem 1c (Sketching Grid & Multiple Choice)   Recall the previous results on :     Shape: Increasing on , decreasing on (local max at ); concave down on , concave up on (inflection point at ).     Asymptotes & Intercepts: Vertical at , horizontal at ; -intercept at , no -intercept.      Coordinate grid from x = -7.6 to 7.6 and y = -0.45 to 0.48 with plotted dots at the local maximum (3, 2\/9) and inflection point (sqrt(18), 5*sqrt(2)\/36).      Step 5: Sketch the curve (using symmetry from Step 1 if applicable). Circle the correct graph below:    Graph option (A) showing an odd curve reflected across the x-axis with a local minimum at x = 3 and local maximum at x = -3.     Graph option (B) showing an even curve symmetric across the y-axis with local maxima at x = -3 and x = 3.       Graph option (C) showing a continuous odd curve passing through the origin with no vertical asymptote.     Graph option (D) showing the odd function f(x) = (x^2 - 3)\/x^3 with vertical asymptote x = 0, horizontal asymptote y = 0, x-intercepts at plus\/minus sqrt(3), local max at x = 3, and local min at x = -3.       Graph option (E) showing an even curve symmetric across the y-axis with local minima at x = -3 and x = 3.     Graph option (F) showing a curve with a slant asymptote instead of a horizontal asymptote.           Problem 2: Suppose is an even, differentiable function for all real numbers. Show that its derivative is an odd function.     Problem 3 (Exercise): For each function below:    Determine algebraically whether the function is even , odd , or neither by evaluating .    Confirm your answer by using a Desmos demonstration by plotting , , and :   If overlaps , the function is even .  If overlaps , the function is odd .  If overlaps neither curve, the function is neither .     Part I: Foundational Parent Functions    a)   b)   c)   d)     e)   f)   g)   h)     Part II: Algebraic Combinations    i)   j)   k)   l)   m)   n)   o)     p)   q)   r)   s)   t)   u)       "
+  "body": " Day 21: Curve Sketching (Part II)    Last Time: We revisited concavity to study inflection points and reviewed how to extract important features of graphs from first and second derivatives.   Today: We will also pick up another tool that can be really helpful when it applies: the idea of symmetry .       Definition: A mathematical object has a symmetry if it remains after undergoing a transformation, such as a reflection or a rotation. For example,     Symmetric isosceles triangle centered on a vertical axis of reflection, illustrating that reflecting across the axis maps the triangle directly back onto itself.     Figure 1: Reflecting across the axis maps the object directly back onto itself.      Asymmetric triangle to the left of a vertical axis of reflection mapped to a dashed mirror-image triangle on the right, showing a distinct object in a different position.     Figure 2: Reflecting across the axis creates a distinct object in a different position.            Even\/Odd Functions and Their Symmetries   Applying these geometric ideas to functions, there are two primary symmetries a function's graph can have:    An even function  satisfies the algebraic condition  .  Graphically, its graph is unchanged under reflection across .  That is, it is symmetric about .    An odd function  satisfies the algebraic condition  .  Graphically, its graph is unchanged after a rotation about .  That is, it is symmetric about .       Graph of y = x^2 showing symmetric points (-x, y) and (x, y) reflected across the y-axis.    Function:  Geometrically: Symmetric about    .  Algebraically: Satisfies  Algebraically:  . Indeed,     Graph of y = x^3 showing symmetric points (-x, -y) and (x, y) rotated 180 degrees about the origin.    Function:  Geometrically: Symmetric about    .  Algebraically: Satisfies  Algebraically:  . Indeed,           Why Is Symmetry Helpful in Curve Sketching?   Identifying whether a function is even or odd streamlines the entire curve sketching process:     Cuts the work in half: You can just sketch the left or right half of the graph and then reflect it across the -axis (even) or rotate it about the origin (odd) to complete the curve.       Graph of y = x^2 with a solid curve for x greater than or equal to 0 and a dashed reflected curve for x less than 0.    Even Function     Graph of y = x^3 with a solid curve for x greater than or equal to 0 and a dashed rotated curve for x less than 0.    Odd Function     Domain and Symmetry:    A function's domain is about if is in the domain whenever is.  If the domain is symmetric about (e.g., or ), the function is .      Problem 1: We'd like to get an accurate graph of . Use the steps below to analyze and sketch its graph.    What is the domain of ?    Does have any useful symmetry?    Now analyze the function on and sketch that half of the graph, and then use symmetry to complete the rest.          Curve Sketching Procedure: Before completing part c), let's recap the procedure for sketching :  Step 1: Identify the domain of and any symmetries the curve may have.  Step 2: Use to find critical points, where increases or decreases, and local extrema.  Step 3: Use to find inflection points and where is concave up or down.  Step 4: Identify any asymptotes and - and -intercepts.  Step 5: Sketch the curve (using symmetry from Step 1 if applicable).   Problem 1c (cont.): We'd like to get an accurate graph of .   c) Now analyze the function on and sketch that half of the graph, and then use symmetry to complete the rest.   Step 2: Use to find critical points, where increases or decreases, and local extrema.   Step 3: Use to find inflection points and where is concave up or down.   Step 4: Identify any asymptotes and - and -intercepts.   Step 5: Sketch the curve on the next page (using symmetry from Step 1 if applicable).        Problem 1c (Sketching Grid & Multiple Choice)   Recall the previous results on :     Shape: Increasing on , decreasing on (local max at ); concave down on , concave up on (inflection point at ).     Asymptotes & Intercepts: Vertical at , horizontal at ; -intercept at , no -intercept.      Coordinate grid from x = -7.6 to 7.6 and y = -0.45 to 0.48 with plotted dots at the local maximum (3, 2\/9) and inflection point (sqrt(18), 5*sqrt(2)\/36).      Step 5: Sketch the curve (using symmetry from Step 1 if applicable). Circle the correct graph below:    Graph option (A) showing an odd curve reflected across the x-axis with a local minimum at x = 3 and local maximum at x = -3.     Graph option (B) showing an even curve symmetric across the y-axis with local maxima at x = -3 and x = 3.       Graph option (C) showing a continuous odd curve passing through the origin with no vertical asymptote.     Graph option (D) showing the odd function f(x) = (x^2 - 3)\/x^3 with vertical asymptote x = 0, horizontal asymptote y = 0, x-intercepts at plus\/minus sqrt(3), local max at x = 3, and local min at x = -3.       Graph option (E) showing an even curve symmetric across the y-axis with local minima at x = -3 and x = 3.     Graph option (F) showing a curve with a slant asymptote instead of a horizontal asymptote.           Problem 2: Suppose is an even, differentiable function for all real numbers. Show that its derivative is an odd function.     Problem 3 (Exercise): For each function below:    Determine algebraically whether the function is even , odd , or neither by evaluating .    Confirm your answer by using a Desmos demonstration by plotting , , and :   If overlaps , the function is even .  If overlaps , the function is odd .  If overlaps neither curve, the function is neither .     Part I: Foundational Parent Functions    a)   b)   c)   d)     e)   f)   g)   h)     Part II: Algebraic Combinations    i)   j)   k)   l)   m)   n)   o)     p)   q)   r)   s)   t)   u)       "
 },
 {
   "id": "day-21-notes-2-1",
@@ -4987,6 +4987,15 @@ var ptx_lunr_docs = [
   "body": "Problem 1: "
 },
 {
+  "id": "prob-symmetry-sketch-cont-1",
+  "level": "2",
+  "url": "day-21-notes.html#prob-symmetry-sketch-cont-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Curve Sketching Procedure: "
+},
+{
   "id": "prob-symmetry-sketch-cont-2",
   "level": "2",
   "url": "day-21-notes.html#prob-symmetry-sketch-cont-2",
@@ -5038,7 +5047,16 @@ var ptx_lunr_docs = [
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
-  "body": "Problem 1c (cont.) "
+  "body": "Problem 1c (cont.): "
+},
+{
+  "id": "prob-symmetry-sketch-cont-8",
+  "level": "2",
+  "url": "day-21-notes.html#prob-symmetry-sketch-cont-8",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "c) "
 },
 {
   "id": "prob-symmetry-sketch-cont-9",
@@ -5047,7 +5065,7 @@ var ptx_lunr_docs = [
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
-  "body": "c) "
+  "body": "Step 2: "
 },
 {
   "id": "prob-symmetry-sketch-cont-10",
@@ -5056,7 +5074,7 @@ var ptx_lunr_docs = [
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
-  "body": "Step 2: "
+  "body": "Step 3: "
 },
 {
   "id": "prob-symmetry-sketch-cont-11",
@@ -5065,21 +5083,12 @@ var ptx_lunr_docs = [
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
-  "body": "Step 3: "
+  "body": "Step 4: "
 },
 {
   "id": "prob-symmetry-sketch-cont-12",
   "level": "2",
   "url": "day-21-notes.html#prob-symmetry-sketch-cont-12",
-  "type": "Paragraph (with a defined term)",
-  "number": "",
-  "title": "",
-  "body": "Step 4: "
-},
-{
-  "id": "prob-symmetry-sketch-cont-13",
-  "level": "2",
-  "url": "day-21-notes.html#prob-symmetry-sketch-cont-13",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
