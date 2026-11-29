@@ -76,7 +76,7 @@
       <ul>
         <li workspace="0.2in">
           <p workspace="0.08in">
-            Why do we care about estimating a solution of <m>f(x) = 0</m>?
+          <term>  Why do we care about estimating a solution of <m>f(x) = 0</m>?</term>
           </p>
           <ul>
             <li workspace="0.08in">
@@ -139,9 +139,12 @@
           <p workspace="0.1in">
             <strong>a-b-c)</strong> <em>Using Newton's method with <m>x_0 = 1</m>, we found <m>x_1 =</m> <fillin characters="6"/>.</em>
           </p>
-          <p workspace="1in">
+          <p workspace=".5in">
             <strong>d)</strong> <em>The tangent line to <m>f(x)</m> at <m>x = x_1</m> is given by</em>
-            <me>y = \underline{\hspace{2.5in}}</me>
+           
+          </p>
+            <p workspace=".5in">
+                 <me>y = \underline{\hspace{2.5in}}</me>
           </p>
           <p workspace="1in">
             <strong>e)</strong> <em>Find the <m>x</m>-intercept of this new tangent line to get an improved approximation <m>x_2</m>. We do this by solving the equation</em>
@@ -204,7 +207,10 @@
             <li workspace="0.08in">
               <p workspace="0.08in">
                 Suppose we've found several approximations, <m>x_1, x_2, \ldots, x_n</m>, with <m>x_n</m> being the most recent. The tangent line to <m>f(x)</m> at <m>x = x_n</m> is:
-                <me>y = \underline{\hspace{2.5in}}</me>
+                
+              </p>
+              <p workspace="0.08in">
+                 <me>y = \underline{\hspace{2.5in}}</me>
               </p>
             </li>
             <li>
@@ -217,9 +223,10 @@
         </stack>
       </sidebyside>
 
-      <p workspace="1in">
-        So, the next approximation <m>x_{n+1}</m> is given by:
-        <me>x_{n+1} = \underline{\hspace{2in}}, \quad \text{if } f'(x_n) \, \underline{\hspace{0.5in}} \, 0.</me>
+      <p workspace=".5in">
+        So, the next approximation <m>x_{n+1}</m> is given by:  </p>
+       <p workspace=".5in">
+             <me>x_{n+1} = \underline{\hspace{2in}}, \quad \text{if } f'(x_n) \, \underline{\hspace{0.5in}} \, 0.</me>
       </p>
       <p workspace="0.25in">
         This formula gives us a really fast and efficient way to use Newton's method.
@@ -258,7 +265,7 @@
       <p workspace="0.04in">
         <term>Case 1:</term>
       </p>
-      <sidebyside widths="24% 68%" valign="top">
+      <sidebyside widths="28% 68%" valign="top">
         <image source="pictures/Newton 4.png">
           <shortdescription>
             Graph showing a horizontal tangent line at a local extremum x_n where f'(x_n) = 0, failing to intersect the x-axis.
@@ -266,14 +273,14 @@
         </image>
         <stack>
           <ul>
-            <li><p>Recall that <m>x_{n+1} = \underline{\hspace{2in}}</m>.</p></li>
-            <li><p>When <m>f'(x_n) =</m> <fillin characters="4"/><mdash/>the formula is <fillin characters="10"/>.</p></li>
-            <li><p>Geometrically, the <fillin characters="14"/> tangent line, <m>y = f(x_n)</m>, might <fillin characters="6"/> cross the <m>x</m>-axis.</p></li>
+            <li workspace="1in"><p>Recall that <m>x_{n+1} = \underline{\hspace{2in}}</m>.</p></li>
+            <li workspace="1in"><p>When <m>f'(x_n) =</m> <fillin characters="6"/><mdash/>the formula is <fillin characters="15"/>.</p></li>
+            <li workspace="1in"><p>Geometrically, the <fillin characters="20"/> tangent line, <m>y = f(x_n)</m>, might <fillin characters="10"/> cross the <m>x</m>-axis.</p></li>
           </ul>
         </stack>
       </sidebyside>
 
-      <sidebyside widths="44% 44%" valign="top">
+      <sidebyside widths="44%" valign="top">
         <stack>
           <p>
             <term>Case 2:</term> When <m>x_n = x_k</m> for <m>n \neq k</m>, we get stuck in a loop!
@@ -284,7 +291,11 @@
             </shortdescription>
           </image>
         </stack>
-        <stack>
+        
+      </sidebyside>
+
+      <sidebyside widths="44%" valign="top">
+       <stack>
           <p>
             <term>Case 3:</term> We may miss the root we want.
           </p>
@@ -293,10 +304,9 @@
               Graph showing a poorly chosen initial guess x_0 whose tangent line sends x_1 far away toward a different root rather than the intended nearby root.
             </shortdescription>
           </image>
-        </stack>
+           </stack>
       </sidebyside>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 6 -->
@@ -312,7 +322,9 @@
         One of the real-world reasons people care about derivatives is that they help us relate tons of things to each other. For example, position, velocity, and acceleration:
         <md>
           <mrow>s(t) \amp \text{ gives an object's position at time } t</mrow>
+          <mrow> </mrow>
           <mrow>s'(t) = v(t) \amp \text{ gives the object's velocity at time } t</mrow>
+          <mrow> </mrow>
           <mrow>s''(t) = v'(t) = a(t) \amp \text{ gives the object's acceleration at time } t</mrow>
         </md>
       </p>
@@ -336,16 +348,16 @@
           </shortdescription>
         </image>
         <stack>
-          <p workspace="2in">
+          <p workspace="3in">
             <strong>a)</strong> What are the velocity and acceleration of the rock at any time <m>t</m> during its flight (after the blast)?
           </p>
-          <p workspace="2in">
+          <p workspace="5in">
             <strong>b)</strong> When does the rock reach its highest point, and how high does it go?
           </p>
         </stack>
       </sidebyside>
 
-      <p workspace="3in">
+      <p workspace="5in">
         <strong>c)</strong> What are the velocity and speed of the rock when it is 16 ft above the ground on the way up? On the way down?
       </p>
       <p workspace="0.9in">
