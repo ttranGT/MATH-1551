@@ -43,7 +43,7 @@
         <term>Definition:</term> A <em>function</em> <m>f</m> from a set <m>D</m> to a set <m>Y</m> is a rule that assigns a <fillin characters="15"/> element <m>f(x)</m> in <m>Y</m> to each element <m>x</m> in <m>D</m>.
       </p>
 
-      <sidebyside width="30%">
+      <sidebyside width="40%">
         <image source="pictures/pic1-2.png">
           <shortdescription>
             Arrow diagram of a function mapping four elements in set D to three elements in set Y, with two elements in D mapping to f(a) and x mapping to f(x).
@@ -127,7 +127,7 @@
   <!-- PAGE 3 -->
   <page>
     <paragraphs xml:id="checkpoint-circle">
-      <p workspace="0.1in">
+      <p>
         <term>Checkpoint</term>
       </p>
       <ol marker="a)">
@@ -141,7 +141,7 @@
     </paragraphs>
 
     <paragraphs xml:id="def-domain-range">
-      <p workspace="0.1in">
+      <p>
         <term>Finding the Domain</term>
       </p>
       <ol marker="i)">
@@ -155,19 +155,19 @@
         </li>
       </ol>
 
-      <p workspace="0.08in">Common ones include:</p>
+      <p>Common ones include:</p>
       <ol>
         <li workspace="0.08in"><p><fillin characters="60"/></p></li>
         <li workspace="0.08in"><p><fillin characters="60"/></p></li>
-        <li workspace="0.25in"><p><fillin characters="60"/></p></li>
+        <li workspace="0.08in"><p><fillin characters="60"/></p></li>
       </ol>
     </paragraphs>
 
     <paragraphs xml:id="checkpoint-domain-functions">
-      <p workspace="0.1in">
+      <p>
         <term>Problem 1</term>
       </p>
-      <p workspace="4in">
+      <p workspace="3in">
         Find the domains of <m>f(x)=\ln(x+1)</m> and <m>g(x) = \dfrac{1}{\sqrt{4-x^2}}</m>.
       </p>
     </paragraphs>
@@ -177,7 +177,7 @@
         <term>Ranges and Graphs</term>
       </p>
       <ol marker="i)">
-        <li workspace="0.08in">
+        <li>
           <p>The <fillin characters="20"/> of a function is the set of its <fillin characters="15"/> <m>y</m> or <m>f(x)</m>.</p>
         </li>
         <li>
@@ -450,34 +450,34 @@
   <!-- PAGE 6 -->
   <page>
     <paragraphs xml:id="p-function-transformations">
-      <p workspace="0.1in">
+      <p>
         <term>(Self-Review) Function Transformations</term>
       </p>
-      <p workspace="0.1in">
+      <p>
         We can stretch functions and move them around in the coordinate plane by making changes to their equations.
       </p>
 
-      <p workspace="0.08in"><term>Shift Formulas:</term> Given the graph of <m>y=f(x)</m>. Then,</p>
+      <p><term>Shift Formulas:</term> Given the graph of <m>y=f(x)</m>. Then,</p>
       <sidebyside widths="48% 48%" valign="top">
         <stack>
           <p>Vertical Shifts: <m>y=f(x)+k</m></p>
           <ul>
-            <li workspace="0.08in"><p><m>k \gt 0</m>: Shifts the graph of <m>f</m> <fillin characters="5"/> <m>k</m> units.</p></li>
+            <li><p><m>k \gt 0</m>: Shifts the graph of <m>f</m> <fillin characters="5"/> <m>k</m> units.</p></li>
             <li><p><m>k \lt 0</m>: Shifts the graph of <m>f</m> <fillin characters="5"/> <m>k</m> units.</p></li>
           </ul>
         </stack>
         <stack>
           <p>Horizontal Shifts: <m>y=f(x+h)</m></p>
           <ul>
-            <li workspace="0.08in"><p><m>h \gt 0</m>: Shifts the graph of <m>f</m> <fillin characters="5"/> <m>h</m> units.</p></li>
+            <li ><p><m>h \gt 0</m>: Shifts the graph of <m>f</m> <fillin characters="5"/> <m>h</m> units.</p></li>
             <li><p><m>h \lt 0</m>: Shifts the graph of <m>f</m> <fillin characters="5"/> <m>h</m> units.</p></li>
           </ul>
         </stack>
       </sidebyside>
 
-      <p workspace="0.08in"><term>Vertical Scaling Formulas:</term> Given the graph of <m>y=f(x)</m>. Then, for <m>c \gt 1</m>, the graph is scaled:</p>
+      <p ><term>Vertical Scaling Formulas:</term> Given the graph of <m>y=f(x)</m>. Then, for <m>c \gt 1</m>, the graph is scaled:</p>
       <ul>
-        <li workspace="0.08in">
+        <li >
           <p><m>y=c \cdot f(x)</m>: <fillin characters="10"/> the graph of <m>f</m> <fillin characters="10"/> by a factor of <m>c</m>.</p>
         </li>
         <li>
@@ -485,9 +485,9 @@
         </li>
       </ul>
 
-      <p workspace="0.08in"><term>Horizontal Scaling Formulas:</term> Given the graph of <m>y=f(x)</m>. Then, for <m>c \gt 1</m>, the graph is scaled:</p>
+      <p ><term>Horizontal Scaling Formulas:</term> Given the graph of <m>y=f(x)</m>. Then, for <m>c \gt 1</m>, the graph is scaled:</p>
       <ul>
-        <li workspace="0.08in">
+        <li >
           <p><m>y=f(cx)</m>: Compresses the graph of <m>f</m> <fillin characters="10"/> by a factor of <m>c</m>.</p>
         </li>
         <li>
@@ -495,22 +495,22 @@
         </li>
       </ul>
 
-      <p workspace="0.08in"><term>Reflecting Formulas:</term> Given the graph of <m>y=f(x)</m>. Then, for <m>c = -1</m>, the graph is reflected:</p>
+      <p ><term>Reflecting Formulas:</term> Given the graph of <m>y=f(x)</m>. Then, for <m>c = -1</m>, the graph is reflected:</p>
       <ul>
-        <li workspace="0.08in">
+        <li >
           <p><m>y=-f(x)</m>: Reflects the graph of <m>f</m> across the <fillin characters="5"/>-axis.</p>
         </li>
-        <li workspace="0.25in">
+        <li >
           <p><m>y=f(-x)</m>: Reflects the graph of <m>f</m> across the <fillin characters="5"/>-axis.</p>
         </li>
       </ul>
     </paragraphs>
 
     <paragraphs xml:id="checkpoint-function-transformations">
-      <p workspace="0.1in">
+      <p >
         <term>Checkpoint</term>
       </p>
-      <p workspace="0.1in">
+      <p >
         Let <m>a</m> be a positive constant and <m>c \gt 1</m>. Match the descriptive and algebraic changes below (you might find it helpful to look at some of the equations above in a graphing calculator like <url href="https://www.desmos.com/calculator" visual="desmos.com/calculator">Desmos.com</url>).
       </p>
       <sidebyside widths="52% 44%" valign="top">
