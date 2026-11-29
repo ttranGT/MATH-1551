@@ -29,16 +29,16 @@
         </stack>
       </sidebyside>
       <p workspace="0.01in">
-        <em>What do we learn from Problem 1?</em> So far, we have only studied how to differentiate 3 of the 4 possible forms involving exponents. How do we take the derivative when a variable is in <em>both</em> the base and the exponent? None of our derivative rules apply!
-      </p>
-      <p workspace="0.01in">
-        We discussed logarithmic functions last week, and it turns out they are the key! Let's recall one more logarithm property that we didn't review:
-        <me>\log_a(b^c) = \underline{\hspace{1.2in}}</me>
-        This power-log property allows us to rewrite <fillin characters="25"/> as <fillin characters="25"/>.
-      </p>
-      <p workspace="0.01in">
-        Using this property along with implicit differentiation, we can now compute the derivative in Problem 1-d). To organize this process, we outline the step-by-step strategy below:
-      </p>
+  <em>What do we learn from Problem 1?</em> So far, we have rules for only 3 of the 4 possible forms involving exponents. When the variable <m>x</m> appears in <fillin characters="10"/>> the base and the exponent, none of our existing rules apply!
+</p>
+<p workspace="0.01in">
+  Logarithms are the key to bringing that variable exponent down. Recall the power rule for logarithms (for <m>b \gt 0</m>):
+  <me>\log_a(b^c) = \underline{\hspace{1.2in}}</me>
+  This property allows us to rewrite <fillin characters="20"/> as <fillin characters="20"/>—a product we already know how to differentiate!
+</p>
+<p workspace="0.01in">
+  Combining with implicit differentiation, lets us compute Problem 1-d). To organize the process, we outline the step-by-step strategy below:
+</p>
     </paragraphs>
 
     <paragraphs xml:id="prob-log-diff-xx">
