@@ -4444,7 +4444,7 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Day 19: Sections 3.8, 1.6, and 3.9: Logarithmic Differentiation and Derivatives of Inverse Trigonometric Functions (Preview)",
-  "body": " Day 19: Sections 3.8, 1.6, and 3.9: Logarithmic Differentiation and Derivatives of Inverse Trigonometric Functions (Preview)    Last Time: We used implicit differentiation to solve related rates problems.   Today: We wrap up related rates (refer to Day 18). We then introduce our final differentiation technique, logarithmic differentiation , and apply it to derive derivatives of inverse trigonometric functions (if time permits).     Problem 1 (Warm-Up)  Find the following derivatives, if you can.    a)   c)     b)   d)      What do we learn from Problem 1? So far, we have only studied how to differentiate 3 of the 4 possible forms involving exponents. How do we take the derivative when a variable is in both the base and the exponent? None of our derivative rules apply!  We discussed logarithmic functions last week, and it turns out they are the key! Let's recall one more logarithm property that we didn't review: This log property allows us to rewrite as .  Using this property along with implicit differentiation, we can now compute the derivative in Problem 1-d). To organize this process, we outline the step-by-step strategy below:    Problem 2  Find .   Step 1) Let   . In this notation, our goal is to find .   Step 2) Take the of sides and use the .   Step 3) Differentiate sides with respect to using implicit differentiation and derivative rules.   Step 4) Solve for and substitute the original formula for to eliminate from your final answer.      Logarithmic Differentiation  The process we just used is called .     Scope: It is an effective method for differentiating expressions with a variable in the base and the exponent, and it can also be helpful in other complex differentiation problems.     Limitation: Recall that the domain of is , so is undefined whenever  . Therefore, logarithmic differentiation technically requires  .     Context: In this course, we will focus on domains where this condition holds, but it is important to keep this restriction in mind as you move forward in calculus.      Problem 3 (Think - Pair - Share)  Let's apply logarithmic differentiation to another example: Find the derivative of .   Step 1) Let   . In this notation, our goal is to find .   Step 2) Take the of sides and use the .   Step 3) Differentiate sides with respect to using implicit differentiation and derivative rules.   Step 4) Solve for and substitute the original formula for to eliminate from your final answer.    Problem 4  While logarithmic differentiation is not mandatory for every problem, it can our work significantly by using to transform hard operations into easy ones:   Products   Sums  Quotients   Differences  Exponents   Factors   This allows us to bypass tedious Product, Quotient, and Chain Rule algebra. Consider the following examples:    a)   c)     b)   d)     Use logarithmic differentiation to find the derivative of each of the following functions. Three of the four functions are assigned as exercises.    a)   c)     b)   d)         (Preview) Inverse Trigonometric Functions  Next, we recall the inverse trigonometric functions and use the idea of logarithmic differentiation to find their derivatives.    Graphs of the restricted sine, cosine, and tangent functions showing their one-to-one domains used to define inverse trigonometric functions.    Figure 1: Sine\/Cosine\/Tangent Functions    Graphs of the inverse sine, inverse cosine, and inverse tangent functions showing their domains and ranges.    Figure 2: Inverse Sine\/Cosine\/Tangent Functions    Problem 5  Find the following (sketching triangles may be helpful):   a)   b)  (Exercise)    This is another topic where a bit of Precalculus review might be helpful it's likely you've forgotten a few things, but we don't have time to review them all. Please feel free to review it on your own and reach out if you need help.      Problem 6 (Preview)  Let's see how we can differentiate inverse trig functions using the idea behind logarithmic differentiation:   Apply an appropriate function to to make differentiation easier!     Find where .  It's straightforward to find in terms of , but we want our answer in terms of . So we go back to the triangle given by the relationship to help us substitute.    (Exercise) Find the derivative of .      Summary of Inverse Trigonometric Derivatives  In summary, we have the following derivatives that we need to remember:                        "
+  "body": " Day 19: Sections 3.8, 1.6, and 3.9: Logarithmic Differentiation and Derivatives of Inverse Trigonometric Functions (Preview)    Last Time: We used implicit differentiation to solve related rates problems.   Today: We wrap up related rates (refer to Day 18). We then introduce our final differentiation technique, logarithmic differentiation , and apply it to derive derivatives of inverse trigonometric functions (if time permits).       Problem 1 (Warm-Up)   Find the following derivatives, if you can.    a)   c)     b)   d)      What do we learn from Problem 1? So far, we have only studied how to differentiate 3 of the 4 possible forms involving exponents. How do we take the derivative when a variable is in both the base and the exponent? None of our derivative rules apply!  We discussed logarithmic functions last week, and it turns out they are the key! Let's recall one more logarithm property that we didn't review: This log property allows us to rewrite as .  Using this property along with implicit differentiation, we can now compute the derivative in Problem 1-d). To organize this process, we outline the step-by-step strategy below:     Problem 2   Find .   Step 1) Let   . In this notation, our goal is to find .   Step 2) Take the of sides and use the .   Step 3) Differentiate sides with respect to using implicit differentiation and derivative rules.   Step 4) Solve for and substitute the original formula for to eliminate from your final answer.         Logarithmic Differentiation   The process we just used is called .     Scope: It is an effective method for differentiating expressions with a variable in the base and the exponent, and it can also be helpful in other complex differentiation problems.     Limitation: Recall that the domain of is , so is undefined whenever  . Therefore, logarithmic differentiation technically requires  .     Context: In this course, we will focus on domains where this condition holds, but it is important to keep this restriction in mind as you move forward in calculus.       Problem 3 (Think - Pair - Share)   Let's apply logarithmic differentiation to another example: Find the derivative of .   Step 1) Let   . In this notation, our goal is to find .   Step 2) Take the of sides and use the .   Step 3) Differentiate sides with respect to using implicit differentiation and derivative rules.   Step 4) Solve for and substitute the original formula for to eliminate from your final answer.     Problem 4   While logarithmic differentiation is not mandatory for every problem, it can our work significantly by using to transform hard operations into easy ones:   Products   Sums  Quotients   Differences  Exponents   Factors          Problem 4 (cont.)   This allows us to bypass tedious Product, Quotient, and Chain Rule algebra. Consider the following examples:    a)   c)     b)   d)     Use logarithmic differentiation to find the derivative of each of the following functions. Three of the four functions are assigned as exercises.    a)   c)     b)   d)            (Preview) Inverse Trigonometric Functions   Next, we recall the inverse trigonometric functions and use the idea of logarithmic differentiation to find their derivatives.    Graphs of the restricted sine, cosine, and tangent functions showing their one-to-one domains used to define inverse trigonometric functions.    Figure 1: Sine\/Cosine\/Tangent Functions    Graphs of the inverse sine, inverse cosine, and inverse tangent functions showing their domains and ranges.    Figure 2: Inverse Sine\/Cosine\/Tangent Functions     Problem 5   Find the following (sketching triangles may be helpful):   a)   b)  (Exercise)    This is another topic where a bit of Precalculus review might be helpful it's likely you've forgotten a few things, but we don't have time to review them all. Please feel free to review it on your own and reach out if you need help.         Problem 6 (Preview)   Let's see how we can differentiate inverse trig functions using the idea behind logarithmic differentiation:   Apply an appropriate function to to make differentiation easier!     Find where .  It's straightforward to find in terms of , but we want our answer in terms of . So we go back to the triangle given by the relationship to help us substitute.    (Exercise) Find the derivative of .       Summary of Inverse Trigonometric Derivatives   In summary, we have the following derivatives that we need to remember:                         "
 },
 {
   "id": "day-19-notes-2-1",
@@ -4463,6 +4463,294 @@ var ptx_lunr_docs = [
   "number": "",
   "title": "",
   "body": "Today: "
+},
+{
+  "id": "prob-warmup-exponents-1",
+  "level": "2",
+  "url": "day-19-notes.html#prob-warmup-exponents-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 (Warm-Up) "
+},
+{
+  "id": "prob-warmup-exponents-3-1-1",
+  "level": "2",
+  "url": "day-19-notes.html#prob-warmup-exponents-3-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "a) "
+},
+{
+  "id": "prob-warmup-exponents-3-1-2",
+  "level": "2",
+  "url": "day-19-notes.html#prob-warmup-exponents-3-1-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "c) "
+},
+{
+  "id": "prob-warmup-exponents-3-2-1",
+  "level": "2",
+  "url": "day-19-notes.html#prob-warmup-exponents-3-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "b) "
+},
+{
+  "id": "prob-warmup-exponents-3-2-2",
+  "level": "2",
+  "url": "day-19-notes.html#prob-warmup-exponents-3-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "d) "
+},
+{
+  "id": "prob-log-diff-xx-1",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-xx-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 "
+},
+{
+  "id": "prob-log-diff-xx-3",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-xx-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 1) "
+},
+{
+  "id": "prob-log-diff-xx-4",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-xx-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 2) "
+},
+{
+  "id": "prob-log-diff-xx-5",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-xx-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 3) "
+},
+{
+  "id": "prob-log-diff-xx-6",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-xx-6",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 4) "
+},
+{
+  "id": "p-log-diff-scope-1",
+  "level": "2",
+  "url": "day-19-notes.html#p-log-diff-scope-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Logarithmic Differentiation "
+},
+{
+  "id": "prob-log-diff-think-pair-share-1",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-think-pair-share-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 (Think - Pair - Share) "
+},
+{
+  "id": "prob-log-diff-think-pair-share-3",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-think-pair-share-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 1) "
+},
+{
+  "id": "prob-log-diff-think-pair-share-4",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-think-pair-share-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 2) "
+},
+{
+  "id": "prob-log-diff-think-pair-share-5",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-think-pair-share-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 3) "
+},
+{
+  "id": "prob-log-diff-think-pair-share-6",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-think-pair-share-6",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 4) "
+},
+{
+  "id": "prob-log-diff-four-examples-intro-1",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-four-examples-intro-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 "
+},
+{
+  "id": "prob-log-diff-four-examples-cont-1",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-four-examples-cont-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 (cont.) "
+},
+{
+  "id": "prob-log-diff-four-examples-cont-3-1-1",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-four-examples-cont-3-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "a) "
+},
+{
+  "id": "prob-log-diff-four-examples-cont-3-1-2",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-four-examples-cont-3-1-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "c) "
+},
+{
+  "id": "prob-log-diff-four-examples-cont-3-2-1",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-four-examples-cont-3-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "b) "
+},
+{
+  "id": "prob-log-diff-four-examples-cont-3-2-2",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-four-examples-cont-3-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "d) "
+},
+{
+  "id": "prob-log-diff-four-examples-cont-5-1-1",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-four-examples-cont-5-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "a) "
+},
+{
+  "id": "prob-log-diff-four-examples-cont-5-1-2",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-four-examples-cont-5-1-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "c) "
+},
+{
+  "id": "prob-log-diff-four-examples-cont-5-2-1",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-four-examples-cont-5-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "b) "
+},
+{
+  "id": "prob-log-diff-four-examples-cont-5-2-2",
+  "level": "2",
+  "url": "day-19-notes.html#prob-log-diff-four-examples-cont-5-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "d) "
+},
+{
+  "id": "p-inv-trig-preview-1",
+  "level": "2",
+  "url": "day-19-notes.html#p-inv-trig-preview-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(Preview) Inverse Trigonometric Functions "
+},
+{
+  "id": "prob-inv-trig-values-1",
+  "level": "2",
+  "url": "day-19-notes.html#prob-inv-trig-values-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 5 "
+},
+{
+  "id": "prob-inv-trig-values-3-1",
+  "level": "2",
+  "url": "day-19-notes.html#prob-inv-trig-values-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "a) "
+},
+{
+  "id": "prob-inv-trig-values-3-2",
+  "level": "2",
+  "url": "day-19-notes.html#prob-inv-trig-values-3-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "b) "
+},
+{
+  "id": "prob-inv-trig-derivatives-1",
+  "level": "2",
+  "url": "day-19-notes.html#prob-inv-trig-derivatives-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 6 (Preview) "
+},
+{
+  "id": "p-inv-trig-summary-table-1",
+  "level": "2",
+  "url": "day-19-notes.html#p-inv-trig-summary-table-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Summary of Inverse Trigonometric Derivatives "
 },
 {
   "id": "day-20-notes",
