@@ -16,19 +16,49 @@
     <p workspace="0.12in">
   <term>Definition:</term> A function <m>F(x)</m> is an <term>antiderivative</term> of <m>f(x)</m> on an interval <m>I</m> if <m>\displaystyle \frac{d}{dx}\bigl(</m><fillin characters="6"/><m>\bigr) =</m> <fillin characters="6"/> for all <m>x</m> in <m>I</m>.
 </p>
-<p workspace="0.12in">
-  <term>Question:</term> Is an antiderivative of <m>f(x)</m> unique? If not, can we find all of them?
+<p workspace="0.06in">
+  <term>Question:</term>
 </p>
-<p workspace="0.12in">
-  <term>Answer:</term> <fillin characters="6"/>—for example, if <fillin characters="6"/> is an antiderivative of <m>f(x)</m>, then <m>F(x) + 2</m> is also an antiderivative. By Corollary 2 of the Mean Value Theorem, any two antiderivatives of <m>f(x)</m> on an interval differ by a constant.
+<ol marker="a)">
+  <li>
+    <p workspace="0.6in">Is an antiderivative of <m>f(x)</m> unique? Why or Why not?</p>
+  </li>
+  <li>
+    <p workspace="0.6in">If not, can we find all of them? (<em>Hint:</em> Recall Corollary 2 of the Mean Value Theorem.)</p>
+  </li>
+</ol>
+<p workspace="0.06in">
+  <term>Definition:</term> We use the notation <q><m>\displaystyle \int f(x)\,dx</m></q> to represent:
 </p>
-<p workspace="0.12in">
-  <term>Definition:</term> We use the notation <q><m>\displaystyle \int f(x)\,dx</m></q> to represent <q><fillin characters="6"/> antiderivatives of <m>f(x)</m></q> or <q><fillin characters="16"/> antiderivative of <m>f(x)</m></q>. This is also called the <fillin characters="22"/> of <m>f(x)</m>.
-</p>
-<p workspace="0.2in">
+<ul>
+  <li workspace="0.04in">
+    <p><q><fillin characters="6"/> antiderivatives of <m>f(x)</m>,</q> or</p>
+  </li>
+  <li workspace="0.04in">
+    <p><q><fillin characters="16"/> antiderivative of <m>f(x)</m>.</q></p>
+  </li>
+  <li workspace="0.08in">
+    <p>This is also called the <fillin characters="22"/> of <m>f(x)</m>.</p>
+  </li>
+</ul>
+<p workspace="0.08in">
   In light of the definition and notation above, we have:
   <me>\int f(x)\,dx = \underline{\hspace{0.5in}} + C, \quad \text{where } C \text{ is an arbitrary constant.}</me>
 </p>
+<p workspace="0.06in">
+  Here:
+</p>
+<ul>
+  <li workspace="0.04in">
+    <p>The symbol <m>\displaystyle \int</m> is the <term>integral sign</term>,</p>
+  </li>
+  <li workspace="0.04in">
+    <p>the function <m>f</m> is the <term>integrand</term>, and</p>
+  </li>
+  <li workspace="0.12in">
+    <p><m>x</m> is the <term>variable of integration</term>.</p>
+  </li>
+</ul>
 
     <paragraphs xml:id="prob-antiderivative-checkpoint">
       <p workspace="0.08in">
