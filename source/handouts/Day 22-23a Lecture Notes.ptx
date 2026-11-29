@@ -11,19 +11,22 @@
     </p>
   </introduction>
 
+  <!-- PAGE 1 -->
   <page>
     <paragraphs xml:id="p-secant-tangent-recap">
-      <title>Secant Lines, Tangent Lines, and Rates of Change</title>
-      <p>
+      <p workspace="0.08in">
+        <term>Secant Lines, Tangent Lines, and Rates of Change</term>
+      </p>
+      <p workspace="0.1in">
         We have worked with secant lines and tangent lines multiple times in different contexts. Recall how they connect to rates of change by filling in the blanks below:
       </p>
 
       <sidebyside widths="54% 42%" margins="1% 1%" valign="top">
         <ol marker="i)">
-          <li>
+          <li workspace="0.08in">
             <p>The <fillin characters="10"/> of the secant line is the <fillin characters="14"/> rate of change.</p>
           </li>
-          <li>
+          <li workspace="0.08in">
             <p>The <fillin characters="10"/> of the tangent line is the <fillin characters="16"/> rate of change.</p>
           </li>
           <li>
@@ -38,16 +41,16 @@
         </image>
       </sidebyside>
 
-      <p>
+      <p workspace="0.1in">
         Today we want to see how secant and tangent lines relate to each other on the graph of a continuous and differentiable function. Let's start with a simple case and suppose <m>f(x)</m> is a function defined on <m>[a, b]</m> satisfying the following:
       </p>
-      <p><strong>Condition 1:</strong> <m>f</m> is <fillin characters="18"/> on the closed interval <m>[a, b]</m>,</p>
-      <p><strong>Condition 2:</strong> <m>f</m> is <fillin characters="18"/> on the open interval <m>(a, b)</m>, and</p>
-      <p><strong>Condition 3:</strong> <m>f(a) =</m> <fillin characters="8"/>.</p>
+      <p workspace="0.08in"><term>Condition 1:</term> <m>f</m> is <fillin characters="18"/> on the closed interval <m>[a, b]</m>,</p>
+      <p workspace="0.08in"><term>Condition 2:</term> <m>f</m> is <fillin characters="18"/> on the open interval <m>(a, b)</m>, and</p>
+      <p workspace="0.12in"><term>Condition 3:</term> <m>f(a) =</m> <fillin characters="8"/>.</p>
 
       <sidebyside widths="48% 48%" margins="1% 1%" valign="top">
         <stack>
-          <p>Here's a sketch of our coordinate plane, with a function that satisfies all these three properties.</p>
+          <p workspace="0.06in">Here's a sketch of our coordinate plane, with a function that satisfies all these three properties.</p>
           <image source="pictures/Rolle's Theorem.png">
             <shortdescription>
               Graph of a continuous and differentiable curve on [a, b] with f(a) = f(b) and a horizontal tangent line at an interior point c in (a, b).
@@ -56,12 +59,12 @@
         </stack>
 
         <stack>
-          <p><strong>Questions:</strong></p>
+          <p workspace="0.06in"><term>Questions:</term></p>
           <ol marker="i)">
-            <li>
+            <li workspace="0.12in">
               <p>Is the secant line through the endpoints <m>\bigl(a, f(a)\bigr)</m> and <m>\bigl(b, f(b)\bigr)</m> horizontal? <fillin characters="6"/></p>
             </li>
-            <li>
+            <li workspace="0.12in">
               <p>Is it possible to draw a horizontal tangent line at some number <m>c</m> in <m>(a, b)</m>? <fillin characters="6"/></p>
             </li>
             <li>
@@ -71,61 +74,67 @@
         </stack>
       </sidebyside>
 
-      <p>
+      <p workspace="0.08in">
         This visual observation holds for the graph of any continuous and differentiable function whose endpoints are at the same height. We formalize this guarantee below:
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 2 -->
   <page>
     <paragraphs xml:id="thm-rolles-theorem">
-      <title>Rolle's Theorem</title>
-      <p>
+      <p workspace="0.06in">
+        <term>Rolle's Theorem</term>
+      </p>
+      <p workspace="0.06in">
         <term>Rolle's Theorem:</term> Suppose <m>f(x)</m> is
       </p>
-      <p><strong>Condition 1:</strong> a <fillin characters="18"/> function on <m>[a, b]</m>,</p>
-      <p><strong>Condition 2:</strong> <fillin characters="18"/> over <m>(a, b)</m>, and</p>
-      <p><strong>Condition 3:</strong> <m>f(a) =</m> <fillin characters="10"/>.</p>
-      <p>
+      <p workspace="0.06in"><term>Condition 1:</term> a <fillin characters="18"/> function on <m>[a, b]</m>,</p>
+      <p workspace="0.06in"><term>Condition 2:</term> <fillin characters="18"/> over <m>(a, b)</m>, and</p>
+      <p workspace="0.08in"><term>Condition 3:</term> <m>f(a) =</m> <fillin characters="10"/>.</p>
+      <p workspace="0.08in">
         Then there is <fillin characters="14"/> one value <m>c</m> in <m>(a, b)</m> at which <m>f'(c) =</m> <fillin characters="6"/>.
       </p>
-      <p>
+      <p workspace="0.12in">
         Geometrically, under these three conditions, there must be at least one point on the graph between <m>x = a</m> and <m>x = b</m> where <fillin characters="34"/> is equal to <fillin characters="6"/>.
       </p>
     </paragraphs>
 
     <paragraphs xml:id="prob-unique-root-rolles">
-      <title>Application: Proving a Unique Root (Problem 1)</title>
-      <p>
-        One classic use of Rolle's Theorem is proving that an equation has <strong>exactly</strong> one solution on an interval. To prove this, we split the job between two theorems:
+      <p workspace="0.06in">
+        <term>Application: Proving a Unique Root (Problem 1)</term>
       </p>
-      <p>
-        <strong>Step 1:</strong> <em>Existence (at least one):</em> Use the <em>Intermediate Value Theorem</em> to show the equation has a solution.
+      <p workspace="0.06in">
+        One classic use of Rolle's Theorem is proving that an equation has <term>exactly</term> one solution on an interval. To prove this, we split the job between two theorems:
       </p>
-      <p>
-        <strong>Step 2:</strong> <em>Uniqueness (at most one):</em> Use <em>Rolle's Theorem</em> to show the equation cannot have two solutions.
+      <p workspace="0.04in">
+        <term>Step 1:</term> <em>Existence (at least one):</em> Use the <em>Intermediate Value Theorem</em> to show the equation has a solution.
       </p>
-      <p>
-        <term>Problem 1:</term> Show that the equation <m>x^3 + x - 2 = 0</m> has <strong>exactly</strong> one solution on <m>[0, 2]</m>.
+      <p workspace="0.08in">
+        <term>Step 2:</term> <em>Uniqueness (at most one):</em> Use <em>Rolle's Theorem</em> to show the equation cannot have two solutions.
       </p>
-      <p>
-        <strong>Step 1:</strong> <em>Existence (at least one solution):</em> Let <m>f(x) = x^3 + x - 2</m>. Explain why the Intermediate Value Theorem applies to <m>f(x)</m> on <m>[0, 2]</m>, and use it to show that <m>f(x) = 0</m> has at least one solution in this interval. Fill in the blanks.
+      <p workspace="0.08in">
+        <term>Problem 1:</term> Show that the equation <m>x^3 + x - 2 = 0</m> has <term>exactly</term> one solution on <m>[0, 2]</m>.
       </p>
-      <p>
+      <p workspace="0.06in">
+        <term>Step 1:</term> <em>Existence (at least one solution):</em> Let <m>f(x) = x^3 + x - 2</m>. Explain why the Intermediate Value Theorem applies to <m>f(x)</m> on <m>[0, 2]</m>, and use it to show that <m>f(x) = 0</m> has at least one solution in this interval. Fill in the blanks.
+      </p>
+      <p workspace="0.1in">
         Since <m>f(x)</m> is a <fillin characters="18"/>, it is continuous everywhere, so the Intermediate Value Theorem applies on <m>[0, 2]</m>. Also, <m>f(0) =</m> <fillin characters="6"/> <m>\lt</m> <fillin characters="6"/> <m>\lt f(2) =</m> <fillin characters="6"/>. Therefore, the theorem guarantees that <m>f(x) =</m> <fillin characters="6"/> has <fillin characters="14"/> <fillin characters="18"/> on <m>[0, 2]</m>.
       </p>
-      <p>
-        <strong>Step 2:</strong> <em>Uniqueness (at most one solution):</em> Suppose, by contradiction, that <m>f(x) = 0</m> has <em>two</em> distinct solutions <m>a</m> and <m>b</m> in <m>[0, 2]</m>, with <m>a \lt b</m>.
+      <p workspace="0.06in">
+        <term>Step 2:</term> <em>Uniqueness (at most one solution):</em> Suppose, by contradiction, that <m>f(x) = 0</m> has <em>two</em> distinct solutions <m>a</m> and <m>b</m> in <m>[0, 2]</m>, with <m>a \lt b</m>.
       </p>
       <ol marker="i)">
-        <li workspace="0.4in">
-          <p>Since <m>a</m> and <m>b</m> are solutions of <m>f(x) = 0</m>, what are the values of <m>f(a)</m> and <m>f(b)</m>?</p>
+        <li>
+          <p workspace="0.38in">Since <m>a</m> and <m>b</m> are solutions of <m>f(x) = 0</m>, what are the values of <m>f(a)</m> and <m>f(b)</m>?</p>
         </li>
-        <li workspace="0.5in">
-          <p>Since <m>f(x)</m> is a <fillin characters="14"/>, it is continuous on <m>[a, b]</m> and differentiable on <m>(a, b)</m>. Combining this with part (i), what does Rolle's Theorem guarantee about <m>f'(x)</m>?</p>
+        <li>
+          <p workspace="0.48in">Since <m>f(x)</m> is a <fillin characters="14"/>, it is continuous on <m>[a, b]</m> and differentiable on <m>(a, b)</m>. Combining this with part (i), what does Rolle's Theorem guarantee about <m>f'(x)</m>?</p>
         </li>
-        <li workspace="0.9in">
-          <p><em>Finding the contradiction:</em> Compute <m>f'(x)</m>. Based on your formula for <m>f'(x)</m>, is the guarantee from part (ii) actually possible? Explain why or why not.</p>
+        <li>
+          <p workspace="0.85in"><em>Finding the contradiction:</em> Compute <m>f'(x)</m>. Based on your formula for <m>f'(x)</m>, is the guarantee from part (ii) actually possible? Explain why or why not.</p>
         </li>
         <li>
           <p>
@@ -134,10 +143,16 @@
         </li>
       </ol>
     </paragraphs>
+    <p workspace="stretch"/>
+  </page>
 
+  <!-- PAGE 3 -->
+  <page>
     <paragraphs xml:id="p-rolles-hypothesis-fails">
-      <title>Quick Check: What Happens When a Hypothesis Fails?</title>
-      <p>
+      <p workspace="0.08in">
+        <term>Quick Check: What Happens When a Hypothesis Fails?</term>
+      </p>
+      <p workspace="0.15in">
         Rolle's Theorem only <em>guarantees</em> a number <m>c</m> in <m>(a, b)</m> where <m>f'(c) = 0</m> when all three conditions hold. If even one condition fails, that guarantee disappears<mdash/><em>meaning there might be no such <m>c</m>, or one might still exist anyway</em>!
       </p>
 
@@ -146,7 +161,7 @@
           <image>
             <shortdescription>V-shaped absolute value graph from (-1, 1) to (0, 0) to (1, 1) with a sharp corner at x = 0.</shortdescription>
             <latex-image>
-              \begin{tikzpicture}[scale=0.95]
+              \begin{tikzpicture}[scale=1.1]
                 \draw[-&gt;] (-1.5,0) -- (1.5,0) node[right] {$x$};
                 \draw[-&gt;] (0,-0.3) -- (0,1.5) node[above] {$y$};
                 \draw[thick, blue] (-1,1) -- (0,0) -- (1,1);
@@ -156,7 +171,7 @@
             </latex-image>
           </image>
           <ul>
-            <li><p>Condition <fillin characters="4"/> fails: Not differentiable on <m>(-1, 1)</m>.</p></li>
+            <li workspace="0.06in"><p>Condition <fillin characters="4"/> fails: Not differentiable on <m>(-1, 1)</m>.</p></li>
             <li><p>Does <m>f'(c) = 0</m> hold anywhere in <m>(-1, 1)</m>? <fillin characters="6"/></p></li>
           </ul>
         </stack>
@@ -165,7 +180,7 @@
           <image>
             <shortdescription>Piecewise parabolic curve from (-1, 1) to (1, 1) with corners at x = -0.5 and x = 0.5 and a smooth local maximum with horizontal tangent at x = 0.</shortdescription>
             <latex-image>
-              \begin{tikzpicture}[scale=0.95]
+              \begin{tikzpicture}[scale=1.1]
                 \draw[-&gt;] (-1.5,0) -- (1.5,0) node[right] {$x$};
                 \draw[-&gt;] (0,-0.3) -- (0,1.5) node[above] {$y$};
                 \draw[thick, blue, domain=-1:-0.5, samples=30] plot (\x, {\x*\x});
@@ -177,18 +192,20 @@
             </latex-image>
           </image>
           <ul>
-            <li><p>Condition <fillin characters="4"/> fails: Not differentiable on <m>(-1, 1)</m>.</p></li>
+            <li workspace="0.06in"><p>Condition <fillin characters="4"/> fails: Not differentiable on <m>(-1, 1)</m>.</p></li>
             <li><p>Does <m>f'(c) = 0</m> hold anywhere in <m>(-1, 1)</m>? <fillin characters="6"/></p></li>
           </ul>
         </stack>
       </sidebyside>
+
+      <p workspace="0.2in"/>
 
       <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
         <stack>
           <image>
             <shortdescription>Straight increasing line segment from (-1, 0.3) to an open circle at (1, 1.3) with a filled endpoint dot at (1, 0.3), showing a jump discontinuity at x = 1.</shortdescription>
             <latex-image>
-              \begin{tikzpicture}[scale=0.95]
+              \begin{tikzpicture}[scale=1.1]
                 \draw[-&gt;] (-1.5,0) -- (1.5,0) node[right] {$x$};
                 \draw[-&gt;] (0,-0.3) -- (0,1.5) node[above] {$y$};
                 \draw[thick, blue] (-1,0.3) -- (1,1.3);
@@ -199,7 +216,7 @@
             </latex-image>
           </image>
           <ul>
-            <li><p>Condition <fillin characters="4"/> fails: Not continuous on <m>[-1, 1]</m>.</p></li>
+            <li workspace="0.06in"><p>Condition <fillin characters="4"/> fails: Not continuous on <m>[-1, 1]</m>.</p></li>
             <li><p>Does <m>f'(c) = 0</m> hold anywhere in <m>(-1, 1)</m>? <fillin characters="6"/></p></li>
           </ul>
         </stack>
@@ -208,7 +225,7 @@
           <image>
             <shortdescription>Parabolic curve from (-1, 1) dipping smoothly to a horizontal tangent at (0, 0.3) and rising to an open circle at (1, 1.6) with a filled endpoint dot at (1, 1).</shortdescription>
             <latex-image>
-              \begin{tikzpicture}[scale=0.95]
+              \begin{tikzpicture}[scale=1.1]
                 \draw[-&gt;] (-1.5,0) -- (1.5,0) node[right] {$x$};
                 \draw[-&gt;] (0,-0.3) -- (0,1.8) node[above] {$y$};
                 \draw[thick, blue, domain=-1:0, samples=30] plot (\x, {0.3 + 0.7*\x*\x});
@@ -220,16 +237,22 @@
             </latex-image>
           </image>
           <ul>
-            <li><p>Condition <fillin characters="4"/> fails: Not continuous on <m>[-1, 1]</m>.</p></li>
+            <li workspace="0.06in"><p>Condition <fillin characters="4"/> fails: Not continuous on <m>[-1, 1]</m>.</p></li>
             <li><p>Does <m>f'(c) = 0</m> hold anywhere in <m>(-1, 1)</m>? <fillin characters="6"/></p></li>
           </ul>
         </stack>
       </sidebyside>
     </paragraphs>
+    <p workspace="stretch"/>
+  </page>
 
+  <!-- PAGE 4 -->
+  <page>
     <paragraphs xml:id="thm-mean-value-theorem">
-      <title>From Rolle's Theorem to the Mean Value Theorem</title>
-      <p>
+      <p workspace="0.08in">
+        <term>From Rolle's Theorem to the Mean Value Theorem</term>
+      </p>
+      <p workspace="0.12in">
         Notice that in Rolle's theorem, the conditions that <m>f</m> is continuous and differentiable are important in forcing the function to behave the way we want it to.
       </p>
 
@@ -245,7 +268,7 @@
         <image>
           <shortdescription>Sinusoidal wave curve passing through two points (a, f(a)) and (b, f(b)) at equal heights.</shortdescription>
           <latex-image>
-            \begin{tikzpicture}[scale=0.85]
+            \begin{tikzpicture}[scale=0.9]
               \draw[step=0.5, gray!25, very thin] (-0.4,-0.3) grid (4.9,3.0);
               \draw[-&gt;, thick] (-0.4,0) -- (4.9,0);
               \draw[-&gt;, thick] (0,-0.3) -- (0,3.0);
@@ -258,7 +281,7 @@
       </sidebyside>
 
       <ul>
-        <li>
+        <li workspace="0.18in">
           <p>
             In fact, we can draw a straight line connecting <em>any</em> two points, and the line does <em><fillin characters="6"/></em> need to be horizontal; that is, its slope does <em><fillin characters="6"/></em> need to be zero. If we drop the third condition, <m>f(a) = f(b)</m>, we obtain the <em>Mean Value Theorem</em>.
           </p>
@@ -267,11 +290,11 @@
 
       <sidebyside widths="52% 44%" margins="1% 1%" valign="middle">
         <stack>
-          <p>
+          <p workspace="0.1in">
             <term>Mean Value Theorem (MVT):</term> Suppose <m>f(x)</m> is
           </p>
-          <p><strong>Condition 1:</strong> a <fillin characters="16"/> function on <m>[a, b]</m></p>
-          <p><strong>Condition 2:</strong> and is <fillin characters="16"/> over <m>(a, b)</m>.</p>
+          <p workspace="0.1in"><term>Condition 1:</term> a <fillin characters="16"/> function on <m>[a, b]</m></p>
+          <p workspace="0.12in"><term>Condition 2:</term> and is <fillin characters="16"/> over <m>(a, b)</m>.</p>
           <p>
             Then there is <fillin characters="12"/> one value <m>c</m> in <m>(a, b)</m> at which
             <me>f'(c) = \underline{\hspace{1in}}</me>
@@ -281,7 +304,7 @@
         <image>
           <shortdescription>Smooth curve passing through two points (a, f(a)) and (b, f(b)) at different heights, illustrating the Mean Value Theorem.</shortdescription>
           <latex-image>
-            \begin{tikzpicture}[scale=0.85]
+            \begin{tikzpicture}[scale=0.9]
               \draw[step=0.5, gray!25, very thin] (-0.4,-1.4) grid (4.9,1.7);
               \draw[-&gt;, thick] (-0.4,0) -- (4.9,0);
               \draw[-&gt;, thick] (0,-1.4) -- (0,1.7);
@@ -293,16 +316,20 @@
         </image>
       </sidebyside>
 
-      <p>
+      <p workspace="0.15in">
         Geometrically, under these two conditions, there must be at least one number <m>c</m> inside the interval where the <fillin characters="6"/> of the <fillin characters="18"/> is equal to the <fillin characters="6"/> of the <fillin characters="18"/> passing through the endpoints.
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 5 -->
   <page>
     <paragraphs xml:id="prob-trucker-speeding-mvt">
-      <title>Application: How Can We Use the MVT in Real Life? (Problem 2)</title>
-      <p>
+      <p workspace="0.08in">
+        <term>Application: How Can We Use the MVT in Real Life? (Problem 2)</term>
+      </p>
+      <p workspace="0.12in">
         The following is a simple application of the MVT, but it's powerful<mdash/>it is the exact math behind automated toll-road and highway speeding tickets!
       </p>
 
@@ -314,7 +341,7 @@
         <image>
           <shortdescription>Position-versus-time graph s(t) starting at (0, 0), flattening horizontally during a mid-trip gas stop, and ending at (4, 244).</shortdescription>
           <latex-image>
-            \begin{tikzpicture}[scale=0.88]
+            \begin{tikzpicture}[scale=0.9]
               \draw[step=0.5, gray!20, very thin] (0,0) grid (4.3,3.8);
               \draw[-&gt;, thick] (-0.3,0) -- (4.5,0) node[right] {$t$ (hr)};
               \draw[-&gt;, thick] (0,-0.3) -- (0,4.0) node[above] {$s(t)$ (mi)};
@@ -336,123 +363,138 @@
       </sidebyside>
 
       <ol marker="a)">
-        <li workspace="0.8in">
-          <p>Compute the trucker's <em>average velocity</em> over the <m>4</m>-hour trip (include units):</p>
+        <li>
+          <p workspace="1.1in">Compute the trucker's <em>average velocity</em> over the <m>4</m>-hour trip (include units):</p>
         </li>
-        <li workspace="1.1in">
-          <p>Explain why the Mean Value Theorem applies to <m>s(t)</m> on <m>[0, 4]</m>, and state what it guarantees in the context of this problem:</p>
+        <li>
+          <p workspace="1.4in">Explain why the Mean Value Theorem applies to <m>s(t)</m> on <m>[0, 4]</m>, and state what it guarantees in the context of this problem:</p>
         </li>
-        <li workspace="0.9in">
-          <p>Did she ever exceed the <m>60\text{ mph}</m> speed limit? Explain your reasoning clearly.</p>
+        <li>
+          <p workspace="1.1in">Did she ever exceed the <m>60\text{ mph}</m> speed limit? Explain your reasoning clearly.</p>
         </li>
       </ol>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 6 -->
   <page>
     <paragraphs xml:id="prob-algebraic-mvt">
-      <title>Problem 3</title>
-      <p>
+      <p workspace="0.08in">
+        <term>Problem 3</term>
+      </p>
+      <p workspace="0.08in">
         Let's finish with a few algebraic problems and some mathematical consequences of our theorem.
       </p>
-      <p>
+      <p workspace="0.1in">
         Determine whether each of the following functions meets the conditions of the Mean Value Theorem (MVT) on the given interval. If it does, find the value(s) <m>c</m> guaranteed by the theorem.
       </p>
       <ol marker="a)">
         <li>
-          <p><m>\displaystyle f(x) = \frac{x}{x+1}</m> on <m>[0, 3]</m>.</p>
+          <p workspace="0.08in"><m>\displaystyle f(x) = \frac{x}{x+1}</m> on <m>[0, 3]</m>.</p>
           <ol marker="i)">
-            <li workspace="0.6in">
-              <p>Is <m>f(x)</m> continuous on <m>[0, 3]</m>? Why or why not? <em>Hint: What is the domain of <m>\displaystyle \frac{x}{x+1}</m>?</em></p>
-            </li>
-            <li workspace="0.6in">
-              <p>Is <m>f(x)</m> differentiable on <m>(0, 3)</m>? Why or why not? <em>Hint: Is <m>f'(x)</m> defined on <m>(0, 3)</m>?</em></p>
+            <li>
+              <p workspace="0.75in">Is <m>f(x)</m> continuous on <m>[0, 3]</m>? Why or why not? <em>Hint: What is the domain of <m>\displaystyle \frac{x}{x+1}</m>?</em></p>
             </li>
             <li>
-              <p>If YES for both parts i) and ii), fill in the following blanks: By the MVT, there is <fillin characters="12"/> one value <m>c</m> in <m>(0, 3)</m> at which <m>f'(c) =</m> <fillin characters="12"/>.</p>
+              <p workspace="0.75in">Is <m>f(x)</m> differentiable on <m>(0, 3)</m>? Why or why not? <em>Hint: Is <m>f'(x)</m> defined on <m>(0, 3)</m>?</em></p>
             </li>
-            <li workspace="1.8in">
-              <p>Find all such values of <m>c</m> in <m>(0, 3)</m>:</p>
+            <li>
+              <p workspace="0.1in">If YES for both parts i) and ii), fill in the following blanks: By the MVT, there is <fillin characters="12"/> one value <m>c</m> in <m>(0, 3)</m> at which <m>f'(c) =</m> <fillin characters="12"/>.</p>
+            </li>
+            <li>
+              <p workspace="2.0in">Find all such values of <m>c</m> in <m>(0, 3)</m>:</p>
             </li>
           </ol>
         </li>
-        <li workspace="2.1in">
-          <p>(Exercise) <m>\displaystyle g(x) = \sqrt[3]{x-1}</m> on <m>[0, 9]</m>. <em>Hint: Check BOTH conditions of the MVT! Is <m>g(x)</m> differentiable on <m>(0, 9)</m>?</em></p>
+        <li>
+          <p workspace="2.2in"><em>(Exercise)</em> <m>\displaystyle g(x) = \sqrt[3]{x-1}</m> on <m>[0, 9]</m>. <em>Hint: Check BOTH conditions of the MVT! Is <m>g(x)</m> differentiable on <m>(0, 9)</m>?</em></p>
         </li>
       </ol>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 7 -->
   <page>
     <paragraphs xml:id="p-mvt-corollaries">
-      <title>Mathematical Consequences of the Mean Value Theorem</title>
-      <p>
+      <p workspace="0.08in">
+        <term>Mathematical Consequences of the Mean Value Theorem</term>
+      </p>
+      <p workspace="0.15in">
         Here are a couple of other nice mathematical consequences of the MVT. (Proofs are for your information, not for testing.)
       </p>
-      <p>
-        <strong>Corollary 1:</strong> If <m>f'(x) = 0</m> at every point <m>x</m> in <m>(a, b)</m>, then <m>f(x) = C</m> for all <m>x</m> in <m>(a, b)</m>, where <m>C</m> is a constant.
+      <p workspace="0.12in">
+        <term>Corollary 1:</term> If <m>f'(x) = 0</m> at every point <m>x</m> in <m>(a, b)</m>, then <m>f(x) = C</m> for all <m>x</m> in <m>(a, b)</m>, where <m>C</m> is a constant.
       </p>
-      <p>
+      <p workspace="0.25in">
         <em>Quick Proof:</em> Pick any two points <m>x_1 \lt x_2</m> in <m>(a, b)</m>. By the MVT, there is some <m>c</m> in <m>(x_1, x_2)</m> such that
         <me>\frac{f(x_2)-f(x_1)}{x_2-x_1} = f'(c) = \underline{\hspace{0.6in}} \implies f(x_2) - f(x_1) = \underline{\hspace{0.6in}} \implies f(x_1) \,\underline{\hspace{0.6in}}\, f(x_2).</me>
         Thus <m>f</m> takes the <fillin characters="8"/> value everywhere on <m>(a, b)</m>, so <m>f</m> is a <fillin characters="10"/> function!
       </p>
-      <p>
-        <strong>Corollary 2:</strong> If <m>f'(x) = g'(x)</m> at every point <m>x</m> in <m>(a, b)</m>, then <m>f(x) = g(x) + C</m> for all <m>x</m> in <m>(a, b)</m>, where <m>C</m> is a constant.
+      <p workspace="0.12in">
+        <term>Corollary 2:</term> If <m>f'(x) = g'(x)</m> at every point <m>x</m> in <m>(a, b)</m>, then <m>f(x) = g(x) + C</m> for all <m>x</m> in <m>(a, b)</m>, where <m>C</m> is a constant.
       </p>
-      <p>
+      <p workspace="0.2in">
         <em>Quick Proof:</em> Let <m>h(x) = f(x) - g(x)</m>. Then <m>h'(x) = f'(x) - g'(x) =</m> <fillin characters="8"/>. By Corollary 1, <m>h(x) =</m> <fillin characters="8"/>, so <m>f(x) = g(x) +</m> <fillin characters="8"/>.
       </p>
-      <p>
+      <p workspace="0.08in">
         <term>Notes:</term>
       </p>
       <ul>
-        <li>
+        <li workspace="0.1in">
           <p>Corollary 2 tells us that if two functions have the <fillin characters="8"/> derivative, they differ by <fillin characters="10"/>.</p>
         </li>
         <li>
           <p>
-            In other words, given a derivative function <m>f'(x)</m>, we can find <strong>all</strong> functions whose derivative is <m>f'(x)</m> (by finding just one and adding <m>+C</m>). This leads directly to <em>antiderivatives</em> (which will be the final topic of this course and studied in more depth in MATH 1552).
+            In other words, given a derivative function <m>f'(x)</m>, we can find <term>all</term> functions whose derivative is <m>f'(x)</m> (by finding just one and adding <m>+C</m>). This leads directly to <em>antiderivatives</em> (which will be the final topic of this course and studied in more depth in MATH 1552).
           </p>
         </li>
       </ul>
     </paragraphs>
+    <p workspace="stretch"/>
+  </page>
 
+  <!-- PAGE 8 -->
+  <page>
     <paragraphs xml:id="p-corollary-2-applications">
-      <title>Applications of Corollary 2</title>
+      <p workspace="0.08in">
+        <term>Applications of Corollary 2</term>
+      </p>
       <ol marker="a)">
         <li>
-          <p>
+          <p workspace="0.1in">
             <em>Antiderivatives <mdash/> Finding Velocity and Position from Acceleration:</em> Suppose a ball is thrown upward with acceleration <m>a(t) = -32\text{ ft/s}^2</m>, initial velocity <m>v(0) = 48\text{ ft/s}</m>, and initial height <m>s(0) = 6\text{ ft}</m>. Find <m>v(t)</m> using the steps below, then find <m>s(t)</m> as an exercise.
           </p>
-          <p><strong>Step 1:</strong> Recall that <m>a(t) = v'(t)</m>. Find a function in terms of <m>t</m> whose derivative is <m>-32</m>: <fillin characters="10"/></p>
-          <p><strong>Step 2:</strong> By Corollary 2, <m>v(t) =</m> <fillin characters="10"/> <m>+ C</m>.</p>
-          <p workspace="0.5in"><strong>Step 3:</strong> Now use the initial velocity <m>v(0) = 48</m> to find <m>C</m> and conclude <m>v(t)</m>:</p>
-          <p workspace="0.8in">(Exercise) Find <m>s(t)</m>:</p>
+          <p workspace="0.1in"><term>Step 1:</term> Recall that <m>a(t) = v'(t)</m>. Find a function in terms of <m>t</m> whose derivative is <m>-32</m>: <fillin characters="10"/></p>
+          <p workspace="0.1in"><term>Step 2:</term> By Corollary 2, <m>v(t) =</m> <fillin characters="10"/> <m>+ C</m>.</p>
+          <p workspace="0.75in"><term>Step 3:</term> Now use the initial velocity <m>v(0) = 48</m> to find <m>C</m> and conclude <m>v(t)</m>:</p>
+          <p workspace="1.15in"><em>(Exercise)</em> Find <m>s(t)</m>:</p>
         </li>
         <li>
-          <p>
+          <p workspace="0.1in">
             <em>Deriving the Properties of Logarithms</em> (for <m>b \gt 0</m>, <m>x \gt 0</m>, and any real number <m>r</m>):
           </p>
           <ol marker="i)">
-            <li workspace="1.1in">
-              <p>
+            <li>
+              <p workspace="1.45in">
                 <m>\displaystyle \ln(bx) = \ln(b) + \ln(x)</m> <em>Hint: Consider <m>f(x) = \ln(bx)</m> and <m>g(x) = \ln(x)</m>, show that <m>f(x) = g(x) + C</m>, then plug in <m>x = 1</m> to find <m>C</m>.</em>
               </p>
             </li>
-            <li workspace="0.5in">
-              <p>
-                (Exercise) <m>\displaystyle \ln\left(\frac{b}{x}\right) = \ln(b) - \ln(x)</m> <em>Hint: Consider <m>\displaystyle f(x) = \ln\left(\frac{b}{x}\right)</m> and <m>g(x) = -\ln(x)</m>.</em>
+            <li>
+              <p workspace="0.75in">
+                <em>(Exercise)</em> <m>\displaystyle \ln\left(\frac{b}{x}\right) = \ln(b) - \ln(x)</m> <em>Hint: Consider <m>\displaystyle f(x) = \ln\left(\frac{b}{x}\right)</m> and <m>g(x) = -\ln(x)</m>.</em>
               </p>
             </li>
-            <li workspace="0.5in">
-              <p>
-                (Exercise) <m>\displaystyle \ln(x^r) = r\,\ln(x)</m> <em>Hint: Consider <m>f(x) = \ln(x^r)</m> and <m>g(x) = r\ln(x)</m>.</em>
+            <li>
+              <p workspace="0.75in">
+                <em>(Exercise)</em> <m>\displaystyle \ln(x^r) = r\,\ln(x)</m> <em>Hint: Consider <m>f(x) = \ln(x^r)</m> and <m>g(x) = r\ln(x)</m>.</em>
               </p>
             </li>
           </ol>
         </li>
       </ol>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 </handout>
