@@ -55,10 +55,13 @@
               <mrow> </mrow>
               <mrow>\tan(\theta) \amp = \underline{\hspace{1in}}</mrow>
               <mrow> </mrow>
+               <mrow> </mrow>
              <mrow>\cot(\theta) = \underline{\hspace{1in}}</mrow>
               <mrow> </mrow>
+               <mrow> </mrow>
               <mrow>\csc(\theta) \amp = \underline{\hspace{1in}}</mrow>
            <mrow> </mrow>
+            <mrow> </mrow>
               <mrow> \sec(\theta) = \underline{\hspace{1in}}</mrow>
           
             </md>
@@ -104,43 +107,9 @@
 
   <!-- PAGE 3 -->
 
-  <sidebyside widths="46% 50%" valign="top">
-        <stack>
-          <p><strong>i)</strong> <m>y = \sin(x)</m></p>
-          <image source="pictures/Sinx.png">
-            <shortdescription>Graph of y = sin(x) over the interval [0, 2pi].</shortdescription>
-          </image>
-          <p><strong>ii)</strong> <m>y = \cos(x)</m></p>
-          <image source="pictures/Cosx.png">
-            <shortdescription>Graph of y = cos(x) over the interval [0, 2pi].</shortdescription>
-          </image>
-        </stack>
+  
 
-        <stack>
-          <p>
-            <strong>a)</strong> Where is <m>\sin(x)</m> increasing/decreasing?<br/>
-            Inc: <fillin characters="18"/><br/>
-            Dec: <fillin characters="18"/>
-          </p>
-          <p>
-            <strong>b)</strong> Where is <m>\cos(x)</m> positive/negative?<br/>
-            Pos: <fillin characters="18"/><br/>
-            Neg: <fillin characters="18"/>
-          </p>
-          <p>
-            <strong>c)</strong> Where is <m>\sin(x)</m> concave up/concave down?<br/>
-            CU: <fillin characters="19"/><br/>
-            CD: <fillin characters="19"/>
-          </p>
-          <p>
-            <strong>d)</strong> Where is <m>\cos(x)</m> increasing/decreasing?<br/>
-            Inc: <fillin characters="18"/><br/>
-            Dec: <fillin characters="18"/>
-          </p>
-        </stack>
-      </sidebyside>
 
-      
   <page>
     <paragraphs xml:id="p-exploring-sin-cos-derivatives">
       <p workspace="0.08in">
@@ -187,13 +156,13 @@
         </stack>
 
         <stack>
-          <p workspace="1in"><strong>a)</strong> Where is <m>\sin(x)</m> increasing/decreasing?</p>
-            <p workspace="1in"> </p>
-          <p workspace="1in"><strong>b)</strong> Where is <m>\cos(x)</m> positive/negative?</p>
-            <p workspace="1in"> </p>
-          <p workspace="1in"><strong>c)</strong> Where is <m>\sin(x)</m> concave up/concave down?</p>
-            <p workspace="1in"> </p>
-          <p workspace="1in"><strong>d)</strong> Where is <m>\cos(x)</m> increasing/decreasing?</p>
+          <p workspace="2in"><strong>a)</strong> Where is <m>\sin(x)</m> increasing/decreasing?</p>
+            <p workspace="2in"> </p>
+          <p workspace="2in"><strong>b)</strong> Where is <m>\cos(x)</m> positive/negative?</p>
+            <p workspace="2in"> </p>
+          <p workspace="2in"><strong>c)</strong> Where is <m>\sin(x)</m> concave up/concave down?</p>
+            <p workspace="2in"> </p>
+          <p workspace="2in"><strong>d)</strong> Where is <m>\cos(x)</m> increasing/decreasing?</p>
         </stack>
       </sidebyside>
 
