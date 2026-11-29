@@ -75,7 +75,12 @@
       <ol marker="i)">
         <li>
           <p workspace="2.2in">
-            Choose <m>n = 2</m>. Guess a power function whose derivative contains <m>x^2</m>, then differentiate your guess and adjust the coefficient so the derivative equals <m>x^2</m>. Repeat the process for <m>n = 3</m>.
+            Choose <m>n = 2</m>. Guess a power function whose derivative contains <m>x^2</m>, then differentiate your guess and adjust the coefficient so the derivative equals <m>x^2</m>.
+          </p>
+        </li>
+        <li>
+          <p workspace="2.2in">
+            Choose <m>n = 3</m>. Guess a power function whose derivative contains <m>x^3</m>, then differentiate your guess and adjust the coefficient so the derivative equals <m>x^3</m>.
           </p>
         </li>
         <li>
@@ -98,9 +103,9 @@
         <term>(1)</term> So, for <m>n \neq -1</m>, <m>\displaystyle \int x^n\,dx =</m> <fillin characters="12"/>.
       </p>
       <p workspace="0.06in">
-        <term>Differentiation</term> gives <m>\displaystyle \frac{d}{dx}F(x) = f(x)</m>, while <term>antidifferentiation</term> reverses it: <m>\displaystyle \int f(x)\,dx = F(x) + C</m>.
-      </p>
-      <p workspace="0.05in">
+  <term>Differentiation:</term> <m>\frac{d}{dx}F(x) = f(x)</m> <m>\quad \Longleftrightarrow \quad</m> <term>Antidifferentiation:</term> <m>\int f(x)\,dx = F(x) + C</m>.
+</p>
+<p workspace="0.05in">
         <term>(2)</term> Recall that <m>\displaystyle \frac{d}{dx}\,e^x =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int e^x\,dx =</m> <fillin characters="12"/>.
       </p>
       <p workspace="0.05in">
@@ -162,8 +167,8 @@
           <mrow>\int \cos(x)\,dx = \sin(x) + C \qquad \amp\Longrightarrow \qquad \int \cos(kx)\,dx = \underline{\hspace{1.2in}} + C</mrow>
           <mrow>\int \sec^2(x)\,dx = \tan(x) + C \qquad \amp\Longrightarrow \qquad \int \sec^2(kx)\,dx = \underline{\hspace{1.2in}} + C</mrow>
           <mrow>\int \csc^2(x)\,dx = -\cot(x) + C \qquad \amp\Longrightarrow \qquad \int \csc^2(kx)\,dx = \underline{\hspace{1.2in}} + C</mrow>
-          <mrow>\int \sec(x)\tan(x)\,dx = \sec(x) + C \qquad \amp\Longrightarrow \qquad \int \sec(kx)\tan(kx)\,dx = \underline{\hspace{1.2in}} + C</mrow>
-          <mrow>\int \csc(x)\cot(x)\,dx = -\csc(x) + C \qquad \amp\Longrightarrow \qquad \int \csc(kx)\cot(kx)\,dx = \underline{\hspace{1.2in}} + C</mrow>
+          <mrow>\int \sec(x)\tan(x)\,dx = \sec(x) + C \quad \amp\Longrightarrow \quad \int \sec(kx)\tan(kx)\,dx = \underline{\hspace{1.2in}} + C</mrow>
+          <mrow>\int \csc(x)\cot(x)\,dx = -\csc(x) + C \quad \amp\Longrightarrow \quad \int \csc(kx)\cot(kx)\,dx = \underline{\hspace{1.2in}} + C</mrow>
           <mrow>\int \frac{1}{1+x^2}\,dx = \arctan(x) + C \qquad \amp\Longrightarrow \qquad \int \frac{1}{1+(kx)^2}\,dx = \underline{\hspace{1.2in}} + C</mrow>
           <mrow>\int \frac{1}{\sqrt{1-x^2}}\,dx = \arcsin(x) + C \qquad \amp\Longrightarrow \qquad \int \frac{1}{\sqrt{1-(kx)^2}}\,dx = \underline{\hspace{1.2in}} + C</mrow>
         </md>
@@ -181,14 +186,23 @@
         In summary, it is useful to remember the following <m>kx</m>-generalized antiderivatives, where <m>k</m> is a non-zero constant:
         <md>
           <mrow>\int e^{x}\,dx = e^{x} + C \qquad \amp\Longrightarrow \qquad \int e^{kx}\,dx = \frac{e^{kx}}{k} + C</mrow>
+          <mrow>  </mrow>
           <mrow>\int b^{x}\,dx = \frac{b^{x}}{\ln(b)} + C \qquad \amp\Longrightarrow \qquad \int b^{kx}\,dx = \frac{b^{kx}}{k\ln(b)} + C</mrow>
+          <mrow>  </mrow>
           <mrow>\int \sin(x)\,dx = -\cos(x) + C \qquad \amp\Longrightarrow \qquad \int \sin(kx)\,dx = -\frac{\cos(kx)}{k} + C</mrow>
+          <mrow>  </mrow>
           <mrow>\int \cos(x)\,dx = \sin(x) + C \qquad \amp\Longrightarrow \qquad \int \cos(kx)\,dx = \frac{\sin(kx)}{k} + C</mrow>
+          <mrow>  </mrow>
           <mrow>\int \sec^2(x)\,dx = \tan(x) + C \qquad \amp\Longrightarrow \qquad \int \sec^2(kx)\,dx = \frac{\tan(kx)}{k} + C</mrow>
+          <mrow>  </mrow>
           <mrow>\int \csc^2(x)\,dx = -\cot(x) + C \qquad \amp\Longrightarrow \qquad \int \csc^2(kx)\,dx = \frac{-\cot(kx)}{k} + C</mrow>
+          <mrow>  </mrow>
           <mrow>\int \sec(x)\tan(x)\,dx = \sec(x) + C \qquad \amp\Longrightarrow \qquad \int \sec(kx)\tan(kx)\,dx = \frac{\sec(kx)}{k} + C</mrow>
+          <mrow>  </mrow>
           <mrow>\int \csc(x)\cot(x)\,dx = -\csc(x) + C \qquad \amp\Longrightarrow \qquad \int \csc(kx)\cot(kx)\,dx = \frac{-\csc(kx)}{k} + C</mrow>
+          <mrow>  </mrow>
           <mrow>\int \frac{1}{1+x^2}\,dx = \arctan(x) + C \qquad \amp\Longrightarrow \qquad \int \frac{1}{1+(kx)^2}\,dx = \frac{\arctan(kx)}{k} + C</mrow>
+          <mrow>  </mrow>
           <mrow>\int \frac{1}{\sqrt{1-x^2}}\,dx = \arcsin(x) + C \qquad \amp\Longrightarrow \qquad \int \frac{1}{\sqrt{1-(kx)^2}}\,dx = \frac{\arcsin(kx)}{k} + C</mrow>
         </md>
       </p>
@@ -222,8 +236,20 @@
         </li>
       </ol>
       <p>
-        <term>Note:</term> The basic derivative rules for sums, differences, and constant multiples carry over directly to antiderivatives. Notice, however, that we do <term>not</term> have a simple Product Rule or Quotient Rule for antiderivatives<mdash/>more advanced integration techniques will be covered in MATH 1552.
-      </p>
+  <term>Note:</term>
+</p>
+<ul>
+  <li>
+    <p>
+      The basic derivative rules for sums, differences, and constant multiples <fillin characters="20"/> directly to antiderivatives.
+    </p>
+  </li>
+  <li>
+    <p>
+      Notice, however, that we do <fillin characters="8"/> have a simple Product Rule or Quotient Rule for antiderivatives<mdash/>more advanced integration techniques will be covered in MATH 1552.
+    </p>
+  </li>
+</ul>
     </paragraphs>
     <p workspace="stretch"/>
   </page>
@@ -257,14 +283,14 @@
       </p>
       <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
         <stack>
-          <p workspace="2in"><term>a)</term> <m>\displaystyle \int u\sqrt{u}\,du</m></p>
-          <p workspace="2in"><term>c)</term> <m>\displaystyle \int \frac{5}{7x}\,dx</m></p>
-          <p workspace="2in"><term>e)</term> <m>\displaystyle \int \left(\cos(6t) + \frac{3}{1+4t^2}\right)\,dt</m></p>
+          <p workspace="3in"><term>a)</term> <m>\displaystyle \int u\sqrt{u}\,du</m></p>
+          <p workspace="3in"><term>c)</term> <m>\displaystyle \int \frac{5}{7x}\,dx</m></p>
+          <p workspace="32in"><term>e)</term> <m>\displaystyle \int \left(\cos(6t) + \frac{3}{1+4t^2}\right)\,dt</m></p>
         </stack>
         <stack>
-          <p workspace="2in"><term>b)</term> <m>\displaystyle \int (3e^u - e^{6u} + 5)\,du</m></p>
-          <p workspace="2in"><term>d)</term> <m>\displaystyle \int (\pi + x)\sqrt{x}\,dx</m></p>
-          <p workspace="2in"><term>f)</term> <m>\displaystyle \int \left(\frac{e}{t^2} + 2^t \cdot 3^t\right)\,dt</m></p>
+          <p workspace="3in"><term>b)</term> <m>\displaystyle \int (3e^u - e^{6u} + 5)\,du</m></p>
+          <p workspace="3in"><term>d)</term> <m>\displaystyle \int (\pi + x)\sqrt{x}\,dx</m></p>
+          <p workspace="0.01in"><term>f)</term> <m>\displaystyle \int \left(\frac{e}{t^2} + 2^t \cdot 3^t\right)\,dt</m></p>
         </stack>
       </sidebyside>
     </paragraphs>
