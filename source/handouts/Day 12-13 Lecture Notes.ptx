@@ -105,7 +105,7 @@
         <me>f(r) = 2\pi r^2 + \frac{256\pi}{r}.</me>
       </p>
        <p workspace="0.08in">
-        <term>Case 1:</term> Does <m>f(r)</m> have an absolute maximum and absolute minimum on <m>[1, 8]</m>? If so, where? Note that <m>f(4) = 96\pi</m>, <m>f(1) = 258\pi</m>, and <m>f(8) = 160\pi</m>. <em>Hint: Is the function continuous on <m>[1, 8]</m>? Does the Extreme Value Theorem apply?</em>
+        <term>Case 1:</term> Does <m>f(r)</m> have an absolute maximum and absolute minimum on <m>[1, 8]</m>? If so, where? Note that <m>f(4) = 96\pi</m>, <m>f(1) = 258\pi</m>, and <m>f(8) = 160\pi</m>. 
       </p>
       <p workspace="0.08in">
         <em>Hint: Is the function continuous on <m>[1, 8]</m>? Does the Extreme Value Theorem apply?</em>
@@ -125,7 +125,7 @@
         <me>f(r) = 2\pi r^2 + \frac{256\pi}{r}.</me>
       </p>
       <p workspace="0.08in">
-        <term>Case 2:</term> Next, does <m>f(r)</m> have an absolute maximum and absolute minimum on <m>(0, \infty)</m>? If so, where? Note that <m>\displaystyle f'(r) = 4\pi r - \frac{256\pi}{r^2} = \frac{4\pi r^3 - 256\pi}{r^2}</m>, <m>f'(4) = 0</m>, <m>f'(5) \gt 0</m>, and <m>f'(3) \lt 0</m>. <em>Hint: Is the function continuous on <m>(0, \infty)</m>? Does the Extreme Value Theorem apply?</em>
+        <term>Case 2:</term> Next, does <m>f(r)</m> have an absolute maximum and absolute minimum on <m>(0, \infty)</m>? If so, where? Note that <m>\displaystyle f'(r) = 4\pi r - \frac{256\pi}{r^2} = \frac{4\pi r^3 - 256\pi}{r^2}</m>, <m>f'(4) = 0</m>, <m>f'(5) \gt 0</m>, and <m>f'(3) \lt 0</m>. 
       </p>
       <p workspace="0.08in">
         <em>Hint: Is the function continuous on <m>(0, \infty)</m>? Does the Extreme Value Theorem apply?</em>
@@ -209,14 +209,14 @@
         </p></li>
          <li workspace="0.15in">
   <p workspace="0.08in">
-    <strong>Step 4)</strong> Express your formula from Step 3) in terms of a <fillin characters="15"/> function.
+    <strong>Step 4)</strong> Express your formula from Step 3) in terms of a <fillin characters="22"/> function.
   </p>
   <ul>
     <li workspace="0.08in">
-      <p>This step usually involves using a relationship between variables, known as a <fillin characters="15"/> equation, to make a <fillin characters="15"/>.</p>
+      <p>This step usually involves using a relationship between variables, known as a <fillin characters="20"/> equation, to make a <fillin characters="35"/>.</p>
     </li>
     <li>
-      <p>The objective function in Step 3 and the constraint equation are fundamentally <fillin characters="14"/>.</p>
+      <p>The objective function in Step 3 and the constraint equation are fundamentally <fillin characters="20"/>.</p>
     </li>
   </ul>
 </li>
@@ -224,7 +224,7 @@
         <strong>Step 5)</strong> Find the <fillin characters="10"/> of the function you're optimizing. It helps to think about what the independent variable in your function represents, and any physical or explicitly stated limitations.
        </p></li>
          <li workspace="0.15in"><p>
-        <strong>Step 6)</strong> <fillin characters="15"/> your function from Step 4) over the domain in Step 5) using the correct method, either Case 1 or Case 2 shown above <mdash/>the strategy for finding absolute extrema of a function <m>f</m> on a given domain.
+        <strong>Step 6)</strong> <fillin characters="20"/> your function from Step 4) over the domain in Step 5) using the correct method, either Case 1 or Case 2 shown above <mdash/>the strategy for finding absolute extrema of a function <m>f</m> on a given domain.
         
          </p></li>
          
@@ -261,17 +261,17 @@
           <p>Draw a couple of different possible cans. What are some useful <fillin characters="15"/> to label?</p>
         </li>
         <li workspace="1in">
-          <p>Write a <fillin characters="15"/> for the quantity you're trying to optimize.</p>
+          <p>Write a <fillin characters="20"/> for the quantity you're trying to optimize.</p>
         </li>
         <li workspace="3in">
-          <p>Identify a <fillin characters="15"/> in the problem to relate the variables. Then rewrite the formula to be optimized as a <fillin characters="15"/> function.</p>
+          <p>Identify a <fillin characters="20"/> in the problem to relate the variables. Then rewrite the formula to be optimized as a <fillin characters="30"/> function.</p>
         </li>
         <li workspace="2in">
-          <p>What is the <fillin characters="10"/> of the function you wrote down in part iv), in the context of this problem?</p>
+          <p>What is the <fillin characters="15"/> of the function you wrote down in part iv), in the context of this problem?</p>
         </li>
       </ol>
       <p workspace="0.12in">
-        We have now set up the optimization problem: <fillin characters="10"/> the function <fillin characters="28"/> on the domain <fillin characters="14"/>.
+        We have now set up the optimization problem: <fillin characters="20"/> the function <fillin characters="30"/> on the domain <fillin characters="14"/>.
       </p>
       <p workspace="1.05in">
         <strong>vi)</strong> What dimensions should the soda company make their cans? <em>Hint: See Problem 1.</em>
@@ -296,7 +296,7 @@
         <em>Notes:</em> Here are some additional optimization problems to practice using Steps 1 through 5. Step 6 (finding absolute extrema) will be part of your exercises, and the solutions for Step 6 will be posted later.
       </p>
       <ul>
-        <li workspace="0.1in"><p><term>Steps 1<ndash/>5:</term> For each problem, identify the goal, draw a diagram to define your variables, write an objective formula, use a constraint equation to express it as a single-variable function, and determine its domain.</p></li>
+        <li workspace="0.1in"><p><term>Steps 1<ndash/>5:</term> For each problem, identify the goal, draw a diagram to define your variables, write an objective formula, use a constraint equation and a substitution to express it as a single-variable function, and determine its domain.</p></li>
            <li workspace="0.25in"><p>Step 6: Determine which technique can be used to find the absolute extremum of the single-variable function on its domain. Refer to Problem 1 for details, and the solutions will be posted.</p></li>
       </ul>
       <ol marker="a)">
@@ -338,16 +338,16 @@
         <strong>Step 2)</strong> Draw a diagram to develop intuition and define your <fillin characters="14"/>.
       </p>
       <p workspace="0.8in">
-        <strong>Step 3)</strong> Write a <fillin characters="14"/> for the thing you're optimizing. It's okay if multiple variables are involved.
+        <strong>Step 3)</strong> Write a <fillin characters="20"/> for the thing you're optimizing. It's okay if multiple variables are involved.
       </p>
       <p workspace="3in">
-        <strong>Step 4)</strong> Express your formula from Step 3) in terms of a <fillin characters="18"/> function by using a <fillin characters="14"/> equation and <fillin characters="14"/>.
+        <strong>Step 4)</strong> Express your formula from Step 3) in terms of a <fillin characters="30"/> function by using a <fillin characters="20"/> equation and <fillin characters="30"/>.
       </p>
       <p workspace="1.4in">
         <strong>Step 5)</strong> Find the <fillin characters="15"/> of the function you're optimizing.
       </p>
       <p workspace="2in">
-        <strong>Step 6)</strong> <fillin characters="10"/> your function from Step 4) over the domain in Step 5) using the correct method: <fillin characters="10"/>.
+        <strong>Step 6)</strong> <fillin characters="15"/> your function from Step 4) over the domain in Step 5) using the correct method: <fillin characters="10"/>.
       </p>
     </paragraphs>
    
@@ -376,16 +376,16 @@
         <strong>Step 2)</strong> Draw a diagram to develop intuition and define your <fillin characters="14"/>.
       </p>
       <p workspace="3in">
-        <strong>Step 3)</strong> Write a <fillin characters="10"/> for the thing you're optimizing. It's okay if multiple variables are involved.
+        <strong>Step 3)</strong> Write a <fillin characters="15"/> for the thing you're optimizing. It's okay if multiple variables are involved.
       </p>
       <p workspace="3in">
-        <strong>Step 4)</strong> Express your formula from Step 3) in terms of a <fillin characters="18"/> function by using a <fillin characters="14"/> equation and <fillin characters="14"/>.
+        <strong>Step 4)</strong> Express your formula from Step 3) in terms of a <fillin characters="30"/> function by using a <fillin characters="20"/> equation and <fillin characters="30"/>.
       </p>
       <p workspace="2in">
-        <strong>Step 5)</strong> Find the <fillin characters="10"/> of the function you're optimizing.
+        <strong>Step 5)</strong> Find the <fillin characters="15"/> of the function you're optimizing.
       </p>
       <p workspace="0.8in">
-        <strong>Step 6)</strong> <fillin characters="10"/> your function from Step 4) over the domain in Step 5) using the correct method: <fillin characters="10"/>.
+        <strong>Step 6)</strong> <fillin characters="15"/> your function from Step 4) over the domain in Step 5) using the correct method: <fillin characters="10"/>.
       </p>
     </paragraphs>
    
