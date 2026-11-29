@@ -16,17 +16,15 @@
     <p>
   <term>Definition:</term> A function <m>F(x)</m> is an <term>antiderivative</term> of <m>f(x)</m> on an interval <m>I</m> if <m>\displaystyle \frac{d}{dx}\bigl(</m><fillin characters="6"/><m>\bigr) =</m> <fillin characters="6"/> for all <m>x</m> in <m>I</m>.
 </p>
-<p>
+<p workspace="0.06in">
   <term>Question:</term>
 </p>
-<ol marker="a)">
-  <li>
-    <p workspace="2in">Is an antiderivative of <m>f(x)</m> unique? Why or Why not?</p>
-  </li>
-  <li>
-    <p workspace="2in">If not, can we find all of them? (<em>Hint:</em> Recall Corollary 2 of the Mean Value Theorem.)</p>
-  </li>
-</ol>
+<p workspace="2in">
+  <term>a)</term> Is an antiderivative of <m>f(x)</m> unique? Why or why not?
+</p>
+<p workspace="2in">
+  <term>b)</term> If not, can we find all of them? (<em>Hint:</em> Recall Corollary 2 of the Mean Value Theorem.)
+</p>
 <p workspace="0.01in">
   <term>Definition:</term> We use the notation <q><m>\displaystyle \int f(x)\,dx</m></q> to represent:
 </p>
@@ -41,9 +39,6 @@
 <p workspace="0.01in">
   In light of the definition and notation above, we have:
   <me>\int f(x)\,dx = \underline{\hspace{0.5in}} + C, \quad \text{where } C \text{ is an arbitrary constant.}</me>
-</p>
-<p workspace="0.01in">
-  Here:
 </p>
 <ul>
   <li workspace="0.01in">
