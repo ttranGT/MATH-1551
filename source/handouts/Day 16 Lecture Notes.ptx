@@ -156,28 +156,28 @@
         </stack>
 
         <stack>
-          <p workspace="2in"><strong>a)</strong> Where is <m>\sin(x)</m> increasing?</p>
+          <p workspace="2in"><strong>a-i)</strong> Where is <m>\sin(x)</m> increasing?</p>
             <p workspace="2in"> </p>
                <p workspace="2in"> </p>
-          <p workspace="2in"><strong>b)</strong> Where is <m>\cos(x)</m> positive?</p>
+          <p workspace="2in"><strong>b-i)</strong> Where is <m>\cos(x)</m> positive?</p>
             <p workspace="2in"> </p>
                <p workspace="2in"> </p>
-          <p workspace="2in"><strong>c)</strong> Where is <m>\sin(x)</m> concave up?</p>
+          <p workspace="2in"><strong>c-i)</strong> Where is <m>\sin(x)</m> concave up?</p>
             <p workspace="2in"> </p>
                <p workspace="2in"> </p>
-          <p workspace="2in"><strong>d)</strong> Where is <m>\cos(x)</m> increasing?</p>
+          <p workspace="2in"><strong>d-i)</strong> Where is <m>\cos(x)</m> increasing?</p>
             <p workspace="2in"> </p>
               <p workspace="2in"> </p>
-        <p workspace="2in"><strong>a)</strong> Where is <m>\sin(x)</m> decreasing?</p>
+        <p workspace="2in"><strong>a-ii)</strong> Where is <m>\sin(x)</m> decreasing?</p>
             <p workspace="2in"> </p>
                <p workspace="2in"> </p>
-          <p workspace="2in"><strong>b)</strong> Where is <m>\cos(x)</m> negative?</p>
+          <p workspace="2in"><strong>b-ii)</strong> Where is <m>\cos(x)</m> negative?</p>
             <p workspace="2in"> </p>
                <p workspace="2in"> </p>
-          <p workspace="2in"><strong>c)</strong> Where is <m>\sin(x)</m> concave down?</p>
+          <p workspace="2in"><strong>c-ii)</strong> Where is <m>\sin(x)</m> concave down?</p>
             <p workspace="2in"> </p>
                <p workspace="2in"> </p>
-          <p workspace="2in"><strong>d)</strong> Where is <m>\cos(x)</m> decreasing?</p>
+          <p workspace="2in"><strong>d-ii)</strong> Where is <m>\cos(x)</m> decreasing?</p>
       
         </stack>
       </sidebyside>
