@@ -100,7 +100,13 @@
       <p workspace="0.15in">
         The first quadrant of the unit circle:  </p>
 
-
+<sidebyside widths="50% 54%" margins="0% 0%" valign="middle">
+        <image source="pictures/sec311p2.png">
+          <shortdescription>
+            Graph of a smooth curve y = f(x) with its tangent line L(x) drawn at the point (a, f(a)), showing how L(x) approximates f(x) near x = a.
+          </shortdescription>
+        </image>
+      </sidebyside>
     </paragraphs>
     <p workspace="stretch"/>
   </page>
