@@ -55,13 +55,13 @@
               <mrow> </mrow>
               <mrow>\tan(\theta) \amp = \underline{\hspace{1in}}</mrow>
               <mrow> </mrow>
-               <mrow> </mrow>
+               
              <mrow>\cot(\theta) = \underline{\hspace{1in}}</mrow>
               <mrow> </mrow>
-               <mrow> </mrow>
+              
               <mrow>\csc(\theta) \amp = \underline{\hspace{1in}}</mrow>
            <mrow> </mrow>
-            <mrow> </mrow>
+           
               <mrow> \sec(\theta) = \underline{\hspace{1in}}</mrow>
           
             </md>
@@ -69,7 +69,7 @@
         </stack>
       </sidebyside>
     </paragraphs>
-    <p workspace="stretch"/>
+   
   </page>
 
   <!-- PAGE 2 -->
@@ -158,10 +158,13 @@
         <stack>
           <p workspace="2in"><strong>a)</strong> Where is <m>\sin(x)</m> increasing/decreasing?</p>
             <p workspace="2in"> </p>
+               <p workspace="2in"> </p>
           <p workspace="2in"><strong>b)</strong> Where is <m>\cos(x)</m> positive/negative?</p>
             <p workspace="2in"> </p>
+               <p workspace="2in"> </p>
           <p workspace="2in"><strong>c)</strong> Where is <m>\sin(x)</m> concave up/concave down?</p>
             <p workspace="2in"> </p>
+               <p workspace="2in"> </p>
           <p workspace="2in"><strong>d)</strong> Where is <m>\cos(x)</m> increasing/decreasing?</p>
         </stack>
       </sidebyside>
