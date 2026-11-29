@@ -166,7 +166,7 @@
             <p workspace="2in"> </p>
                <p workspace="2in"> </p>
           <p workspace="2in"><strong>d-i)</strong> Where is <m>\cos(x)</m> increasing?</p>
-            <p workspace="2in"> </p>
+            <p> </p>
               <p workspace="2in"> </p>
         <p workspace="2in"><strong>a-ii)</strong> Where is <m>\sin(x)</m> decreasing?</p>
             <p workspace="2in"> </p>
@@ -192,7 +192,7 @@
       </p>
       <p>
         Let's use the limit definition of the derivative to do that:
-        <me>\frac{d}{dx}\sin(x) = </me> <fillin characters="30"/>
+        <me>\frac{d}{dx}\sin(x) = </me> <fillin characters="50"/>
       </p>
     </paragraphs>
   </page>
