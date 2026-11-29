@@ -19,14 +19,20 @@
       Let's start with a quick warm-up problem to remind ourselves how implicit differentiation works. <em>(We may skip this problem if it was already discussed.)</em>
     </p>
   <task workspace="2in">
-      <p>
+  <statement>
+   <p>
         Differentiate both sides of the equation <m>\displaystyle V = \frac{3\pi}{25}\,h^3</m> with respect to <m>t</m>, where <m>V(t)</m> and <m>h(t)</m> are functions of <m>t</m>.
       </p>
+  </statement>
+      
   </task>
   <task workspace="2in">
-      <p>
+  <statement>
+   <p>
         Find <m>\displaystyle \frac{d}{dt}\left(\tan(\theta) = \frac{300}{x}\right)</m>, where <m>\theta</m> and <m>x</m> are functions of <m>t</m>.
       </p>
+  </statement>
+      
   </task>
 </exercise>
 
