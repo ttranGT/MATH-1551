@@ -21,41 +21,35 @@
 </p>
 <ol marker="a)">
   <li>
-    <p workspace="0.6in">Is an antiderivative of <m>f(x)</m> unique? Why or Why not?</p>
+    <p workspace="2in">Is an antiderivative of <m>f(x)</m> unique? Why or Why not?</p>
   </li>
   <li>
-    <p workspace="0.6in">If not, can we find all of them? (<em>Hint:</em> Recall Corollary 2 of the Mean Value Theorem.)</p>
+    <p workspace="2in">If not, can we find all of them? (<em>Hint:</em> Recall Corollary 2 of the Mean Value Theorem.)</p>
   </li>
 </ol>
-<p workspace="0.06in">
+<p workspace="0.01in">
   <term>Definition:</term> We use the notation <q><m>\displaystyle \int f(x)\,dx</m></q> to represent:
 </p>
 <ul>
-  <li workspace="0.04in">
-    <p><q><fillin characters="6"/> antiderivatives of <m>f(x)</m>,</q> or</p>
+  <li workspace="0.01in">
+    <p><q><fillin characters="10"/> antiderivatives of <m>f(x)</m>,</q> or <q><fillin characters="20"/> antiderivative of <m>f(x)</m>.</q></p>
   </li>
-  <li workspace="0.04in">
-    <p><q><fillin characters="16"/> antiderivative of <m>f(x)</m>.</q></p>
-  </li>
-  <li workspace="0.08in">
-    <p>This is also called the <fillin characters="22"/> of <m>f(x)</m>.</p>
+  <li workspace="0.01in">
+    <p>This is also called the <fillin characters="40"/> of <m>f(x)</m>.</p>
   </li>
 </ul>
-<p workspace="0.08in">
+<p workspace="0.01in">
   In light of the definition and notation above, we have:
   <me>\int f(x)\,dx = \underline{\hspace{0.5in}} + C, \quad \text{where } C \text{ is an arbitrary constant.}</me>
 </p>
-<p workspace="0.06in">
+<p workspace="0.01in">
   Here:
 </p>
 <ul>
-  <li workspace="0.04in">
-    <p>The symbol <m>\displaystyle \int</m> is the <term>integral sign</term>,</p>
+  <li workspace="0.01in">
+    <p>The symbol <m>\displaystyle \int</m> is the <term>integral sign</term>, the function <m>f</m> is the <term>integrand</term>, and</p>
   </li>
-  <li workspace="0.04in">
-    <p>the function <m>f</m> is the <term>integrand</term>, and</p>
-  </li>
-  <li workspace="0.12in">
+  <li workspace="0.01in">
     <p><m>x</m> is the <term>variable of integration</term>.</p>
   </li>
 </ul>
@@ -84,7 +78,6 @@
         </ol>
       </sidebyside>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 2 -->
@@ -133,7 +126,7 @@
         <term>(1)</term> So, for <m>n \neq -1</m>, <m>\displaystyle \int x^n\,dx =</m> <fillin characters="12"/>.
       </p>
       <p workspace="0.06in">
-  <term>Differentiation:</term> <m>\frac{d}{dx}F(x) = f(x)</m> <m>\quad \Longleftrightarrow \quad</m> <term>Antidifferentiation:</term> <m>\int f(x)\,dx = F(x) + C</m>.
+  <term>Differentiation:</term> <m>\displaystyle \frac{d}{dx}F(x) = f(x)</m> <m>\quad \Longleftrightarrow \quad</m> <term>Antidifferentiation:</term> <m>\displaystyle \int f(x)\,dx = F(x) + C</m>.
 </p>
 <p workspace="0.05in">
         <term>(2)</term> Recall that <m>\displaystyle \frac{d}{dx}\,e^x =</m> <fillin characters="12"/>. Then, <m>\displaystyle \int e^x\,dx =</m> <fillin characters="12"/>.
@@ -315,7 +308,7 @@
         <stack>
           <p workspace="3in"><term>a)</term> <m>\displaystyle \int u\sqrt{u}\,du</m></p>
           <p workspace="3in"><term>c)</term> <m>\displaystyle \int \frac{5}{7x}\,dx</m></p>
-          <p workspace="32in"><term>e)</term> <m>\displaystyle \int \left(\cos(6t) + \frac{3}{1+4t^2}\right)\,dt</m></p>
+          <p workspace="3in"><term>e)</term> <m>\displaystyle \int \left(\cos(6t) + \frac{3}{1+4t^2}\right)\,dt</m></p>
         </stack>
         <stack>
           <p workspace="3in"><term>b)</term> <m>\displaystyle \int (3e^u - e^{6u} + 5)\,du</m></p>
