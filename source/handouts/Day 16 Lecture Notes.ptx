@@ -103,10 +103,48 @@
   </page>
 
   <!-- PAGE 3 -->
+
+  <sidebyside widths="46% 50%" valign="top">
+        <stack>
+          <p><strong>i)</strong> <m>y = \sin(x)</m></p>
+          <image source="pictures/Sinx.png">
+            <shortdescription>Graph of y = sin(x) over the interval [0, 2pi].</shortdescription>
+          </image>
+          <p><strong>ii)</strong> <m>y = \cos(x)</m></p>
+          <image source="pictures/Cosx.png">
+            <shortdescription>Graph of y = cos(x) over the interval [0, 2pi].</shortdescription>
+          </image>
+        </stack>
+
+        <stack>
+          <p>
+            <strong>a)</strong> Where is <m>\sin(x)</m> increasing/decreasing?<br/>
+            Inc: <fillin characters="18"/><br/>
+            Dec: <fillin characters="18"/>
+          </p>
+          <p>
+            <strong>b)</strong> Where is <m>\cos(x)</m> positive/negative?<br/>
+            Pos: <fillin characters="18"/><br/>
+            Neg: <fillin characters="18"/>
+          </p>
+          <p>
+            <strong>c)</strong> Where is <m>\sin(x)</m> concave up/concave down?<br/>
+            CU: <fillin characters="19"/><br/>
+            CD: <fillin characters="19"/>
+          </p>
+          <p>
+            <strong>d)</strong> Where is <m>\cos(x)</m> increasing/decreasing?<br/>
+            Inc: <fillin characters="18"/><br/>
+            Dec: <fillin characters="18"/>
+          </p>
+        </stack>
+      </sidebyside>
+
+      
   <page>
     <paragraphs xml:id="p-exploring-sin-cos-derivatives">
       <p workspace="0.08in">
-        <term>Derivatives of Sine and Cosine</term>
+        <term>Derivatives of Sine</term>
       </p>
       <p workspace="0.06in">
         For now, let's move on to differentiating trig functions. We'll start by looking at the graphs of <m>\sin(x)</m> and <m>\cos(x)</m> below and exploring the derivative of the sine function.
