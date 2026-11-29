@@ -5380,7 +5380,7 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Days 22 &amp; 23a: Section 4.2: Rolle’s Theorem and Mean Value Theorem",
-  "body": " Days 22 & 23a: Section 4.2: Rolle's Theorem and Mean Value Theorem    Last Time: We studied curve sketching by extracting key features of graphs from first and second derivatives, along with the idea of symmetry.   Today: We explore our final applications of derivatives: Rolle's Theorem and the Mean Value Theorem.     Secant Lines, Tangent Lines, and Rates of Change  We have worked with secant lines and tangent lines multiple times in different contexts. Recall how they connect to rates of change by filling in the blanks below:     The of the secant line is the rate of change.    The of the tangent line is the rate of change.    The of the average rate of change is the instantaneous rate of change.     Graph showing a curve y = f(x) with a secant line connecting two points and a tangent line at a single point, illustrating average versus instantaneous rate of change.    Today we want to see how secant and tangent lines relate to each other on the graph of a continuous and differentiable function. Let's start with a simple case and suppose is a function defined on satisfying the following:  Condition 1:  is on the closed interval ,  Condition 2:  is on the open interval , and  Condition 3:   .    Here's a sketch of our coordinate plane, with a function that satisfies all these three properties.   Graph of a continuous and differentiable curve on [a, b] with f(a) = f(b) and a horizontal tangent line at an interior point c in (a, b).     Questions:    Is the secant line through the endpoints and horizontal?    Is it possible to draw a horizontal tangent line at some number in ?    Conclusion: Given the three conditions, there is one number in where the slope of the tangent line is .      This visual observation holds for the graph of any continuous and differentiable function whose endpoints are at the same height. We formalize this guarantee below:      Rolle's Theorem   Rolle's Theorem: Suppose is  Condition 1: a function on ,  Condition 2:  over , and  Condition 3:   .  Then there is one value in at which  .  Geometrically, under these three conditions, there must be at least one point on the graph between and where is equal to .    Application: Proving a Unique Root (Problem 1)  One classic use of Rolle's Theorem is proving that an equation has exactly one solution on an interval. To prove this, we split the job between two theorems:   Step 1:  Existence (at least one): Use the Intermediate Value Theorem to show the equation has a solution.   Step 2:  Uniqueness (at most one): Use Rolle's Theorem to show the equation cannot have two solutions.   Problem 1: Show that the equation has exactly one solution on .   Step 1:  Existence (at least one solution): Let . Explain why the Intermediate Value Theorem applies to on , and use it to show that has at least one solution in this interval. Fill in the blanks.  Since is a , it is continuous everywhere, so the Intermediate Value Theorem applies on . Also,      . Therefore, the theorem guarantees that  has  on .   Step 2:  Uniqueness (at most one solution): Suppose, by contradiction, that has two distinct solutions and in , with .    Since and are solutions of , what are the values of and ?    Since is a , it is continuous on and differentiable on . Combining this with part (i), what does Rolle's Theorem guarantee about ?    Finding the contradiction: Compute . Based on your formula for , is the guarantee from part (ii) actually possible? Explain why or why not.     Conclusion: Since part (iii) gave us a , our initial assumption in part (ii) must be meaning cannot have solutions. Combining this with Step 1, which showed has at least one solution on , we conclude that the solution is (there is one solution on ).      Quick Check: What Happens When a Hypothesis Fails?  Rolle's Theorem only guarantees a number in where when all three conditions hold. If even one condition fails, that guarantee disappears meaning there might be no such , or one might still exist anyway !     V-shaped absolute value graph from (-1, 1) to (0, 0) to (1, 1) with a sharp corner at x = 0.     Condition fails: Not differentiable on .  Does hold anywhere in ?      Piecewise parabolic curve from (-1, 1) to (1, 1) with corners at x = -0.5 and x = 0.5 and a smooth local maximum with horizontal tangent at x = 0.     Condition fails: Not differentiable on .  Does hold anywhere in ?        Straight increasing line segment from (-1, 0.3) to an open circle at (1, 1.3) with a filled endpoint dot at (1, 0.3), showing a jump discontinuity at x = 1.     Condition fails: Not continuous on .  Does hold anywhere in ?      Parabolic curve from (-1, 1) dipping smoothly to a horizontal tangent at (0, 0.3) and rising to an open circle at (1, 1.6) with a filled endpoint dot at (1, 1).     Condition fails: Not continuous on .  Does hold anywhere in ?       From Rolle's Theorem to the Mean Value Theorem  Notice that in Rolle's theorem, the conditions that is continuous and differentiable are important in forcing the function to behave the way we want it to.     But the only reason we needed was to get a for our tangent lines to be parallel to.     Sinusoidal wave curve passing through two points (a, f(a)) and (b, f(b)) at equal heights.       In fact, we can draw a straight line connecting any two points, and the line does need to be horizontal; that is, its slope does need to be zero. If we drop the third condition, , we obtain the Mean Value Theorem .       Mean Value Theorem (MVT): Suppose is  Condition 1: a function on  Condition 2: and is over .  Then there is one value in at which     Smooth curve passing through two points (a, f(a)) and (b, f(b)) at different heights, illustrating the Mean Value Theorem.     Geometrically, under these two conditions, there must be at least one number inside the interval where the of the is equal to the of the passing through the endpoints.      Application: How Can We Use the MVT in Real Life? (Problem 2)  The following is a simple application of the MVT, but it's powerful it is the exact math behind automated toll-road and highway speeding tickets!   A trucker drives west a distance of miles, stopping only once to get gas. She begins the trip parked at a truck stop and ends the trip parked at another truck stop. The trip takes her hours. Let be the truck's position (in miles west of the starting truck stop) after hours, as shown in the graph.   Position-versus-time graph s(t) starting at (0, 0), flattening horizontally during a mid-trip gas stop, and ending at (4, 244).       Compute the trucker's average velocity over the -hour trip (include units):    Explain why the Mean Value Theorem applies to on , and state what it guarantees in the context of this problem:    Did she ever exceed the speed limit? Explain your reasoning clearly.        Problem 3  Let's finish with a few algebraic problems and some mathematical consequences of our theorem.  Determine whether each of the following functions meets the conditions of the Mean Value Theorem (MVT) on the given interval. If it does, find the value(s) guaranteed by the theorem.    on .    Is continuous on ? Why or why not? Hint: What is the domain of ?    Is differentiable on ? Why or why not? Hint: Is defined on ?    If YES for both parts i) and ii), fill in the following blanks: By the MVT, there is one value in at which  .    Find all such values of in :      (Exercise) on . Hint: Check BOTH conditions of the MVT! Is differentiable on ?        Mathematical Consequences of the Mean Value Theorem  Here are a couple of other nice mathematical consequences of the MVT. (Proofs are for your information, not for testing.)   Corollary 1: If at every point in , then for all in , where is a constant.   Quick Proof: Pick any two points in . By the MVT, there is some in such that Thus takes the value everywhere on , so is a function!   Corollary 2: If at every point in , then for all in , where is a constant.   Quick Proof: Let . Then  . By Corollary 1,  , so  .   Notes:     Corollary 2 tells us that if two functions have the derivative, they differ by .    In other words, given a derivative function , we can find all functions whose derivative is (by finding just one and adding ). This leads directly to antiderivatives (which will be the final topic of this course and studied in more depth in MATH 1552).      Applications of Corollary 2     Antiderivatives Finding Velocity and Position from Acceleration: Suppose a ball is thrown upward with acceleration , initial velocity , and initial height . Find using the steps below, then find as an exercise.  Step 1: Recall that . Find a function in terms of whose derivative is :  Step 2: By Corollary 2,   .  Step 3: Now use the initial velocity to find and conclude :  (Exercise) Find :     Deriving the Properties of Logarithms (for , , and any real number ):      Hint: Consider and , show that , then plug in to find .     (Exercise)  Hint: Consider and .     (Exercise)  Hint: Consider and .         "
+  "body": " Days 22 & 23a: Section 4.2: Rolle's Theorem and Mean Value Theorem    Last Time: We studied curve sketching by extracting key features of graphs from first and second derivatives, along with the idea of symmetry.   Today: We explore our final applications of derivatives: Rolle's Theorem and the Mean Value Theorem.       Secant Lines, Tangent Lines, and Rates of Change   We have worked with secant lines and tangent lines multiple times in different contexts. Recall how they connect to rates of change by filling in the blanks below:     The of the secant line is the rate of change.    The of the tangent line is the rate of change.    The of the average rate of change is the instantaneous rate of change.     Graph showing a curve y = f(x) with a secant line connecting two points and a tangent line at a single point, illustrating average versus instantaneous rate of change.    Today we want to see how secant and tangent lines relate to each other on the graph of a continuous and differentiable function. Let's start with a simple case and suppose is a function defined on satisfying the following:  Condition 1:  is on the closed interval ,  Condition 2:  is on the open interval , and  Condition 3:   .    Here's a sketch of our coordinate plane, with a function that satisfies all these three properties.   Graph of a continuous and differentiable curve on [a, b] with f(a) = f(b) and a horizontal tangent line at an interior point c in (a, b).     Questions:    Is the secant line through the endpoints and horizontal?    Is it possible to draw a horizontal tangent line at some number in ?    Conclusion: Given the three conditions, there is one number in where the slope of the tangent line is .      This visual observation holds for the graph of any continuous and differentiable function whose endpoints are at the same height. We formalize this guarantee below:         Rolle's Theorem    Rolle's Theorem: Suppose is  Condition 1: a function on ,  Condition 2:  over , and  Condition 3:   .  Then there is one value in at which  .  Geometrically, under these three conditions, there must be at least one point on the graph between and where is equal to .     Application: Proving a Unique Root (Problem 1)   One classic use of Rolle's Theorem is proving that an equation has exactly one solution on an interval. To prove this, we split the job between two theorems:   Step 1:  Existence (at least one): Use the Intermediate Value Theorem to show the equation has a solution.   Step 2:  Uniqueness (at most one): Use Rolle's Theorem to show the equation cannot have two solutions.   Problem 1: Show that the equation has exactly one solution on .   Step 1:  Existence (at least one solution): Let . Explain why the Intermediate Value Theorem applies to on , and use it to show that has at least one solution in this interval. Fill in the blanks.  Since is a , it is continuous everywhere, so the Intermediate Value Theorem applies on . Also,      . Therefore, the theorem guarantees that  has  on .   Step 2:  Uniqueness (at most one solution): Suppose, by contradiction, that has two distinct solutions and in , with .    Since and are solutions of , what are the values of and ?    Since is a , it is continuous on and differentiable on . Combining this with part (i), what does Rolle's Theorem guarantee about ?    Finding the contradiction: Compute . Based on your formula for , is the guarantee from part (ii) actually possible? Explain why or why not.     Conclusion: Since part (iii) gave us a , our initial assumption in part (ii) must be meaning cannot have solutions. Combining this with Step 1, which showed has at least one solution on , we conclude that the solution is (there is one solution on ).           Quick Check: What Happens When a Hypothesis Fails?   Rolle's Theorem only guarantees a number in where when all three conditions hold. If even one condition fails, that guarantee disappears meaning there might be no such , or one might still exist anyway !     V-shaped absolute value graph from (-1, 1) to (0, 0) to (1, 1) with a sharp corner at x = 0.     Condition fails: Not differentiable on .  Does hold anywhere in ?      Piecewise parabolic curve from (-1, 1) to (1, 1) with corners at x = -0.5 and x = 0.5 and a smooth local maximum with horizontal tangent at x = 0.     Condition fails: Not differentiable on .  Does hold anywhere in ?         Straight increasing line segment from (-1, 0.3) to an open circle at (1, 1.3) with a filled endpoint dot at (1, 0.3), showing a jump discontinuity at x = 1.     Condition fails: Not continuous on .  Does hold anywhere in ?      Parabolic curve from (-1, 1) dipping smoothly to a horizontal tangent at (0, 0.3) and rising to an open circle at (1, 1.6) with a filled endpoint dot at (1, 1).     Condition fails: Not continuous on .  Does hold anywhere in ?            From Rolle's Theorem to the Mean Value Theorem   Notice that in Rolle's theorem, the conditions that is continuous and differentiable are important in forcing the function to behave the way we want it to.     But the only reason we needed was to get a for our tangent lines to be parallel to.     Sinusoidal wave curve passing through two points (a, f(a)) and (b, f(b)) at equal heights.       In fact, we can draw a straight line connecting any two points, and the line does need to be horizontal; that is, its slope does need to be zero. If we drop the third condition, , we obtain the Mean Value Theorem .       Mean Value Theorem (MVT): Suppose is  Condition 1: a function on  Condition 2: and is over .  Then there is one value in at which     Smooth curve passing through two points (a, f(a)) and (b, f(b)) at different heights, illustrating the Mean Value Theorem.     Geometrically, under these two conditions, there must be at least one number inside the interval where the of the is equal to the of the passing through the endpoints.         Application: How Can We Use the MVT in Real Life? (Problem 2)   The following is a simple application of the MVT, but it's powerful it is the exact math behind automated toll-road and highway speeding tickets!   A trucker drives west a distance of miles, stopping only once to get gas. She begins the trip parked at a truck stop and ends the trip parked at another truck stop. The trip takes her hours. Let be the truck's position (in miles west of the starting truck stop) after hours, as shown in the graph.   Position-versus-time graph s(t) starting at (0, 0), flattening horizontally during a mid-trip gas stop, and ending at (4, 244).       Compute the trucker's average velocity over the -hour trip (include units):    Explain why the Mean Value Theorem applies to on , and state what it guarantees in the context of this problem:    Did she ever exceed the speed limit? Explain your reasoning clearly.           Problem 3   Let's finish with a few algebraic problems and some mathematical consequences of our theorem.  Determine whether each of the following functions meets the conditions of the Mean Value Theorem (MVT) on the given interval. If it does, find the value(s) guaranteed by the theorem.    on .    Is continuous on ? Why or why not? Hint: What is the domain of ?    Is differentiable on ? Why or why not? Hint: Is defined on ?    If YES for both parts i) and ii), fill in the following blanks: By the MVT, there is one value in at which  .    Find all such values of in :      (Exercise)  on . Hint: Check BOTH conditions of the MVT! Is differentiable on ?           Mathematical Consequences of the Mean Value Theorem   Here are a couple of other nice mathematical consequences of the MVT. (Proofs are for your information, not for testing.)   Corollary 1: If at every point in , then for all in , where is a constant.   Quick Proof: Pick any two points in . By the MVT, there is some in such that Thus takes the value everywhere on , so is a function!   Corollary 2: If at every point in , then for all in , where is a constant.   Quick Proof: Let . Then  . By Corollary 1,  , so  .   Notes:     Corollary 2 tells us that if two functions have the derivative, they differ by .    In other words, given a derivative function , we can find all functions whose derivative is (by finding just one and adding ). This leads directly to antiderivatives (which will be the final topic of this course and studied in more depth in MATH 1552).           Applications of Corollary 2      Antiderivatives Finding Velocity and Position from Acceleration: Suppose a ball is thrown upward with acceleration , initial velocity , and initial height . Find using the steps below, then find as an exercise.  Step 1: Recall that . Find a function in terms of whose derivative is :  Step 2: By Corollary 2,   .  Step 3: Now use the initial velocity to find and conclude :  (Exercise) Find :     Deriving the Properties of Logarithms (for , , and any real number ):      Hint: Consider and , show that , then plug in to find .      (Exercise)   Hint: Consider and .      (Exercise)   Hint: Consider and .          "
 },
 {
   "id": "day-22-notes-2-1",
@@ -5401,6 +5401,60 @@ var ptx_lunr_docs = [
   "body": "Today: "
 },
 {
+  "id": "p-secant-tangent-recap-1",
+  "level": "2",
+  "url": "day-22-notes.html#p-secant-tangent-recap-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Secant Lines, Tangent Lines, and Rates of Change "
+},
+{
+  "id": "p-secant-tangent-recap-5",
+  "level": "2",
+  "url": "day-22-notes.html#p-secant-tangent-recap-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Condition 1: "
+},
+{
+  "id": "p-secant-tangent-recap-6",
+  "level": "2",
+  "url": "day-22-notes.html#p-secant-tangent-recap-6",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Condition 2: "
+},
+{
+  "id": "p-secant-tangent-recap-7",
+  "level": "2",
+  "url": "day-22-notes.html#p-secant-tangent-recap-7",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Condition 3: "
+},
+{
+  "id": "p-secant-tangent-recap-8-2-1",
+  "level": "2",
+  "url": "day-22-notes.html#p-secant-tangent-recap-8-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Questions: "
+},
+{
+  "id": "thm-rolles-theorem-1",
+  "level": "2",
+  "url": "day-22-notes.html#thm-rolles-theorem-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Rolle's Theorem "
+},
+{
   "id": "thm-rolles-theorem-2",
   "level": "2",
   "url": "day-22-notes.html#thm-rolles-theorem-2",
@@ -5410,13 +5464,112 @@ var ptx_lunr_docs = [
   "body": "Rolle's Theorem: "
 },
 {
+  "id": "thm-rolles-theorem-3",
+  "level": "2",
+  "url": "day-22-notes.html#thm-rolles-theorem-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Condition 1: "
+},
+{
+  "id": "thm-rolles-theorem-4",
+  "level": "2",
+  "url": "day-22-notes.html#thm-rolles-theorem-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Condition 2: "
+},
+{
+  "id": "thm-rolles-theorem-5",
+  "level": "2",
+  "url": "day-22-notes.html#thm-rolles-theorem-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Condition 3: "
+},
+{
+  "id": "prob-unique-root-rolles-1",
+  "level": "2",
+  "url": "day-22-notes.html#prob-unique-root-rolles-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Application: Proving a Unique Root (Problem 1) "
+},
+{
+  "id": "prob-unique-root-rolles-2",
+  "level": "2",
+  "url": "day-22-notes.html#prob-unique-root-rolles-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "exactly "
+},
+{
+  "id": "prob-unique-root-rolles-3",
+  "level": "2",
+  "url": "day-22-notes.html#prob-unique-root-rolles-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 1: "
+},
+{
+  "id": "prob-unique-root-rolles-4",
+  "level": "2",
+  "url": "day-22-notes.html#prob-unique-root-rolles-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 2: "
+},
+{
   "id": "prob-unique-root-rolles-5",
   "level": "2",
   "url": "day-22-notes.html#prob-unique-root-rolles-5",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
-  "body": "Problem 1: "
+  "body": "Problem 1: exactly "
+},
+{
+  "id": "prob-unique-root-rolles-6",
+  "level": "2",
+  "url": "day-22-notes.html#prob-unique-root-rolles-6",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 1: "
+},
+{
+  "id": "prob-unique-root-rolles-8",
+  "level": "2",
+  "url": "day-22-notes.html#prob-unique-root-rolles-8",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 2: "
+},
+{
+  "id": "p-rolles-hypothesis-fails-1",
+  "level": "2",
+  "url": "day-22-notes.html#p-rolles-hypothesis-fails-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Quick Check: What Happens When a Hypothesis Fails? "
+},
+{
+  "id": "thm-mean-value-theorem-1",
+  "level": "2",
+  "url": "day-22-notes.html#thm-mean-value-theorem-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "From Rolle's Theorem to the Mean Value Theorem "
 },
 {
   "id": "thm-mean-value-theorem-5-1-1",
@@ -5428,6 +5581,69 @@ var ptx_lunr_docs = [
   "body": "Mean Value Theorem (MVT): "
 },
 {
+  "id": "thm-mean-value-theorem-5-1-2",
+  "level": "2",
+  "url": "day-22-notes.html#thm-mean-value-theorem-5-1-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Condition 1: "
+},
+{
+  "id": "thm-mean-value-theorem-5-1-3",
+  "level": "2",
+  "url": "day-22-notes.html#thm-mean-value-theorem-5-1-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Condition 2: "
+},
+{
+  "id": "prob-trucker-speeding-mvt-1",
+  "level": "2",
+  "url": "day-22-notes.html#prob-trucker-speeding-mvt-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Application: How Can We Use the MVT in Real Life? (Problem 2) "
+},
+{
+  "id": "prob-algebraic-mvt-1",
+  "level": "2",
+  "url": "day-22-notes.html#prob-algebraic-mvt-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 "
+},
+{
+  "id": "p-mvt-corollaries-1",
+  "level": "2",
+  "url": "day-22-notes.html#p-mvt-corollaries-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Mathematical Consequences of the Mean Value Theorem "
+},
+{
+  "id": "p-mvt-corollaries-3",
+  "level": "2",
+  "url": "day-22-notes.html#p-mvt-corollaries-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Corollary 1: "
+},
+{
+  "id": "p-mvt-corollaries-5",
+  "level": "2",
+  "url": "day-22-notes.html#p-mvt-corollaries-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Corollary 2: "
+},
+{
   "id": "p-mvt-corollaries-7",
   "level": "2",
   "url": "day-22-notes.html#p-mvt-corollaries-7",
@@ -5435,6 +5651,51 @@ var ptx_lunr_docs = [
   "number": "",
   "title": "",
   "body": "Notes: "
+},
+{
+  "id": "p-mvt-corollaries-8-2-1",
+  "level": "2",
+  "url": "day-22-notes.html#p-mvt-corollaries-8-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "all "
+},
+{
+  "id": "p-corollary-2-applications-1",
+  "level": "2",
+  "url": "day-22-notes.html#p-corollary-2-applications-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Applications of Corollary 2 "
+},
+{
+  "id": "p-corollary-2-applications-2-1-2",
+  "level": "2",
+  "url": "day-22-notes.html#p-corollary-2-applications-2-1-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 1: "
+},
+{
+  "id": "p-corollary-2-applications-2-1-3",
+  "level": "2",
+  "url": "day-22-notes.html#p-corollary-2-applications-2-1-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 2: "
+},
+{
+  "id": "p-corollary-2-applications-2-1-4",
+  "level": "2",
+  "url": "day-22-notes.html#p-corollary-2-applications-2-1-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 3: "
 },
 {
   "id": "day-23-notes",
