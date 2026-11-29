@@ -127,9 +127,9 @@
             </latex-image>
           </image>
          <p workspace="0.5in"><term><fillin characters="6"/> Function:</term></p>
-          <p workspace="0.5in">Geometrically: Symmetric about </p>
-            <p> <m>\hspace{0.5in}</m> <fillin characters="20"/>. </p>
-           <p workspace="0.5in">Algebraically: Satisfies </p>
+          <p workspace="0.05in">Geometrically: Symmetric about </p>
+            <p> <m>\hspace{0.05in}</m> <fillin characters="20"/>. </p>
+           <p workspace="0.05in">Algebraically: Satisfies </p>
             <p><m>f(-x) =</m> <fillin characters="8"/>. Indeed,</p>
             </stack>
 
@@ -154,9 +154,9 @@
             </latex-image>
           </image>
           <p workspace="0.5in"><term><fillin characters="6"/> Function:</term></p>
-          <p workspace="0.5in">Geometrically: Symmetric about </p>
-            <p> <m>\hspace{0.5in}</m> <fillin characters="20"/>. </p>
-           <p workspace="0.5in">Algebraically: Satisfies </p>
+          <p workspace="0.05in">Geometrically: Symmetric about </p>
+            <p> <m>\hspace{0.05in}</m> <fillin characters="20"/>. </p>
+           <p workspace="0.05in">Algebraically: Satisfies </p>
             <p><m>f(-x) =</m> <fillin characters="8"/>. Indeed,</p>
         </stack>
       </sidebyside>
