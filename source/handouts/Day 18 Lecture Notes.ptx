@@ -18,15 +18,15 @@
         <term>Problem 1 (Warm-Up)</term>
       </p>
       <p workspace="0.08in">
-        Let's start with a quick warm-up problem to remind ourselves how implicit differentiation works. <em>(We may skip this problem if it was already discussed on Monday.)</em>
+        Let's start with a quick warm-up problem to remind ourselves how implicit differentiation works. <em>(We may skip this problem if it was already discussed.)</em>
       </p>
       <ol marker="a)">
-        <li workspace="1.1in">
+        <li workspace="2in">
           <p>
             Differentiate both sides of the equation <m>\displaystyle V = \frac{3\pi}{25}\,h^3</m> with respect to <m>t</m>, where <m>V(t)</m> and <m>h(t)</m> are functions of <m>t</m>.
           </p>
         </li>
-        <li workspace="1.1in">
+        <li workspace="2in">
           <p>
             Find <m>\displaystyle \frac{d}{dt}\left(\tan(\theta) = \frac{300}{x}\right)</m>, where <m>\theta</m> and <m>x</m> are functions of <m>t</m>.
           </p>
@@ -44,7 +44,7 @@
       <ul>
         <li workspace="0.06in">
           <p>
-            Solving a related rates problem relies heavily on <fillin characters="24"/> after setting up the problem using algebra, geometry, trigonometry, etc.
+            Solving a related rates problem relies heavily on <fillin characters="40"/> after setting up the problem using algebra, geometry, trigonometry, etc.
           </p>
         </li>
         <li workspace="0.06in">
@@ -71,16 +71,15 @@
         <term>Identify the Type of Problem Checkpoint</term>
       </p>
       <p workspace="0.08in">
-        Select either Option 1 or Option 2 below. The problem asks: <q>How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?</q> Does this mean:
+        Select either Option 1 or Option 2 below. Based on the context of the problem and its question: <q>How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?</q> We aim to
       </p>
       <p workspace="0.08in">
         <term>Option 1:</term> Find the volume when its side length is <m>5~\text{in.}</m>
       </p>
       <p>
-        <term>Option 2:</term> Find the rate of change of the volume when its side length is <m>5~\text{in.}</m>
+        <term>Option 2:</term> Find the rate of change of the volume with respect to time <m>t</m> when its side length is <m>5~\text{in.}</m>
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 2 -->
@@ -92,36 +91,37 @@
       <p workspace="0.2in">
         As a metal cube is heated, its side length expands at a constant rate of <m>0.5~\text{in/min}</m>. How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?
       </p>
+
+       <p workspace="0.2in">
+        Previously, we identified Problem 2 as an example of Related Rates. Now, to solve the problem, it will be helpful to keep in mind a step-by-step strategy below, as we have seen many of similar strategies in other topics throughout the course.   </p>
     </paragraphs>
 
     <paragraphs xml:id="p-related-rates-strategy">
       <p workspace="0.08in">
         <term>Related Rates Strategy</term>
       </p>
-      <p workspace="0.15in">
-        Before we dive in, let's write down a general strategy for solving this type of problem<mdash/>there tend to be a lot of steps, so staying organized is key.
+     
+      <p workspace="0.22in">
+        <term>Step 1)</term> Draw a <fillin characters="15"/> of the <fillin characters="10"/> situation. Label <fillin characters="15"/> quantities with numbers and changing over time quantities with <fillin characters="20"/>.
       </p>
       <p workspace="0.22in">
-        <term>Step 1)</term> Draw a <fillin characters="10"/> of the <strong>overall</strong> situation. Label <fillin characters="12"/> quantities with numbers and changing over time quantities with <fillin characters="14"/>.
-      </p>
-      <p workspace="0.22in">
-        <term>Step 2)</term> Identify your <fillin characters="10"/> (finding the rate of change of which <fillin characters="10"/> at a <fillin characters="8"/> instant) and any rates of change <fillin characters="12"/> in the problem.
+        <term>Step 2)</term> Identify your <fillin characters="10"/> (finding the rate of change of which <fillin characters="15"/> at a <fillin characters="15"/> instant) and any rates of change <fillin characters="12"/> in the problem. Use the derivative notation here.
       </p>
       <p workspace="0.12in">
-        <term>Step 3)</term> Write an <fillin characters="14"/> that relates <em>the variables</em> <strong>we really want</strong>. You should <em>not</em> include any rates in this step!
+        <term>Step 3)</term> Write an <fillin characters="20"/> that relates <em>the variables</em> <fillin characters="30"/>. You should <em>not</em> include any rates in this step!
       </p>
       <ul>
         <li workspace="0.22in">
           <p>
-            <term>3.1 (Useful Hint):</term> You may have to combine two or more equations to get a single equation that relates the variable whose rate <fillin characters="24"/> to the variables whose rates <fillin characters="18"/>.
+            <term>3.1 (Useful Hint):</term> You may have to combine two equations to get a single equation that relates the variable whose rate <fillin characters="30"/> to the variables whose rates <fillin characters="20"/>.
           </p>
         </li>
       </ul>
       <p workspace="0.22in">
-        <term>Step 4)</term> <fillin characters="14"/> <fillin characters="22"/> your equation from Step 3) <em>with respect to</em> <fillin characters="14"/> to find an equation involving rates.
+        <term>Step 4)</term> <fillin characters="20"/> <fillin characters="30"/> your equation from Step 3) <em>with respect to</em> <fillin characters="14"/> to find an equation involving rates.
       </p>
       <p>
-        <term>Step 5)</term> <fillin characters="14"/> the given information, including any values from the specific instant, and <fillin characters="10"/> for the unknown rate! <em>Include units in your answer.</em>
+        <term>Step 5)</term> <fillin characters="20"/> the given information, including any values from the specific instant, and <fillin characters="10"/> for the unknown rate! <em>Include units in your answer.</em>
       </p>
     </paragraphs>
     <p workspace="stretch"/>
@@ -134,35 +134,38 @@
         <term>Problem 2 (Walkthrough)</term>
       </p>
       <p workspace="0.06in">
-        Let's work through these steps in Problem 2. Here's the statement again:
+        Let's work through these 5-step strategy in Problem 2. Here's the statement again:
       </p>
       <p workspace="0.1in">
         As a metal cube is heated, its side length expands at a constant rate of <m>0.5~\text{in/min}</m>. How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?
       </p>
-      <p workspace="1.55in">
-        <term>Step 1:</term> Draw a <fillin characters="10"/> and label <fillin characters="14"/> and <fillin characters="14"/>.
+      <p workspace="3in">
+        <term>Step 1:</term> Draw an <fillin characters="10"/> picture and label <fillin characters="14"/> and <fillin characters="14"/>.
       </p>
       <p workspace="0.06in">
-        <term>Step 2:</term> Identify your <fillin characters="10"/>:
+        <term>Step 2:</term> Identify your <fillin characters="10"/>. Use the derivative notation here.:
       </p>
       <ul>
-        <li workspace="0.08in"><p>Find <fillin characters="10"/> when <fillin characters="10"/>.</p></li>
-        <li workspace="0.12in"><p>Given rate(s) of change in the problem: <fillin characters="18"/></p></li>
+        <li workspace="0.08in"><p>Find <fillin characters="15"/> when <fillin characters="15"/>.</p></li>
+        <li workspace="0.12in"><p>Given rate(s) of change in the problem: <fillin characters="25"/></p></li>
       </ul>
       <p workspace="0.85in">
-        <term>Step 3:</term> Relate the variable <fillin characters="6"/> whose rate <fillin characters="22"/> to the variable(s) <fillin characters="6"/> whose rate(s) are <fillin characters="10"/>.
+        <term>Step 3:</term> Relate the variable <fillin characters="6"/> whose rate <fillin characters="30"/> to the variable(s) <fillin characters="6"/> whose rate(s) are <fillin characters="15"/>.
       </p>
-      <p workspace="0.85in">
-        <term>Step 4:</term> Implicitly differentiate with respect to <fillin characters="10"/>.
+      <p workspace="2in">
+        <term>Step 4:</term> <fillin characters="15"/>. differentiate with respect to <fillin characters="10"/>.
       </p>
-      <p workspace="1.15in">
-        <term>Step 5:</term> Plug in and solve! <em>Include units in your answer.</em>
+      <p workspace="3in">
+        <term>Step 5:</term> Plug in and <fillin characters="10"/>.! <em>Include units in your answer.</em>
       </p>
       <p>
-        There are different pictures that will show up in different related rates problems, and different formulas we'll need to use for the setup<mdash/>this is where being careful in our physical interpretation of the problem is really important. The best way to get good at these is to do lots of practice until the strategy and steps become your own! Let's try a few more.
+        There are different pictures that will show up in different related rates problems, and different formulas we'll need to use for the setup<mdash/>this is where being careful in our physical interpretation of the problem is really important. 
+      </p>
+       <p>
+        The best way to get good at these is to do lots of practice until the strategy and steps become your own! Let's try a few more.
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
+   
   </page>
 
   <!-- PAGE 4 -->
@@ -174,24 +177,24 @@
       <p workspace="0.12in">
         Ryan is parked <m>300</m> feet away from the side of I-75 with their radar gun, patrolling for speeding cars. A Tesla zips by quickly in the left lane, and the batteries in Ryan's radar gun die so they can't get a reading of the car's speed. Using the dashboard camera, they can determine that a few seconds later, the angle between Ryan, the Tesla, and the straight road is <m>\pi/6</m> and changing at a rate of <m>-3\pi</m> radians per minute. How fast is the Tesla driving at this instant?
       </p>
-      <p workspace="1.65in">
-        <term>Step 1:</term> Draw a <fillin characters="10"/> and label <fillin characters="14"/> and <fillin characters="14"/>.
+      <p workspace="3in">
+        <term>Step 1:</term> Draw an <fillin characters="10"/> picture and label <fillin characters="20"/> and <fillin characters="20"/>.
       </p>
       <p workspace="0.06in">
-        <term>Step 2:</term> Identify your <fillin characters="10"/>:
+        <term>Step 2:</term> Identify your <fillin characters="10"/>. Use derivative notation here:
       </p>
       <ul>
-        <li workspace="0.08in"><p>Find <fillin characters="10"/> when <fillin characters="10"/>.</p></li>
-        <li workspace="0.12in"><p>Given rate(s) of change in the problem: <fillin characters="18"/></p></li>
+        <li workspace="0.08in"><p>Find <fillin characters="10"/> when <fillin characters="20"/>.</p></li>
+        <li workspace="0.12in"><p>Given rate(s) of change in the problem: <fillin characters="25"/></p></li>
       </ul>
       <p workspace="0.95in">
-        <term>Step 3:</term> Relate the variable <fillin characters="6"/> whose rate <fillin characters="22"/> to the variable(s) <fillin characters="6"/> whose rate(s) are <fillin characters="10"/>.
+        <term>Step 3:</term> Relate the variable <fillin characters="6"/> whose rate <fillin characters="30"/> to the variable(s) <fillin characters="6"/> whose rate(s) are <fillin characters="15"/>.
       </p>
-      <p workspace="1.05in">
-        <term>Step 4:</term> Implicitly differentiate with respect to <fillin characters="10"/>.
+      <p workspace="2in">
+        <term>Step 4:</term> <fillin characters="15"/> differentiate with respect to <fillin characters="10"/>.
       </p>
       <p workspace="1.2in">
-        <term>Step 5:</term> Plug in and solve! <em>Include units in your answer.</em>
+        <term>Step 5:</term> Plug in and <fillin characters="15"/>! <em>Include units in your answer.</em>
       </p>
     </paragraphs>
     <p workspace="stretch"/>
@@ -206,29 +209,28 @@
       <p workspace="0.12in">
         An oil tank in the shape of an inverted cone has a height of <m>10</m> m and a radius of <m>6</m> m. When the oil is <m>5</m> m deep, the tank is leaking oil from the tip at a rate of <m>2\text{ m}^3</m> per day. How quickly is the depth of the oil in the tank decreasing at this moment?
       </p>
-      <p workspace="1.6in">
-        <term>Step 1:</term> Draw a <fillin characters="10"/> and label <fillin characters="14"/> and <fillin characters="14"/>.
+      <p workspace="3in">
+        <term>Step 1:</term> Draw an <fillin characters="10"/> picture and label <fillin characters="20"/> and <fillin characters="20"/>.
       </p>
       <p workspace="0.06in">
-        <term>Step 2:</term> Identify your <fillin characters="10"/>:
+        <term>Step 2:</term> Identify your <fillin characters="10"/>. Use derivative notation here:
       </p>
       <ul>
-        <li workspace="0.08in"><p>Find <fillin characters="10"/> when <fillin characters="10"/>.</p></li>
-        <li workspace="0.12in"><p>Given rate(s) of change in the problem: <fillin characters="18"/></p></li>
+        <li workspace="0.08in"><p>Find <fillin characters="10"/> when <fillin characters="25"/>.</p></li>
+        <li workspace="0.12in"><p>Given rate(s) of change in the problem: <fillin characters="25"/></p></li>
       </ul>
-      <p workspace="1.35in">
-        <term>Step 3:</term> Relate the variable <fillin characters="6"/> whose rate <fillin characters="22"/> to the variable(s) <fillin characters="6"/> whose rate(s) are <fillin characters="10"/>.
+      <p workspace="4in">
+        <term>Step 3:</term> Relate the variable <fillin characters="6"/> whose rate <fillin characters="30"/> to the variable(s) <fillin characters="6"/> whose rate(s) are <fillin characters="15"/>.
       </p>
-      <p workspace="0.85in">
-        <term>Step 4:</term> Implicitly differentiate with respect to <fillin characters="10"/>.
+      <p workspace="2in">
+        <term>Step 4:</term> <fillin characters="15"/> differentiate with respect to <fillin characters="10"/>.
       </p>
       <p workspace="1.1in">
-        <term>Step 5:</term> Plug in and solve! <em>Include units in your answer.</em>
+        <term>Step 5:</term> Plug in and <fillin characters="15"/>! <em>Include units in your answer.</em>
       </p>
       <p>
         Remember, these problems take practice! Keep working on them and looking for patterns<mdash/>they all follow the same basic framework, which is the 5-step strategy.
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 </handout>
