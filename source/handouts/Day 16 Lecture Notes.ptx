@@ -53,13 +53,13 @@
               <mrow> </mrow>
               <mrow>\tan^2(\theta) + 1 \amp = \underline{\hspace{1in}}</mrow>
               <mrow> </mrow>
-              <mrow>\tan(\theta) \amp = \frac{\underline{\hspace{1in}}}{\underline{\hspace{1in}}}</mrow>
+              <mrow>\tan(\theta) \amp = \underline{\hspace{1in}}</mrow>
               <mrow> </mrow>
-             <mrow>\cot(\theta) = \frac{\underline{\hspace{1in}}}{\underline{\hspace{1in}}}</mrow>
+             <mrow>\cot(\theta) = \underline{\hspace{1in}}</mrow>
               <mrow> </mrow>
-              <mrow>\csc(\theta) \amp = \frac{\underline{\hspace{1in}}}{\underline{\hspace{1in}}}</mrow>
+              <mrow>\csc(\theta) \amp = \underline{\hspace{1in}}</mrow>
            <mrow> </mrow>
-              <mrow> \sec(\theta) = \frac{\underline{\hspace{1in}}}{\underline{\hspace{1in}}}</mrow>
+              <mrow> \sec(\theta) = \underline{\hspace{1in}}</mrow>
           
             </md>
           </p>
@@ -93,6 +93,9 @@
       <p workspace="0.15in">
         We recommend reviewing these topics. While you are expected to know trigonometric values at key angles, you don't need to memorize the whole unit circle.
       </p>
+
+      <p workspace="0.15in">
+        The first quadrant of the unit circle:  </p>
 
 
     </paragraphs>
@@ -147,8 +150,11 @@
 
         <stack>
           <p workspace="1in"><strong>a)</strong> Where is <m>\sin(x)</m> increasing/decreasing?</p>
+            <p workspace="1in"> </p>
           <p workspace="1in"><strong>b)</strong> Where is <m>\cos(x)</m> positive/negative?</p>
+            <p workspace="1in"> </p>
           <p workspace="1in"><strong>c)</strong> Where is <m>\sin(x)</m> concave up/concave down?</p>
+            <p workspace="1in"> </p>
           <p workspace="1in"><strong>d)</strong> Where is <m>\cos(x)</m> increasing/decreasing?</p>
         </stack>
       </sidebyside>
