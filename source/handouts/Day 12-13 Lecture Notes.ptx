@@ -51,7 +51,7 @@
         <li workspace="0.12in"><p>The function <m>g(x)</m> is continuous on <m>(-2, 2)</m>, but the interval <m>(-2, 2)</m> is <fillin characters="6"/> closed.</p></li>
       </ul>
       <p>
-        To guarantee both absolute extrema, we can use the <fillin characters="30"/> stated below.
+        To guarantee both absolute extrema, we can use the <fillin characters="40"/> stated below.
       </p>
     </paragraphs>
     
@@ -60,8 +60,11 @@
   <!-- PAGE 2 -->
   <page>
     <paragraphs xml:id="thm-extreme-value-theorem">
-      <p workspace="0.25in">
-        <term>The Extreme Value Theorem (EVT):</term> If <m>f</m> is <fillin characters="24"/> on a <fillin characters="10"/> <m>[a, b]</m>, then <m>f</m> attains <em><fillin characters="10"/></em> an absolute maximum and an absolute minimum on <m>[a, b]</m>.
+      <p workspace="0.08in">
+        <term>The Extreme Value Theorem (EVT):</term> If <m>f</m> is <fillin characters="24"/> on a <fillin characters="10"/> <m>[a, b]</m>, then <m>f</m>
+      </p>
+      <p workspace="0.08in">
+      <m>\hspace{1in}</m> attains <em><fillin characters="10"/></em> an absolute maximum and an absolute minimum on <m>[a, b]</m>.
       </p>
     </paragraphs>
 
@@ -69,16 +72,16 @@
       <p workspace="0.08in">
         Now, how can we determine these absolute extreme values?
       </p>
-      <p workspace="0.1in">
+      <p workspace="0.08in">
         Recall that extreme values can only occur at <fillin characters="25"/> or <fillin characters="20"/>. Therefore, by the Extreme Value Theorem, we can apply the <em>Closed Interval Method</em> below to find them.
       </p>
-      <p workspace="0.1in">
+      <p workspace="0.08in">
         <term>Closed Interval Method:</term> Suppose <m>f</m> is a continuous function on a closed interval <m>[a, b]</m>. To find the absolute maximum and minimum values of <m>f</m> on <m>[a, b]</m>:
       </p>
-      <p workspace="0.1in">
+      <p workspace="0.08in">
         <strong>Step 1)</strong> Find the values of <m>f</m> at all <fillin characters="30"/> in the open interval <m>(a, b)</m>.
       </p>
-      <p workspace="0.1in">
+      <p workspace="0.08in">
         <strong>Step 2)</strong> Find the values of <m>f</m> at the <fillin characters="24"/>.
       </p>
       <p workspace="0.08in">
@@ -86,7 +89,7 @@
       </p>
       <ul>
         <li workspace="0.08in"><p>the <fillin characters="15"/> value is the absolute <fillin characters="20"/> value,</p></li>
-        <li workspace="0.25in"><p>and the <fillin characters="15"/> value is the absolute <fillin characters="20"/> value.</p></li>
+        <li workspace="0.08in"><p>and the <fillin characters="15"/> value is the absolute <fillin characters="20"/> value.</p></li>
       </ul>
     </paragraphs>
 
@@ -95,7 +98,7 @@
         <term>Problem 1</term>
       </p>
       <p>
-        It can be verified that the following function has exactly one critical point at <m>r = 4</m> on the interval <m>[1, 8]</m>:
+        It can be verified that the following function has exactly one critical point at <m>r = 4</m> on <m>[1, 8]</m>:
         <me>f(r) = 2\pi r^2 + \frac{256\pi}{r}.</me>
       </p>
        <p workspace="1.35in">
@@ -112,31 +115,35 @@
         <term>Problem 1 (cont.)</term>
       </p>
      <p>
-        It can be verified that the following function has exactly one critical point at <m>r = 4</m> on the interval <m>(0, \infty)</m>:
+        It can be verified that the following function has exactly one critical point at <m>r = 4</m> on <m>(0, \infty)</m>:
         <me>f(r) = 2\pi r^2 + \frac{256\pi}{r}.</me>
       </p>
-      <p workspace="4in">
+      <p workspace="6in">
         <strong>Case 2:</strong> Next, does <m>f(r)</m> have an absolute maximum and absolute minimum on <m>(0, \infty)</m>? If so, where? Note that <m>\displaystyle f'(r) = 4\pi r - \frac{256\pi}{r^2} = \frac{4\pi r^3 - 256\pi}{r^2}</m>, <m>f'(4) = 0</m>, <m>f'(5) \gt 0</m>, and <m>f'(3) \lt 0</m>. <em>Hint: Is the function continuous on <m>(0, \infty)</m>? Does the Extreme Value Theorem apply?</em>
       </p>
     </paragraphs>
+ <p workspace="stretch"/>
+</page>
 
+<page>
     <paragraphs xml:id="p-optimization-strategy-recap">
       <p workspace="0.1in">
         <term>Introduction to Optimization Problems</term>
       </p>
+     
+       <p workspace="0.08in">
+  Next, we will explore optimization problems and see how to use calculus to solve applied questions.
+</p>  
       <p workspace="0.08in">
-        Next, we will discuss optimization problems and explore the process of using optimization to solve applied problems.
-      </p>
-      <p workspace="0.08in">
-        First, let's recap our strategy for finding absolute extrema of a function <m>f</m> on a given domain in Problem 1.
+        First, let's recap our strategy for finding absolute extrema of a function on a given domain in Problem 1.
       </p>
       <p workspace="0.06in">
-        <strong>Case 1:</strong> If the function is continuous on a closed interval:
+        <strong>Case 1:</strong> If the function is continuous on a closed interval domain:
       </p>
       <ol marker="a)">
-        <li workspace="0.06in"><p>Find the critical points of <m>f</m>.</p></li>
-        <li workspace="0.06in"><p>Find the endpoints of the interval.</p></li>
-        <li workspace="0.12in"><p>Plug each point you found above into <m>f</m>. The largest <m>f</m>-value is the absolute maximum value, and the smallest <m>f</m>-value is the absolute minimum value.</p></li>
+        <li workspace="0.06in"> <p>Find the critical points of <m>f</m>.</p></li>
+        <li workspace="0.06in"> <p>Find the endpoints of the interval.</p></li>
+        <li workspace="0.12in"> <p>Plug each point you found above into <m>f</m>. The largest <m>f</m>-value is the absolute maximum value, and the smallest <m>f</m>-value is the absolute minimum value.</p></li>
       </ol>
       <p workspace="0.06in">
         <strong>Case 2:</strong> If the domain is not a closed interval:
@@ -179,37 +186,39 @@
         <li>
           <p workspace="0.06in">It is helpful to keep a step-by-step strategy in mind and to get plenty of practice.</p>
           <ul>
-            <li><p>workspace="0.15in">
+            <li workspace="0.15in"><p>
         <strong>Step 1)</strong> Carefully read the problem, and identify the goal, i.e., the thing you need to optimize.
       </p></li>
-         <li><p>workspace="0.15in">
+         <li workspace="0.15in"><p>
         <strong>Step 2)</strong> Clearly define your variables. It's often really helpful to draw a picture to figure out which ones are important and how they're related.
      
 
          </p></li>
-         <li><p>workspace="0.15in">
+         <li workspace="0.15in"><p>
         <strong>Step 3)</strong> Write a formula for the thing you're optimizing. It's okay if multiple variables are involved.
         </p></li>
-         <li><p>workspace="0.12in">
+         <li workspace="0.15in"><p>
         <strong>Step 4)</strong> Express your formula from Step 3) in terms of a single-variable function.
       
          </p></li>
-         <li><p>workspace="0.15in">
+         <li workspace="0.15in"><p>
         <strong>Step 5)</strong> Find the domain of the function you're optimizing. It helps to think about what the independent variable in your function represents, and any physical or explicitly stated limitations.
        </p></li>
-         <li><p>workspace="0.18in">
-        <strong>Step 6)</strong> Optimize your function from Step 4) over the domain in Step 5) using the correct method, either Case 1 or Case 2 shown on Page 3<mdash/>the strategy for finding absolute extrema of a function <m>f</m> on a given domain.
+         <li workspace="0.15in"><p>
+        <strong>Step 6)</strong> Optimize your function from Step 4) over the domain in Step 5) using the correct method, either Case 1 or Case 2 shown above <mdash/>the strategy for finding absolute extrema of a function <m>f</m> on a given domain.
         
          </p></li>
          
           </ul>
         </li>
+<li workspace="0.1in"><p>The implementation of these steps will look slightly different in every problem, but the structure is always the same. Do lots of practice, keep your critical thinking skills handy, and don't be afraid to ask for help!
+   .</p></li>
       </ul>
     </paragraphs>
     <p workspace="stretch"/>
   </page>
 
-
+  
 
   <!-- PAGE 5 -->
   <page>
@@ -255,42 +264,8 @@
   </page>
 
   <!-- PAGE 6 -->
-  <page>
-    <paragraphs xml:id="p-six-step-optimization">
-      <p workspace="0.1in">
-        <term>6-Step Strategy to Solve Optimization Problems</term>
-      </p>
-      <p workspace="0.12in">
-        We can extend the framework from Problem 2 to develop a <strong>6-Step Strategy to Solve Optimization Problems:</strong>
-      </p>
-      <p workspace="0.15in">
-        <strong>Step 1)</strong> Carefully read the problem, and identify the goal, i.e., the thing you need to optimize.
-      </p>
-      <p workspace="0.15in">
-        <strong>Step 2)</strong> Clearly define your variables. It's often really helpful to draw a picture to figure out which ones are important and how they're related.
-      </p>
-      <p workspace="0.15in">
-        <strong>Step 3)</strong> Write a formula for the thing you're optimizing. It's okay if multiple variables are involved.
-      </p>
-      <p workspace="0.12in">
-        <strong>Step 4)</strong> Express your formula from Step 3) in terms of a single-variable function.
-      </p>
-      <ul>
-        <li workspace="0.08in"><p>This step usually involves using a relationship between variables, known as a <em>constraint equation</em>, to make a substitution.</p></li>
-        <li workspace="0.15in"><p>The objective function and the constraint equation are fundamentally different.</p></li>
-      </ul>
-      <p workspace="0.15in">
-        <strong>Step 5)</strong> Find the domain of the function you're optimizing. It helps to think about what the independent variable in your function represents, and any physical or explicitly stated limitations.
-      </p>
-      <p workspace="0.18in">
-        <strong>Step 6)</strong> Optimize your function from Step 4) over the domain in Step 5) using the correct method, either Case 1 or Case 2 shown on Page 3<mdash/>the strategy for finding absolute extrema of a function <m>f</m> on a given domain.
-      </p>
-      <p>
-        The implementation of these steps will look slightly different in every problem, but the structure is always the same. Do lots of practice, keep your critical thinking skills handy, and don't be afraid to ask for help!
-      </p>
-    </paragraphs>
-    <p workspace="stretch"/>
-  </page>
+ 
+     
 
   <!-- PAGE 7 -->
   <page>
