@@ -13,26 +13,28 @@
 
   <!-- PAGE 1 -->
   <page>
-   <paragraphs xml:id="prob-related-rates-warmup">
-  <p workspace="0.06in">
-    <term>Problem 1 (Warm-Up)</term>
-  </p>
-  <p workspace="0.08in">
-    Let's start with a quick warm-up problem to remind ourselves how implicit differentiation works. <em>(We may skip this problem if it was already discussed.)</em>
-  </p>
-  <ol marker="a)">
-    <li>
-      <p workspace="3in">
+  <exercise xml:id="prob-related-rates-warmup">
+  <title>Problem 1 (Warm-Up)</title>
+  <introduction>
+    <p>
+      Let's start with a quick warm-up problem to remind ourselves how implicit differentiation works. <em>(We may skip this problem if it was already discussed.)</em>
+    </p>
+  </introduction>
+  <task workspace="3in">
+    <statement>
+      <p>
         Differentiate both sides of the equation <m>\displaystyle V = \frac{3\pi}{25}\,h^3</m> with respect to <m>t</m>, where <m>V(t)</m> and <m>h(t)</m> are functions of <m>t</m>.
       </p>
-    </li>
-    <li>
-      <p workspace="3in">
+    </statement>
+  </task>
+  <task workspace="3in">
+    <statement>
+      <p>
         Find <m>\displaystyle \frac{d}{dt}\left(\tan(\theta) = \frac{300}{x}\right)</m>, where <m>\theta</m> and <m>x</m> are functions of <m>t</m>.
       </p>
-    </li>
-  </ol>
-</paragraphs>
+    </statement>
+  </task>
+</exercise>
 
     <paragraphs xml:id="p-related-rates-intro">
       <p workspace="0.01in">
