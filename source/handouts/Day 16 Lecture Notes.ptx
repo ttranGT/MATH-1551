@@ -166,7 +166,7 @@
             <p workspace="2in"> </p>
                <p workspace="2in"> </p>
           <p workspace="2in"><strong>d-i)</strong> Where is <m>\cos(x)</m> increasing?</p>
-            <p> </p>
+            <p workspace="2in"> </p>
               <p workspace="2in"> </p>
         <p workspace="2in"><strong>a-ii)</strong> Where is <m>\sin(x)</m> decreasing?</p>
             <p workspace="2in"> </p>
@@ -190,10 +190,10 @@
       <p workspace="0.08in">
         <term>Upshot:</term> From parts a)<ndash/>f), we might guess that <m>\displaystyle \frac{d}{dx}\sin(x) =</m> <fillin characters="10"/>, but we can actually prove it algebraically.
       </p>
-      <p>
-        Let's use the limit definition of the derivative to do that:
-        <me>\frac{d}{dx}\sin(x) = </me> <fillin characters="50"/>
-      </p>
+      <p workspace="0.15in">
+  Let's use the limit definition of the derivative to do that:
+  <m>\displaystyle \frac{d}{dx}\sin(x) =</m> <fillin characters="35"/>
+</p>
     </paragraphs>
   </page>
 
