@@ -13,10 +13,10 @@
 
   <!-- PAGE 1 -->
   <page>
-    <p workspace="0.12in">
+    <p>
   <term>Definition:</term> A function <m>F(x)</m> is an <term>antiderivative</term> of <m>f(x)</m> on an interval <m>I</m> if <m>\displaystyle \frac{d}{dx}\bigl(</m><fillin characters="6"/><m>\bigr) =</m> <fillin characters="6"/> for all <m>x</m> in <m>I</m>.
 </p>
-<p workspace="0.06in">
+<p>
   <term>Question:</term>
 </p>
 <ol marker="a)">
@@ -31,10 +31,10 @@
   <term>Definition:</term> We use the notation <q><m>\displaystyle \int f(x)\,dx</m></q> to represent:
 </p>
 <ul>
-  <li workspace="0.01in">
-    <p><q><fillin characters="10"/> antiderivatives of <m>f(x)</m>,</q> or <q><fillin characters="20"/> antiderivative of <m>f(x)</m>.</q></p>
+  <li workspace="0.1in">
+    <p><q><fillin characters="10"/> antiderivatives of <m>f(x)</m>,</q> <m>\quad </m> or <m>\quad </m> <q><fillin characters="20"/> antiderivative of <m>f(x)</m>.</q></p>
   </li>
-  <li workspace="0.01in">
+  <li workspace="0.1in">
     <p>This is also called the <fillin characters="40"/> of <m>f(x)</m>.</p>
   </li>
 </ul>
@@ -55,10 +55,10 @@
 </ul>
 
     <paragraphs xml:id="prob-antiderivative-checkpoint">
-      <p workspace="0.08in">
+      <p>
         <term>Problem 1 (Definition Checkpoint)</term>
       </p>
-      <p workspace="0.12in">
+      <p>
         Given a function <m>f(x)</m>, match each question in the first column with its corresponding answer in the second column.
       </p>
 
