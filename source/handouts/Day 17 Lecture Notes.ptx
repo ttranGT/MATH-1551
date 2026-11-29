@@ -20,12 +20,15 @@
       <ul>
         <li workspace="1.05in">
           <p>
-            <term>Explicit Function:</term> When an equation is solved for <m>y</m>, such as <m>y = f(x) = 2^x - x^2 + 1</m>, <m>y</m> is defined <em>explicitly</em> in terms of <m>x</m>, and we differentiate directly to find <m>\displaystyle \frac{dy}{dx}</m>.
+            <term>Explicit Function:</term> When an equation is solved for <m>y</m>, such as <m>y = f(x) = 2^x - x^2 + 1</m>, <m>y</m> is defined <fillin characters="24"/> in terms of <m>x</m>, and we differentiate directly to find <m>\displaystyle \frac{dy}{dx}</m>. Indeed,
           </p>
+          <p workspace="0.15in">
+  <m> \hspace{2in}\displaystyle \frac{dy}{dx} =</m> <fillin characters="35"/>
+</p>
         </li>
         <li workspace="0.15in">
           <p>
-            <term>Implicit Relation:</term> When <m>y</m> is not isolated—such as in <m>x^2 + y^2 = 25</m>—the equation defines <m>y</m> <em>implicitly</em> in terms of <m>x</m> (locally near a point). Finding <m>\displaystyle \frac{dy}{dx}</m> in this setting is called <fillin characters="24"/>.
+            <term>Implicit Relation:</term> When <m>y</m> is not isolated, such as in <m>x^2 + y^2 = 25</m>, the equation defines <m>y</m> <fillin characters="24"/> in terms of <m>x</m> (locally near a point). Finding <m>\displaystyle \frac{dy}{dx}</m> in this setting is called <fillin characters="50"/>.
           </p>
         </li>
       </ul>
@@ -33,7 +36,7 @@
 
     <paragraphs xml:id="prob-circle-tangent">
       <p workspace="0.08in">
-        <term>Problem 2</term>
+        <term>Problem 1</term>
       </p>
       <p workspace="0.08in">
         Consider the circle <m>x^2 + y^2 = 25</m>, pictured below. Find the equation of the tangent line to the circle at the point <m>(4, -3)</m>.
@@ -47,11 +50,11 @@
         </image>
         <stack>
           <ul>
-            <li workspace="0.45in">
+            <li workspace="2in">
               <p>We can set up the equation using the point-slope formula:</p>
             </li>
             <li>
-              <p workspace="0.45in">
+              <p workspace="2in">
                 We <em>can</em> finish this problem using the tools we already have. The function that gives us the <em>lower</em> half of the circle is
                 <me>y = \underline{\hspace{2in}}.</me>
                 Using the Chain Rule to differentiate, we can then find the slope of the tangent line.
@@ -67,25 +70,24 @@
         </li>
       </ul>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 2 -->
   <page>
     <paragraphs xml:id="prob-circle-tangent-cont">
       <p workspace="0.1in">
-        <term>Problem 2 (cont.)</term>
+        <term>Problem 1 (cont.)</term>
       </p>
       <p workspace="0.1in">
         A circle is a simple, symmetric shape, so it would be nice if we could find a single equation for the slope of the tangent line at any point on the circle, without having to split it into top and bottom halves.
       </p>
       <p workspace="0.12in">
-        <fillin characters="24"/> lets us do exactly that!
+        <fillin characters="50"/> lets us do exactly that!
       </p>
-      <p workspace="1.35in">
-        We can differentiate both sides of the equation <m>x^2 + y^2 = 25</m> with respect to <m>x</m>, remembering that because <m>y</m> is an <fillin characters="14"/> function of <m>x</m>, we must apply the <fillin characters="16"/> whenever <m>y</m> acts as the <fillin characters="10"/> function of a composition.
+      <p workspace="3in">
+        We can differentiate both sides of the equation <m>x^2 + y^2 = 25</m> with respect to <m>x</m>, remembering that because <m>y</m> is an <fillin characters="25"/> function of <m>x</m>, we must apply the <fillin characters="20"/> whenever <m>y</m> acts as the <fillin characters="15"/> function of a composition.
       </p>
-      <p workspace="1.25in">
+      <p workspace="3in">
         Now, by plugging in our point <m>(x, y) = (4, -3)</m>, we can quickly find the slope of the tangent line and complete the problem.
       </p>
     </paragraphs>
@@ -95,34 +97,35 @@
         <term>Steps for Implicit Differentiation</term>
       </p>
       <p workspace="0.12in">
-        So the main takeaway of implicit differentiation is that we can find the slopes of tangent lines to any curve, even if it is not the graph of a function! We just follow these steps:
+        So the main takeaway of implicit differentiation is that it allows us to find <m>\dfrac{dy}{dx}</m> for an equation
+                relating <m>x</m> and <m>y</m> without first solving explicitly for <m>y</m> in
+                terms of <m>x</m>. We just need to follow these steps:
       </p>
       <p workspace="0.15in">
-        <term>Step 1:</term> Choose <fillin characters="14"/> to differentiate <em>with respect to</em>; that is, choose the independent variable (like <m>x</m>) that appears in the denominator of the derivative operator (like <m>\displaystyle \frac{d}{dx}</m>).
+        <term>Step 1:</term> Choose <fillin characters="20"/> to differentiate <em>with respect to</em>; that is, choose the independent variable (like <m>x</m>) that appears in the denominator of the derivative operator (like <m>\displaystyle \frac{d}{dx}</m>).
       </p>
       <p workspace="0.15in">
-        <term>Step 2:</term> Differentiate <fillin characters="18"/> (both sides!) with respect to the chosen independent variable. Apply standard derivative rules (Product, Quotient, Chain), treating every dependent variable (like <m>y</m>) as an <fillin characters="14"/> function and multiplying by its <fillin characters="14"/> whenever it is differentiated.
+        <term>Step 2:</term> Differentiate <fillin characters="18"/> (both sides!) with respect to the chosen independent variable. Apply standard derivative rules (Product, Quotient, Chain), treating every dependent variable (like <m>y</m>) as an <fillin characters="20"/> function and multiplying by its <fillin characters="20"/> whenever it is differentiated.
       </p>
       <p workspace="0.1in">
         Next, depending on what the problem asks for:
       </p>
       <ol marker="a)">
         <li workspace="0.12in">
-          <p><term>General Derivative Expression:</term> Solve algebraically for the corresponding derivative symbol (like <m>\displaystyle \frac{dy}{dx}</m>).</p>
+          <p><term>General Derivative Expression:</term> Solve algebraically for the corresponding derivative (like <m>\displaystyle \frac{dy}{dx}</m>).</p>
         </li>
         <li>
           <p><term>Slope at a Specific Point:</term> Substitute the given coordinates <m>(x, y)</m> into your equation from Step 2 and solve for the slope (you do not need to isolate <m>\displaystyle \frac{dy}{dx}</m> first!).</p>
         </li>
       </ol>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 3 -->
   <page>
     <paragraphs xml:id="prob-folium-of-descartes">
       <p workspace="0.1in">
-        <term>Problem 3</term>
+        <term>Problem 2</term>
       </p>
       <sidebyside widths="36% 60%" valign="top">
         <image source="pictures/Day_13.2.png">
@@ -132,27 +135,28 @@
         </image>
         <stack>
           <p workspace="2.1in">
-            The curve <m>\displaystyle x^3 + y^3 = \frac{9}{2}xy</m>, called the <em>Folium of Descartes</em>, was defined by Descartes in a doomed attempt to find a function his rival Fermat couldn't differentiate. Find the slope of the tangent line to this curve at <m>(1, 2)</m>.
-          </p>
+          <p workspace="2.1in">
+  The curve <m>\displaystyle x^3 + y^3 = \frac{9}{2}xy</m>, called the <em>Folium of Descartes</em>, was proposed by Descartes in 1638 to challenge his rival Fermat's tangent-line method—which Fermat solved anyway. Find the slope of the tangent line to this curve at <m>(1, 2)</m>.
+</p>      </p>
         </stack>
       </sidebyside>
     </paragraphs>
 
     <paragraphs xml:id="prob-log-derivative-proof">
       <p workspace="0.1in">
-        <term>Problem 4</term>
+        <term>Problem 3</term>
       </p>
       <p workspace="0.08in">
-        The other thing implicit differentiation allows us to do is find the derivative of logarithmic functions. For example:
+        The other thing implicit differentiation allows us to do is find the derivative of logarithmic functions. 
       </p>
       <p workspace="0.08in">
-        Find the derivative of <m>y = \log_2(x)</m>.
+        For example: Find the derivative of <m>y = \log_2(x)</m>.
       </p>
       <p workspace="0.1in">
-        We don't know how to differentiate this directly yet, but we can rewrite it exponentially as <m>x =</m> <fillin characters="10"/>.
+        We don't have a rule for this yet, but we can rewrite it exponentially as  <fillin characters="20"/>.
       </p>
-      <p workspace="1.7in">
-        Now differentiate implicitly with respect to <m>x</m>!
+      <p workspace="5in">
+        Now differentiate implicitly with respect to <m>x</m> on both sides!
       </p>
     </paragraphs>
 
@@ -161,7 +165,7 @@
         <term>Derivatives and Properties of Logarithmic Functions</term>
       </p>
       <p workspace="0.12in">
-        The number <m>2</m> was not special here (but <m>e</m> is special): In general, for any constant base <m>a</m>, where <m>0 \lt a</m> and <m>a \neq 1</m>,
+        The number <m>2</m> was not special here (but <m>e</m> is special): In general, for <m>0 \lt a</m>, where <m>a \neq 1</m>,
         <me>\frac{d}{dx}\log_a(x) = \underline{\hspace{1.5in}} \qquad \text{and} \qquad \frac{d}{dx}\ln(x) = \underline{\hspace{1.5in}}.</me>
       </p>
       <p workspace="0.08in">
@@ -170,34 +174,27 @@
       <ul>
         <li workspace="0.08in"><p><m>\log_a(bc) =</m> <fillin characters="24"/></p></li>
         <li workspace="0.08in"><p><m>\displaystyle \log_a\left(\frac{b}{c}\right) =</m> <fillin characters="24"/></p></li>
-        <li><p>However, <m>\log_a(b \pm c) =</m> <fillin characters="10"/></p></li>
+        <li><p>However, <m>\log_a(b \pm c) =</m> <fillin characters="20"/></p></li>
       </ul>
     </paragraphs>
-    <p workspace="stretch"/>
+   
   </page>
 
   <!-- PAGE 4 -->
   <page>
     <paragraphs xml:id="prob-log-properties-differentiation">
       <p workspace="0.1in">
-        <term>Problem 5 (Exercise)</term>
+        <term>Problem 4</term>
       </p>
-      <p workspace="0.12in">
-        Find the derivative of <m>\displaystyle f(x) = \ln\left(\frac{(x^2+1)(2x-3)}{x^3+x-6}\right)</m>.
+      <p workspace="6in">
+        Simplify the function using logarithmic properties before find its derivative, assuming <m>x \gt 4</m>: <m>\displaystyle f(x) = \ln\left(\frac{(x^2+1)(2x-3)}{x^3+x-6}\right)</m>.
       </p>
-      <ol marker="i)">
-        <li workspace="1.45in">
-          <p>First approach: Use derivative rules directly.</p>
-        </li>
-        <li workspace="1.45in">
-          <p>Second approach: Simplify the function using logarithmic properties before applying derivative rules.</p>
-        </li>
-      </ol>
+     
     </paragraphs>
 
     <paragraphs xml:id="prob-time-dependent-implicit">
       <p workspace="0.1in">
-        <term>Problem 6</term>
+        <term>Problem 5 (Preview)</term>
       </p>
       <p workspace="0.08in">
         One other huge reason we care about implicit differentiation is that it helps us explore situations where we have equations that model quantities that change over time.
@@ -218,6 +215,5 @@
         </li>
       </ol>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 </handout>
