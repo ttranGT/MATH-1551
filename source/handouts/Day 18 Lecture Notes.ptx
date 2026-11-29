@@ -54,15 +54,12 @@
         </li>
         <li workspace="0.08in">
           <p>
-            We'll deal almost entirely with finding rates of change as time passes, or derivatives with respect to <fillin characters="6"/>.
-          </p>
+           We'll mostly find rates of change over time—that is, derivatives with respect to <fillin characters="6"/>.   </p>
         </li>
       </ul>
       <p workspace="0.06in">
-        Here's an example of a problem we might look at:
-      </p>
-      <p workspace="0.12in">
-        <term>Problem 2:</term> As a metal cube is heated, its side length expands at a constant rate of <m>0.5~\text{in/min}</m>. How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?
+        Here's an example of a problem we might look at: As a metal cube is heated, its side length expands at a constant rate of <m>0.5~\text{in/min}</m>. How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?
+     
       </p>
     </paragraphs>
 
@@ -70,9 +67,10 @@
       <p workspace="0.06in">
         <term>Identify the Type of Problem Checkpoint</term>
       </p>
+     
       <p workspace="0.08in">
-        Select either Option 1 or Option 2 below. Based on the context of the problem and its question: <q>How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?</q> We aim to
-      </p>
+  Select either Option 1 or Option 2 below. Based on the context of the problem and its question, <q>How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?</q>, we aim to:
+</p>  
       <p workspace="0.08in">
         <term>Option 1:</term> Find the volume when its side length is <m>5~\text{in.}</m>
       </p>
