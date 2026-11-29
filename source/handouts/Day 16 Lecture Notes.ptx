@@ -100,7 +100,7 @@
       <p workspace="0.15in">
         The first quadrant of the unit circle:  </p>
 
-<sidebyside width="50%" valign="middle">
+<sidebyside widths="50% 54%" margins="0% 0%" valign="middle">
   <image source="pictures/Quadrant 1.png">
     <shortdescription>
       First quadrant of a unit circle with terminal rays at 0, pi/6, pi/4, pi/3, and pi/2 radians, labeled with partially completed ordered pairs (1, blank), (sqrt(3)/2, blank), (blank, sqrt(2)/2), (1/2, blank), and (0, blank).
