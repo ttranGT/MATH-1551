@@ -156,16 +156,29 @@
         </stack>
 
         <stack>
-          <p workspace="2in"><strong>a)</strong> Where is <m>\sin(x)</m> increasing/decreasing?</p>
+          <p workspace="2in"><strong>a)</strong> Where is <m>\sin(x)</m> increasing?</p>
             <p workspace="2in"> </p>
                <p workspace="2in"> </p>
-          <p workspace="2in"><strong>b)</strong> Where is <m>\cos(x)</m> positive/negative?</p>
+          <p workspace="2in"><strong>b)</strong> Where is <m>\cos(x)</m> positive?</p>
             <p workspace="2in"> </p>
                <p workspace="2in"> </p>
-          <p workspace="2in"><strong>c)</strong> Where is <m>\sin(x)</m> concave up/concave down?</p>
+          <p workspace="2in"><strong>c)</strong> Where is <m>\sin(x)</m> concave up?</p>
             <p workspace="2in"> </p>
                <p workspace="2in"> </p>
-          <p workspace="2in"><strong>d)</strong> Where is <m>\cos(x)</m> increasing/decreasing?</p>
+          <p workspace="2in"><strong>d)</strong> Where is <m>\cos(x)</m> increasing?</p>
+            <p workspace="2in"> </p>
+              <p workspace="2in"> </p>
+        <p workspace="2in"><strong>a)</strong> Where is <m>\sin(x)</m> decreasing?</p>
+            <p workspace="2in"> </p>
+               <p workspace="2in"> </p>
+          <p workspace="2in"><strong>b)</strong> Where is <m>\cos(x)</m> negative?</p>
+            <p workspace="2in"> </p>
+               <p workspace="2in"> </p>
+          <p workspace="2in"><strong>c)</strong> Where is <m>\sin(x)</m> concave down?</p>
+            <p workspace="2in"> </p>
+               <p workspace="2in"> </p>
+          <p workspace="2in"><strong>d)</strong> Where is <m>\cos(x)</m> decreasing?</p>
+      
         </stack>
       </sidebyside>
 
