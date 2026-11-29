@@ -3706,7 +3706,7 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Day 15: Sections 4.7 and 3.4a: Newton’s Method and Derivatives as Rates of Change (Part 1)",
-  "body": " Day 15: Sections 4.7 and 3.4a: Newton's Method and Derivatives as Rates of Change (Part 1)    Last Time: We learned how to use linear approximation (linearization) to estimate functions.   Today: Another specific use of linearization, where it does some cool things. That is, one reason why Isaac Newton thought linear approximation was cool.     From Linear Approximation to Newton's Method  Let's recap the idea of how we learned to use linear approximation:    Graph showing a curve y = f(x) and its tangent line L(x) at (a, f(a)), illustrating how L(x) approximates f(x) for an x-value close to a.     a) The basic procedure is that we find the to our function at some point .   b) We can then choose an -value to and approximate using .    But there's nothing special about which coordinate we chose here! We could just as well choose a -value and use the tangent line to approximate the corresponding -value such that .    Graph showing a curve y = f(x) and its tangent line intersecting the horizontal line y = y_0 at x = b to approximate the exact solution x = c where f(c) = y_0.     c) That is, we can fix a value, find so that by solving the equation .   d) We can then use that value as an for the value , where .      This is really the idea of . In particular, this process tells us how to estimate  of functions (i.e., estimate the values of where , considering ).    Why do we care about estimating a solution of ?    It is particularly useful when solving the equation exactly is . For example, solving or .    In such cases, applying , we instead solve the simpler equation , and use its solution as an approximation to the solution of .          Problem 1  Let's work out the process by estimating the root of (which has only one root that isn't very nice).    Graph of f(x) = x^3 - x - 1 showing the initial guess x_0 = 1 and its tangent line intersecting the x-axis at x_1, closer to the root.     a) Make a guess for which -value might be close to the root. It doesn't have to be a good guess! We'll guess that . For most of these problems, the value for will be provided.   b) Find the tangent line to at .   c) Find the value where the tangent line at intersects the -axis.    We see that is to the actual root of our function than our original guess, so we have generated a more accurate approximation. Now we can repeat the process to improve further!    Zoomed-in graph of f(x) = x^3 - x - 1 showing the second tangent line drawn at x_1 intersecting the x-axis at x_2, much closer to the root.     a-b-c)  Using Newton's method with , we found  .    d)  The tangent line to at is given by     e)  Find the -intercept of this new tangent line to get an improved approximation . We do this by solving the equation       to get that , which is way closer to the root of .     Questions \/ Answers    How long do we keep going? Answer: As long as necessary, until your approximation is sufficiently accurate for the context you're working in. If you do iterations and find that , you've actually found the exact root!     Can we always find an exact root by doing enough iterations? Answer: No in most cases you can get an arbitrarily good approximation, but that's different than an exact answer. There are also a few ways Newton's method can break more on that in a minute.     Can we use a calculator? Answer: Yes. Please do for WeBWorK. When we ask you questions about this on quizzes and exams, we'll be very careful in our writing so that doing them without a calculator is reasonable.     It feels like we're doing the same work of finding tangent lines and solving for roots over and over... can we find patterns to be more efficient? Answer: Yes!         General Formula for Newton's Method   What can we say about the process overall?     Diagram showing the general n-th iteration of Newton's method: the tangent line at (x_n, f(x_n)) crosses the x-axis at x_(n+1).     Given , use Newton's Method to approximate a root of or a solution of the equation .   Suppose we've found several approximations, , with being the most recent. The tangent line to at is:     Find the -intercept of this tangent line to get an improved approximation . We do this by solving the equation       So, the next approximation is given by:   This formula gives us a really fast and efficient way to use Newton's method.    Problem 2  Use Newton's method to approximate a solution to the equation , starting with to find and . No need to simplify .    Identify before applying the formula.    Use the formula to find and . No need to simplify .        When Newton's Method Fails  We mentioned a few ways Newton's method can break down. While we will mostly stick to well-behaved problems in this course, it is important to understand the limitations of our tools. You are expected to master Case 1 (see below) for assessments; the remaining cases are provided for your reference.  Newton's method runs into problems when:   Case 1:     Graph showing a horizontal tangent line at a local extremum x_n where f'(x_n) = 0, failing to intersect the x-axis.     Recall that  When  the formula is .  Geometrically, the tangent line, , might cross the -axis.      Case 2: When for , we get stuck in a loop!    Graph showing Newton's method oscillating back and forth between two points x_0 and x_1 in an infinite cycle without converging to a root.     Case 3: We may miss the root we want.    Graph showing a poorly chosen initial guess x_0 whose tangent line sends x_1 far away toward a different root rather than the intended nearby root.        (Preview) Derivatives as Rates of Change  Let's finish today by taking a step back and thinking about an application of derivatives. The big idea here is that derivatives model the rates at which things change.  One of the real-world reasons people care about derivatives is that they help us relate tons of things to each other. For example, position, velocity, and acceleration:    Notes: Velocity is speed with direction. That is, , and the sign of a velocity tells you which direction your object is traveling.    Problem 3  A dynamite blast blows a heavy rock straight up with an initial velocity of . It reaches a height of after seconds.    Vertical trajectory diagram of a rock launched straight up from the ground, reaching a maximum height before falling back down.     a) What are the velocity and acceleration of the rock at any time during its flight (after the blast)?   b) When does the rock reach its highest point, and how high does it go?     c) What are the velocity and speed of the rock when it is 16 ft above the ground on the way up? On the way down?   d) When does the rock hit the ground again?    "
+  "body": " Day 15: Sections 4.7 and 3.4a: Newton's Method and Derivatives as Rates of Change (Part 1)    Last Time: We learned how to use linear approximation (linearization) to estimate functions.   Today: Another specific use of linearization, where it does some cool things. That is, one reason why Isaac Newton thought linear approximation was cool.       From Linear Approximation to Newton's Method   Let's recap the idea of how we learned to use linear approximation:    Graph showing a curve y = f(x) and its tangent line L(x) at (a, f(a)), illustrating how L(x) approximates f(x) for an x-value close to a.     a) The basic procedure is that we find the to our function at some point .   b) We can then choose an -value to and approximate using .    But there's nothing special about which coordinate we chose here! We could just as well choose a -value and use the tangent line to approximate the corresponding -value such that .    Graph showing a curve y = f(x) and its tangent line intersecting the horizontal line y = y_0 at x = b to approximate the exact solution x = c where f(c) = y_0.     c) That is, we can fix a value, find so that by solving the equation .   d) We can then use that value as an for the value , where .      This is really the idea of . In particular, this process tells us how to estimate  of functions (i.e., estimate the values of where , considering ).            Why do we care about estimating a solution of ?    It is particularly useful when solving the equation exactly is . For example, solving or .    In such cases, applying , we instead solve the simpler equation , and use its solution as an approximation to the solution of .         Problem 1   Let's work out the process by estimating the root of (which has only one root that isn't very nice).    Graph of f(x) = x^3 - x - 1 showing the initial guess x_0 = 1 and its tangent line intersecting the x-axis at x_1, closer to the root.     a) Make a guess for which -value might be close to the root. It doesn't have to be a good guess! We'll guess that . For most of these problems, the value for will be provided.   b) Find the tangent line to at .   c) Find the value where the tangent line at intersects the -axis.           Problem 1 (cont.)   We see that is to the actual root of our function than our original guess, so we have generated a more accurate approximation. Now we can repeat the process to improve further!    Zoomed-in graph of f(x) = x^3 - x - 1 showing the second tangent line drawn at x_1 intersecting the x-axis at x_2, much closer to the root.     a-b-c)  Using Newton's method with , we found  .    d)  The tangent line to at is given by     e)  Find the -intercept of this new tangent line to get an improved approximation . We do this by solving the equation       to get that , which is way closer to the root of .      Questions \/ Answers     How long do we keep going? Answer: As long as necessary, until your approximation is sufficiently accurate for the context you're working in. If you do iterations and find that , you've actually found the exact root!     Can we always find an exact root by doing enough iterations? Answer: No in most cases you can get an arbitrarily good approximation, but that's different than an exact answer. There are also a few ways Newton's method can break more on that in a minute.     Can we use a calculator? Answer: Yes. Please do for WeBWorK. When we ask you questions about this on quizzes and exams, we'll be very careful in our writing so that doing them without a calculator is reasonable.     It feels like we're doing the same work of finding tangent lines and solving for roots over and over... can we find patterns to be more efficient? Answer: Yes!            General Formula for Newton's Method    What can we say about the process overall?     Diagram showing the general n-th iteration of Newton's method: the tangent line at (x_n, f(x_n)) crosses the x-axis at x_(n+1).     Given , use Newton's Method to approximate a root of or a solution of the equation .   Suppose we've found several approximations, , with being the most recent. The tangent line to at is:     Find the -intercept of this tangent line to get an improved approximation . We do this by solving the equation       So, the next approximation is given by:   This formula gives us a really fast and efficient way to use Newton's method.     Problem 2   Use Newton's method to approximate a solution to the equation , starting with to find and . No need to simplify .    Identify before applying the formula.    Use the formula to find and . No need to simplify .           When Newton's Method Fails   We mentioned a few ways Newton's method can break down. While we will mostly stick to well-behaved problems in this course, it is important to understand the limitations of our tools. You are expected to master Case 1 (see below) for assessments; the remaining cases are provided for your reference.  Newton's method runs into problems when:   Case 1:     Graph showing a horizontal tangent line at a local extremum x_n where f'(x_n) = 0, failing to intersect the x-axis.     Recall that .  When  the formula is .  Geometrically, the tangent line, , might cross the -axis.        Case 2: When for , we get stuck in a loop!   Graph showing Newton's method oscillating back and forth between two points x_0 and x_1 in an infinite cycle without converging to a root.      Case 3: We may miss the root we want.   Graph showing a poorly chosen initial guess x_0 whose tangent line sends x_1 far away toward a different root rather than the intended nearby root.        (Preview) Derivatives as Rates of Change   Let's finish today by taking a step back and thinking about an application of derivatives. The big idea here is that derivatives model the rates at which things change.  One of the real-world reasons people care about derivatives is that they help us relate tons of things to each other. For example, position, velocity, and acceleration:    Notes: Velocity is speed with direction. That is, , and the sign of a velocity tells you which direction your object is traveling.     Problem 3   A dynamite blast blows a heavy rock straight up with an initial velocity of . It reaches a height of after seconds.    Vertical trajectory diagram of a rock launched straight up from the ground, reaching a maximum height before falling back down.     a) What are the velocity and acceleration of the rock at any time during its flight (after the blast)?   b) When does the rock reach its highest point, and how high does it go?     c) What are the velocity and speed of the rock when it is 16 ft above the ground on the way up? On the way down?   d) When does the rock hit the ground again?     "
 },
 {
   "id": "day-15-notes-2-1",
@@ -3727,6 +3727,51 @@ var ptx_lunr_docs = [
   "body": "Today: "
 },
 {
+  "id": "p-linearization-to-newtons-method-1",
+  "level": "2",
+  "url": "day-15-notes.html#p-linearization-to-newtons-method-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "From Linear Approximation to Newton's Method "
+},
+{
+  "id": "prob-newtons-method-cubic-1",
+  "level": "2",
+  "url": "day-15-notes.html#prob-newtons-method-cubic-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 "
+},
+{
+  "id": "prob-newtons-method-cubic-cont-1",
+  "level": "2",
+  "url": "day-15-notes.html#prob-newtons-method-cubic-cont-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 (cont.) "
+},
+{
+  "id": "p-newtons-method-qa-1",
+  "level": "2",
+  "url": "day-15-notes.html#p-newtons-method-qa-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Questions \/ Answers "
+},
+{
+  "id": "p-newtons-method-formula-1",
+  "level": "2",
+  "url": "day-15-notes.html#p-newtons-method-formula-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "General Formula for Newton's Method "
+},
+{
   "id": "p-newtons-method-formula-2",
   "level": "2",
   "url": "day-15-notes.html#p-newtons-method-formula-2",
@@ -3736,6 +3781,33 @@ var ptx_lunr_docs = [
   "body": "What can we say about the process overall? "
 },
 {
+  "id": "prob-newtons-method-exp-1",
+  "level": "2",
+  "url": "day-15-notes.html#prob-newtons-method-exp-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 "
+},
+{
+  "id": "p-newtons-method-pitfalls-1",
+  "level": "2",
+  "url": "day-15-notes.html#p-newtons-method-pitfalls-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "When Newton's Method Fails "
+},
+{
+  "id": "p-rates-of-change-intro-1",
+  "level": "2",
+  "url": "day-15-notes.html#p-rates-of-change-intro-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(Preview) Derivatives as Rates of Change "
+},
+{
   "id": "p-rates-of-change-intro-4",
   "level": "2",
   "url": "day-15-notes.html#p-rates-of-change-intro-4",
@@ -3743,6 +3815,15 @@ var ptx_lunr_docs = [
   "number": "",
   "title": "",
   "body": "Notes: "
+},
+{
+  "id": "prob-dynamite-blast-1",
+  "level": "2",
+  "url": "day-15-notes.html#prob-dynamite-blast-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 "
 },
 {
   "id": "day-16-notes",

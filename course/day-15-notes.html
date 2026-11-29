@@ -282,24 +282,31 @@ eBookConfig.enable_chatcodes =  false;
 <div class="para" id="day-15-notes-2-2">
 <dfn class="terminology">Today:</dfn> Another specific use of linearization, where it does some cool things. That is, one reason why Isaac Newton thought linear approximation was cool.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-15-notes-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div></section><section class="onepage" id="day-15-notes-3">
-<section class="paragraphs" id="p-linearization-to-newtons-method"><h2 class="heading"><span class="title">From Linear Approximation to Newton’s Method.</span></h2>
-<div class="para" id="p-linearization-to-newtons-method-2">Let’s recap the idea of how we learned to use linear approximation:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-to-newtons-method-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<section class="paragraphs" id="p-linearization-to-newtons-method">
+<div class="para" id="p-linearization-to-newtons-method-1">
+<dfn class="terminology">From Linear Approximation to Newton’s Method</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-to-newtons-method-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-linearization-to-newtons-method-2">Let’s recap the idea of how we learned to use linear approximation:<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-to-newtons-method-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="sidebyside">
-<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:44.8979591836735% 53.0612244897959%;column-gap:2%;">
+<div class="sbsrow" style="margin-left:0%;margin-right:auto;grid-template-columns:NaN% NaN%;column-gap:NaN%;">
 <div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/pictures/Newton1.png" class="contained" alt="Graph showing a curve y = f(x) and its tangent line L(x) at (a, f(a)), illustrating how L(x) approximates f(x) for an x-value close to a."></div></div>
 <div class="sbspanel sbspanel--top top" style="">
-<div class="para" id="p-linearization-to-newtons-method-3-2-1">a) The basic procedure is that we find the <span class="fillin underline" role="img" aria-label="20-character blank" style="width: 9.090909090909092em;"></span> to our function at some point <span class="process-math">\(\bigl(a, f(a)\bigr)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-to-newtons-method-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="p-linearization-to-newtons-method-3-2-1">a) The basic procedure is that we find the <span class="fillin underline" role="img" aria-label="20-character blank" style="width: 9.090909090909092em;"></span> to our function at some point <span class="process-math">\(\bigl(a, f(a)\bigr)\text{.}\)</span><div class="workspace" data-space="0.12in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-to-newtons-method-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="p-linearization-to-newtons-method-3-2-2">b) We can then choose an <span class="process-math">\(x\)</span>-value <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> to <span class="process-math">\(a\)</span> and approximate <span class="fillin underline" role="img" aria-label="5-character blank" style="width: 2.272727272727273em;"></span> using <span class="fillin underline" role="img" aria-label="5-character blank" style="width: 2.272727272727273em;"></span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-to-newtons-method-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 </div>
 </div>
-<div class="para" id="p-linearization-to-newtons-method-4">But there’s nothing special about which coordinate we chose here! We could just as well choose a <span class="process-math">\(y\)</span>-value <span class="process-math">\(y_0\)</span> and use the tangent line to approximate the corresponding <span class="process-math">\(x\)</span>-value <span class="process-math">\(c\)</span> such that <span class="process-math">\(f(c) = y_0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-to-newtons-method-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="p-linearization-to-newtons-method-4">But there’s nothing special about which coordinate we chose here! We could just as well choose a <span class="process-math">\(y\)</span>-value <span class="process-math">\(y_0\)</span> and use the tangent line to approximate the corresponding <span class="process-math">\(x\)</span>-value <span class="process-math">\(c\)</span> such that <span class="process-math">\(f(c) = y_0\text{.}\)</span><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-to-newtons-method-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="sidebyside">
-<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:44.8979591836735% 53.0612244897959%;column-gap:2%;">
+<div class="sbsrow" style="margin-left:0%;margin-right:auto;grid-template-columns:NaN% NaN%;column-gap:NaN%;">
 <div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/pictures/Newton2.png" class="contained" alt="Graph showing a curve y = f(x) and its tangent line intersecting the horizontal line y = y_0 at x = b to approximate the exact solution x = c where f(c) = y_0."></div></div>
 <div class="sbspanel sbspanel--top top" style="">
 <div class="para logical" id="p-linearization-to-newtons-method-5-2-1">
@@ -310,6 +317,7 @@ L(b) = y_0
 \end{equation*}
 </div>
 <div class="para">by solving the equation <span class="fillin underline" role="img" aria-label="10-character blank" style="width: 4.545454545454546em;"></span>.</div>
+<div class="workspace" data-space="0.12in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-to-newtons-method-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="p-linearization-to-newtons-method-5-2-2">d) We can then use that value <span class="process-math">\(b\)</span> as an <span class="fillin underline" role="img" aria-label="12-character blank" style="width: 5.454545454545454em;"></span> for the value <span class="process-math">\(c\text{,}\)</span> where <span class="process-math">\(f(c) = y_0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-to-newtons-method-5-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -323,95 +331,135 @@ L(b) = y_0
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-linearization-to-newtons-method-6-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="p-linearization-to-newtons-method-6-2">
-<div class="para" id="p-linearization-to-newtons-method-6-2-1">Why do we care about estimating a solution of <span class="process-math">\(f(x) = 0\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-to-newtons-method-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#p-linearization-to-newtons-method" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<div class="para" id="day-15-notes-3-2">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-15-notes-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="day-15-notes-4">
+<section class="paragraphs" id="p-why-estimate-roots">
+<ul class="disc" id="p-why-estimate-roots-1">
+<li id="p-why-estimate-roots-1-1">
+<div class="para" id="p-why-estimate-roots-1-1-1">Why do we care about estimating a solution of <span class="process-math">\(f(x) = 0\text{?}\)</span><div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-why-estimate-roots-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<ul class="circle" id="p-linearization-to-newtons-method-6-2-2">
-<li id="p-linearization-to-newtons-method-6-2-2-1">
-<div class="para" id="p-linearization-to-newtons-method-6-2-2-1-1">It is particularly useful when solving the equation <span class="process-math">\(f(x) = 0\)</span> exactly is <span class="fillin underline" role="img" aria-label="14-character blank" style="width: 6.363636363636363em;"></span>. For example, solving <span class="process-math">\(x^3 - x - 1 = 0\)</span> or <span class="process-math">\(e^x - 3x^2 + 1 = 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-to-newtons-method-6-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<ul class="circle" id="p-why-estimate-roots-1-1-2">
+<li id="p-why-estimate-roots-1-1-2-1">
+<div class="para" id="p-why-estimate-roots-1-1-2-1-1">It is particularly useful when solving the equation <span class="process-math">\(f(x) = 0\)</span> exactly is <span class="fillin underline" role="img" aria-label="14-character blank" style="width: 6.363636363636363em;"></span>. For example, solving <span class="process-math">\(x^3 - x - 1 = 0\)</span> or <span class="process-math">\(e^x - 3x^2 + 1 = 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-why-estimate-roots-1-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-linearization-to-newtons-method-6-2-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-why-estimate-roots-1-1-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="p-linearization-to-newtons-method-6-2-2-2">
-<div class="para" id="p-linearization-to-newtons-method-6-2-2-2-1">In such cases, applying <span class="fillin underline" role="img" aria-label="16-character blank" style="width: 7.272727272727272em;"></span>, we instead solve the simpler equation <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span>, and use its solution as an approximation to the solution of <span class="process-math">\(f(x) = 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-linearization-to-newtons-method-6-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<li id="p-why-estimate-roots-1-1-2-2">
+<div class="para" id="p-why-estimate-roots-1-1-2-2-1">In such cases, applying <span class="fillin underline" role="img" aria-label="16-character blank" style="width: 7.272727272727272em;"></span>, we instead solve the simpler equation <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span>, and use its solution as an approximation to the solution of <span class="process-math">\(f(x) = 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-why-estimate-roots-1-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-linearization-to-newtons-method-6-2-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-why-estimate-roots-1-1-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 </ul>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-linearization-to-newtons-method-6-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="workspace" data-space="0.2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-why-estimate-roots-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 </ul>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: From Linear Approximation to Newton’s Method"><a tabindex="-1" href="#p-linearization-to-newtons-method" title="Copy heading and permalink for Paragraphs: From Linear Approximation to Newton’s Method" aria-label="Copy heading and permalink for Paragraphs: From Linear Approximation to Newton’s Method">🔗</a></div>
-</section></section><section class="onepage" id="day-15-notes-4">
-<section class="paragraphs" id="prob-newtons-method-cubic"><h2 class="heading"><span class="title">Problem 1.</span></h2>
-<div class="para" id="prob-newtons-method-cubic-2">Let’s work out the process by estimating the root of <span class="process-math">\(f(x) = x^3 - x - 1\)</span> (which has only one root that isn’t very nice).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#p-why-estimate-roots" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<section class="paragraphs" id="prob-newtons-method-cubic">
+<div class="para" id="prob-newtons-method-cubic-1">
+<dfn class="terminology">Problem 1</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-newtons-method-cubic-2">Let’s work out the process by estimating the root of <span class="process-math">\(f(x) = x^3 - x - 1\)</span> (which has only one root that isn’t very nice).<div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="sidebyside">
-<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:32.6530612244898% 65.3061224489796%;column-gap:2%;">
+<div class="sbsrow" style="margin-left:0%;margin-right:auto;grid-template-columns:NaN% NaN%;column-gap:NaN%;">
 <div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/pictures/sec47fa24pic2.png" class="contained" alt="Graph of f(x) = x^3 - x - 1 showing the initial guess x_0 = 1 and its tangent line intersecting the x-axis at x_1, closer to the root."></div></div>
 <div class="sbspanel sbspanel--top top" style="">
-<div class="para" id="prob-newtons-method-cubic-3-2-1">a) Make a guess <span class="process-math">\(x_0\)</span> for which <span class="process-math">\(x\)</span>-value might be close to the root. It doesn’t have to be a good guess! We’ll guess that <span class="process-math">\(x_0 = 1\text{.}\)</span> For most of these problems, the value for <span class="process-math">\(x_0\)</span> will be provided.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="prob-newtons-method-cubic-3-2-1">a) Make a guess <span class="process-math">\(x_0\)</span> for which <span class="process-math">\(x\)</span>-value might be close to the root. It doesn’t have to be a good guess! We’ll guess that <span class="process-math">\(x_0 = 1\text{.}\)</span> For most of these problems, the value for <span class="process-math">\(x_0\)</span> will be provided.<div class="workspace" data-space="0.12in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="prob-newtons-method-cubic-3-2-2">b) Find the tangent line to <span class="process-math">\(f(x)\)</span> at <span class="process-math">\(x = x_0\text{.}\)</span><div class="workspace" data-space="1.3in"></div>
+<div class="para" id="prob-newtons-method-cubic-3-2-2">b) Find the tangent line to <span class="process-math">\(f(x)\)</span> at <span class="process-math">\(x = x_0\text{.}\)</span><div class="workspace" data-space="1.8in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="prob-newtons-method-cubic-3-2-3">c) Find the value <span class="process-math">\(x_1\)</span> where the tangent line at <span class="process-math">\(x = x_0\)</span> intersects the <span class="process-math">\(x\)</span>-axis.<div class="workspace" data-space="0.8in"></div>
+<div class="para" id="prob-newtons-method-cubic-3-2-3">c) Find the value <span class="process-math">\(x_1\)</span> where the tangent line at <span class="process-math">\(x = x_0\)</span> intersects the <span class="process-math">\(x\)</span>-axis.<div class="workspace" data-space="1.4in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-3-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 </div>
 </div>
-<div class="para" id="prob-newtons-method-cubic-4">We see that <span class="process-math">\(x_1\)</span> is <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> to the actual root of our function than our original guess, so we have generated a more accurate approximation. Now we can repeat the process to improve further!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#prob-newtons-method-cubic" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<div class="para" id="day-15-notes-4-3">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-15-notes-4-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="day-15-notes-5">
+<section class="paragraphs" id="prob-newtons-method-cubic-cont">
+<div class="para" id="prob-newtons-method-cubic-cont-1">
+<dfn class="terminology">Problem 1 (cont.)</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-cont-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-newtons-method-cubic-cont-2">We see that <span class="process-math">\(x_1\)</span> is <span class="fillin underline" role="img" aria-label="8-character blank" style="width: 3.636363636363636em;"></span> to the actual root of our function than our original guess, so we have generated a more accurate approximation. Now we can repeat the process to improve further!<div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-cont-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="sidebyside">
-<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:38.7755102040816% 59.1836734693878%;column-gap:2%;">
+<div class="sbsrow" style="margin-left:0%;margin-right:auto;grid-template-columns:NaN% NaN%;column-gap:NaN%;">
 <div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/pictures/sec47fa24pic3.png" class="contained" alt="Zoomed-in graph of f(x) = x^3 - x - 1 showing the second tangent line drawn at x_1 intersecting the x-axis at x_2, much closer to the root."></div></div>
 <div class="sbspanel sbspanel--top top" style="">
-<div class="para" id="prob-newtons-method-cubic-5-2-1">a-b-c) <em class="emphasis">Using Newton’s method with <span class="process-math">\(x_0 = 1\text{,}\)</span> we found <span class="process-math">\(x_1 =\)</span> <span class="fillin underline" role="img" aria-label="6-character blank" style="width: 2.727272727272727em;"></span>.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="prob-newtons-method-cubic-cont-3-2-1">a-b-c) <em class="emphasis">Using Newton’s method with <span class="process-math">\(x_0 = 1\text{,}\)</span> we found <span class="process-math">\(x_1 =\)</span> <span class="fillin underline" role="img" aria-label="6-character blank" style="width: 2.727272727272727em;"></span>.</em><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-cont-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="prob-newtons-method-cubic-5-2-2">
+<div class="para logical" id="prob-newtons-method-cubic-cont-3-2-2">
 <div class="para">d) <em class="emphasis">The tangent line to <span class="process-math">\(f(x)\)</span> at <span class="process-math">\(x = x_1\)</span> is given by</em>
 </div>
-<div class="displaymath process-math" id="prob-newtons-method-cubic-5-2-2-3">
+<div class="displaymath process-math" id="prob-newtons-method-cubic-cont-3-2-2-3">
 \begin{equation*}
 y = \underline{\hspace{2.5in}}
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-5-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-cont-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="prob-newtons-method-cubic-5-2-3">
+<div class="para logical" id="prob-newtons-method-cubic-cont-3-2-3">
 <div class="para">e) <em class="emphasis">Find the <span class="process-math">\(x\)</span>-intercept of this new tangent line to get an improved approximation <span class="process-math">\(x_2\text{.}\)</span> We do this by solving the equation</em>
 </div>
-<div class="displaymath process-math" id="prob-newtons-method-cubic-5-2-3-3">
+<div class="displaymath process-math" id="prob-newtons-method-cubic-cont-3-2-3-3">
 \begin{equation*}
 \underline{\hspace{2.5in}} = 0
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-5-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-cont-3-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 </div>
 </div>
-<div class="para" id="prob-newtons-method-cubic-6">
-<em class="emphasis">to get that <span class="process-math">\(x_2 \approx 1.3478\text{,}\)</span> which is way closer to the root <span class="process-math">\(1.3247\)</span> of <span class="process-math">\(f(x)\text{.}\)</span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="prob-newtons-method-cubic-cont-4">
+<em class="emphasis">to get that <span class="process-math">\(x_2 \approx 1.3478\text{,}\)</span> which is way closer to the root <span class="process-math">\(1.3247\)</span> of <span class="process-math">\(f(x)\text{.}\)</span></em><div class="workspace" data-space="0.25in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-cubic-cont-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Problem 1"><a tabindex="-1" href="#prob-newtons-method-cubic" title="Copy heading and permalink for Paragraphs: Problem 1" aria-label="Copy heading and permalink for Paragraphs: Problem 1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#prob-newtons-method-cubic-cont" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
 </section>
-<section class="paragraphs" id="p-newtons-method-qa"><h2 class="heading"><span class="title">Questions / Answers.</span></h2>
+<section class="paragraphs" id="p-newtons-method-qa">
+<div class="para" id="p-newtons-method-qa-1">
+<dfn class="terminology">Questions / Answers</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-qa-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 <ol class="lower-roman" style="list-style: ptx-marker-4;" id="p-newtons-method-qa-2">
 <li id="p-newtons-method-qa-2-1">
 <div class="para" id="p-newtons-method-qa-2-1-1">How long do we keep going? <em class="emphasis">Answer: As long as necessary, until your approximation is sufficiently accurate for the context you’re working in. If you do <span class="process-math">\(n\)</span> iterations and find that <span class="process-math">\(f(x_n) = 0\text{,}\)</span> you’ve actually found the exact root!</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-qa-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#p-newtons-method-qa-2-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
 </li>
 <li id="p-newtons-method-qa-2-2">
 <div class="para" id="p-newtons-method-qa-2-2-1">Can we always find an exact root by doing enough iterations? <em class="emphasis">Answer: No—in most cases you can get an arbitrarily good approximation, but that’s different than an exact answer. There are also a few ways Newton’s method can break—more on that in a minute.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-qa-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#p-newtons-method-qa-2-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
 </li>
 <li id="p-newtons-method-qa-2-3">
 <div class="para" id="p-newtons-method-qa-2-3-1">Can we use a calculator? <em class="emphasis">Answer: Yes. Please do for WeBWorK. When we ask you questions about this on quizzes and exams, we’ll be very careful in our writing so that doing them without a calculator is reasonable.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-qa-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.1in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item iii"><a tabindex="-1" href="#p-newtons-method-qa-2-3" title="Copy heading and permalink for Item iii" aria-label="Copy heading and permalink for Item iii">🔗</a></div>
 </li>
 <li id="p-newtons-method-qa-2-4">
@@ -420,20 +468,30 @@ y = \underline{\hspace{2.5in}}
 <div class="autopermalink" aria-hidden="true" data-description="Item iv"><a tabindex="-1" href="#p-newtons-method-qa-2-4" title="Copy heading and permalink for Item iv" aria-label="Copy heading and permalink for Item iv">🔗</a></div>
 </li>
 </ol>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Questions / Answers"><a tabindex="-1" href="#p-newtons-method-qa" title="Copy heading and permalink for Paragraphs: Questions / Answers" aria-label="Copy heading and permalink for Paragraphs: Questions / Answers">🔗</a></div>
-</section></section><section class="onepage" id="day-15-notes-5">
-<section class="paragraphs" id="p-newtons-method-formula"><h2 class="heading"><span class="title">General Formula for Newton’s Method.</span></h2>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#p-newtons-method-qa" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<div class="para" id="day-15-notes-5-3">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-15-notes-5-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="day-15-notes-6">
+<section class="paragraphs" id="p-newtons-method-formula">
+<div class="para" id="p-newtons-method-formula-1">
+<dfn class="terminology">General Formula for Newton’s Method</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-formula-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 <div class="para" id="p-newtons-method-formula-2">
-<dfn class="terminology">What can we say about the process overall?</dfn><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-formula-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<dfn class="terminology">What can we say about the process overall?</dfn><div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-formula-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="sidebyside">
-<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:38.7755102040816% 59.1836734693878%;column-gap:2%;">
+<div class="sbsrow" style="margin-left:0%;margin-right:auto;grid-template-columns:NaN% NaN%;column-gap:NaN%;">
 <div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/pictures/Newton%203.png" class="contained" alt="Diagram showing the general n-th iteration of Newton’s method: the tangent line at (x_n, f(x_n)) crosses the x-axis at x_(n+1)."></div></div>
 <div class="sbspanel sbspanel--top top" style="">
 <ul class="disc" id="p-newtons-method-formula-3-2-1">
 <li id="p-newtons-method-formula-3-2-1-1">
 <div class="para" id="p-newtons-method-formula-3-2-1-1-1">Given <span class="process-math">\(x_0\text{,}\)</span> use Newton’s Method to approximate a root of <span class="process-math">\(f(x)\)</span> or a solution of the equation <span class="process-math">\(f(x) = 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-formula-3-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.08in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-newtons-method-formula-3-2-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="p-newtons-method-formula-3-2-1-2">
@@ -446,6 +504,7 @@ y = \underline{\hspace{2.5in}}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-formula-3-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
+<div class="workspace" data-space="0.08in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-newtons-method-formula-3-2-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="p-newtons-method-formula-3-2-1-3">
@@ -456,7 +515,7 @@ y = \underline{\hspace{2.5in}}
 \underline{\hspace{2.5in}} = 0
 \end{equation*}
 </div>
-<div class="workspace" data-space="1.3in"></div>
+<div class="workspace" data-space="1.4in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-formula-3-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-newtons-method-formula-3-2-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
@@ -472,52 +531,63 @@ y = \underline{\hspace{2.5in}}
 x_{n+1} = \underline{\hspace{2in}}, \quad \text{if } f'(x_n) \, \underline{\hspace{0.5in}} \, 0.
 \end{equation*}
 </div>
+<div class="workspace" data-space="0.08in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-formula-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="p-newtons-method-formula-5">This formula gives us a really fast and efficient way to use Newton’s method.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-formula-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="p-newtons-method-formula-5">This formula gives us a really fast and efficient way to use Newton’s method.<div class="workspace" data-space="0.25in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-formula-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: General Formula for Newton’s Method"><a tabindex="-1" href="#p-newtons-method-formula" title="Copy heading and permalink for Paragraphs: General Formula for Newton’s Method" aria-label="Copy heading and permalink for Paragraphs: General Formula for Newton’s Method">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#p-newtons-method-formula" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
 </section>
-<section class="paragraphs" id="prob-newtons-method-exp"><h2 class="heading"><span class="title">Problem 2.</span></h2>
-<div class="para" id="prob-newtons-method-exp-2">Use Newton’s method to approximate a solution to the equation <span class="process-math">\(e^x = 3x^2 - 1\text{,}\)</span> starting with <span class="process-math">\(x_0 = 0\)</span> to find <span class="process-math">\(x_1\)</span> and <span class="process-math">\(x_2\text{.}\)</span> No need to simplify <span class="process-math">\(x_2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-exp-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<section class="paragraphs" id="prob-newtons-method-exp">
+<div class="para" id="prob-newtons-method-exp-1">
+<dfn class="terminology">Problem 2</dfn><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-exp-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-newtons-method-exp-2">Use Newton’s method to approximate a solution to the equation <span class="process-math">\(e^x = 3x^2 - 1\text{,}\)</span> starting with <span class="process-math">\(x_0 = 0\)</span> to find <span class="process-math">\(x_1\)</span> and <span class="process-math">\(x_2\text{.}\)</span> No need to simplify <span class="process-math">\(x_2\text{.}\)</span><div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-exp-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <ol class="lower-roman" style="list-style: ptx-marker-4;" id="prob-newtons-method-exp-3">
 <li id="prob-newtons-method-exp-3-1">
 <div class="para" id="prob-newtons-method-exp-3-1-1">Identify <span class="process-math">\(f(x)\)</span> before applying the formula.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-exp-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="workspace" data-space="0.8in"></div>
+<div class="workspace" data-space="1.0in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#prob-newtons-method-exp-3-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
 </li>
 <li id="prob-newtons-method-exp-3-2">
 <div class="para" id="prob-newtons-method-exp-3-2-1">Use the formula to find <span class="process-math">\(x_1\)</span> and <span class="process-math">\(x_2\text{.}\)</span> No need to simplify <span class="process-math">\(x_2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-newtons-method-exp-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="workspace" data-space="1.8in"></div>
+<div class="workspace" data-space="2.0in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#prob-newtons-method-exp-3-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
 </li>
 </ol>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Problem 2"><a tabindex="-1" href="#prob-newtons-method-exp" title="Copy heading and permalink for Paragraphs: Problem 2" aria-label="Copy heading and permalink for Paragraphs: Problem 2">🔗</a></div>
-</section></section><section class="onepage" id="day-15-notes-6">
-<section class="paragraphs" id="p-newtons-method-pitfalls"><h2 class="heading"><span class="title">When Newton’s Method Fails.</span></h2>
-<div class="para" id="p-newtons-method-pitfalls-2">We mentioned a few ways Newton’s method can break down. While we will mostly stick to well-behaved problems in this course, it is important to understand the limitations of our tools. You are expected to master Case 1 (see below) for assessments; the remaining cases are provided for your reference.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-pitfalls-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#prob-newtons-method-exp" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<div class="para" id="day-15-notes-6-3">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-15-notes-6-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="day-15-notes-7">
+<section class="paragraphs" id="p-newtons-method-pitfalls">
+<div class="para" id="p-newtons-method-pitfalls-1">
+<dfn class="terminology">When Newton’s Method Fails</dfn><div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-pitfalls-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="p-newtons-method-pitfalls-3">Newton’s method runs into problems when:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-pitfalls-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="p-newtons-method-pitfalls-2">We mentioned a few ways Newton’s method can break down. While we will mostly stick to well-behaved problems in this course, it is important to understand the limitations of our tools. You are expected to master Case 1 (see below) for assessments; the remaining cases are provided for your reference.<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-pitfalls-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="p-newtons-method-pitfalls-4">Case 1:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-pitfalls-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="p-newtons-method-pitfalls-3">Newton’s method runs into problems when:<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-pitfalls-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-newtons-method-pitfalls-4">Case 1:<div class="workspace" data-space="0.04in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-pitfalls-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="sidebyside">
-<div class="sbsrow" style="margin-left:1.25%;margin-right:1.25%;grid-template-columns:25.6410256410256% 71.7948717948718%;column-gap:2.5%;">
+<div class="sbsrow" style="margin-left:0%;margin-right:auto;grid-template-columns:NaN% NaN%;column-gap:NaN%;">
 <div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/pictures/Newton%204.png" class="contained" alt="Graph showing a horizontal tangent line at a local extremum x_n where f’(x_n) = 0, failing to intersect the x-axis."></div></div>
 <div class="sbspanel sbspanel--top top" style="">
 <ul class="disc" id="p-newtons-method-pitfalls-5-2-1">
 <li id="p-newtons-method-pitfalls-5-2-1-1">
-<div class="para logical" id="p-newtons-method-pitfalls-5-2-1-1-1">
-<div class="para">Recall that</div>
-<div class="displaymath process-math" id="p-newtons-method-pitfalls-5-2-1-1-1-1">
-\begin{equation*}
-x_{n+1} = \underline{\hspace{2in}}.
-\end{equation*}
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-pitfalls-5-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="p-newtons-method-pitfalls-5-2-1-1-1">Recall that <span class="process-math">\(x_{n+1} = \underline{\hspace{2in}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-pitfalls-5-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-newtons-method-pitfalls-5-2-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
@@ -535,24 +605,29 @@ x_{n+1} = \underline{\hspace{2in}}.
 </div>
 </div>
 </div>
-<div class="para" id="p-newtons-method-pitfalls-6">Case 2: When <span class="process-math">\(x_n = x_k\)</span> for <span class="process-math">\(n \neq k\text{,}\)</span> we get stuck in a loop!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-pitfalls-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
 <div class="sidebyside">
-<div class="sbsrow" style="margin-left:25%;margin-right:25%;grid-template-columns:100%;column-gap:0%;">
-<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/pictures/sec47pic5.png" class="contained" alt="Graph showing Newton’s method oscillating back and forth between two points x_0 and x_1 in an infinite cycle without converging to a root."></div></div>
+<div class="sbsrow" style="margin-left:0%;margin-right:auto;grid-template-columns:NaN% NaN%;column-gap:NaN%;">
+<div class="sbspanel sbspanel--top top" style="">
+<div class="para" id="p-newtons-method-pitfalls-6-1-1">Case 2: When <span class="process-math">\(x_n = x_k\)</span> for <span class="process-math">\(n \neq k\text{,}\)</span> we get stuck in a loop!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-pitfalls-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box"><img src="external/pictures/sec47pic5.png" class="contained" alt="Graph showing Newton’s method oscillating back and forth between two points x_0 and x_1 in an infinite cycle without converging to a root."></div>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<div class="para" id="p-newtons-method-pitfalls-6-2-1">Case 3: We may miss the root we want.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-pitfalls-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box"><img src="external/pictures/sec47pic6.png" class="contained" alt="Graph showing a poorly chosen initial guess x_0 whose tangent line sends x_1 far away toward a different root rather than the intended nearby root."></div>
 </div>
 </div>
-<div class="para" id="p-newtons-method-pitfalls-8">Case 3: We may miss the root we want.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-newtons-method-pitfalls-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="sidebyside">
-<div class="sbsrow" style="margin-left:25%;margin-right:25%;grid-template-columns:100%;column-gap:0%;">
-<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/pictures/sec47pic6.png" class="contained" alt="Graph showing a poorly chosen initial guess x_0 whose tangent line sends x_1 far away toward a different root rather than the intended nearby root."></div></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#p-newtons-method-pitfalls" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<section class="paragraphs" id="p-rates-of-change-intro">
+<div class="para" id="p-rates-of-change-intro-1">
+<dfn class="terminology">(Preview) Derivatives as Rates of Change</dfn><div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rates-of-change-intro-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: When Newton’s Method Fails"><a tabindex="-1" href="#p-newtons-method-pitfalls" title="Copy heading and permalink for Paragraphs: When Newton’s Method Fails" aria-label="Copy heading and permalink for Paragraphs: When Newton’s Method Fails">🔗</a></div>
-</section></section><section class="onepage" id="day-15-notes-7">
-<section class="paragraphs" id="p-rates-of-change-intro"><h2 class="heading"><span class="title">(Preview) Derivatives as Rates of Change.</span></h2>
-<div class="para" id="p-rates-of-change-intro-2">Let’s finish today by taking a step back and thinking about an application of derivatives. The big idea here is that derivatives model the rates at which things change.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rates-of-change-intro-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="p-rates-of-change-intro-2">Let’s finish today by taking a step back and thinking about an application of derivatives. The big idea here is that derivatives model the rates at which things change.<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rates-of-change-intro-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="p-rates-of-change-intro-3">
 <div class="para">One of the real-world reasons people care about derivatives is that they help us relate tons of things to each other. For example, position, velocity, and acceleration:</div>
@@ -563,37 +638,48 @@ s'(t) = v(t) \amp \text{ gives the object's velocity at time } t\\
 s''(t) = v'(t) = a(t) \amp \text{ gives the object's acceleration at time } t
 \end{align*}
 </div>
+<div class="workspace" data-space="0.06in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rates-of-change-intro-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para" id="p-rates-of-change-intro-4">
-<dfn class="terminology">Notes:</dfn> Velocity is speed with direction. That is, <span class="process-math">\(\text{speed} = \lvert\text{velocity}\rvert\text{,}\)</span> and the sign of a velocity tells you which direction your object is traveling.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rates-of-change-intro-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<dfn class="terminology">Notes:</dfn> Velocity is speed with direction. That is, <span class="process-math">\(\text{speed} = \lvert\text{velocity}\rvert\text{,}\)</span> and the sign of a velocity tells you which direction your object is traveling.<div class="workspace" data-space="0.15in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rates-of-change-intro-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: (Preview) Derivatives as Rates of Change"><a tabindex="-1" href="#p-rates-of-change-intro" title="Copy heading and permalink for Paragraphs: (Preview) Derivatives as Rates of Change" aria-label="Copy heading and permalink for Paragraphs: (Preview) Derivatives as Rates of Change">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#p-rates-of-change-intro" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
 </section>
-<section class="paragraphs" id="prob-dynamite-blast"><h2 class="heading"><span class="title">Problem 3.</span></h2>
-<div class="para" id="prob-dynamite-blast-2">A dynamite blast blows a heavy rock straight up with an initial velocity of <span class="process-math">\(10\text{ ft/s}\text{.}\)</span> It reaches a height of <span class="process-math">\(s = 10t - t^2\text{ ft}\)</span> after <span class="process-math">\(t\)</span> seconds.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-dynamite-blast-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<section class="paragraphs" id="prob-dynamite-blast">
+<div class="para" id="prob-dynamite-blast-1">
+<dfn class="terminology">Problem 3</dfn><div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-dynamite-blast-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-dynamite-blast-2">A dynamite blast blows a heavy rock straight up with an initial velocity of <span class="process-math">\(10\text{ ft/s}\text{.}\)</span> It reaches a height of <span class="process-math">\(s = 10t - t^2\text{ ft}\)</span> after <span class="process-math">\(t\)</span> seconds.<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-dynamite-blast-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="sidebyside">
-<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:24.4897959183673% 73.469387755102%;column-gap:2%;">
+<div class="sbsrow" style="margin-left:0%;margin-right:auto;grid-template-columns:NaN% NaN%;column-gap:NaN%;">
 <div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/pictures/sec34fa24pic1.png" class="contained" alt="Vertical trajectory diagram of a rock launched straight up from the ground, reaching a maximum height before falling back down."></div></div>
 <div class="sbspanel sbspanel--top top" style="">
-<div class="para" id="prob-dynamite-blast-3-2-1">a) What are the velocity and acceleration of the rock at any time <span class="process-math">\(t\)</span> during its flight (after the blast)?<div class="workspace" data-space="1.3in"></div>
+<div class="para" id="prob-dynamite-blast-3-2-1">a) What are the velocity and acceleration of the rock at any time <span class="process-math">\(t\)</span> during its flight (after the blast)?<div class="workspace" data-space="0.95in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-dynamite-blast-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="prob-dynamite-blast-3-2-2">b) When does the rock reach its highest point, and how high does it go?<div class="workspace" data-space="1.3in"></div>
+<div class="para" id="prob-dynamite-blast-3-2-2">b) When does the rock reach its highest point, and how high does it go?<div class="workspace" data-space="0.95in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-dynamite-blast-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 </div>
 </div>
-<div class="para" id="prob-dynamite-blast-4">c) What are the velocity and speed of the rock when it is 16 ft above the ground on the way up? On the way down?<div class="workspace" data-space="1.5in"></div>
+<div class="para" id="prob-dynamite-blast-4">c) What are the velocity and speed of the rock when it is 16 ft above the ground on the way up? On the way down?<div class="workspace" data-space="1.05in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-dynamite-blast-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="prob-dynamite-blast-5">d) When does the rock hit the ground again?<div class="workspace" data-space="1.5in"></div>
+<div class="para" id="prob-dynamite-blast-5">d) When does the rock hit the ground again?<div class="workspace" data-space="0.9in"></div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-dynamite-blast-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Problem 3"><a tabindex="-1" href="#prob-dynamite-blast" title="Copy heading and permalink for Paragraphs: Problem 3" aria-label="Copy heading and permalink for Paragraphs: Problem 3">🔗</a></div>
-</section></section><div class="autopermalink" aria-hidden="true" data-description="Handout: Day 15: Sections 4.7 and 3.4a: Newton’s Method and Derivatives as Rates of Change (Part 1)"><a tabindex="-1" href="#day-15-notes" title="Copy heading and permalink for Handout: Day 15: Sections 4.7 and 3.4a: Newton’s Method and Derivatives as Rates of Change (Part 1)" aria-label="Copy heading and permalink for Handout: Day 15: Sections 4.7 and 3.4a: Newton’s Method and Derivatives as Rates of Change (Part 1)">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#prob-dynamite-blast" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<div class="para" id="day-15-notes-7-4">
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-15-notes-7-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><div class="autopermalink" aria-hidden="true" data-description="Handout: Day 15: Sections 4.7 and 3.4a: Newton’s Method and Derivatives as Rates of Change (Part 1)"><a tabindex="-1" href="#day-15-notes" title="Copy heading and permalink for Handout: Day 15: Sections 4.7 and 3.4a: Newton’s Method and Derivatives as Rates of Change (Part 1)" aria-label="Copy heading and permalink for Handout: Day 15: Sections 4.7 and 3.4a: Newton’s Method and Derivatives as Rates of Change (Part 1)">🔗</a></div>
 </section>
 </div>
 <div id="ptx-content-footer" class="ptx-content-footer">
