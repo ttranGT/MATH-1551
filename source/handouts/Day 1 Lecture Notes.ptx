@@ -24,6 +24,7 @@
         One thing people often don't realize is that it can be really helpful to do math <em>in community</em>. We all bring valuable ideas and perspectives to the class! We want to actively practice appreciating each others' input this semester.
       </p>
     </paragraphs>
+  <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 2 -->
@@ -32,17 +33,17 @@
       <p workspace="0.1in">
         <term>Functions, Domain, and Range</term>
       </p>
-      <p workspace="0.25in">
+      <p workspace="0.1in">
         Let's review the formal definition of a function and how functions can be represented.
       </p>
     </paragraphs>
 
     <paragraphs xml:id="def-function">
       <p workspace="0.1in">
-        <term>Definition:</term> A <em>function</em> <m>f</m> from a set <m>D</m> to a set <m>Y</m> is a rule that assigns a <fillin characters="8"/> element <m>f(x)</m> in <m>Y</m> to each element <m>x</m> in <m>D</m>.
+        <term>Definition:</term> A <em>function</em> <m>f</m> from a set <m>D</m> to a set <m>Y</m> is a rule that assigns a <fillin characters="15"/> element <m>f(x)</m> in <m>Y</m> to each element <m>x</m> in <m>D</m>.
       </p>
 
-      <sidebyside width="36%">
+      <sidebyside width="30%">
         <image source="pictures/pic1-2.png">
           <shortdescription>
             Arrow diagram of a function mapping four elements in set D to three elements in set Y, with two elements in D mapping to f(a) and x mapping to f(x).
@@ -69,7 +70,7 @@
         </li>
       </ul>
 
-      <sidebyside widths="25% 32%" valign="middle">
+      <sidebyside widths="22% 30%" valign="middle">
         <image source="pictures/sec11page1.png">
           <shortdescription>
             Mapping diagram illustrating a function as an input-output correspondence between two sets.
@@ -86,7 +87,7 @@
         </stack>
       </sidebyside>
 
-      <sidebyside widths="48%" valign="middle">
+      <sidebyside widths="55%" valign="middle">
         <image source="pictures/sec11page2.png">
           <shortdescription>
             Table of input and output values representing a function.
@@ -97,12 +98,16 @@
       <ul>
         <li>
           <p workspace="0.08in">
-            One nice way to check graphically that something is a function is the <fillin characters="30"/> test, which says that:
+            One nice way to check graphically that something is a function is the
+          </p>
+          <p workspace="0.08in">
+            
+            <m>\hspace{2in}</m> <fillin characters="30"/> test, which says that:
           </p>
           <p workspace="0.08in">
             A curve is the graph of a function if no vertical line intersects it more than <fillin characters="12"/>.
           </p>
-          <sidebyside width="44%">
+          <sidebyside width="50%">
             <image source="pictures/pic3.png">
               <shortdescription>
                 Coordinate graphs comparing a curve intersected once by a vertical line against a curve intersected twice.
@@ -162,7 +167,7 @@
       <p workspace="0.1in">
         <term>Problem 1</term>
       </p>
-      <p workspace="stretch">
+      <p workspace="4in">
         Find the domains of <m>f(x)=\ln(x+1)</m> and <m>g(x) = \dfrac{1}{\sqrt{4-x^2}}</m>.
       </p>
     </paragraphs>
@@ -205,7 +210,7 @@
         <li><p><m>y=|x|</m></p></li>
       </ol>
 
-      <sidebyside widths="46% 46%" margins="1% 1%">
+      <sidebyside widths="40% 40%" margins="1% 1%">
         <!-- Left Column: Graphs 1 (x^2) & 5 (ln(x)) -->
         <stack>
           <p>
@@ -218,7 +223,7 @@
               Graph of an upward-opening parabola with vertex at the origin (0,0) passing through (-1,1), (1,1), (-2,4), and (2,4).
             </shortdescription>
             <latex-image>
-              \begin{tikzpicture}[scale=0.42]
+              \begin{tikzpicture}[scale=0.35]
                 \draw[very thin, gray!30] (-3,-1) grid (3,4);
                 \draw[->, thick] (-3.3,0) -- (3.3,0) node[right, font=\scriptsize] {$x$};
                 \draw[->, thick] (0,-1.3) -- (0,4.4) node[above, font=\scriptsize] {$y$};
@@ -239,7 +244,7 @@
               Graph of an increasing curve staying entirely to the right of the y-axis, passing through (1,0) and (e,1), with a vertical asymptote along the negative y-axis.
             </shortdescription>
             <latex-image>
-              \begin{tikzpicture}[scale=0.42]
+              \begin{tikzpicture}[scale=0.35]
                 \draw[very thin, gray!30] (-1,-3) grid (4,2);
                 \draw[->, thick] (-1.3,0) -- (4.4,0) node[right, font=\scriptsize] {$x$};
                 \draw[->, thick] (0,-3.3) -- (0,2.4) node[above, font=\scriptsize] {$y$};
@@ -263,7 +268,7 @@
               Graph of an increasing exponential curve staying entirely above the x-axis, passing through (0,1) and (1,e), with a horizontal asymptote along the negative x-axis.
             </shortdescription>
             <latex-image>
-              \begin{tikzpicture}[scale=0.42]
+              \begin{tikzpicture}[scale=0.35]
                 \draw[very thin, gray!30] (-3,-1) grid (2,4);
                 \draw[->, thick] (-3.3,0) -- (2.4,0) node[right, font=\scriptsize] {$x$};
                 \draw[->, thick] (0,-1.3) -- (0,4.4) node[above, font=\scriptsize] {$y$};
@@ -284,7 +289,7 @@
               Graph of an S-shaped cubic curve passing through (-1,-1), the origin (0,0) with a horizontal inflection point, and (1,1), decreasing into quadrant three and increasing into quadrant one.
             </shortdescription>
             <latex-image>
-              \begin{tikzpicture}[scale=0.42]
+              \begin{tikzpicture}[scale=0.35]
                 \draw[very thin, gray!30] (-2,-2.5) grid (2,2.5);
                 \draw[->, thick] (-2.3,0) -- (2.3,0) node[right, font=\scriptsize] {$x$};
                 \draw[->, thick] (0,-2.8) -- (0,2.8) node[above, font=\scriptsize] {$y$};
@@ -297,7 +302,6 @@
         </stack>
       </sidebyside>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 5: Remaining Graphs 2 (sqrt(x)), 6 (cos(x)), 4 (|x|), 8 (sin(x)) & Problem 3 -->
@@ -307,7 +311,7 @@
         <term>Problem 2 (continued)</term>
       </p>
 
-      <sidebyside widths="46% 46%" margins="1% 1%">
+      <sidebyside widths="40% 40%" margins="1% 1%">
         <!-- Left Column: Graphs 2 & 6 -->
         <stack>
           <p>
@@ -441,8 +445,6 @@
         </image>
       </sidebyside>
     </paragraphs>
-
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 6 -->
@@ -530,7 +532,6 @@
         </ol>
       </sidebyside>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 7 -->
