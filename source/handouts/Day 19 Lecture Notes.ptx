@@ -32,9 +32,9 @@
   So far, we have rules for only 3 of the 4 possible forms involving exponents. When the variable <m>x</m> appears in <fillin characters="10"/> the base and the exponent, none of our existing rules apply!
 </p>
 <p>
-  Logarithms are the key to bringing that variable exponent down. Recall the power rule for logarithms (for <m>b \gt 0</m>):
+  Logarithms are the key to bringing that variable exponent down. Recall that (for <m>b \gt 0</m>):
   <me>\log_a(b^c) = \underline{\hspace{1.2in}}</me>
-  This property allows us to rewrite <fillin characters="20"/> as <fillin characters="20"/>—a product we already know how to differentiate!
+  The power rule for logarithms allows us to rewrite <fillin characters="20"/> as <fillin characters="20"/>—a product we already know how to differentiate!
 </p>
 <p>
   Combining with implicit differentiation, lets us compute Problem 1-d). To organize the process, we outline the step-by-step strategy below:
