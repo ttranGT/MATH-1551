@@ -192,12 +192,12 @@
         <term>Problem 4</term>
       </p>
       <p workspace="0.08in">
-        Simplify the function using logarithmic properties before find its derivative, assuming <m>x \gt 4</m>:
-      </p>
+        Simplify the function using logarithmic properties before finding its derivative, assuming <m>x \gt 2</m>.</p> 
       <p workspace="6in">
-        <m> \hspace{2in} \displaystyle f(x) = \ln\left(\frac{(x^2+1)(2x-3)}{x^3+x-6}\right)</m>.
+        <m> \hspace{2in} \displaystyle f(x) =\ln\left(\frac{(x^2+1)(2x-3)}{x^3+x-10}\right)</m>.
       </p>
      
+   
     </paragraphs>
 
     <paragraphs xml:id="prob-time-dependent-implicit">
