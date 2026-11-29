@@ -192,7 +192,9 @@
       </p>
       <p workspace="0.15in">
   Let's use the limit definition of the derivative to do that:
-  <m>\displaystyle \frac{d}{dx}\sin(x) =</m> <fillin characters="35"/>
+</p>
+<p workspace="0.15in">
+  <m> \hspace{2in}\displaystyle \frac{d}{dx}\sin(x) =</m> <fillin characters="35"/>
 </p>
     </paragraphs>
   </page>
