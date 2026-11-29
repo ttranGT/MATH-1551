@@ -130,10 +130,10 @@
       <p>
         <term>Concavity and Over/Underestimates</term>
       </p>
-      <p >
+      <p workspace="0.1in">
         Let's take a quick detour based on this last question: we can always graph a function and its linearization to answer questions about what kind of estimate we've found. But there's a better way!
       </p>
-      <p >
+      <p workspace="0.1in">
         Remember that:
       </p>
       <ul>
@@ -144,10 +144,10 @@
           <p>
             The <fillin characters="10"/> derivative, <fillin characters="8"/>, tells you about the function's <em>concavity</em>, that is, which way the graph curves. This information also helps you decide whether the linearization <m>L(x)</m> is an under- or over-approximation of <m>f(x)</m>. In particular:
           </p>
-          <p workspace="3in">
+          <p workspace="4in">
             <strong>Case 1:</strong> If <m>f''(a) \gt 0</m>, <m>f</m> is <fillin characters="25"/>, and therefore <m>f(x) \gt L(x)</m> for <m>x</m> near <m>a</m>. In this case <m>L(x)</m> yields an <fillin characters="22"/>.
           </p>
-          <p workspace="3in">
+          <p workspace="4in">
             <strong>Case 2:</strong> If <m>f''(a) \lt 0</m>, <m>f</m> is <fillin characters="25"/>, and therefore <m>f(x) \lt L(x)</m> for <m>x</m> near <m>a</m>. In this case <m>L(x)</m> yields an <fillin characters="22"/>.
           </p>
           <p>
