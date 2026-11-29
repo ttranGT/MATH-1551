@@ -21,7 +21,7 @@
         Let's recap the idea of how we learned to use linear approximation:
       </p>
 
-      <sidebyside widths="42% 54%" margins="0% auto" valign="top">
+      <sidebyside widths="42% 54%" valign="top">
         <image source="pictures/Newton1.png">
           <shortdescription>
             Graph showing a curve y = f(x) and its tangent line L(x) at (a, f(a)), illustrating how L(x) approximates f(x) for an x-value close to a.
@@ -29,10 +29,10 @@
         </image>
         <stack>
           <p workspace="0.12in">
-            <strong>a)</strong> The basic procedure is that we find the <fillin characters="20"/> to our function at some point <m>\bigl(a, f(a)\bigr)</m>.
+            <strong>a)</strong> The basic procedure is that we find the <fillin characters="25"/> to our function at some point <m>\bigl(a, f(a)\bigr)</m>.
           </p>
           <p>
-            <strong>b)</strong> We can then choose an <m>x</m>-value <fillin characters="8"/> to <m>a</m> and approximate <fillin characters="5"/> using <fillin characters="5"/>.
+            <strong>b)</strong> We can then choose an <m>x</m>-value <fillin characters="10"/> to <m>a</m> and approximate <fillin characters="10"/> using <fillin characters="10"/>.
           </p>
         </stack>
       </sidebyside>
@@ -41,7 +41,7 @@
         But there's nothing special about which coordinate we chose here! We could just as well choose a <m>y</m>-value <m>y_0</m> and use the tangent line to approximate the corresponding <m>x</m>-value <m>c</m> such that <m>f(c) = y_0</m>.
       </p>
 
-      <sidebyside widths="42% 54%" margins="0% auto" valign="top">
+      <sidebyside widths="42% 54%" valign="top">
         <image source="pictures/Newton2.png">
           <shortdescription>
             Graph showing a curve y = f(x) and its tangent line intersecting the horizontal line y = y_0 at x = b to approximate the exact solution x = c where f(c) = y_0.
@@ -51,10 +51,10 @@
           <p workspace="0.12in">
             <strong>c)</strong> That is, we can fix a <m>y_0</m> value, find <m>b</m> so that
             <me>L(b) = y_0</me>
-            by solving the equation <fillin characters="10"/>.
+            by solving the equation <fillin characters="20"/>.
           </p>
           <p>
-            <strong>d)</strong> We can then use that value <m>b</m> as an <fillin characters="12"/> for the value <m>c</m>, where <m>f(c) = y_0</m>.
+            <strong>d)</strong> We can then use that value <m>b</m> as an <fillin characters="16"/> for the value <m>c</m>, where <m>f(c) = y_0</m>.
           </p>
         </stack>
       </sidebyside>
@@ -62,7 +62,7 @@
       <ul>
         <li>
           <p>
-            This is really the idea of <fillin characters="24"/>. In particular, this process tells us how to <em>estimate</em> <fillin characters="8"/> of functions (i.e., estimate the values of <m>x</m> where <m>f(x) = 0</m>, considering <m>y_0 = 0</m>).
+            This is really the idea of <fillin characters="30"/>. In particular, this process tells us how to <em>estimate</em> <fillin characters="10"/> of functions (i.e., estimate the values of <m>x</m> where <m>f(x) = 0</m>, considering <m>y_0 = 0</m>).
           </p>
         </li>
       </ul>
@@ -80,10 +80,10 @@
           </p>
           <ul>
             <li workspace="0.08in">
-              <p>It is particularly useful when solving the equation <m>f(x) = 0</m> exactly is <fillin characters="14"/>. For example, solving <m>x^3 - x - 1 = 0</m> or <m>e^x - 3x^2 + 1 = 0</m>.</p>
+              <p>It is particularly useful when solving the equation <m>f(x) = 0</m> exactly is <fillin characters="17"/>. For example, solving <m>x^3 - x - 1 = 0</m> or <m>e^x - 3x^2 + 1 = 0</m>.</p>
             </li>
             <li>
-              <p>In such cases, applying <fillin characters="16"/>, we instead solve the simpler equation <fillin characters="8"/>, and use its solution as an approximation to the solution of <m>f(x) = 0</m>.</p>
+              <p>In such cases, applying <fillin characters="25"/>, we instead solve the simpler equation <fillin characters="20"/>, and use its solution as an approximation to the solution of <m>f(x) = 0</m>.</p>
             </li>
           </ul>
         </li>
@@ -98,26 +98,25 @@
         Let's work out the process by estimating the root of <m>f(x) = x^3 - x - 1</m> (which has only one root that isn't very nice).
       </p>
 
-      <sidebyside widths="32% 64%" margins="0% auto" valign="top">
+      <sidebyside widths="25% 68%" valign="top">
         <image source="pictures/sec47fa24pic2.png">
           <shortdescription>
             Graph of f(x) = x^3 - x - 1 showing the initial guess x_0 = 1 and its tangent line intersecting the x-axis at x_1, closer to the root.
           </shortdescription>
         </image>
         <stack>
-          <p workspace="0.12in">
+          <p workspace="1in">
             <strong>a)</strong> Make a guess <m>x_0</m> for which <m>x</m>-value might be close to the root. It doesn't have to be a good guess! We'll guess that <m>x_0 = 1</m>. For most of these problems, the value for <m>x_0</m> will be provided.
           </p>
-          <p workspace="1.8in">
+          <p workspace="3in">
             <strong>b)</strong> Find the tangent line to <m>f(x)</m> at <m>x = x_0</m>.
           </p>
-          <p workspace="1.4in">
+          <p workspace="3in">
             <strong>c)</strong> Find the value <m>x_1</m> where the tangent line at <m>x = x_0</m> intersects the <m>x</m>-axis.
           </p>
         </stack>
       </sidebyside>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 3 -->
@@ -127,10 +126,10 @@
         <term>Problem 1 (cont.)</term>
       </p>
       <p workspace="0.1in">
-        We see that <m>x_1</m> is <fillin characters="8"/> to the actual root of our function than our original guess, so we have generated a more accurate approximation. Now we can repeat the process to improve further!
+        We see that <m>x_1</m> is <fillin characters="15"/> to the actual root of our function than our original guess, so we have generated a more accurate approximation. Now we can repeat the process to improve further!
       </p>
 
-      <sidebyside widths="38% 58%" margins="0% auto" valign="top">
+      <sidebyside widths="38% 58%" valign="top">
         <image source="pictures/sec47fa24pic3.png">
           <shortdescription>
             Zoomed-in graph of f(x) = x^3 - x - 1 showing the second tangent line drawn at x_1 intersecting the x-axis at x_2, much closer to the root.
@@ -140,11 +139,11 @@
           <p workspace="0.1in">
             <strong>a-b-c)</strong> <em>Using Newton's method with <m>x_0 = 1</m>, we found <m>x_1 =</m> <fillin characters="6"/>.</em>
           </p>
-          <p workspace="0.1in">
+          <p workspace="1in">
             <strong>d)</strong> <em>The tangent line to <m>f(x)</m> at <m>x = x_1</m> is given by</em>
             <me>y = \underline{\hspace{2.5in}}</me>
           </p>
-          <p>
+          <p workspace="1in">
             <strong>e)</strong> <em>Find the <m>x</m>-intercept of this new tangent line to get an improved approximation <m>x_2</m>. We do this by solving the equation</em>
             <me>\underline{\hspace{2.5in}} = 0</me>
           </p>
@@ -189,14 +188,11 @@
   <!-- PAGE 4 -->
   <page>
     <paragraphs xml:id="p-newtons-method-formula">
-      <p workspace="0.1in">
-        <term>General Formula for Newton's Method</term>
-      </p>
       <p workspace="0.08in">
         <term>What can we say about the process overall?</term>
       </p>
 
-      <sidebyside widths="38% 58%" margins="0% auto" valign="top">
+      <sidebyside widths="40% 56%" valign="top">
         <image source="pictures/Newton 3.png">
           <shortdescription>
             Diagram showing the general n-th iteration of Newton's method: the tangent line at (x_n, f(x_n)) crosses the x-axis at x_(n+1).
@@ -204,15 +200,15 @@
         </image>
         <stack>
           <ul>
-            <li workspace="0.08in"><p>Given <m>x_0</m>, use Newton's Method to approximate a root of <m>f(x)</m> or a solution of the equation <m>f(x) = 0</m>.</p></li>
+            <li workspace="0.08in"><p>Given <m>x_0</m>, use Newton's Method to approximate a root of <m>f(x)</m> or a solution of the equation <fillin characters="15"/>.</p></li>
             <li workspace="0.08in">
-              <p>
+              <p workspace="0.08in">
                 Suppose we've found several approximations, <m>x_1, x_2, \ldots, x_n</m>, with <m>x_n</m> being the most recent. The tangent line to <m>f(x)</m> at <m>x = x_n</m> is:
                 <me>y = \underline{\hspace{2.5in}}</me>
               </p>
             </li>
             <li>
-              <p workspace="1.4in">
+              <p workspace="2in">
                 Find the <m>x</m>-intercept of this tangent line to get an improved approximation <m>x_{n+1}</m>. We do this by solving the equation
                 <me>\underline{\hspace{2.5in}} = 0</me>
               </p>
@@ -221,7 +217,7 @@
         </stack>
       </sidebyside>
 
-      <p workspace="0.08in">
+      <p workspace="1in">
         So, the next approximation <m>x_{n+1}</m> is given by:
         <me>x_{n+1} = \underline{\hspace{2in}}, \quad \text{if } f'(x_n) \, \underline{\hspace{0.5in}} \, 0.</me>
       </p>
@@ -256,15 +252,13 @@
         <term>When Newton's Method Fails</term>
       </p>
       <p workspace="0.06in">
-        We mentioned a few ways Newton's method can break down. While we will mostly stick to well-behaved problems in this course, it is important to understand the limitations of our tools. You are expected to master Case 1 (see below) for assessments; the remaining cases are provided for your reference.
+        We mentioned a few ways Newton's method can break down. While we will mostly stick to well-behaved problems in this course, it is important to understand the limitations of our tools. You are expected to master Case 1 (see below) for assessments; the remaining cases are provided for your reference. Newton's method runs into problems when:
       </p>
-      <p workspace="0.06in">
-        Newton's method runs into problems when:
-      </p>
+      
       <p workspace="0.04in">
-        <strong>Case 1:</strong>
+        <term>Case 1:</term>
       </p>
-      <sidebyside widths="24% 72%" margins="0% auto" valign="top">
+      <sidebyside widths="24% 68%" valign="top">
         <image source="pictures/Newton 4.png">
           <shortdescription>
             Graph showing a horizontal tangent line at a local extremum x_n where f'(x_n) = 0, failing to intersect the x-axis.
@@ -279,10 +273,10 @@
         </stack>
       </sidebyside>
 
-      <sidebyside widths="48% 48%" margins="0% auto" valign="top">
+      <sidebyside widths="44% 44%" valign="top">
         <stack>
           <p>
-            <strong>Case 2:</strong> When <m>x_n = x_k</m> for <m>n \neq k</m>, we get stuck in a loop!
+            <term>Case 2:</term> When <m>x_n = x_k</m> for <m>n \neq k</m>, we get stuck in a loop!
           </p>
           <image source="pictures/sec47pic5.png">
             <shortdescription>
@@ -292,7 +286,7 @@
         </stack>
         <stack>
           <p>
-            <strong>Case 3:</strong> We may miss the root we want.
+            <term>Case 3:</term> We may miss the root we want.
           </p>
           <image source="pictures/sec47pic6.png">
             <shortdescription>
@@ -302,7 +296,11 @@
         </stack>
       </sidebyside>
     </paragraphs>
+    <p workspace="stretch"/>
+  </page>
 
+  <!-- PAGE 6 -->
+  <page>
     <paragraphs xml:id="p-rates-of-change-intro">
       <p workspace="0.08in">
         <term>(Preview) Derivatives as Rates of Change</term>
@@ -331,29 +329,28 @@
         A dynamite blast blows a heavy rock straight up with an initial velocity of <m>10\text{ ft/s}</m>. It reaches a height of <m>s = 10t - t^2\text{ ft}</m> after <m>t</m> seconds.
       </p>
 
-      <sidebyside widths="22% 74%" margins="0% auto" valign="top">
+      <sidebyside widths="18% 76%" valign="top">
         <image source="pictures/sec34fa24pic1.png">
           <shortdescription>
             Vertical trajectory diagram of a rock launched straight up from the ground, reaching a maximum height before falling back down.
           </shortdescription>
         </image>
         <stack>
-          <p workspace="0.95in">
+          <p workspace="2in">
             <strong>a)</strong> What are the velocity and acceleration of the rock at any time <m>t</m> during its flight (after the blast)?
           </p>
-          <p workspace="0.95in">
+          <p workspace="2in">
             <strong>b)</strong> When does the rock reach its highest point, and how high does it go?
           </p>
         </stack>
       </sidebyside>
 
-      <p workspace="1.05in">
+      <p workspace="3in">
         <strong>c)</strong> What are the velocity and speed of the rock when it is 16 ft above the ground on the way up? On the way down?
       </p>
       <p workspace="0.9in">
         <strong>d)</strong> When does the rock hit the ground again?
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 </handout>
