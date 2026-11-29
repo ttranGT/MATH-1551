@@ -54,10 +54,14 @@
               <p>We can set up the equation using the point-slope formula:</p>
             </li>
             <li>
-              <p workspace="2in">
+              <p workspace="1in">
                 We <em>can</em> finish this problem using the tools we already have. The function that gives us the <em>lower</em> half of the circle is
-                <me>y = \underline{\hspace{2in}}.</me>
-                Using the Chain Rule to differentiate, we can then find the slope of the tangent line.
+                 </p>
+              <p workspace="1in">
+                  <me>y = \underline{\hspace{2in}}.</me>
+                     </p>
+              <p workspace="2in">
+                   Using the Chain Rule to differentiate, we can then find the slope of the tangent line.
               </p>
             </li>
           </ul>
@@ -79,9 +83,9 @@
         <term>Problem 1 (cont.)</term>
       </p>
       <p workspace="0.1in">
-        A circle is a simple, symmetric shape, so it would be nice if we could find a single equation for the slope of the tangent line at any point on the circle, without having to split it into top and bottom halves.
+        A circle is a simple, symmetric shape, so it would be nice if we could find a single equation for the slope of the tangent line at any point on the circle, <fillin characters="20"/> having to split it into top and bottom halves.
       </p>
-      <p workspace="0.12in">
+      <p workspace="0.1in">
         <fillin characters="50"/> lets us do exactly that!
       </p>
       <p workspace="3in">
@@ -111,7 +115,7 @@
         Next, depending on what the problem asks for:
       </p>
       <ol marker="a)">
-        <li workspace="0.12in">
+        <li>
           <p><term>General Derivative Expression:</term> Solve algebraically for the corresponding derivative (like <m>\displaystyle \frac{dy}{dx}</m>).</p>
         </li>
         <li>
@@ -140,6 +144,7 @@
 </p>      </p>
         </stack>
       </sidebyside>
+      <p workspace="2in"> </p>
     </paragraphs>
 
     <paragraphs xml:id="prob-log-derivative-proof">
@@ -155,7 +160,7 @@
       <p workspace="0.1in">
         We don't have a rule for this yet, but we can rewrite it exponentially as  <fillin characters="20"/>.
       </p>
-      <p workspace="5in">
+      <p workspace="3in">
         Now differentiate implicitly with respect to <m>x</m> on both sides!
       </p>
     </paragraphs>
@@ -186,8 +191,11 @@
       <p workspace="0.1in">
         <term>Problem 4</term>
       </p>
-      <p workspace="6in">
+      <p workspace="0.08in">
         Simplify the function using logarithmic properties before find its derivative, assuming <m>x \gt 4</m>: <m>\displaystyle f(x) = \ln\left(\frac{(x^2+1)(2x-3)}{x^3+x-6}\right)</m>.
+      </p>
+      <p workspace="6in">
+        <m> \hspace{2in} \displaystyle f(x) = \ln\left(\frac{(x^2+1)(2x-3)}{x^3+x-6}\right)</m>.
       </p>
      
     </paragraphs>
