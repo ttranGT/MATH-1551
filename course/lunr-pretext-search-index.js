@@ -5749,7 +5749,7 @@ var ptx_lunr_docs = [
   "type": "Handout",
   "number": "",
   "title": "Days 23b &amp; 24: Section 4.8: Antiderivatives",
-  "body": " Days 23b & 24: Section 4.8: Antiderivatives    Last Time: We learned Rolle's Theorem and the Mean Value Theorem, wrapping up our study of derivatives and their applications.   Today: We want to start doing it all backwards! We can undo derivatives using antiderivatives .     Definition: Antiderivative  A function is an antiderivative of if  .  We use the notation to represent antiderivatives of or antiderivative of . This is also called the of .  In light of the definition and notation above, we have:     Problem 1 (Definition Checkpoint)  Given a function , match each question in the first column with its corresponding answer in the second column.    How many antiderivatives does have?  How do they all differ?  What do they all have in common?  What does this mean in terms of the graph?    By a constant  The same derivative  Infinitely many  A vertical (upward\/downward) shift      Problem 2 (Useful Formulas)  The following problem covers the basic indefinite integrals you should know these! And you probably already do: just ask yourself which function you know whose derivative equals the given function.  Find the following antiderivatives (1) through (12). Pro tip: Differentiate to CHECK your answer it should match the original function!    (1) Reversing the Power Rule for derivatives: For , find  by answering the following questions:    Choose . Guess a power function whose derivative contains , then differentiate your guess and adjust the coefficient so the derivative equals . Repeat the process for .    Pay attention to the powers and coefficients of the -terms to generalize to an antiderivative of . Don't forget to add the arbitrary constant to your final answer!        Problem 2 (Useful Formulas, cont.)   (1) So, for ,  .   Differentiation gives , while antidifferentiation reverses it: .   (2) Recall that  . Then,  .   (3) Recall that for ,  . Then,  .   (4) Recall that for ,  . Then,  .   (5) Recall that  . Then,  .   (6) Recall that  . Then,  .   (7) Recall that  . Then,  .   (8) Recall that  . Then,  .   (9) Recall that  . Then,  .   (10) Recall that  . Then,  .   (11) Recall that  . Then,  .   (12) Recall that  . Then,  .      Problem 3  Assume that is an antiderivative of and is a constant. Show that     Problem 4  Based on Problem 3, fill in the blanks (assume is a constant):       Summary of -Generalized Antiderivatives  In summary, it is useful to remember the following -generalized antiderivatives, where is a non-zero constant:     Some Antiderivative Rules  Let's spend a few minutes thinking about some basic antiderivative rules. Assume that is an antiderivative of , is an antiderivative of , and is a constant.    Then is an antiderivative of . Indeed,  In indefinite integral notation,     Then is an antiderivative of . Indeed,  In indefinite integral notation,      Note: The basic derivative rules for sums, differences, and constant multiples carry over directly to antiderivatives. Notice, however, that we do not have a simple Product Rule or Quotient Rule for antiderivatives more advanced integration techniques will be covered in MATH 1552.      Problem 5  Evaluate the following integrals. Additional practice may be assigned as exercises.       Find . Choose one of the following options:  Option 1:   Option 2:   Option 3:   Option 4:      Additional practice:     a)   c)   e)     b)   d)   f)       "
+  "body": " Days 23b & 24: Section 4.8: Antiderivatives    Last Time: We learned Rolle's Theorem and the Mean Value Theorem, wrapping up our study of derivatives and their applications.   Today: We want to start doing it all backwards! We can undo derivatives using antiderivatives .       Definition: Antiderivative   A function is an antiderivative of if  .  We use the notation to represent antiderivatives of or antiderivative of . This is also called the of .  In light of the definition and notation above, we have:      Problem 1 (Definition Checkpoint)   Given a function , match each question in the first column with its corresponding answer in the second column.    How many antiderivatives does have?  How do they all differ?  What do they all have in common?  What does this mean in terms of the graph?    By a constant  The same derivative  Infinitely many  A vertical (upward\/downward) shift           Problem 2 (Useful Formulas)   The following problem covers the basic indefinite integrals you should know these! And you probably already do: just ask yourself which function you know whose derivative equals the given function.  Find the following antiderivatives (1) through (12). Pro tip: Differentiate to CHECK your answer it should match the original function!    (1) Reversing the Power Rule for derivatives: For , find  by answering the following questions:    Choose . Guess a power function whose derivative contains , then differentiate your guess and adjust the coefficient so the derivative equals . Repeat the process for .    Pay attention to the powers and coefficients of the -terms to generalize to an antiderivative of . Don't forget to add the arbitrary constant to your final answer!           Problem 2 (Useful Formulas, cont.)    (1) So, for ,  .   Differentiation gives , while antidifferentiation reverses it: .   (2) Recall that  . Then,  .   (3) Recall that for ,  . Then,  .   (4) Recall that for ,  . Then,  .   (5) Recall that  . Then,  .   (6) Recall that  . Then,  .   (7) Recall that  . Then,  .   (8) Recall that  . Then,  .   (9) Recall that  . Then,  .   (10) Recall that  . Then,  .   (11) Recall that  . Then,  .   (12) Recall that  . Then,  .     Problem 3   Assume that is an antiderivative of and is a constant. Show that      Problem 4   Based on Problem 3, fill in the blanks (assume is a constant):          Summary of -Generalized Antiderivatives   In summary, it is useful to remember the following -generalized antiderivatives, where is a non-zero constant:      Some Antiderivative Rules   Let's spend a few minutes thinking about some basic antiderivative rules. Assume that is an antiderivative of , is an antiderivative of , and is a constant.    Then is an antiderivative of . Indeed,  In indefinite integral notation,     Then is an antiderivative of . Indeed,  In indefinite integral notation,      Note: The basic derivative rules for sums, differences, and constant multiples carry over directly to antiderivatives. Notice, however, that we do not have a simple Product Rule or Quotient Rule for antiderivatives more advanced integration techniques will be covered in MATH 1552.         Problem 5   Evaluate the following integrals. Additional practice may be assigned as exercises.       Find . Choose one of the following options:  Option 1:   Option 2:   Option 3:   Option 4:      Additional practice:     a)   c)   e)     b)   d)   f)        "
 },
 {
   "id": "day-23-notes-2-1",
@@ -5770,13 +5770,265 @@ var ptx_lunr_docs = [
   "body": "Today: "
 },
 {
+  "id": "p-antiderivative-definition-1",
+  "level": "2",
+  "url": "day-23-notes.html#p-antiderivative-definition-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Definition: Antiderivative "
+},
+{
+  "id": "p-antiderivative-definition-2",
+  "level": "2",
+  "url": "day-23-notes.html#p-antiderivative-definition-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "antiderivative "
+},
+{
+  "id": "prob-antiderivative-checkpoint-1",
+  "level": "2",
+  "url": "day-23-notes.html#prob-antiderivative-checkpoint-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 (Definition Checkpoint) "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p1-1",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 (Useful Formulas) "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p1-4",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p1-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(1) Reversing the Power Rule for derivatives: "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p2-1",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 (Useful Formulas, cont.) "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p2-2",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(1) "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p2-3",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p2-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Differentiation antidifferentiation "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p2-4",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p2-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(2) "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p2-5",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p2-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(3) "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p2-6",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p2-6",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(4) "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p2-7",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p2-7",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(5) "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p2-8",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p2-8",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(6) "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p2-9",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p2-9",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(7) "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p2-10",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p2-10",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(8) "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p2-11",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p2-11",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(9) "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p2-12",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p2-12",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(10) "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p2-13",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p2-13",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(11) "
+},
+{
+  "id": "prob-useful-antiderivative-formulas-p2-14",
+  "level": "2",
+  "url": "day-23-notes.html#prob-useful-antiderivative-formulas-p2-14",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(12) "
+},
+{
+  "id": "prob-kx-substitution-proof-1",
+  "level": "2",
+  "url": "day-23-notes.html#prob-kx-substitution-proof-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 "
+},
+{
+  "id": "prob-kx-antiderivative-table-1",
+  "level": "2",
+  "url": "day-23-notes.html#prob-kx-antiderivative-table-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 "
+},
+{
+  "id": "p-kx-antiderivative-summary-1",
+  "level": "2",
+  "url": "day-23-notes.html#p-kx-antiderivative-summary-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Summary of -Generalized Antiderivatives "
+},
+{
+  "id": "p-linearity-rules-antiderivatives-1",
+  "level": "2",
+  "url": "day-23-notes.html#p-linearity-rules-antiderivatives-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Some Antiderivative Rules "
+},
+{
   "id": "p-linearity-rules-antiderivatives-4",
   "level": "2",
   "url": "day-23-notes.html#p-linearity-rules-antiderivatives-4",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
-  "body": "Note: "
+  "body": "Note: not "
+},
+{
+  "id": "prob-evaluating-antiderivatives-1",
+  "level": "2",
+  "url": "day-23-notes.html#prob-evaluating-antiderivatives-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 5 "
+},
+{
+  "id": "prob-evaluating-antiderivatives-3-2-2",
+  "level": "2",
+  "url": "day-23-notes.html#prob-evaluating-antiderivatives-3-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Option 1: "
+},
+{
+  "id": "prob-evaluating-antiderivatives-3-2-3",
+  "level": "2",
+  "url": "day-23-notes.html#prob-evaluating-antiderivatives-3-2-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Option 2: "
+},
+{
+  "id": "prob-evaluating-antiderivatives-3-2-4",
+  "level": "2",
+  "url": "day-23-notes.html#prob-evaluating-antiderivatives-3-2-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Option 3: "
+},
+{
+  "id": "prob-evaluating-antiderivatives-3-2-5",
+  "level": "2",
+  "url": "day-23-notes.html#prob-evaluating-antiderivatives-3-2-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Option 4: "
 },
 {
   "id": "prob-evaluating-antiderivatives-4",
@@ -5786,6 +6038,60 @@ var ptx_lunr_docs = [
   "number": "",
   "title": "",
   "body": "Additional practice: "
+},
+{
+  "id": "prob-evaluating-antiderivatives-5-1-1",
+  "level": "2",
+  "url": "day-23-notes.html#prob-evaluating-antiderivatives-5-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "a) "
+},
+{
+  "id": "prob-evaluating-antiderivatives-5-1-2",
+  "level": "2",
+  "url": "day-23-notes.html#prob-evaluating-antiderivatives-5-1-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "c) "
+},
+{
+  "id": "prob-evaluating-antiderivatives-5-1-3",
+  "level": "2",
+  "url": "day-23-notes.html#prob-evaluating-antiderivatives-5-1-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "e) "
+},
+{
+  "id": "prob-evaluating-antiderivatives-5-2-1",
+  "level": "2",
+  "url": "day-23-notes.html#prob-evaluating-antiderivatives-5-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "b) "
+},
+{
+  "id": "prob-evaluating-antiderivatives-5-2-2",
+  "level": "2",
+  "url": "day-23-notes.html#prob-evaluating-antiderivatives-5-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "d) "
+},
+{
+  "id": "prob-evaluating-antiderivatives-5-2-3",
+  "level": "2",
+  "url": "day-23-notes.html#prob-evaluating-antiderivatives-5-2-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "f) "
 },
 {
   "id": "homework",
