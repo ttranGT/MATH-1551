@@ -15,13 +15,10 @@
   <page>
     <paragraphs xml:id="p-evt-exploration">
       <p workspace="0.1in">
-        <term>The Extreme Value Theorem (EVT)</term>
-      </p>
-      <p workspace="0.1in">
         First, we examine the conditions sufficient for the existence of both absolute extrema.
       </p>
 
-      <sidebyside widths="44% 44%" margins="3% 3%" valign="top">
+      <sidebyside widths="40% 40%" margins="3% 3%" valign="top">
         <stack>
           <image source="pictures/extremevaluetheorem1.png">
             <shortdescription>
@@ -49,40 +46,37 @@
         We observe that:
       </p>
       <ul>
-        <li workspace="0.08in"><p>Neither of the two graphs has both absolute extrema.</p></li>
-        <li workspace="0.08in"><p>The function <m>f(x)</m> is not continuous on the closed interval <m>[-2, 2]</m>.</p></li>
-        <li workspace="0.12in"><p>The function <m>g(x)</m> is continuous on <m>(-2, 2)</m>, but the interval <m>(-2, 2)</m> is not closed.</p></li>
+        <li workspace="0.08in"><p> <fillin characters="15"/> of the two graphs has both absolute extrema.</p></li>
+        <li workspace="0.08in"><p>The function <m>f(x)</m> is <fillin characters="6"/> continuous on the closed interval <m>[-2, 2]</m>.</p></li>
+        <li workspace="0.12in"><p>The function <m>g(x)</m> is continuous on <m>(-2, 2)</m>, but the interval <m>(-2, 2)</m> is <fillin characters="6"/> closed.</p></li>
       </ul>
       <p>
-        To guarantee both absolute extrema, we can use the <fillin characters="22"/>, stated below.
+        To guarantee both absolute extrema, we can use the <fillin characters="30"/> stated below.
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
+    
   </page>
 
   <!-- PAGE 2 -->
   <page>
     <paragraphs xml:id="thm-extreme-value-theorem">
       <p workspace="0.25in">
-        <term>The Extreme Value Theorem (EVT):</term> If <m>f</m> is <fillin characters="24"/> on a <fillin characters="26"/> <m>[a, b]</m>, then <m>f</m> attains <em><fillin characters="8"/></em> an absolute maximum and an absolute minimum on <m>[a, b]</m>.
+        <term>The Extreme Value Theorem (EVT):</term> If <m>f</m> is <fillin characters="24"/> on a <fillin characters="10"/> <m>[a, b]</m>, then <m>f</m> attains <em><fillin characters="10"/></em> an absolute maximum and an absolute minimum on <m>[a, b]</m>.
       </p>
     </paragraphs>
 
     <paragraphs xml:id="p-closed-interval-method">
-      <p workspace="0.1in">
-        <term>Closed Interval Method</term>
-      </p>
       <p workspace="0.08in">
         Now, how can we determine these absolute extreme values?
       </p>
       <p workspace="0.1in">
-        Recall that extreme values can only occur at <fillin characters="22"/> or <fillin characters="14"/>. Therefore, by the Extreme Value Theorem, we can apply the <em>Closed Interval Method</em> to find them.
+        Recall that extreme values can only occur at <fillin characters="25"/> or <fillin characters="20"/>. Therefore, by the Extreme Value Theorem, we can apply the <em>Closed Interval Method</em> below to find them.
       </p>
       <p workspace="0.1in">
         <term>Closed Interval Method:</term> Suppose <m>f</m> is a continuous function on a closed interval <m>[a, b]</m>. To find the absolute maximum and minimum values of <m>f</m> on <m>[a, b]</m>:
       </p>
       <p workspace="0.1in">
-        <strong>Step 1)</strong> Find the values of <m>f</m> at all <fillin characters="24"/> in the open interval <m>(a, b)</m>.
+        <strong>Step 1)</strong> Find the values of <m>f</m> at all <fillin characters="30"/> in the open interval <m>(a, b)</m>.
       </p>
       <p workspace="0.1in">
         <strong>Step 2)</strong> Find the values of <m>f</m> at the <fillin characters="24"/>.
@@ -91,8 +85,8 @@
         <strong>Step 3)</strong> Compare these values from Steps 1) and 2):
       </p>
       <ul>
-        <li workspace="0.08in"><p>the <fillin characters="10"/> value is the absolute <fillin characters="16"/> value,</p></li>
-        <li workspace="0.25in"><p>and the <fillin characters="10"/> value is the absolute <fillin characters="16"/> value.</p></li>
+        <li workspace="0.08in"><p>the <fillin characters="15"/> value is the absolute <fillin characters="20"/> value,</p></li>
+        <li workspace="0.25in"><p>and the <fillin characters="15"/> value is the absolute <fillin characters="20"/> value.</p></li>
       </ul>
     </paragraphs>
 
@@ -104,6 +98,9 @@
         It can be verified that the following function has exactly one critical point at <m>r = 4</m> on the interval <m>[1, 8]</m>:
         <me>f(r) = 2\pi r^2 + \frac{256\pi}{r}.</me>
       </p>
+       <p workspace="1.35in">
+        <strong>Case 1:</strong> Does <m>f(r)</m> have an absolute maximum and absolute minimum on <m>[1, 8]</m>? If so, where? Note that <m>f(4) = 96\pi</m>, <m>f(1) = 258\pi</m>, and <m>f(8) = 160\pi</m>. <em>Hint: Is the function continuous on <m>[1, 8]</m>? Does the Extreme Value Theorem apply?</em>
+      </p>
     </paragraphs>
     <p workspace="stretch"/>
   </page>
@@ -114,10 +111,11 @@
       <p workspace="0.1in">
         <term>Problem 1 (cont.)</term>
       </p>
-      <p workspace="1.35in">
-        <strong>Case 1:</strong> Does <m>f(r)</m> have an absolute maximum and absolute minimum on <m>[1, 8]</m>? If so, where? Note that <m>f(4) = 96\pi</m>, <m>f(1) = 258\pi</m>, and <m>f(8) = 160\pi</m>. <em>Hint: Is the function continuous on <m>[1, 8]</m>? Does the Extreme Value Theorem apply?</em>
+     <p>
+        It can be verified that the following function has exactly one critical point at <m>r = 4</m> on the interval <m>(0, \infty)</m>:
+        <me>f(r) = 2\pi r^2 + \frac{256\pi}{r}.</me>
       </p>
-      <p workspace="1.45in">
+      <p workspace="4in">
         <strong>Case 2:</strong> Next, does <m>f(r)</m> have an absolute maximum and absolute minimum on <m>(0, \infty)</m>? If so, where? Note that <m>\displaystyle f'(r) = 4\pi r - \frac{256\pi}{r^2} = \frac{4\pi r^3 - 256\pi}{r^2}</m>, <m>f'(4) = 0</m>, <m>f'(5) \gt 0</m>, and <m>f'(3) \lt 0</m>. <em>Hint: Is the function continuous on <m>(0, \infty)</m>? Does the Extreme Value Theorem apply?</em>
       </p>
     </paragraphs>
@@ -149,7 +147,6 @@
         <li><p>Consider the behavior (increasing/decreasing or concavity) of the function over the domain, as well as its values or limits at critical points and endpoints, if applicable, to determine any absolute extrema.</p></li>
       </ol>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 4 -->
@@ -174,7 +171,7 @@
           </ul>
         </li>
         <li workspace="0.1in">
-          <p workspace="0.06in">While we already have the calculus tools to solve these problems, the key challenge lies in the setup:</p>
+          <p workspace="0.06in">While we already have the calculus tools (Case 1 and Case 2 mentioned above) to solve these problems, the key challenge lies in the setup:</p>
           <ul>
             <li><p>translating the given narrative into a single-variable objective function to be maximized or minimized.</p></li>
           </ul>
@@ -182,13 +179,37 @@
         <li>
           <p workspace="0.06in">It is helpful to keep a step-by-step strategy in mind and to get plenty of practice.</p>
           <ul>
-            <li><p>We will formalize this strategy after working through the example above.</p></li>
+            <li><p>workspace="0.15in">
+        <strong>Step 1)</strong> Carefully read the problem, and identify the goal, i.e., the thing you need to optimize.
+      </p></li>
+         <li><p>workspace="0.15in">
+        <strong>Step 2)</strong> Clearly define your variables. It's often really helpful to draw a picture to figure out which ones are important and how they're related.
+     
+
+         </p></li>
+         <li><p>workspace="0.15in">
+        <strong>Step 3)</strong> Write a formula for the thing you're optimizing. It's okay if multiple variables are involved.
+        </p></li>
+         <li><p>workspace="0.12in">
+        <strong>Step 4)</strong> Express your formula from Step 3) in terms of a single-variable function.
+      
+         </p></li>
+         <li><p>workspace="0.15in">
+        <strong>Step 5)</strong> Find the domain of the function you're optimizing. It helps to think about what the independent variable in your function represents, and any physical or explicitly stated limitations.
+       </p></li>
+         <li><p>workspace="0.18in">
+        <strong>Step 6)</strong> Optimize your function from Step 4) over the domain in Step 5) using the correct method, either Case 1 or Case 2 shown on Page 3<mdash/>the strategy for finding absolute extrema of a function <m>f</m> on a given domain.
+        
+         </p></li>
+         
           </ul>
         </li>
       </ul>
     </paragraphs>
     <p workspace="stretch"/>
   </page>
+
+
 
   <!-- PAGE 5 -->
   <page>
@@ -208,16 +229,16 @@
         <li workspace="0.55in">
           <p>What is your <em>goal</em> in this problem?</p>
         </li>
-        <li workspace="0.95in">
+        <li workspace="2in">
           <p>Draw a couple of different possible cans. What are some useful variables to label?</p>
         </li>
-        <li workspace="0.55in">
+        <li workspace="1in">
           <p>Write a formula for the quantity you're trying to optimize.</p>
         </li>
-        <li workspace="1.65in">
+        <li workspace="3in">
           <p>Identify a constraint in the problem to relate the variables. Then rewrite the formula to be optimized as a function of a single variable.</p>
         </li>
-        <li workspace="0.65in">
+        <li workspace="2in">
           <p>What is the domain of the function you wrote down in part iv), in the context of this problem?</p>
         </li>
       </ol>
@@ -231,7 +252,6 @@
         Suppose the company's factory gets an upgrade so that it can now manufacture cans with any dimensions. How would that change your answers? <em>Hint: See Problem 1.</em>
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 6 -->
@@ -320,23 +340,23 @@
       <p workspace="0.6in">
         <strong>Step 1)</strong> Identify the <fillin characters="10"/>.
       </p>
-      <p workspace="1.3in">
+      <p workspace="3in">
         <strong>Step 2)</strong> Draw a diagram to develop intuition and define your <fillin characters="14"/>.
       </p>
       <p workspace="0.8in">
         <strong>Step 3)</strong> Write a <fillin characters="14"/> for the thing you're optimizing. It's okay if multiple variables are involved.
       </p>
-      <p workspace="1.8in">
+      <p workspace="3in">
         <strong>Step 4)</strong> Express your formula from Step 3) in terms of a <fillin characters="18"/> function by using a constraint equation and substitution.
       </p>
       <p workspace="1.4in">
-        <strong>Step 5)</strong> Find the <fillin characters="10"/> of the function you're optimizing.
+        <strong>Step 5)</strong> Find the <fillin characters="15"/> of the function you're optimizing.
       </p>
-      <p workspace="0.8in">
+      <p workspace="2in">
         <strong>Step 6)</strong> <fillin characters="10"/> your function from Step 4) over the domain in Step 5) using the correct method: <fillin characters="10"/>.
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
+   
   </page>
 
   <!-- PAGE 9 -->
@@ -361,19 +381,19 @@
       <p workspace="1.3in">
         <strong>Step 2)</strong> Draw a diagram to develop intuition and define your <fillin characters="14"/>.
       </p>
-      <p workspace="0.8in">
+      <p workspace="3in">
         <strong>Step 3)</strong> Write a <fillin characters="10"/> for the thing you're optimizing. It's okay if multiple variables are involved.
       </p>
-      <p workspace="1.8in">
+      <p workspace="3in">
         <strong>Step 4)</strong> Express your formula from Step 3) in terms of a <fillin characters="18"/> function by using a constraint equation and substitution.
       </p>
-      <p workspace="1.2in">
+      <p workspace="2in">
         <strong>Step 5)</strong> Find the <fillin characters="10"/> of the function you're optimizing.
       </p>
       <p workspace="0.8in">
         <strong>Step 6)</strong> <fillin characters="10"/> your function from Step 4) over the domain in Step 5) using the correct method: <fillin characters="10"/>.
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
+   
   </page>
 </handout>
