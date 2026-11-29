@@ -14,14 +14,12 @@
   <!-- PAGE 1 -->
   <page>
     <paragraphs xml:id="p-symmetry-definition">
-      <p workspace="0.08in">
-        <term>Definition: Symmetry</term>
-      </p>
+  
       <p workspace="0.15in">
-        A mathematical object has a <term>symmetry</term> if it remains <fillin characters="14"/> after undergoing a transformation, such as a reflection or a rotation. For example,
+        <term>Definition: </term>A mathematical object has a <term>symmetry</term> if it remains <fillin characters="20"/> after undergoing a transformation, such as a reflection or a rotation. For example,
       </p>
 
-      <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
+      <sidebyside widths="40% 42%" margins="2% 2%" valign="top">
         <stack>
           <image>
             <shortdescription>
@@ -76,23 +74,32 @@
   <!-- PAGE 2 -->
   <page>
     <paragraphs xml:id="p-even-odd-functions">
-      <p workspace="0.1in">
+      <p workspace="0.01in">
+        <term>Even/Odd Functions and Their Symmetries</term>
+      </p>
+      <p>
         Applying these geometric ideas to functions, there are two primary symmetries a function's graph can have:
       </p>
       <ul>
         <li workspace="0.1in">
           <p>
-            An <term>even function</term> <m>f(x)</m> satisfies the algebraic condition <m>f(-x) =</m> <fillin characters="10"/>. Graphically, its graph is unchanged under reflection across <fillin characters="14"/>. That is, it is symmetric about <fillin characters="14"/>.
+            An <term>even function</term> <m>f(x)</m> satisfies the algebraic condition <m>f(-x) =</m> <fillin characters="15"/>.
+          </p>
+          <p>
+        Graphically, its graph is unchanged under reflection across <fillin characters="20"/>. That is, it is symmetric about <fillin characters="20"/>.
           </p>
         </li>
         <li workspace="0.18in">
           <p>
-            An <term>odd function</term> <m>f(x)</m> satisfies the algebraic condition <m>f(-x) =</m> <fillin characters="10"/>. Graphically, its graph is unchanged after a <m>180^\circ</m> rotation about <fillin characters="14"/>. That is, it is symmetric about <fillin characters="12"/>.
+            An <term>odd function</term> <m>f(x)</m> satisfies the algebraic condition <m>f(-x) =</m> <fillin characters="15"/>.
+          </p>
+          <p>
+        Graphically, its graph is unchanged after a <m>180^\circ</m> rotation about <fillin characters="20"/>. That is, it is symmetric about <fillin characters="20"/>.
           </p>
         </li>
       </ul>
 
-      <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
+      <sidebyside widths="40% 40%" margins="2% 2%" valign="top">
         <stack>
           <image>
             <shortdescription>
@@ -113,9 +120,10 @@
               \end{tikzpicture}
             </latex-image>
           </image>
-          <p workspace="0.08in"><term><fillin characters="6"/> Function:</term></p>
-          <p workspace="0.08in">Geometrically: Symmetric about <fillin characters="10"/>.</p>
-          <p>Algebraically: Satisfies <m>f(-x) =</m> <fillin characters="6"/>. Indeed, <fillin characters="24"/>.</p>
+          <p workspace="1in"><term><fillin characters="10"/> Function:</term></p>
+          <p workspace="1in">Geometrically: Symmetric about <fillin characters="20"/>. </p>
+    
+          <p>Algebraically: Satisfies <m>f(-x) =</m> <fillin characters="6"/>. Indeed,</p>
         </stack>
 
         <stack>
@@ -138,9 +146,9 @@
               \end{tikzpicture}
             </latex-image>
           </image>
-          <p workspace="0.08in"><term><fillin characters="6"/> Function:</term></p>
-          <p workspace="0.08in">Geometrically: Symmetric about <fillin characters="10"/>.</p>
-          <p>Algebraically: Satisfies <m>f(-x) =</m> <fillin characters="6"/>. Indeed, <fillin characters="24"/>.</p>
+          <p workspace="1in"><term><fillin characters="6"/> Function:</term></p>
+          <p workspace="1in">Geometrically: Symmetric about <fillin characters="20"/>.</p>
+          <p>Algebraically: Satisfies <m>f(-x) =</m> <fillin characters="10"/>. Indeed, </p>
         </stack>
       </sidebyside>
     </paragraphs>
@@ -214,41 +222,32 @@
         </stack>
       </sidebyside>
 
-      <p workspace="0.04in">
+      <p>
         <term>Domain and Symmetry:</term>
       </p>
       <ul>
-        <li workspace="0.04in"><p>A function's domain is <em><fillin characters="14"/> about <m>0</m></em> if <m>-x</m> is in the domain whenever <m>x</m> is.</p></li>
-        <li workspace="0.1in"><p>If the domain is <em>not</em> symmetric about <m>0</m> (e.g., <m>[0, \infty)</m> or <m>x \neq 2</m>), the function is <fillin characters="10"/>.</p></li>
+        <li workspace="0.04in"><p>A function's domain is <em><fillin characters="25"/> about <m>0</m></em> if <m>-x</m> is in the domain whenever <m>x</m> is.</p></li>
+        <li workspace="0.04in"><p>If the domain is <fillin characters="6"/> symmetric about <m>0</m> (e.g., <m>[0, \infty)</m> or <m>x \neq 2</m>), the function is <fillin characters="15"/>.</p></li>
       </ul>
     </paragraphs>
 
     <paragraphs xml:id="prob-symmetry-sketch-intro">
       <p workspace="0.06in">
-        <term>Problem 1</term>
-      </p>
-      <p workspace="0.06in">
-        We'd like to get an accurate graph of <m>\displaystyle f(x) = \frac{x^2 - 3}{x^3}</m>. Use the steps below to analyze and sketch its graph.
+        <term>Problem 1:</term>  We'd like to get an accurate graph of <m>\displaystyle f(x) = \frac{x^2 - 3}{x^3}</m>. Use the steps below to analyze and sketch its graph.
+ 
       </p>
       <ol marker="a)">
         <li>
           <p workspace="0.06in">What is the domain of <m>f(x)</m>? <fillin characters="18"/></p>
         </li>
         <li>
-          <p workspace="0.75in">Does <m>f(x)</m> have any useful symmetry?</p>
+          <p workspace="2in">Does <m>f(x)</m> have any useful symmetry?</p>
         </li>
         <li>
-          <p workspace="0.08in">Now analyze the function on <fillin characters="12"/> and sketch that half of the graph, and then use symmetry to complete the rest.</p>
+          <p workspace="0.01in">Now analyze the function on <fillin characters="12"/> and sketch that half of the graph, and then use symmetry to complete the rest.</p>
         </li>
       </ol>
-      <p workspace="0.06in">
-        Before completing part c), let's recap the procedure for sketching <m>y = f(x)</m>:
-      </p>
-      <p workspace="0.04in"><term>Step 1:</term> Identify the domain of <m>f</m> and any symmetries the curve may have.</p>
-      <p workspace="0.04in"><term>Step 2:</term> Use <m>f'</m> to find critical points, where <m>f</m> increases or decreases, and local extrema.</p>
-      <p workspace="0.04in"><term>Step 3:</term> Use <m>f''</m> to find inflection points and where <m>f</m> is concave up or down.</p>
-      <p workspace="0.04in"><term>Step 4:</term> Identify any asymptotes and <m>x</m>- and <m>y</m>-intercepts.</p>
-      <p><term>Step 5:</term> Sketch the curve (using symmetry from Step 1 if applicable).</p>
+     
     </paragraphs>
     <p workspace="stretch"/>
   </page>
@@ -256,6 +255,16 @@
   <!-- PAGE 4 -->
   <page>
     <paragraphs xml:id="prob-symmetry-sketch-cont">
+
+       <p workspace="0.06in">
+        Before completing part c), let's recap the procedure for sketching <m>y = f(x)</m>:
+      </p>
+      <p workspace="0.04in"><term>Step 1:</term> Identify the domain of <m>f</m> and any symmetries the curve may have.</p>
+      <p workspace="0.04in"><term>Step 2:</term> Use <m>f'</m> to find critical points, where <m>f</m> increases or decreases, and local extrema.</p>
+      <p workspace="0.04in"><term>Step 3:</term> Use <m>f''</m> to find inflection points and where <m>f</m> is concave up or down.</p>
+      <p workspace="0.04in"><term>Step 4:</term> Identify any asymptotes and <m>x</m>- and <m>y</m>-intercepts.</p>
+      <p><term>Step 5:</term> Sketch the curve (using symmetry from Step 1 if applicable).</p>
+
       <p workspace="0.08in">
         <term>Problem 1c (cont.)</term>
       </p>
@@ -284,19 +293,19 @@
   <!-- PAGE 5 -->
   <page>
     <paragraphs xml:id="prob-symmetry-sketch-canvas">
-      <p workspace="0.06in">
+      <p>
         <term>Problem 1c (Sketching Grid &amp; Multiple Choice)</term>
       </p>
-      <p workspace="0.06in">
+      <p>
         Recall the previous results on <m>(0, \infty)</m>:
       </p>
       <ul>
-        <li workspace="0.04in">
+        <li>
           <p>
             <em>Shape:</em> Increasing on <m>(0, 3)</m>, decreasing on <m>(3, \infty)</m> (local max at <m>x = 3</m>); concave down on <m>(0, \sqrt{18})</m>, concave up on <m>(\sqrt{18}, \infty)</m> (inflection point at <m>x = \sqrt{18}</m>).
           </p>
         </li>
-        <li workspace="0.08in">
+        <li>
           <p>
             <em>Asymptotes &amp; Intercepts:</em> Vertical at <m>x = 0</m>, horizontal at <m>y = 0</m>; <m>x</m>-intercept at <m>x = \sqrt{3}</m>, no <m>y</m>-intercept.
           </p>
@@ -310,9 +319,9 @@
           </shortdescription>
           <latex-image>
             \begin{tikzpicture}[xscale=0.8, yscale=3.8]
-              \draw[-&gt;, gray!80] (-7.6,0) -- (7.6,0) node[right, black] {\small $x$};
+              \draw[-&gt;, gray!80] (-1.6,0) -- (7.6,0) node[right, black] {\small $x$};
               \draw[-&gt;, gray!80] (0,-0.45) -- (0,0.48) node[above, black] {\small $y$};
-              \foreach \x in {-7,-5,-4,-2,-1,1,2,4,5,7} \draw[gray!60] (\x,0.015) -- (\x,-0.015);
+              \foreach \x in {-1,1,2,4,5,7} \draw[gray!60] (\x,0.015) -- (\x,-0.015);
               \foreach \x in {-6,-3,3,6} \draw[gray] (\x,0.025) -- (\x,-0.025) node[below, black] {\scriptsize $\x$};
               \foreach \y in {-0.2,0.2} \draw[gray] (0.12,\y) -- (-0.12,\y) node[left, black] {\scriptsize $\y$};
               \node at (3,{2/9}) {$\bullet$};
@@ -322,7 +331,7 @@
         </image>
       </sidebyside>
 
-      <p workspace="0.08in">
+      <p>
         <term>Step 5:</term> Sketch the curve (using symmetry from Step 1 if applicable). Circle the correct graph below:
       </p>
 
@@ -425,27 +434,23 @@
         </image>
       </sidebyside>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 6 -->
   <page>
     <paragraphs xml:id="prob-even-derivative-is-odd">
-      <p workspace="0.06in">
-        <term>Problem 2</term>
+      <p workspace="2in">
+        <term>Problem 2:</term>  Suppose <m>f(x)</m> is an even, differentiable function for all real numbers. Show that its derivative <m>f'(x)</m> is an odd function.
+   
       </p>
-      <p workspace="1.5in">
-        Suppose <m>f(x)</m> is an even, differentiable function for all real numbers. Show that its derivative <m>f'(x)</m> is an odd function.
-      </p>
+     
     </paragraphs>
 
     <paragraphs xml:id="prob-even-odd-classification">
       <p workspace="0.06in">
-        <term>Problem 3 (Exercise)</term>
+        <term>Problem 3 (Exercise): </term> For each function below:
       </p>
-      <p workspace="0.06in">
-        For each function below:
-      </p>
+  
       <ol marker="(i)">
         <li workspace="0.04in">
           <p>Determine algebraically whether the function is <term>even</term>, <term>odd</term>, or <term>neither</term> by evaluating <m>f(-x)</m>.</p>
@@ -497,6 +502,5 @@
         </stack>
       </sidebyside>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 </handout>
