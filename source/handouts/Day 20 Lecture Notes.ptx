@@ -14,34 +14,32 @@
   <!-- PAGE 1 -->
   <page>
     <paragraphs xml:id="prob-graph-matching-warmup">
-      <p workspace="0.06in">
-        <term>Problem 1 (Warm-Up)</term>
+      <p workspace="0.01in">
+        <term>Problem 1 (Warm-Up):</term>  Suppose you want to sketch the graph of a function <m>f(x)</m>. Match each mathematical property on the left with its corresponding graphical feature on the right.
+    
       </p>
-      <p workspace="0.08in">
-        Suppose you want to sketch the graph of a function <m>f(x)</m>. Match each mathematical property on the left with its corresponding graphical feature on the right.
-      </p>
-
+    
       <sidebyside widths="55% 41%" margins="1% 1%" valign="top">
         <stack>
-          <p workspace="0.04in"><term>Mathematical Property</term></p>
+          <p workspace="0.01in"><term>Mathematical Property</term></p>
           <ol marker="1.">
-            <li workspace="0.04in"><p>Point(s) <m>(x, y)</m> where <m>y = f(x) = 0</m></p></li>
-            <li workspace="0.04in"><p>The point <m>(x, y)</m> where <m>x = 0</m> and <m>y = f(0)</m></p></li>
-            <li workspace="0.04in"><p>Sign of <m>f'(x)</m> on an interval</p></li>
-            <li workspace="0.04in"><p>Sign of <m>f''(x)</m> on an interval</p></li>
-            <li workspace="0.04in"><p><m>\displaystyle\lim_{x \to a^+} f(x) = \pm\infty</m> or <m>\displaystyle\lim_{x \to a^-} f(x) = \pm\infty</m></p></li>
+            <li workspace="0.01in"><p>Point(s) <m>(x, y)</m> where <m>y = f(x) = 0</m></p></li>
+            <li workspace="0.01in"><p>The point <m>(x, y)</m> where <m>x = 0</m> and <m>y = f(0)</m></p></li>
+            <li workspace="0.01in"><p>Sign of <m>f'(x)</m> on an interval</p></li>
+            <li workspace="0.01in"><p>Sign of <m>f''(x)</m> on an interval</p></li>
+            <li workspace="0.01n"><p><m>\displaystyle\lim_{x \to a^+} f(x) = \pm\infty</m> or <m>\displaystyle\lim_{x \to a^-} f(x) = \pm\infty</m></p></li>
             <li><p><m>\displaystyle\lim_{x \to \infty} f(x) = L</m> or <m>\displaystyle\lim_{x \to -\infty} f(x) = L</m></p></li>
           </ol>
         </stack>
 
         <stack>
-          <p workspace="0.04in"><term>Graphical Feature</term></p>
+          <p workspace="0.01in"><term>Graphical Feature</term></p>
           <ol marker="A.">
-            <li workspace="0.04in"><p>Concave Up / Concave Down</p></li>
-            <li workspace="0.04in"><p><m>y</m>-intercept</p></li>
-            <li workspace="0.04in"><p>Horizontal asymptote (<m>y = L</m>)</p></li>
-            <li workspace="0.04in"><p><m>x</m>-intercept(s) (root(s))</p></li>
-            <li workspace="0.04in"><p>Increasing / Decreasing</p></li>
+            <li workspace="0.01in"><p>Concave Up / Concave Down</p></li>
+            <li workspace="0.01in"><p><m>y</m>-intercept</p></li>
+            <li workspace="0.01in"><p>Horizontal asymptote (<m>y = L</m>)</p></li>
+            <li workspace="0.01in"><p><m>x</m>-intercept(s) (root(s))</p></li>
+            <li workspace="0.01in"><p>Increasing / Decreasing</p></li>
             <li><p>Vertical asymptote (<m>x = a</m>)</p></li>
           </ol>
         </stack>
@@ -49,19 +47,17 @@
     </paragraphs>
 
     <paragraphs xml:id="p-inflection-points-definition">
-      <p workspace="0.06in">
-        <term>Inflection Points</term>
-      </p>
-      <p workspace="0.08in">
+     
+      <p workspace="0.01in">
         Also, the <fillin characters="6"/> derivative allows us to locate <fillin characters="10"/> points<mdash/>the candidates for <fillin characters="6"/> extrema. We then classify each critical point as a local maximum, local minimum, or neither using the <fillin characters="26"/> Test.
       </p>
-      <p workspace="0.08in">
+      <p workspace="0.01in">
         Now, the <fillin characters="6"/> derivative allows us to locate candidates for <fillin characters="16"/> points.
       </p>
-      <p workspace="0.1in">
-        <term>Definition:</term> A point <m>\bigl(c, f(c)\bigr)</m> where the graph of <m>f(x)</m> has <fillin characters="24"/> and where <fillin characters="14"/> or <fillin characters="14"/> is a <em>point of inflection</em>.
+      <p workspace="0.01in">
+        <term>Definition:</term> A point <m>\bigl(c, f(c)\bigr)</m> where the graph of <m>f(x)</m> has <fillin characters="35"/> and where <fillin characters="30"/> is a <em>point of inflection</em>.
       </p>
-      <p workspace="0.06in">
+      <p workspace="0.01in">
         <term>Examples:</term>
       </p>
 
@@ -83,20 +79,17 @@
         </image>
       </sidebyside>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 2 -->
   <page>
     <paragraphs xml:id="prob-identify-features-graphs">
-      <p workspace="0.06in">
-        <term>Problem 2</term>
+      <p workspace="0.01in">
+        <term>Problem 2:</term> In the graphs below, identify the critical points and points of inflection (as well as the roots) if they exist.
+     
       </p>
-      <p workspace="0.1in">
-        In the graphs below, identify the critical points and points of inflection (as well as the roots) if they exist.
-      </p>
-
-      <sidebyside widths="44% 48%" margins="2% 2%" valign="top">
+    
+      <sidebyside widths="25% 28%" margins="2% 2%" valign="top">
         <image source="pictures/sec44pic7.png">
           <shortdescription>
             First curve-sketching graph for identifying roots, critical points, and points of inflection.
@@ -111,40 +104,39 @@
     </paragraphs>
 
     <paragraphs xml:id="p-finding-inflection-points-steps">
-      <p workspace="0.08in">
-        <term>Algebraic Steps for Finding Inflection Points</term>
-      </p>
-      <p workspace="0.1in">
+      
+      <p workspace="0.01in">
         While it can be helpful to start by identifying these features on a given graph, we usually want to describe them algebraically first, then use that knowledge to sketch a graph.
       </p>
-      <p workspace="0.12in">
+      <p workspace="0.01in">
+        <term>Algebraic Steps for Finding Inflection Points</term>
+      </p>
+      <p workspace="0.01in">
         By definition, a point <m>\bigl(c, f(c)\bigr)</m> where the graph of <m>f(x)</m> has a unique tangent line and where concavity changes is a <em>point of inflection</em>. Algebraically, to find the inflection points of a function, we follow these steps:
       </p>
       <p workspace="0.14in">
-        <term>Step 1:</term> Find all values <m>x = c</m> in the domain of <m>f</m> where <fillin characters="14"/> or <fillin characters="18"/>.
+        <term>Step 1:</term> Find all values <m>x = c</m> in the domain of <m>f</m> where <fillin characters="20"/> or <fillin characters="20"/>.
       </p>
       <p workspace="0.14in">
         <term>Step 2:</term> Construct a sign chart for <fillin characters="10"/> using these candidate points from Step 1.
       </p>
       <p workspace="0.14in">
-        <term>Step 3:</term> Identify points <m>x = c</m> where the sign of <fillin characters="18"/>.
+        <term>Step 3:</term> Identify points <m>x = c</m> where the sign of <fillin characters="30"/>.
       </p>
       <p>
-        <term>Step 4:</term> Confirm that either <m>f'(c)</m> <fillin characters="8"/> or the graph has a vertical tangent line at <m>x = c</m> (i.e., <m>f</m> is continuous at <m>c</m> and the limit of <m>f'(x)</m> as <m>x</m> approaches <m>c</m> is infinite).
+        <term>Step 4:</term> Confirm that either <m>f'(c)</m> <fillin characters="10"/> or the graph has a vertical tangent line at <m>x = c</m> (i.e., <m>f</m> is continuous at <m>c</m> and the limit of <m>f'(x)</m> as <m>x</m> approaches <m>c</m> is infinite).
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 3 -->
   <page>
     <paragraphs xml:id="prob-quintic-workthrough">
-      <p workspace="0.06in">
-        <term>Problem 3</term>
+      <p workspace="0.01in">
+        <term>Problem 3:</term> Let <m>\displaystyle f(x) = \frac{1}{72}x^5 + \frac{5}{72}x^4 + 2</m>.
+   
       </p>
-      <p workspace="0.08in">
-        Let <m>\displaystyle f(x) = \frac{1}{72}x^5 + \frac{5}{72}x^4 + 2</m>.
-      </p>
+      
       <ol marker="a)">
         <li>
           <p workspace="0.55in">What is the <m>y</m>-intercept of <m>f(x)</m>? Is it easy to find the <m>x</m>-intercept?</p>
@@ -153,24 +145,24 @@
           <p workspace="0.75in"><em>(Exercise)</em> What are the critical points of <m>f(x)</m>? On what intervals is <m>f(x)</m> increasing/decreasing? Identify any local extrema. Does it have any vertical or horizontal asymptotes?</p>
         </li>
         <li>
-          <p workspace="2.1in">On what intervals is <m>f(x)</m> concave up/down? Where are the inflection points?</p>
+          <p workspace="4in">On what intervals is <m>f(x)</m> concave up/down? Where are the inflection points?</p>
         </li>
         <li>
-          <p workspace="0.08in"><term>(Preview)</term> Make a rough sketch of <m>f(x)</m> on <m>(-6, 4)</m>.</p>
-          <sidebyside widths="64% 32%" margins="1% 1%" valign="top">
+          <p workspace="0.01in"><term>(Preview)</term> Make a rough sketch of <m>f(x)</m> on <m>(-6, 4)</m>.</p>
+          <sidebyside widths="50% 32%" margins="1% 1%" valign="top">
             <image source="pictures/sec44pic4.jpeg">
               <shortdescription>
                 Coordinate grid on the interval (-6, 4) for sketching the graph of f(x) = (1/72)x^5 + (5/72)x^4 + 2.
               </shortdescription>
             </image>
             <stack>
-              <p workspace="0.04in">Recall the previous results:</p>
+              <p workspace="0.01in">Recall the previous results:</p>
               <ul>
-                <li workspace="0.04in"><p><em>Increasing:</em> <m>(-\infty, -4) \cup (0, \infty)</m></p></li>
-                <li workspace="0.04in"><p><em>Decreasing:</em> <m>(-4, 0)</m></p></li>
-                <li workspace="0.04in"><p>Local max at <m>\displaystyle \left(-4, \frac{50}{9}\right)</m></p></li>
-                <li workspace="0.04in"><p>Local min at <m>(0, 2)</m></p></li>
-                <li workspace="0.04in"><p><em>Asymptotes:</em> None</p></li>
+                <li workspace="0.01in"><p><em>Increasing:</em> <m>(-\infty, -4) \cup (0, \infty)</m></p></li>
+                <li workspace="0.01in"><p><em>Decreasing:</em> <m>(-4, 0)</m></p></li>
+                <li workspace="0.01in"><p>Local max at <m>\displaystyle \left(-4, \frac{50}{9}\right)</m></p></li>
+                <li workspace="0.01in"><p>Local min at <m>(0, 2)</m></p></li>
+                <li workspace="0.01in"><p><em>Asymptotes:</em> None</p></li>
                 <li workspace="0.04in"><p>Concave up: <fillin characters="16"/></p></li>
                 <li workspace="0.04in"><p>Concave down: <fillin characters="16"/></p></li>
                 <li><p>Inflection Point(s): <fillin characters="16"/></p></li>
@@ -179,10 +171,9 @@
           </sidebyside>
         </li>
         <li>
-          <p workspace="0.55in">Can you determine how many roots <m>f(x)</m> has?</p>
+          <p workspace="0.01in">Can you determine how many roots <m>f(x)</m> has?</p>
         </li>
       </ol>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 </handout>
