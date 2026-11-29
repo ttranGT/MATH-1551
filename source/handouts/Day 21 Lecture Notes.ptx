@@ -86,7 +86,10 @@
             An <term>even function</term> <m>f(x)</m> satisfies the algebraic condition <m>f(-x) =</m> <fillin characters="15"/>.
           </p>
           <p>
-        Graphically, its graph is unchanged under reflection across <fillin characters="20"/>. That is, it is symmetric about <fillin characters="20"/>.
+        Graphically, its graph is unchanged under reflection across <fillin characters="20"/>.
+          </p>
+           <p>
+        That is, it is symmetric about <fillin characters="20"/>.
           </p>
         </li>
         <li workspace="0.18in">
@@ -94,7 +97,10 @@
             An <term>odd function</term> <m>f(x)</m> satisfies the algebraic condition <m>f(-x) =</m> <fillin characters="15"/>.
           </p>
           <p>
-        Graphically, its graph is unchanged after a <m>180^\circ</m> rotation about <fillin characters="20"/>. That is, it is symmetric about <fillin characters="20"/>.
+        Graphically, its graph is unchanged after a <m>180^\circ</m> rotation about <fillin characters="20"/>.
+          </p>
+          <p>
+        That is, it is symmetric about <fillin characters="20"/>.
           </p>
         </li>
       </ul>
@@ -121,9 +127,11 @@
             </latex-image>
           </image>
           <p workspace="1in"><term><fillin characters="10"/> Function:</term></p>
-          <p workspace="1in">Geometrically: Symmetric about <fillin characters="20"/>. </p>
+          <p workspace="1in">Geometrically: Symmetric about </p>
+             <p workspace="1in"> <m>\hspace{1in}</m> <fillin characters="20"/>. </p>
     
-          <p>Algebraically: Satisfies <m>f(-x) =</m> <fillin characters="6"/>. Indeed,</p>
+          <p>Algebraically: Satisfies </p>
+            <p>Algebraically: <m>f(-x) =</m> <fillin characters="6"/>. Indeed,</p>
         </stack>
 
         <stack>
@@ -147,8 +155,10 @@
             </latex-image>
           </image>
           <p workspace="1in"><term><fillin characters="6"/> Function:</term></p>
-          <p workspace="1in">Geometrically: Symmetric about <fillin characters="20"/>.</p>
-          <p>Algebraically: Satisfies <m>f(-x) =</m> <fillin characters="10"/>. Indeed, </p>
+          <p workspace="1in">Geometrically: Symmetric about </p>
+            <p workspace="1in"> <m>\hspace{1in}</m> <fillin characters="20"/>. </p>
+           <p>Algebraically: Satisfies </p>
+            <p>Algebraically: <m>f(-x) =</m> <fillin characters="6"/>. Indeed,</p>
         </stack>
       </sidebyside>
     </paragraphs>
@@ -227,7 +237,7 @@
       </p>
       <ul>
         <li workspace="0.04in"><p>A function's domain is <em><fillin characters="25"/> about <m>0</m></em> if <m>-x</m> is in the domain whenever <m>x</m> is.</p></li>
-        <li workspace="0.04in"><p>If the domain is <fillin characters="6"/> symmetric about <m>0</m> (e.g., <m>[0, \infty)</m> or <m>x \neq 2</m>), the function is <fillin characters="15"/>.</p></li>
+        <li workspace="0.04in"><p>If the domain is <fillin characters="6"/> symmetric about <m>0</m> (e.g., <m>[0, \infty)</m> or <m>x \neq 2</m>), the function is <fillin characters="60"/>.</p></li>
       </ul>
     </paragraphs>
 
@@ -241,7 +251,7 @@
           <p workspace="0.06in">What is the domain of <m>f(x)</m>? <fillin characters="18"/></p>
         </li>
         <li>
-          <p workspace="2in">Does <m>f(x)</m> have any useful symmetry?</p>
+          <p workspace="3in">Does <m>f(x)</m> have any useful symmetry?</p>
         </li>
         <li>
           <p workspace="0.01in">Now analyze the function on <fillin characters="12"/> and sketch that half of the graph, and then use symmetry to complete the rest.</p>
@@ -249,45 +259,42 @@
       </ol>
      
     </paragraphs>
-    <p workspace="stretch"/>
+
   </page>
 
   <!-- PAGE 4 -->
   <page>
     <paragraphs xml:id="prob-symmetry-sketch-cont">
-
-       <p workspace="0.06in">
-        Before completing part c), let's recap the procedure for sketching <m>y = f(x)</m>:
+<p workspace="0.08in">
+        <term>Curve Sketching Procedure:</term> Before completing part c), let's recap the procedure for sketching <m>y = f(x)</m>:
+    
       </p>
-      <p workspace="0.04in"><term>Step 1:</term> Identify the domain of <m>f</m> and any symmetries the curve may have.</p>
+       <p workspace="0.04in"><term>Step 1:</term> Identify the domain of <m>f</m> and any symmetries the curve may have.</p>
       <p workspace="0.04in"><term>Step 2:</term> Use <m>f'</m> to find critical points, where <m>f</m> increases or decreases, and local extrema.</p>
       <p workspace="0.04in"><term>Step 3:</term> Use <m>f''</m> to find inflection points and where <m>f</m> is concave up or down.</p>
       <p workspace="0.04in"><term>Step 4:</term> Identify any asymptotes and <m>x</m>- and <m>y</m>-intercepts.</p>
       <p><term>Step 5:</term> Sketch the curve (using symmetry from Step 1 if applicable).</p>
 
-      <p workspace="0.08in">
-        <term>Problem 1c (cont.)</term>
+      
+      <p workspace="0.01in">
+        <term>Problem 1c (cont.):</term> We'd like to get an accurate graph of <m>\displaystyle f(x) = \frac{x^2 - 3}{x^3}</m>.
       </p>
-      <p workspace="0.1in">
-        We'd like to get an accurate graph of <m>\displaystyle f(x) = \frac{x^2 - 3}{x^3}</m>.
-      </p>
-      <p workspace="0.15in">
+      <p workspace="0.01in">
         <term>c)</term> Now analyze the function on <em><m>(0, \infty)</m></em> and sketch that half of the graph, and then use symmetry to complete the rest.
       </p>
-      <p workspace="2.1in">
+      <p workspace="3in">
         <term>Step 2:</term> Use <m>f'</m> to find critical points, where <m>f</m> increases or decreases, and local extrema.
       </p>
-      <p workspace="2.1in">
+      <p workspace="3in">
         <term>Step 3:</term> Use <m>f''</m> to find inflection points and where <m>f</m> is concave up or down.
       </p>
-      <p workspace="1.7in">
+      <p workspace="3in">
         <term>Step 4:</term> Identify any asymptotes and <m>x</m>- and <m>y</m>-intercepts.
       </p>
       <p>
         <term>Step 5:</term> Sketch the curve on the next page (using symmetry from Step 1 if applicable).
       </p>
     </paragraphs>
-    <p workspace="stretch"/>
   </page>
 
   <!-- PAGE 5 -->
@@ -447,58 +454,58 @@
     </paragraphs>
 
     <paragraphs xml:id="prob-even-odd-classification">
-      <p workspace="0.06in">
+      <p>
         <term>Problem 3 (Exercise): </term> For each function below:
       </p>
   
       <ol marker="(i)">
-        <li workspace="0.04in">
+        <li>
           <p>Determine algebraically whether the function is <term>even</term>, <term>odd</term>, or <term>neither</term> by evaluating <m>f(-x)</m>.</p>
         </li>
-        <li workspace="0.08in">
+        <li>
           <p>Confirm your answer by using a Desmos demonstration by plotting <m>y = f(x)</m>, <m>y = -f(x)</m>, and <m>y = f(-x)</m>:</p>
           <ul>
-            <li workspace="0.03in"><p>If <m>f(-x)</m> overlaps <m>f(x)</m>, the function is <term>even</term>.</p></li>
-            <li workspace="0.03in"><p>If <m>f(-x)</m> overlaps <m>-f(x)</m>, the function is <term>odd</term>.</p></li>
+            <li workspace="0.01in"><p>If <m>f(-x)</m> overlaps <m>f(x)</m>, the function is <term>even</term>.</p></li>
+            <li workspace="0.01in"><p>If <m>f(-x)</m> overlaps <m>-f(x)</m>, the function is <term>odd</term>.</p></li>
             <li><p>If <m>f(-x)</m> overlaps neither curve, the function is <term>neither</term>.</p></li>
           </ul>
         </li>
       </ol>
 
-      <p workspace="0.06in"><term>Part I: Foundational Parent Functions</term></p>
+      <p><term>Part I: Foundational Parent Functions</term></p>
       <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
         <stack>
-          <p workspace="0.28in"><term>a)</term> <m>f(x) = x^2</m></p>
-          <p workspace="0.28in"><term>b)</term> <m>f(x) = x^3</m></p>
-          <p workspace="0.28in"><term>c)</term> <m>f(x) = |x|</m></p>
-          <p workspace="0.28in"><term>d)</term> <m>f(x) = \sqrt[3]{x}</m></p>
+          <p workspace="0.028in"><term>a)</term> <m>f(x) = x^2</m></p>
+          <p workspace="0.028in"><term>b)</term> <m>f(x) = x^3</m></p>
+          <p workspace="0.028in"><term>c)</term> <m>f(x) = |x|</m></p>
+          <p workspace="0.028in"><term>d)</term> <m>f(x) = \sqrt[3]{x}</m></p>
         </stack>
         <stack>
-          <p workspace="0.28in"><term>e)</term> <m>f(x) = \sin(x)</m></p>
-          <p workspace="0.28in"><term>f)</term> <m>f(x) = \cos(x)</m></p>
-          <p workspace="0.28in"><term>g)</term> <m>f(x) = e^x</m></p>
-          <p workspace="0.28in"><term>h)</term> <m>f(x) = \ln(x)</m></p>
+          <p workspace="0.028in"><term>e)</term> <m>f(x) = \sin(x)</m></p>
+          <p workspace="0.028in"><term>f)</term> <m>f(x) = \cos(x)</m></p>
+          <p workspace="0.028in"><term>g)</term> <m>f(x) = e^x</m></p>
+          <p workspace="0.028in"><term>h)</term> <m>f(x) = \ln(x)</m></p>
         </stack>
       </sidebyside>
 
-      <p workspace="0.06in"><term>Part II: Algebraic Combinations</term></p>
+      <p><term>Part II: Algebraic Combinations</term></p>
       <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
         <stack>
-          <p workspace="0.32in"><term>i)</term> <m>f(x) = x^2 - 1</m></p>
-          <p workspace="0.32in"><term>j)</term> <m>f(x) = 3x^3 - 3x</m></p>
-          <p workspace="0.32in"><term>k)</term> <m>f(x) = x^4 + x^5</m></p>
-          <p workspace="0.32in"><term>l)</term> <m>f(x) = x|x|</m></p>
-          <p workspace="0.32in"><term>m)</term> <m>f(x) = x^{2/3}</m></p>
-          <p workspace="0.32in"><term>n)</term> <m>f(x) = e^x + e^{-x}</m></p>
-          <p workspace="0.32in"><term>o)</term> <m>f(x) = \ln(x^2 + 1)</m></p>
+          <p workspace="0.032in"><term>i)</term> <m>f(x) = x^2 - 1</m></p>
+          <p workspace="0.032in"><term>j)</term> <m>f(x) = 3x^3 - 3x</m></p>
+          <p workspace="0.032in"><term>k)</term> <m>f(x) = x^4 + x^5</m></p>
+          <p workspace="0.032in"><term>l)</term> <m>f(x) = x|x|</m></p>
+          <p workspace="0.032in"><term>m)</term> <m>f(x) = x^{2/3}</m></p>
+          <p workspace="0.032in"><term>n)</term> <m>f(x) = e^x + e^{-x}</m></p>
+          <p workspace="0.032in"><term>o)</term> <m>f(x) = \ln(x^2 + 1)</m></p>
         </stack>
         <stack>
-          <p workspace="0.32in"><term>p)</term> <m>\displaystyle f(x) = \ln\left(\frac{1+x}{1-x}\right)</m></p>
-          <p workspace="0.32in"><term>q)</term> <m>f(x) = \tan(x)</m></p>
-          <p workspace="0.32in"><term>r)</term> <m>f(x) = \sin(x) + 1</m></p>
-          <p workspace="0.32in"><term>s)</term> <m>f(x) = x^2 \sin(x)</m></p>
-          <p workspace="0.32in"><term>t)</term> <m>\displaystyle f(x) = \frac{2\sqrt[5]{x}}{\cos(x)}</m></p>
-          <p workspace="0.32in"><term>u)</term> <m>\displaystyle f(x) = \frac{\cos(x) + \pi}{x^{2/3} + x^6}</m></p>
+          <p workspace="0.032in"><term>p)</term> <m>\displaystyle f(x) = \ln\left(\frac{1+x}{1-x}\right)</m></p>
+          <p workspace="0.032in"><term>q)</term> <m>f(x) = \tan(x)</m></p>
+          <p workspace="0.032in"><term>r)</term> <m>f(x) = \sin(x) + 1</m></p>
+          <p workspace="0.032in"><term>s)</term> <m>f(x) = x^2 \sin(x)</m></p>
+          <p workspace="0.032in"><term>t)</term> <m>\displaystyle f(x) = \frac{2\sqrt[5]{x}}{\cos(x)}</m></p>
+          <p workspace="0.032in"><term>u)</term> <m>\displaystyle f(x) = \frac{\cos(x) + \pi}{x^{2/3} + x^6}</m></p>
         </stack>
       </sidebyside>
     </paragraphs>
