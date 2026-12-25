@@ -1549,6 +1549,609 @@ var ptx_lunr_docs = [
   "body": "Makeup Final Exam: "
 },
 {
+  "id": "tentative-course-schedule-sp27",
+  "level": "1",
+  "url": "tentative-course-schedule-sp27.html",
+  "type": "Subsection",
+  "number": "",
+  "title": "Tentative Course Schedule and Assessments",
+  "body": " Tentative Course Schedule and Assessments  Please use this as an approximate class schedule; section coverage may change depending on the flow of the course. Review days\/topics may be changed or cancelled in the event of campus closures.   Week 1: Jan. 11 – 16   Important Dates: Monday, Jan. 11 (First day of classes); Saturday, Jan. 16 (Last day to make schedule changes)  Sections: Course Policies; Sections 1.1, 1.2, and 2.1  Topics: Syllabus and Canvas Course Page (5–10 mins); Functions and Graphs; Rates of Change, Tangent and Secant Lines  Friday Studio: WS 1 – Participation Quiz  Assessments Due: Canvas Precalculus\/Algebra Assessment Quiz due on Wednesday, Jan. 13, at 11:59 pm (under the Quizzes tab on the Canvas homepage)     Week 2: Jan. 18 – 22    Important Dates: Monday, Jan. 18 (Martin Luther King Jr. Day – No classes); Tuesday, Jan. 19 (Payment Deadline at 4:00 pm ET)  Sections: Section 2.2  Topics: Limit of a Function (50 minutes)  Friday Studio: WS 2 – Participation Quiz  Assessments Due: WW 1.1, 1.2, and 2.1 due Wednesday at 11:59 pm (ET)     Week 3: Jan. 25 – 29   Sections: Sections 2.4, 2.6a, 2.6b, and the Sandwich Theorem (Part I)  Topics: One-Sided and Infinite Limits; Limits and Horizontal\/Vertical Asymptotes and the Sandwich Theorem (Part I)  Friday Studio: WS 3 – Participation Quiz  Assessments Due: WW 2.2 due Tuesday at 11:59 pm (ET)     Week 4: Feb. 1 – 5   Sections: Section 2.5a and the Sandwich Theorem (Part II); Section 2.5b  Topics: Continuity and the Sandwich Theorem (Part II); Discontinuity and Intermediate Value Theorem  Friday Studio: WS 4 – Participation Quiz  Assessments Due: WW 2.4 and 2.6 due Tuesday at 11:59 pm (ET)     Week 5: Feb. 8 – 12   Sections: Sections 3.1 and 3.2a; Exam 1 Q&A Review (in lecture; students are expected to bring their own questions)  Topics: The Derivative at a Point and the Derivative as a Function (Part I)  Friday Studio: No Studio – Practice Exercises for Sections 3.1 and 3.2a  Assessments Due & Exams: WW 2.5 due Tuesday at 11:59 pm (ET); Common Exam 1 on Friday, Feb. 12 (Sections 1.1, 1.2, 2.1, 2.2, 2.4, 2.6, and 2.5) at 5:00 pm (locations announced on Canvas); Common Exam 1 Makeup at 11:00 am Tuesday, Feb. 16     Week 6: Feb. 15 – 19   Important Dates: Tuesday, Feb. 16 (Common Exam 1 Makeup)  Sections: Sections 3.2b, 3.3a, and 3.6  Topics: The Derivative as a Function (Part II); Differentiation Rules (Part II), the Chain Rule, and the Product Rule  Friday Studio: WS 5 – Participation Quiz  Assessments Due: WW 3.1 due Tuesday at 11:59 pm (ET)     Week 7: Feb. 22 – 26   Sections: Sections 3.3b, 4.1a, and 4.3; Sections 4.4a, 4.1b, and 4.6a  Topics: The Quotient Rule and Extreme Values of Function (Part I); Extreme Values of Function (Part II) and Optimization (Part I)  Friday Studio: WS 6 – Participation Quiz  Assessments Due: WW 3.2, 3.3a, and 3.6 due Tuesday at 11:59 pm (ET)     Week 8: Mar. 1 – 5    Sections: Sections 4.6b and 3.11  Topics: Optimization (Part II); Linearization  Friday Studio: WS 7 – Participation Quiz  Assessments Due: WW 3.3b, 4.1, and 4.3 due Tuesday at 11:59 pm (ET)     Week 9: Mar. 8 – 12   Important Dates: Mar. 8 – 12 (Spring Break – No Classes)     Week 10: Mar. 15 – 19   Sections: Sections 4.7 and 3.4a; Exam 2 Q&A Review (in lecture; students are expected to bring their own questions)  Topics: Newton's Method and the Derivative as a Rate of Change (Part I)  Friday Studio: No Studio – Practice Exercises for Sections 4.7 and 3.4a  Assessments Due & Exams: WW 4.6 and 3.11 due Tuesday at 11:59 pm (ET); Common Exam 2 on Friday, Mar. 19 (Sections 3.1, 3.2, 3.3a, 3.3b, 3.6, 4.1, 4.3, 4.4a, 4.6, and 3.11) at 5:00 pm (locations announced on Canvas); Common Exam 2 Makeup at 11:00 am Tuesday, Mar. 23     Week 11: Mar. 22 – 26   Important Dates: Tuesday, Mar. 23 (Common Exam 2 Makeup); Withdrawal Deadline at 11:59 pm (listed in source as Wednesday, Mar. 23)  Sections: Sections 1.3, 3.4b, 3.5, and 3.7  Topics: Derivatives of Trigonometric Functions and the Derivative as a Rate of Change (Part II); Implicit Differentiation and the Derivatives of Log Functions  Friday Studio: WS 8 – Participation Quiz  Assessments Due: WW 4.7 due Tuesday at 11:59 pm (ET)     Week 12: Mar. 29 – Apr. 2   Sections: Sections 3.10a, 3.10b, and 3.8a  Topics: Related Rates (Part I); Related Rates (Part II) and Logarithmic Differentiation (Part I)  Friday Studio: WS 9 – Participation Quiz  Assessments Due: WW 1.3, 3.4, 3.5, and 3.7 due Tuesday at 11:59 pm (ET)     Week 13: Apr. 5 – 9   Sections: Sections 1.6, 3.8b, 3.9, and 4.4b  Topics: Logarithmic Differentiation (Part II) and Derivatives of Inverse Trigonometric Functions; Curve Sketching (Part I)  Friday Studio: WS 10 – Participation Quiz; No Studio – Practice Exercises for Section 4.4b (Part I)  Assessments Due: WW 3.10 due Tuesday at 11:59 pm (ET)     Week 14: Apr. 12 – 16   Sections: Sections 4.4b and 4.2a; Exam 3 Q&A Review (in lecture; students are expected to bring their own questions)  Topics: Curve Sketching (Part II) and Rolle's Theorem  Friday Studio: No Studio – Practice Problems for Sections 4.4b (Part II) and 4.2a  Assessments Due & Exams: WW 1.6, 3.8, 3.9, and 4.4 due Tuesday at 11:59 pm (ET); Common Exam 3 on Friday, Apr. 16 (Sections 3.11, 4.7, 1.3, 3.4, 3.5, 3.7, 3.10, 1.6, 3.8, 3.9, and 4.4b Part I) at 5:00 pm (locations announced on Canvas); Common Exam 3 Makeup at 11:00 am Tuesday, Apr. 20     Week 15: Apr. 19 – 23   Important Dates: Tuesday, Apr. 20 (Common Exam 3 Makeup)  Sections: Sections 4.2b and 4.8  Topics: Mean Value Theorem; Antiderivatives  Friday Studio: WS 11 – Participation Quiz  Assessments Due: WW 4.2 and 4.8 due Monday, Apr. 26, at 11:59 pm (ET)     Week 16: Apr. 26 – 27   Important Dates: Monday, Apr. 26 (Final Instructional Day)  Sections: Final Exam Q&A Review (in lecture; students are expected to bring their own questions)  Final Exam: Thursday, Apr. 29, from 6:00 pm to 8:50 pm, with location TBD  Makeup Final Exam: Friday, May 7 (during the conflict period); time and location TBD    "
+},
+{
+  "id": "sp27-schedule-week-1-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-1-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Important Dates: "
+},
+{
+  "id": "sp27-schedule-week-1-2-2-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-1-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections: "
+},
+{
+  "id": "sp27-schedule-week-1-2-3-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-1-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Topics: "
+},
+{
+  "id": "sp27-schedule-week-1-2-4-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-1-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Friday Studio: "
+},
+{
+  "id": "sp27-schedule-week-1-2-5-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-1-2-5-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Assessments Due: "
+},
+{
+  "id": "sp27-schedule-week-2-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-2-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Important Dates: "
+},
+{
+  "id": "sp27-schedule-week-2-2-2-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-2-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections: "
+},
+{
+  "id": "sp27-schedule-week-2-2-3-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-2-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Topics: "
+},
+{
+  "id": "sp27-schedule-week-2-2-4-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-2-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Friday Studio: "
+},
+{
+  "id": "sp27-schedule-week-2-2-5-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-2-2-5-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Assessments Due: "
+},
+{
+  "id": "sp27-schedule-week-3-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-3-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections: "
+},
+{
+  "id": "sp27-schedule-week-3-2-2-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-3-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Topics: "
+},
+{
+  "id": "sp27-schedule-week-3-2-3-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-3-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Friday Studio: "
+},
+{
+  "id": "sp27-schedule-week-3-2-4-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-3-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Assessments Due: "
+},
+{
+  "id": "sp27-schedule-week-4-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-4-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections: "
+},
+{
+  "id": "sp27-schedule-week-4-2-2-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-4-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Topics: "
+},
+{
+  "id": "sp27-schedule-week-4-2-3-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-4-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Friday Studio: "
+},
+{
+  "id": "sp27-schedule-week-4-2-4-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-4-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Assessments Due: "
+},
+{
+  "id": "sp27-schedule-week-5-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-5-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections: "
+},
+{
+  "id": "sp27-schedule-week-5-2-2-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-5-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Topics: "
+},
+{
+  "id": "sp27-schedule-week-5-2-3-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-5-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Friday Studio: "
+},
+{
+  "id": "sp27-schedule-week-5-2-4-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-5-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Assessments Due & Exams: "
+},
+{
+  "id": "sp27-schedule-week-6-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-6-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Important Dates: "
+},
+{
+  "id": "sp27-schedule-week-6-2-2-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-6-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections: "
+},
+{
+  "id": "sp27-schedule-week-6-2-3-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-6-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Topics: "
+},
+{
+  "id": "sp27-schedule-week-6-2-4-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-6-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Friday Studio: "
+},
+{
+  "id": "sp27-schedule-week-6-2-5-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-6-2-5-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Assessments Due: "
+},
+{
+  "id": "sp27-schedule-week-7-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-7-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections: "
+},
+{
+  "id": "sp27-schedule-week-7-2-2-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-7-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Topics: "
+},
+{
+  "id": "sp27-schedule-week-7-2-3-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-7-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Friday Studio: "
+},
+{
+  "id": "sp27-schedule-week-7-2-4-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-7-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Assessments Due: "
+},
+{
+  "id": "sp27-schedule-week-8-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-8-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections: "
+},
+{
+  "id": "sp27-schedule-week-8-2-2-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-8-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Topics: "
+},
+{
+  "id": "sp27-schedule-week-8-2-3-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-8-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Friday Studio: "
+},
+{
+  "id": "sp27-schedule-week-8-2-4-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-8-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Assessments Due: "
+},
+{
+  "id": "sp27-schedule-week-9-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-9-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Important Dates: "
+},
+{
+  "id": "sp27-schedule-week-10-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-10-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections: "
+},
+{
+  "id": "sp27-schedule-week-10-2-2-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-10-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Topics: "
+},
+{
+  "id": "sp27-schedule-week-10-2-3-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-10-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Friday Studio: "
+},
+{
+  "id": "sp27-schedule-week-10-2-4-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-10-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Assessments Due & Exams: "
+},
+{
+  "id": "sp27-schedule-week-11-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-11-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Important Dates: "
+},
+{
+  "id": "sp27-schedule-week-11-2-2-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-11-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections: "
+},
+{
+  "id": "sp27-schedule-week-11-2-3-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-11-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Topics: "
+},
+{
+  "id": "sp27-schedule-week-11-2-4-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-11-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Friday Studio: "
+},
+{
+  "id": "sp27-schedule-week-11-2-5-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-11-2-5-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Assessments Due: "
+},
+{
+  "id": "sp27-schedule-week-12-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-12-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections: "
+},
+{
+  "id": "sp27-schedule-week-12-2-2-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-12-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Topics: "
+},
+{
+  "id": "sp27-schedule-week-12-2-3-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-12-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Friday Studio: "
+},
+{
+  "id": "sp27-schedule-week-12-2-4-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-12-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Assessments Due: "
+},
+{
+  "id": "sp27-schedule-week-13-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-13-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections: "
+},
+{
+  "id": "sp27-schedule-week-13-2-2-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-13-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Topics: "
+},
+{
+  "id": "sp27-schedule-week-13-2-3-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-13-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Friday Studio: "
+},
+{
+  "id": "sp27-schedule-week-13-2-4-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-13-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Assessments Due: "
+},
+{
+  "id": "sp27-schedule-week-14-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-14-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections: "
+},
+{
+  "id": "sp27-schedule-week-14-2-2-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-14-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Topics: "
+},
+{
+  "id": "sp27-schedule-week-14-2-3-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-14-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Friday Studio: "
+},
+{
+  "id": "sp27-schedule-week-14-2-4-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-14-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Assessments Due & Exams: "
+},
+{
+  "id": "sp27-schedule-week-15-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-15-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Important Dates: "
+},
+{
+  "id": "sp27-schedule-week-15-2-2-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-15-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections: "
+},
+{
+  "id": "sp27-schedule-week-15-2-3-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-15-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Topics: "
+},
+{
+  "id": "sp27-schedule-week-15-2-4-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-15-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Friday Studio: "
+},
+{
+  "id": "sp27-schedule-week-15-2-5-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-15-2-5-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Assessments Due: "
+},
+{
+  "id": "sp27-schedule-week-16-2-1-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-16-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Important Dates: "
+},
+{
+  "id": "sp27-schedule-week-16-2-2-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-16-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections: "
+},
+{
+  "id": "sp27-schedule-week-16-2-3-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-16-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Final Exam: "
+},
+{
+  "id": "sp27-schedule-week-16-2-4-1",
+  "level": "2",
+  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-16-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Makeup Final Exam: "
+},
+{
   "id": "ws-1",
   "level": "1",
   "url": "ws-1.html",
