@@ -106,7 +106,7 @@
       </ol>
       <figure>
         <caption>Transformations of <m>f(x) = \frac{1}{x}</m></caption>
-        <image source="WS1.PNG" width="40%">
+        <image source="pictures/WS1.PNG" width="40%">
           <shortdescription>Graphs of three rational functions representing transformations of 1/x.</shortdescription>
         </image>
       </figure>
@@ -129,7 +129,7 @@
           </ol>
           <p><em>Answer:</em></p>
         </stack>
-        <image source="fa24quiz1pic1.png">
+        <image source="pictures/fa24quiz1pic1.png">
           <shortdescription>Graph of a cubic function f(x) used to compare tangent and secant slopes.</shortdescription>
         </image>
       </sidebyside>
