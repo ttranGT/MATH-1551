@@ -1549,18 +1549,432 @@ var ptx_lunr_docs = [
   "body": "Makeup Final Exam: "
 },
 {
-  "id": "tentative-course-schedule-sp27",
+  "id": "sp27-syllabus-spring-2027",
   "level": "1",
-  "url": "tentative-course-schedule-sp27.html",
-  "type": "Subsection",
+  "url": "sp27-syllabus-spring-2027.html",
+  "type": "Section",
   "number": "",
-  "title": "Tentative Course Schedule and Assessments",
-  "body": " Tentative Course Schedule and Assessments  Please use this as an approximate class schedule; section coverage may change depending on the flow of the course. Review days\/topics may be changed or cancelled in the event of campus closures.   Week 1: Jan. 11 – 16   Important Dates: Monday, Jan. 11 (First day of classes); Saturday, Jan. 16 (Last day to make schedule changes)  Sections: Course Policies; Sections 1.1, 1.2, and 2.1  Topics: Syllabus and Canvas Course Page (5–10 mins); Functions and Graphs; Rates of Change, Tangent and Secant Lines  Friday Studio: WS 1 – Participation Quiz  Assessments Due: Canvas Precalculus\/Algebra Assessment Quiz due on Wednesday, Jan. 13, at 11:59 pm (under the Quizzes tab on the Canvas homepage)     Week 2: Jan. 18 – 22    Important Dates: Monday, Jan. 18 (Martin Luther King Jr. Day – No classes); Tuesday, Jan. 19 (Payment Deadline at 4:00 pm ET)  Sections: Section 2.2  Topics: Limit of a Function (50 minutes)  Friday Studio: WS 2 – Participation Quiz  Assessments Due: WW 1.1, 1.2, and 2.1 due Wednesday at 11:59 pm (ET)     Week 3: Jan. 25 – 29   Sections: Sections 2.4, 2.6a, 2.6b, and the Sandwich Theorem (Part I)  Topics: One-Sided and Infinite Limits; Limits and Horizontal\/Vertical Asymptotes and the Sandwich Theorem (Part I)  Friday Studio: WS 3 – Participation Quiz  Assessments Due: WW 2.2 due Tuesday at 11:59 pm (ET)     Week 4: Feb. 1 – 5   Sections: Section 2.5a and the Sandwich Theorem (Part II); Section 2.5b  Topics: Continuity and the Sandwich Theorem (Part II); Discontinuity and Intermediate Value Theorem  Friday Studio: WS 4 – Participation Quiz  Assessments Due: WW 2.4 and 2.6 due Tuesday at 11:59 pm (ET)     Week 5: Feb. 8 – 12   Sections: Sections 3.1 and 3.2a; Exam 1 Q&A Review (in lecture; students are expected to bring their own questions)  Topics: The Derivative at a Point and the Derivative as a Function (Part I)  Friday Studio: No Studio – Practice Exercises for Sections 3.1 and 3.2a  Assessments Due & Exams: WW 2.5 due Tuesday at 11:59 pm (ET); Common Exam 1 on Friday, Feb. 12 (Sections 1.1, 1.2, 2.1, 2.2, 2.4, 2.6, and 2.5) at 5:00 pm (locations announced on Canvas); Common Exam 1 Makeup at 11:00 am Tuesday, Feb. 16     Week 6: Feb. 15 – 19   Important Dates: Tuesday, Feb. 16 (Common Exam 1 Makeup)  Sections: Sections 3.2b, 3.3a, and 3.6  Topics: The Derivative as a Function (Part II); Differentiation Rules (Part II), the Chain Rule, and the Product Rule  Friday Studio: WS 5 – Participation Quiz  Assessments Due: WW 3.1 due Tuesday at 11:59 pm (ET)     Week 7: Feb. 22 – 26   Sections: Sections 3.3b, 4.1a, and 4.3; Sections 4.4a, 4.1b, and 4.6a  Topics: The Quotient Rule and Extreme Values of Function (Part I); Extreme Values of Function (Part II) and Optimization (Part I)  Friday Studio: WS 6 – Participation Quiz  Assessments Due: WW 3.2, 3.3a, and 3.6 due Tuesday at 11:59 pm (ET)     Week 8: Mar. 1 – 5    Sections: Sections 4.6b and 3.11  Topics: Optimization (Part II); Linearization  Friday Studio: WS 7 – Participation Quiz  Assessments Due: WW 3.3b, 4.1, and 4.3 due Tuesday at 11:59 pm (ET)     Week 9: Mar. 8 – 12   Important Dates: Mar. 8 – 12 (Spring Break – No Classes)     Week 10: Mar. 15 – 19   Sections: Sections 4.7 and 3.4a; Exam 2 Q&A Review (in lecture; students are expected to bring their own questions)  Topics: Newton's Method and the Derivative as a Rate of Change (Part I)  Friday Studio: No Studio – Practice Exercises for Sections 4.7 and 3.4a  Assessments Due & Exams: WW 4.6 and 3.11 due Tuesday at 11:59 pm (ET); Common Exam 2 on Friday, Mar. 19 (Sections 3.1, 3.2, 3.3a, 3.3b, 3.6, 4.1, 4.3, 4.4a, 4.6, and 3.11) at 5:00 pm (locations announced on Canvas); Common Exam 2 Makeup at 11:00 am Tuesday, Mar. 23     Week 11: Mar. 22 – 26   Important Dates: Tuesday, Mar. 23 (Common Exam 2 Makeup); Withdrawal Deadline at 11:59 pm (listed in source as Wednesday, Mar. 23)  Sections: Sections 1.3, 3.4b, 3.5, and 3.7  Topics: Derivatives of Trigonometric Functions and the Derivative as a Rate of Change (Part II); Implicit Differentiation and the Derivatives of Log Functions  Friday Studio: WS 8 – Participation Quiz  Assessments Due: WW 4.7 due Tuesday at 11:59 pm (ET)     Week 12: Mar. 29 – Apr. 2   Sections: Sections 3.10a, 3.10b, and 3.8a  Topics: Related Rates (Part I); Related Rates (Part II) and Logarithmic Differentiation (Part I)  Friday Studio: WS 9 – Participation Quiz  Assessments Due: WW 1.3, 3.4, 3.5, and 3.7 due Tuesday at 11:59 pm (ET)     Week 13: Apr. 5 – 9   Sections: Sections 1.6, 3.8b, 3.9, and 4.4b  Topics: Logarithmic Differentiation (Part II) and Derivatives of Inverse Trigonometric Functions; Curve Sketching (Part I)  Friday Studio: WS 10 – Participation Quiz; No Studio – Practice Exercises for Section 4.4b (Part I)  Assessments Due: WW 3.10 due Tuesday at 11:59 pm (ET)     Week 14: Apr. 12 – 16   Sections: Sections 4.4b and 4.2a; Exam 3 Q&A Review (in lecture; students are expected to bring their own questions)  Topics: Curve Sketching (Part II) and Rolle's Theorem  Friday Studio: No Studio – Practice Problems for Sections 4.4b (Part II) and 4.2a  Assessments Due & Exams: WW 1.6, 3.8, 3.9, and 4.4 due Tuesday at 11:59 pm (ET); Common Exam 3 on Friday, Apr. 16 (Sections 3.11, 4.7, 1.3, 3.4, 3.5, 3.7, 3.10, 1.6, 3.8, 3.9, and 4.4b Part I) at 5:00 pm (locations announced on Canvas); Common Exam 3 Makeup at 11:00 am Tuesday, Apr. 20     Week 15: Apr. 19 – 23   Important Dates: Tuesday, Apr. 20 (Common Exam 3 Makeup)  Sections: Sections 4.2b and 4.8  Topics: Mean Value Theorem; Antiderivatives  Friday Studio: WS 11 – Participation Quiz  Assessments Due: WW 4.2 and 4.8 due Monday, Apr. 26, at 11:59 pm (ET)     Week 16: Apr. 26 – 27   Important Dates: Monday, Apr. 26 (Final Instructional Day)  Sections: Final Exam Q&A Review (in lecture; students are expected to bring their own questions)  Final Exam: Thursday, Apr. 29, from 6:00 pm to 8:50 pm, with location TBD  Makeup Final Exam: Friday, May 7 (during the conflict period); time and location TBD    "
+  "title": "MATH 1551 Syllabus: Differential Calculus (Spring 2027)",
+  "body": " MATH 1551 Syllabus: Differential Calculus (Spring 2027)    Course: MATH 1551, Differential Calculus, Section G, 2 Credits   Term: Spring 2027   Instructor: Yanli Hao   Email:  yhao98@gatech.edu     General Course Information   Description  Differential calculus including applications and the underlying theory of limits for functions and sequences.    Course Learning Outcomes   Make sense of mathematical expressions and graphs involving functions and their derivatives.  Compute mathematical quantities using differential calculus and interpret their meaning.  Analyze mathematical statements and expressions.  Write and communicate your mathematical reasoning effectively.  Apply calculus concepts to solve real-world problems such as optimization and related rates problems.     Required Course Materials  Thomas, Calculus: Early Transcendentals , 15th ed. We will discuss topics in chapters 1 to 4. This particular textbook is the one we will follow, but it is not required that you have a copy. Any calculus textbook will be a good reference.     Grading Policy   Letter Grade Scale  Letter grades will be determined based on the following intervals. You will be guaranteed a minimum of the following scale:   A: 90% and above  B: 80% to less than 90%  C: 70% to less than 80%  D: 60% to less than 70%  F: below 60%   Students should not expect any changes to these intervals, and changes (if any) to these intervals will only be made after the final exam. Percentage grades are not necessarily rounded to the nearest integer before conversion to letter grades. For example, 89.999% is converted to a B, 79.9999% is converted to a C, and so on.  If any changes to the grade cutoffs are made, they will be in your favor (i.e., the cutoff for an A may be lowered to an 89.5, but will not be raised above 90), and will not be announced per course policy. Such changes will apply to all students uniformly. Individual grade bumps will not be considered under any circumstances please do not submit such requests to your instructor or the coordinator.    Final Average Calculation Options  Your final average will be computed using whichever of the following two options gives you the higher grade.   Option 1 Assignments:    Attendance and Midterm Surveys: 3%  WeBWork: 10%  Studio Participation Quizzes: 5%  Best Two Midterms: 40%  Lowest Midterm: 20%  Final Exam: 22%    Option 2 Assignments:    Attendance and Midterm Surveys: 3%  WeBWork: 10%  Studio Participation Quizzes: 5%  Best Two Midterms: 40%  Lowest Midterm: 0%  Final Exam: 42%    Please note: If a student is found responsible for academic misconduct and assigned a grade of 0 on an assessment per the Office of Student Integrity, that 0 must count toward the final average and cannot be dropped. In other words, students who are found responsible for academic misconduct and assigned a 0 on a midterm exam cannot use Option 2.    Description of Graded Components     WeBWork Homework (10%): There are 174 homework points available this semester; earning 157 (90%) will result in 100% credit for the homework portion of the course grade. Students can earn up to 105% as their final homework score (by earning at least 165 points).     Studio Participation Quiz (5%): These 5-minute quizzes are administered during studios. Students are allowed to miss up to three studios, regardless of the reason, including any quizzes given during those sessions. In other words, the three lowest quiz scores will be dropped. If students have extenuating circumstances that require additional absences beyond this buffer, please reach out individually to your instructor or the course coordinator.     Exams: We will have three 75-minute exams during the term, which will all take place on select Fridays during the common exam time at 5:00 pm. Students will receive more information about testing locations closer to exam time; please be advised that most exams will not be in the normal classroom. The exams will include both multiple-choice and free-response problems. To prepare for exams, students are expected to thoroughly review course materials, including lecture notes, WeBWork solutions, quiz solutions, and practice problems from non-studio weeks and studio worksheets, both with available answer keys and hints, before working through problems from past exams.     Final Exam: The final exam will cover all course material and will consist mostly of multiple-choice questions, along with a few free-response problems.    Students must be physically present on the Georgia Tech campus to take all quizzes, midterm exams, and the final exam; no virtual exams will be given.  No books, notes, calculators, cell phones, or other aids or electronic devices are allowed during quizzes, exams, or any other proctored assessment, unless students have accommodations allowing a basic four-function calculator and\/or a formula sheet, approved by the course instructor or the course coordinator.     Course Policies   Attendance and Participation  When signing up for MATH 1551, you signed up for a specific lecture and studio. You must attend the lecture section you signed up for, as the rooms are at capacity. Lecture attendance is mandatory, as we have observed a significant difference in exam performance between students who regularly attend class and those who do not.  In addition to lectures, you also signed up for a Friday Studio. Studio attendance is required. You must attend the studio section you signed up for; otherwise, no attendance points will be given, and your quiz will not be graded. You should not expect to be allowed to take the quiz if you have not been present for the entire studio session.  As part of a pilot program to improve student success in this course, we may run a few extra studio sessions in parallel during your regularly scheduled time. If this occurs, the instructor will assign selected students to attend these parallel sections, which will run similarly to those for which you have registered. Running these additional sections will allow us to reduce class sizes and provide a more personalized learning environment.    Academic Integrity  Georgia Tech aims to cultivate a community based on trust, academic integrity, and honor. Students are expected to act according to the highest ethical standards. Review Georgia Tech's Honor Code and the Student Code of Conduct.  Any student suspected of cheating or plagiarism on a quiz, exam, or assignment will be reported to the Office of Student Integrity, who will investigate the incident and identify the appropriate penalty for violations.    Core IMPACTS  This is a Core IMPACTS course that is part of the STEM area. Core IMPACTS refers to the core curriculum, which provides students with essential knowledge in foundational academic areas. This course will help master course content and support students' broad academic and career goals.     Orienting Question: How do I ask scientific questions or use data, mathematics, or technology to understand the universe?     Learning Outcome: Students will use the scientific method and laboratory procedures or mathematical and computational methods to analyze data, solve problems, and explain natural phenomena.     Career-Ready Competencies: Inquiry and Analysis; Problem-Solving; Teamwork.      Accommodations for Students with Disabilities  If you are a student with learning needs that require special accommodation, contact the Office of Disability Services (404-894-2563) as soon as possible to make an appointment to discuss your special needs and to obtain an accommodations letter. Please also email me as soon as possible in order to set up a time to discuss your learning needs.    Student-Faculty Expectations Agreement  At Georgia Tech, we believe that it is important to strive for an atmosphere of mutual respect, acknowledgement, and responsibility between faculty members and the student body. The Student-Faculty Expectations articulate some basic expectations that you can have of me and that I have of you. In the end, simple respect for knowledge, hard work, and cordial interactions will help build the environment we seek. Therefore, I encourage you to remain committed to the ideals of Georgia Tech while in this class.    Pre- and\/or Co-Requisites   Prerequisites: Math SAT score of 660, or ACT score of 28, or MATH 1113 Precalculus with a grade of C or better.  Or corequisite: MATH 1499.     Extra Credit Opportunities  We really value your input and feedback on this course, as part of your active role in your education. If at least 70% of each lecture section fills out the CIOS survey by 5:00 pm on TBD, an extra-credit reflection question worth 3% of the final exam will be added.    Collaboration, Group Work, and Use of Generative AI  You are welcome to collaborate with other students on solving homework problems; in fact, we encourage you to do so. Talking with others gives you a chance to consider issues you might not have thought of yourself and often improves your understanding. However, it is important that you understand the homework yourself by the end, or quizzes and exams will be of extreme difficulty. Of course, it is always unacceptable to copy a solution from any source or to look up answers online.  Please make use of the Piazza forum on the Canvas site in a positive and constructive manner to ask questions about the course material. This way, your questions will benefit the entire class, and not just yourself. Comments on Piazza are moderated, anonymous to peers, and not anonymous to instructors. Please look through recently posted questions before adding your own it may have already been answered.    Extensions, Late Assignments, and Re-Scheduled\/Missed Exams  A make-up assessment will be offered only in the event of an excused absence. In such cases, students must notify their instructor or the course coordinator (not the TA) as soon as possible, regardless of the availability of supporting documentation.     WeBWork: All students are strongly encouraged to do their homework in advance. Due to the flexibility already given by the extended window students will have to complete these assignments and the extra problems available beyond the number required, there will be no extensions or makeups on the online homework, except under extreme circumstances such as long-term hospitalization, multi-day travel for athletes, or ODS accommodations for extended deadlines.     Studio Participation Quizzes: Students are allowed to miss up to three studios, regardless of the reason. In other words, the three lowest quiz scores will be dropped. If you have extenuating circumstances that require additional absences beyond this buffer, please reach out individually to your instructor or the course coordinator.     Exams: Students who miss an exam for an excused absence should take a make-up exam at the scheduled time, Tuesdays at 11:00 am following the Friday exams, with the location TBD. In the extraordinary circumstance that a student must miss both the exam and the make-up, they must consult their instructor to arrange an alternate solution. This may involve scheduling another time to take the make-up exam, provided it occurs on or before the make-up date and before grades are posted, and they submit the necessary supporting documentation.    If a student needs to miss multiple assessments and multiple make-up dates for non-academic reasons, they should instead discuss the possibilities of an incomplete or course withdrawal with their instructor and academic advisor.  Every student must take at least two of the exams and the final, with no exceptions.  Students must notify their instructor (not the TA) of an excused absence within 3 days, including weekends, from the date of the missed exams or studios. For make-up exams, students must notify their instructor at least 24 hours in advance if they are going to miss the scheduled exam. Failure to do so may result in receiving a grade of zero on the missed assessment.  Any make-ups must be completed before the corresponding exam has been graded and returned to other students or the solutions have been posted on Canvas. It is solely the student's responsibility to inform their instructor (not the TA) of their absence in a timely manner as mentioned above. No exceptions will be considered in any case. All makeup exams will be given at a common time at 11:00 am on the Tuesday following the exam.  Per department policy, there will be no retakes of any assessment. Any student who has received a copy of the assessment, even if they have not fully completed it, is no longer eligible to take a makeup exam.    Inclement Weather and Digital Learning Days  In cases where campus may be physically closed due to events such as inclement weather, a digital learning day may replace in-person classes. Should this event occur on a class day, then class will either be streamed live, or a recording will be posted for students to watch asynchronously. No studio participation will be counted on a digital learning day, and the studio participation quiz will be rescheduled. The instructor reserves the right to consider many possible modes for rescheduling a missed assessment, including possible changes to the weightings of assignments if the assessment cannot be rescheduled.    Student Use of Mobile Devices in the Classroom  Put away all cellphones and other electronic devices (as they can be very distracting!), except for tablets used solely for taking notes. If a computer is needed for notetaking, students must notify and obtain permission from their instructor in advance.    Additional Course Policies  Please review the Common Course Questions section posted on our Canvas homepage.     Canvas Precalculus Assessment Quiz: Students are required to complete a Canvas Precalculus Assessment quiz. The quiz can be accessed via the Quizzes tab on the left-hand side of our Canvas course page. This assessment will not count toward students' grades but serves as a reminder to review certain topics in Precalculus to excel in this course. Once you complete the quiz, it is important to review your graded answers and correct any mistakes you may find. Feel free to reach out to us if you have any questions or would like to discuss any related topics. These topics reflect common errors from past semesters.     Attendance and Engagement: You are expected to come prepared and actively participate in every lecture and studio. In the event of an absence, you are responsible for all missed materials, assignments, and any additional announcements or schedule changes given in class. Class disruptions of any kind will not be tolerated and may result in your removal from the classroom. Please contribute positively to the classroom environment by adhering to the following class rules:   Come to class on time and stay for the entire class period. Do not leave until dismissed. If you need to leave early, please notify the instructor in advance.  Ensure your discussions with fellow classmates are mathematical and occur only when you are asked to collaborate. It is unacceptable to carry on a conversation while your instructor is lecturing.  Put away any reading materials unrelated to the course.      Netiquette: Netiquette is the etiquette of online behavior. In all means of online communication, you will need to follow the same rules of behavior as you would in a face-to-face course when communicating with other students, teaching assistants, and instructors in the class. This means that you must show respect for others: negative personal comments are strictly prohibited. Unprofessional, abusive, or accusatory comments are not allowed on class websites, including but not limited to Piazza. Students may post anonymously to other classmates on our Piazza page; however, instructors always have student identifying information. We reserve the right to remove student comments when necessary and report inappropriate behavior to the Dean's office as a violation of the student code of conduct.     Excused Absences: Reasons for which an absence may be excused are:   An athletic or university-sponsored event, religious holidays, or institute-approved absences: You should provide official documentation to your instructor at least one week in advance of the quiz or exam.  An ongoing or serious medical or family emergency: You should provide official documentation as soon as you are able through the Dean of Students office. Please do not submit sensitive information to your instructor; instead, notify them of your situation as soon as possible.  Illness: We understand that there are illnesses that inhibit your cognitive function but may not necessitate a visit to the doctor and we appreciate you taking care not to spread them to your classmates. If you are ill the day of an assessment, please contact your instructor by the end of that day, if possible, to discuss the possibility of a makeup.  Accommodations: Students with accommodations for flexibility with attendance, extended deadlines, or a similar accommodation must discuss these with the course instructor in advance.   Please note that personal travel is not a valid reason for missing an assessment, so please plan any personal travel days around our scheduled exam dates. Instructors reserve the right in any situation to ask for documentation of any illness or absence, especially for repeated absences. Students are expected to obtain an excused letter from the Dean of Students office.     Calculators: While you may need a scientific calculator for help with some of the homework problems, the use of calculators is not allowed on in-class assessments, unless you have accommodations allowing a basic four-function calculator.     Announcements: You are responsible for obtaining any announcements or materials placed on our Canvas website.     Regrading of Work: Grades become final once the regrade request deadline has passed. If a problem on your paper has been graded in error, you must submit a regrade request through Gradescope no more than one week after the papers have been returned via Gradescope. Please note the following:   Please check the solutions before you submit a regrade request; if your work is incorrect, you may not be eligible for a regrade.  A regrade request should only be submitted if we made an error in the grading, which means you have done something CORRECT on your paper that has been marked as incorrect.  Regrades are NOT to be used to randomly ask for more partial credit or to argue with our grading rubric. Students who abuse this policy will have one point deducted from the assessment grade for each violation.  Papers submitted for regrades could be adjusted up or down, as we will need to regrade the entire problem.  If you only wish to know what you missed, or if you are not sure whether or not your work may qualify for a regrade, please see your instructor before submitting a regrade request. Please keep your comments cordial and professional. We reserve the right to submit rude comments to the Dean's office as violations of the student code of conduct.      Missing\/Incorrect Grades: The one-week policy to ask for regrades applies to every score you may see in the gradebook, even if it was not graded via Gradescope. On Canvas, if your grade is not reported, that means we do not have a submission from you for that assignment. If your submission score is listed as 0 or is not posted on Canvas ( - ), you will also have one week after scores are posted or papers have been returned to report a missing grade. After that time, hard copies of the papers may be shredded, and any unreported submissions will be scored as a 0 at the end of the term. It is every student's obligation to check Canvas regularly and report grading errors promptly to their instructor. A missed studio participation quiz ( - ) may be recorded as a 0 for tracking purposes toward the three allowed absences. However, these three studio absence zeros will be dropped when calculating the final quiz average.     Statement of Intent for Inclusivity: As members of the Georgia Tech community, we are committed to creating a learning environment in which all our students feel safe and included. Because we are individuals with varying needs, we are reliant on your feedback to achieve this goal. To that end, we invite you to engage in dialogue with us about the things we can stop, start, and continue doing to make our classroom an environment in which every student feels valued and can engage actively in our learning community.     Recordings of Class Sessions and Required Permissions: Classes may not be recorded by students without the express consent of the instructor unless it is pursuant to an accommodation granted by the Office of Disability Services. Class recordings, lectures, presentations, and other materials posted on Canvas are for the sole purpose of educating the students currently enrolled in the course. Students may not record or share the materials or recordings, including screen capturing or automated bots, unless the instructor gives permission. For classes where participation is voluntary, students who participate with their camera engaged or utilize a profile image are agreeing to have their video or image recorded. For classes requiring class participation, if students are identifiable by their names, facial images, voices, and\/or comments, written consent must be obtained before sharing the recording with persons outside of currently enrolled students in the class.    Please note that items on the syllabus and course schedule are subject to change. Any changes to the syllabus and\/or course schedule will be relayed to students in class and through Canvas announcements.     Campus Resources for Students   Undergraduate Student Academic Success Resources  MATH 1551 Tutoring and Academic Support:   Please refer to the course Canvas homepage for instructors' office hours. You are welcome to attend any instructor's office hours, regardless of your section.  TAs Office Hours: One-on-one and small group tutoring sessions with our UTAs will start in the second week of the course. Appointments can be booked with them or other UTAs through UTA Tutoring.   Additional Tutoring and Academic Support:   If you feel uncertain about your preparation for this course, or if some background material is giving you trouble, check out the Precalc & Algebra Review Help page for suggestions.  Math Lab: Staffed by graduate students in the Math program, including some of your TAs. They offer free drop-in tutoring in Clough 280. See posted hours and schedules at math.gatech.edu\/tutors-and-labs . Anyone listed as a 1551 tutor can help you, and anyone who isn't probably can too.  1-to-1 Tutoring: A Tech-wide service offering free private tutoring by appointment through Tutoring & Academic Support (gatech.edu). You can also access free in-person and online tutoring through Tech Knack at joinknack.com\/school\/georgia-institute-of-technology .  PLUS (Peer-Led Undergraduate Study) Sessions: A peer leader prepares extra problems for you to work through with peers to solidify your understanding and form study groups. See PLUS under Tutoring & Academic Support (gatech.edu) and watch for course schedule announcements.  OMED Academic Support: Offers free drop-in tutoring and other general academic services through OMED at Georgia Tech.  First-Year Student Success Series: Hosted by the Office of Undergraduate Education (OUE) under Academic Success & Advising (gatech.edu).  General Tutoring and Academic Support: Available through Tutoring & Academic Support (gatech.edu).  Academic Advisor: A good resource for general questions and advice; appointments can be scheduled through Advising & Transition (gatech.edu).  Academic Success and Advising: A unit in the Office of Undergraduate Education & Student Success providing free support including supplemental review (PLUS) sessions, Drop-In Tutoring, and one-on-one appointments through Knack. Visit success.gatech.edu\/tutoring , email tutoring@gatech.edu , or visit Clough Undergraduate Learning Commons, Suite 283.     Student Well-Being  At Georgia Tech, we are concerned about your overall physical, social, and mental well-being. A comprehensive list of wellness-related resources has been compiled and maintained by the Office of the Vice President for Student Engagement and Well-being at students.gatech.edu\/student-resource-guide .  Please note: Items on the syllabus and course schedule are subject to change. Any changes to the syllabus and\/or course schedule will be relayed to the students in class and through Canvas. A tentative schedule along with important dates throughout the semester is posted below. Here's to a happy and productive semester!     Tentative Course Schedule and Assessments  Please use this as an approximate class schedule; section coverage may change depending on the flow of the course. Review days\/topics may be changed or cancelled in the event of campus closures.   Week 1: Jan. 11 – 16   Important Dates: Monday, Jan. 11 (First day of classes); Saturday, Jan. 16 (Last day to make schedule changes)  Sections: Course Policies; Sections 1.1, 1.2, and 2.1  Topics: Syllabus and Canvas Course Page (5–10 mins); Functions and Graphs; Rates of Change, Tangent and Secant Lines  Friday Studio: WS 1 – Participation Quiz  Assessments Due: Canvas Precalculus\/Algebra Assessment Quiz due on Wednesday, Jan. 13, at 11:59 pm (under the Quizzes tab on the Canvas homepage)     Week 2: Jan. 18 – 22    Important Dates: Monday, Jan. 18 (Martin Luther King Jr. Day – No classes); Tuesday, Jan. 19 (Payment Deadline at 4:00 pm ET)  Sections: Section 2.2  Topics: Limit of a Function (50 minutes)  Friday Studio: WS 2 – Participation Quiz  Assessments Due: WW 1.1, 1.2, and 2.1 due Wednesday at 11:59 pm (ET)     Week 3: Jan. 25 – 29   Sections: Sections 2.4, 2.6a, 2.6b, and the Sandwich Theorem (Part I)  Topics: One-Sided and Infinite Limits; Limits and Horizontal\/Vertical Asymptotes and the Sandwich Theorem (Part I)  Friday Studio: WS 3 – Participation Quiz  Assessments Due: WW 2.2 due Tuesday at 11:59 pm (ET)     Week 4: Feb. 1 – 5   Sections: Section 2.5a and the Sandwich Theorem (Part II); Section 2.5b  Topics: Continuity and the Sandwich Theorem (Part II); Discontinuity and Intermediate Value Theorem  Friday Studio: WS 4 – Participation Quiz  Assessments Due: WW 2.4 and 2.6 due Tuesday at 11:59 pm (ET)     Week 5: Feb. 8 – 12   Sections: Sections 3.1 and 3.2a; Exam 1 Q&A Review (in lecture; students are expected to bring their own questions)  Topics: The Derivative at a Point and the Derivative as a Function (Part I)  Friday Studio: No Studio – Practice Exercises for Sections 3.1 and 3.2a  Assessments Due & Exams: WW 2.5 due Tuesday at 11:59 pm (ET); Common Exam 1 on Friday, Feb. 12 (Sections 1.1, 1.2, 2.1, 2.2, 2.4, 2.6, and 2.5) at 5:00 pm (locations announced on Canvas); Common Exam 1 Makeup at 11:00 am Tuesday, Feb. 16     Week 6: Feb. 15 – 19   Important Dates: Tuesday, Feb. 16 (Common Exam 1 Makeup)  Sections: Sections 3.2b, 3.3a, and 3.6  Topics: The Derivative as a Function (Part II); Differentiation Rules (Part II), the Chain Rule, and the Product Rule  Friday Studio: WS 5 – Participation Quiz  Assessments Due: WW 3.1 due Tuesday at 11:59 pm (ET)     Week 7: Feb. 22 – 26   Sections: Sections 3.3b, 4.1a, and 4.3; Sections 4.4a, 4.1b, and 4.6a  Topics: The Quotient Rule and Extreme Values of Function (Part I); Extreme Values of Function (Part II) and Optimization (Part I)  Friday Studio: WS 6 – Participation Quiz  Assessments Due: WW 3.2, 3.3a, and 3.6 due Tuesday at 11:59 pm (ET)     Week 8: Mar. 1 – 5    Sections: Sections 4.6b and 3.11  Topics: Optimization (Part II); Linearization  Friday Studio: WS 7 – Participation Quiz  Assessments Due: WW 3.3b, 4.1, and 4.3 due Tuesday at 11:59 pm (ET)     Week 9: Mar. 8 – 12   Important Dates: Mar. 8 – 12 (Spring Break – No Classes)     Week 10: Mar. 15 – 19   Sections: Sections 4.7 and 3.4a; Exam 2 Q&A Review (in lecture; students are expected to bring their own questions)  Topics: Newton's Method and the Derivative as a Rate of Change (Part I)  Friday Studio: No Studio – Practice Exercises for Sections 4.7 and 3.4a  Assessments Due & Exams: WW 4.6 and 3.11 due Tuesday at 11:59 pm (ET); Common Exam 2 on Friday, Mar. 19 (Sections 3.1, 3.2, 3.3a, 3.3b, 3.6, 4.1, 4.3, 4.4a, 4.6, and 3.11) at 5:00 pm (locations announced on Canvas); Common Exam 2 Makeup at 11:00 am Tuesday, Mar. 23     Week 11: Mar. 22 – 26   Important Dates: Tuesday, Mar. 23 (Common Exam 2 Makeup); Withdrawal Deadline at 11:59 pm (listed in source as Wednesday, Mar. 23)  Sections: Sections 1.3, 3.4b, 3.5, and 3.7  Topics: Derivatives of Trigonometric Functions and the Derivative as a Rate of Change (Part II); Implicit Differentiation and the Derivatives of Log Functions  Friday Studio: WS 8 – Participation Quiz  Assessments Due: WW 4.7 due Tuesday at 11:59 pm (ET)     Week 12: Mar. 29 – Apr. 2   Sections: Sections 3.10a, 3.10b, and 3.8a  Topics: Related Rates (Part I); Related Rates (Part II) and Logarithmic Differentiation (Part I)  Friday Studio: WS 9 – Participation Quiz  Assessments Due: WW 1.3, 3.4, 3.5, and 3.7 due Tuesday at 11:59 pm (ET)     Week 13: Apr. 5 – 9   Sections: Sections 1.6, 3.8b, 3.9, and 4.4b  Topics: Logarithmic Differentiation (Part II) and Derivatives of Inverse Trigonometric Functions; Curve Sketching (Part I)  Friday Studio: WS 10 – Participation Quiz; No Studio – Practice Exercises for Section 4.4b (Part I)  Assessments Due: WW 3.10 due Tuesday at 11:59 pm (ET)     Week 14: Apr. 12 – 16   Sections: Sections 4.4b and 4.2a; Exam 3 Q&A Review (in lecture; students are expected to bring their own questions)  Topics: Curve Sketching (Part II) and Rolle's Theorem  Friday Studio: No Studio – Practice Problems for Sections 4.4b (Part II) and 4.2a  Assessments Due & Exams: WW 1.6, 3.8, 3.9, and 4.4 due Tuesday at 11:59 pm (ET); Common Exam 3 on Friday, Apr. 16 (Sections 3.11, 4.7, 1.3, 3.4, 3.5, 3.7, 3.10, 1.6, 3.8, 3.9, and 4.4b Part I) at 5:00 pm (locations announced on Canvas); Common Exam 3 Makeup at 11:00 am Tuesday, Apr. 20     Week 15: Apr. 19 – 23   Important Dates: Tuesday, Apr. 20 (Common Exam 3 Makeup)  Sections: Sections 4.2b and 4.8  Topics: Mean Value Theorem; Antiderivatives  Friday Studio: WS 11 – Participation Quiz  Assessments Due: WW 4.2 and 4.8 due Monday, Apr. 26, at 11:59 pm (ET)     Week 16: Apr. 26 – 27   Important Dates: Monday, Apr. 26 (Final Instructional Day)  Sections: Final Exam Q&A Review (in lecture; students are expected to bring their own questions)  Final Exam: Thursday, Apr. 29, from 6:00 pm to 8:50 pm, with location TBD  Makeup Final Exam: Friday, May 7 (during the conflict period); time and location TBD     "
+},
+{
+  "id": "sp27-syllabus-spring-2027-2-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-syllabus-spring-2027-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course: "
+},
+{
+  "id": "sp27-syllabus-spring-2027-2-2",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-syllabus-spring-2027-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Term: "
+},
+{
+  "id": "sp27-syllabus-spring-2027-2-3",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-syllabus-spring-2027-2-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Instructor: "
+},
+{
+  "id": "sp27-syllabus-spring-2027-2-4",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-syllabus-spring-2027-2-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Email: "
+},
+{
+  "id": "sp27-letter-grade-intervals-3-1-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-letter-grade-intervals-3-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "A: "
+},
+{
+  "id": "sp27-letter-grade-intervals-3-2-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-letter-grade-intervals-3-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "B: "
+},
+{
+  "id": "sp27-letter-grade-intervals-3-3-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-letter-grade-intervals-3-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "C: "
+},
+{
+  "id": "sp27-letter-grade-intervals-3-4-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-letter-grade-intervals-3-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "D: "
+},
+{
+  "id": "sp27-letter-grade-intervals-3-5-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-letter-grade-intervals-3-5-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "F: "
+},
+{
+  "id": "sp27-grading-options-3",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-grading-options-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Option 1 Assignments: "
+},
+{
+  "id": "sp27-grading-options-5",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-grading-options-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Option 2 Assignments: "
+},
+{
+  "id": "sp27-grading-options-7",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-grading-options-7",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Please note: "
+},
+{
+  "id": "sp27-graded-components-description-2-1-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-graded-components-description-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "WeBWork Homework (10%): "
+},
+{
+  "id": "sp27-graded-components-description-2-2-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-graded-components-description-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Studio Participation Quiz (5%): "
+},
+{
+  "id": "sp27-graded-components-description-2-3-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-graded-components-description-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Exams: "
+},
+{
+  "id": "sp27-graded-components-description-2-4-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-graded-components-description-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Final Exam: "
+},
+{
+  "id": "sp27-core-impacts-2",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-core-impacts-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "STEM "
+},
+{
+  "id": "sp27-core-impacts-3-1-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-core-impacts-3-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Orienting Question: "
+},
+{
+  "id": "sp27-core-impacts-3-2-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-core-impacts-3-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Learning Outcome: "
+},
+{
+  "id": "sp27-core-impacts-3-3-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-core-impacts-3-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Career-Ready Competencies: "
+},
+{
+  "id": "sp27-prerequisites-corequisites-2-1-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-prerequisites-corequisites-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Prerequisites: "
+},
+{
+  "id": "sp27-prerequisites-corequisites-2-2-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-prerequisites-corequisites-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Or corequisite: "
+},
+{
+  "id": "sp27-extensions-late-work-makeups-3-1-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-extensions-late-work-makeups-3-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "WeBWork: "
+},
+{
+  "id": "sp27-extensions-late-work-makeups-3-2-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-extensions-late-work-makeups-3-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Studio Participation Quizzes: "
+},
+{
+  "id": "sp27-extensions-late-work-makeups-3-3-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-extensions-late-work-makeups-3-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Exams: "
+},
+{
+  "id": "sp27-additional-course-policies-3-1-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-additional-course-policies-3-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Canvas Precalculus Assessment Quiz: "
+},
+{
+  "id": "sp27-additional-course-policies-3-2-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-additional-course-policies-3-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Attendance and Engagement: "
+},
+{
+  "id": "sp27-additional-course-policies-3-3-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-additional-course-policies-3-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Netiquette: "
+},
+{
+  "id": "sp27-additional-course-policies-3-4-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-additional-course-policies-3-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Excused Absences: "
+},
+{
+  "id": "sp27-additional-course-policies-3-5-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-additional-course-policies-3-5-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Calculators: "
+},
+{
+  "id": "sp27-additional-course-policies-3-6-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-additional-course-policies-3-6-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Announcements: "
+},
+{
+  "id": "sp27-additional-course-policies-3-7-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-additional-course-policies-3-7-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Regrading of Work: "
+},
+{
+  "id": "sp27-additional-course-policies-3-8-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-additional-course-policies-3-8-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Missing\/Incorrect Grades: "
+},
+{
+  "id": "sp27-additional-course-policies-3-9-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-additional-course-policies-3-9-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Statement of Intent for Inclusivity: "
+},
+{
+  "id": "sp27-additional-course-policies-3-10-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-additional-course-policies-3-10-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Recordings of Class Sessions and Required Permissions: "
+},
+{
+  "id": "sp27-tutoring-and-support-2",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-tutoring-and-support-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "MATH 1551 Tutoring and Academic Support: "
+},
+{
+  "id": "sp27-tutoring-and-support-3-2-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-tutoring-and-support-3-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "TAs Office Hours: "
+},
+{
+  "id": "sp27-tutoring-and-support-4",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-tutoring-and-support-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Additional Tutoring and Academic Support: "
+},
+{
+  "id": "sp27-tutoring-and-support-5-2-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-tutoring-and-support-5-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Math Lab: "
+},
+{
+  "id": "sp27-tutoring-and-support-5-3-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-tutoring-and-support-5-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "1-to-1 Tutoring: "
+},
+{
+  "id": "sp27-tutoring-and-support-5-4-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-tutoring-and-support-5-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "PLUS (Peer-Led Undergraduate Study) Sessions: "
+},
+{
+  "id": "sp27-tutoring-and-support-5-5-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-tutoring-and-support-5-5-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "OMED Academic Support: "
+},
+{
+  "id": "sp27-tutoring-and-support-5-6-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-tutoring-and-support-5-6-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "First-Year Student Success Series: "
+},
+{
+  "id": "sp27-tutoring-and-support-5-7-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-tutoring-and-support-5-7-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "General Tutoring and Academic Support: "
+},
+{
+  "id": "sp27-tutoring-and-support-5-8-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-tutoring-and-support-5-8-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Academic Advisor: "
+},
+{
+  "id": "sp27-tutoring-and-support-5-9-1",
+  "level": "2",
+  "url": "sp27-syllabus-spring-2027.html#sp27-tutoring-and-support-5-9-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Academic Success and Advising: "
 },
 {
   "id": "sp27-schedule-week-1-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-1-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-1-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1569,7 +1983,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-1-2-2-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-1-2-2-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-1-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1578,7 +1992,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-1-2-3-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-1-2-3-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-1-2-3-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1587,7 +2001,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-1-2-4-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-1-2-4-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-1-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1596,7 +2010,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-1-2-5-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-1-2-5-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-1-2-5-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1605,7 +2019,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-2-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-2-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-2-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1614,7 +2028,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-2-2-2-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-2-2-2-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-2-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1623,7 +2037,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-2-2-3-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-2-2-3-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-2-2-3-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1632,7 +2046,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-2-2-4-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-2-2-4-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-2-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1641,7 +2055,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-2-2-5-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-2-2-5-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-2-2-5-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1650,7 +2064,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-3-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-3-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-3-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1659,7 +2073,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-3-2-2-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-3-2-2-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-3-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1668,7 +2082,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-3-2-3-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-3-2-3-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-3-2-3-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1677,7 +2091,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-3-2-4-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-3-2-4-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-3-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1686,7 +2100,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-4-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-4-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-4-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1695,7 +2109,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-4-2-2-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-4-2-2-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-4-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1704,7 +2118,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-4-2-3-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-4-2-3-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-4-2-3-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1713,7 +2127,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-4-2-4-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-4-2-4-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-4-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1722,7 +2136,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-5-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-5-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-5-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1731,7 +2145,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-5-2-2-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-5-2-2-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-5-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1740,7 +2154,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-5-2-3-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-5-2-3-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-5-2-3-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1749,7 +2163,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-5-2-4-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-5-2-4-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-5-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1758,7 +2172,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-6-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-6-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-6-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1767,7 +2181,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-6-2-2-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-6-2-2-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-6-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1776,7 +2190,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-6-2-3-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-6-2-3-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-6-2-3-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1785,7 +2199,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-6-2-4-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-6-2-4-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-6-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1794,7 +2208,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-6-2-5-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-6-2-5-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-6-2-5-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1803,7 +2217,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-7-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-7-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-7-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1812,7 +2226,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-7-2-2-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-7-2-2-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-7-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1821,7 +2235,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-7-2-3-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-7-2-3-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-7-2-3-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1830,7 +2244,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-7-2-4-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-7-2-4-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-7-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1839,7 +2253,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-8-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-8-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-8-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1848,7 +2262,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-8-2-2-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-8-2-2-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-8-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1857,7 +2271,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-8-2-3-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-8-2-3-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-8-2-3-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1866,7 +2280,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-8-2-4-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-8-2-4-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-8-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1875,7 +2289,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-9-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-9-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-9-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1884,7 +2298,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-10-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-10-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-10-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1893,7 +2307,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-10-2-2-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-10-2-2-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-10-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1902,7 +2316,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-10-2-3-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-10-2-3-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-10-2-3-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1911,7 +2325,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-10-2-4-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-10-2-4-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-10-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1920,7 +2334,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-11-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-11-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-11-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1929,7 +2343,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-11-2-2-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-11-2-2-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-11-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1938,7 +2352,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-11-2-3-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-11-2-3-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-11-2-3-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1947,7 +2361,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-11-2-4-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-11-2-4-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-11-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1956,7 +2370,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-11-2-5-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-11-2-5-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-11-2-5-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1965,7 +2379,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-12-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-12-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-12-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1974,7 +2388,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-12-2-2-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-12-2-2-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-12-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1983,7 +2397,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-12-2-3-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-12-2-3-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-12-2-3-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -1992,7 +2406,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-12-2-4-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-12-2-4-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-12-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2001,7 +2415,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-13-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-13-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-13-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2010,7 +2424,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-13-2-2-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-13-2-2-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-13-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2019,7 +2433,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-13-2-3-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-13-2-3-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-13-2-3-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2028,7 +2442,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-13-2-4-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-13-2-4-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-13-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2037,7 +2451,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-14-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-14-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-14-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2046,7 +2460,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-14-2-2-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-14-2-2-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-14-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2055,7 +2469,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-14-2-3-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-14-2-3-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-14-2-3-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2064,7 +2478,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-14-2-4-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-14-2-4-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-14-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2073,7 +2487,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-15-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-15-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-15-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2082,7 +2496,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-15-2-2-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-15-2-2-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-15-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2091,7 +2505,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-15-2-3-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-15-2-3-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-15-2-3-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2100,7 +2514,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-15-2-4-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-15-2-4-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-15-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2109,7 +2523,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-15-2-5-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-15-2-5-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-15-2-5-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2118,7 +2532,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-16-2-1-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-16-2-1-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-16-2-1-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2127,7 +2541,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-16-2-2-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-16-2-2-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-16-2-2-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2136,7 +2550,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-16-2-3-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-16-2-3-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-16-2-3-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -2145,7 +2559,7 @@ var ptx_lunr_docs = [
 {
   "id": "sp27-schedule-week-16-2-4-1",
   "level": "2",
-  "url": "tentative-course-schedule-sp27.html#sp27-schedule-week-16-2-4-1",
+  "url": "sp27-syllabus-spring-2027.html#sp27-schedule-week-16-2-4-1",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
