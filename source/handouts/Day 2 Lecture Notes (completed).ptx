@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-2-notes-key">
+  <title>Day 2: Section 2.1 - Rates of Change, Secant and Tangent Lines (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      Today we want to start thinking about rates of change<mdash/>one of the most foundational ideas in all of Calculus. We'll start by reviewing how to calculate rates of change, what physical quantities they represent, and how to visualize them on a graph.
+    </p>
+    <p>
+      More importantly, we want to build an intuition for what these calculations actually mean. So many real-world situations can be modeled by functions. If we can develop better tools to study the math, we can solve much more complex problems in the real world. Let's look at the following example.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="checkpoint-cyclist-velocity-key">
+      <p workspace="0.1in">
+        <term>Problem 1</term>
+      </p>
+      <p workspace="0.1in">
+        The following table shows the position <m>s</m> (in meters) of a cyclist as a function of time <m>t</m> (in seconds).
+      </p>
+
+      <tabular top="minor" bottom="minor" left="minor" right="minor" halign="center">
+        <row header="yes" bottom="medium">
+          <cell><m>t</m> (seconds)</cell>
+          <cell><m>s</m> (meters)</cell>
+        </row>
+        <row>
+          <cell>0</cell>
+          <cell>0</cell>
+        </row>
+        <row>
+          <cell>1</cell>
+          <cell>1.5</cell>
+        </row>
+        <row>
+          <cell>2</cell>
+          <cell>5.1</cell>
+        </row>
+        <row>
+          <cell>3</cell>
+          <cell>10.5</cell>
+        </row>
+        <row>
+          <cell>4</cell>
+          <cell>17.7</cell>
+        </row>
+        <row>
+          <cell>5</cell>
+          <cell>25.8</cell>
+        </row>
+      </tabular>
+
+      <ol marker="a)">
+        <li>
+          <p>
+            Find the average velocity over the time period <m>[1,3]</m>. Include units in your answer. Recall that average velocity is given by the change in position divided by the elapsed time.
+          </p>
+          <p>
+            <strong>Answer:</strong>
+            <me>\text{Average Velocity} = \frac{s(3) - s(1)}{3 - 1} = \frac{10.5 - 1.5}{2} = \frac{9}{2} = \mathbf{4.5\text{ m/s}}</me>
+          </p>
+        </li>
+        <li>
+          <p>
+            Suppose you'd like to know the cyclist's <em>instantaneous</em> velocity at the moment <m>t=3</m>. Can we compute the average velocity over the time period <m>[3,3]</m>? Why or why not?
+          </p>
+          <p>
+            <strong>Answer:</strong> <strong>No.</strong> Computing the average velocity over <m>[3,3]</m> gives
+            <me>\frac{s(3) - s(3)}{3 - 3} = \frac{0}{0},</me>
+            which is undefined because we cannot divide by zero (elapsed time is <m>0</m>).
+          </p>
+        </li>
+        <li>
+          <p>
+            We can use average velocities over appropriate intervals to <em>approximate</em> an instantaneous velocity. What are some specific intervals near <m>t=3</m> that would help estimate the instantaneous velocity at <m>t=3</m>?
+          </p>
+          <p>
+            <strong>Answer:</strong> From the table, the closest intervals to <m>t=3</m> are <strong><m>[2,3]</m></strong> and <strong><m>[3,4]</m></strong> (with even smaller intervals like <m>[2.9, 3]</m> or <m>[3, 3.01]</m> being ideal if more data were available). On the given table:
+          </p>
+          <ul>
+            <li><p>On <m>[2,3]</m>: <m>\dfrac{10.5 - 5.1}{3 - 2} = 5.4\text{ m/s}</m></p></li>
+            <li><p>On <m>[3,4]</m>: <m>\dfrac{17.7 - 10.5}{4 - 3} = 7.2\text{ m/s}</m></p></li>
+          </ul>
+        </li>
+      </ol>
+    </paragraphs>
+
+    <paragraphs xml:id="p-aroc-synthesis-key">
+      <p workspace="0.1in">
+        <term>Key Details</term>
+      </p>
+      <p workspace="0.1in">
+        Let's write down a few key details to help us synthesize our approach to the problem above.
+      </p>
+      <ol marker="i)">
+        <li workspace="0.08in">
+          <p>
+            The average rate of change (AROC) of <m>s(t)</m> over the interval <m>[t_1,t_2]</m> is given by
+            <me>\text{AROC} = \mathbf{\frac{s(t_2) - s(t_1)}{t_2 - t_1}}</me>
+          </p>
+        </li>
+        <li workspace="0.08in">
+          <p>
+            We can <strong>not</strong> find an <strong>instantaneous</strong> rate of change by using the formula for the average rate of change.
+          </p>
+        </li>
+        <li>
+          <p>
+            We <strong>can</strong> find an average rate of change over a small interval<mdash/>this gives us an <strong>approximation (or estimate)</strong> of the instantaneous rate of change.
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="p-secant-lines-key">
+      <p workspace="0.1in">
+        <term>Secant Lines and Average Rates of Change</term>
+      </p>
+      <p workspace="0.1in">
+        Let's think about what average and instantaneous velocities look like on a graph. Here's a generic graph of our situation:
+      </p>
+
+      <sidebyside widths="48% 48%" valign="top">
+        <image source="pictures/Day1fa25.png">
+          <shortdescription>
+            Generic curve showing two points connected by a secant line illustrating average rate of change.
+          </shortdescription>
+        </image>
+        <stack>
+          <ul>
+            <li workspace="0.1in">
+              <p>
+                Graphically, when we calculate average velocity over a time interval, we're really finding the average rate of change as we move from <strong>one point <m>(t_1, s(t_1))</m></strong> on the position function to <strong>another point <m>(t_2, s(t_2))</m></strong>.
+              </p>
+            </li>
+            <li>
+              <p>
+                Let's look at the slope of the line between those points:
+                <me>m = \mathbf{\frac{s(t_2) - s(t_1)}{t_2 - t_1}}</me>
+              </p>
+            </li>
+          </ul>
+        </stack>
+      </sidebyside>
+
+      <p workspace="0.1in">
+        Remember that a line connecting two points on a function is called a <strong>secant</strong> line.
+      </p>
+      <p workspace="0.1in">
+        We've really discovered an important relationship here:
+      </p>
+      <p workspace="0.1in">
+        The <strong>slope</strong> of a secant line is the <strong>average</strong> <strong>rate of change</strong> of the function over the interval defined by our points.
+      </p>
+      <p workspace="0.1in">
+        In our example above, we were looking at the average rate of change of position, which is just another way of saying average velocity. It's a nice example!
+      </p>
+      <p workspace="0.15in">
+        We'll do a lot with the formula associated with this idea, so let's write it down:
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="formula-aroc-key">
+      <p workspace="0.1in">
+        <term>Average Rate of Change Formula</term>
+      </p>
+      <p workspace="0.1in">
+        The average rate of change (AROC) of <m>y=f(x)</m> with respect to <m>x</m> over the interval <m>[x_1,x_2]</m> is
+        <me>\text{AROC} = \frac{\Delta y}{\Delta x} = \frac{\mathbf{f(x_2) - f(x_1)}}{\mathbf{x_2 - x_1}} = \frac{\mathbf{f(x_1 + h) - f(x_1)}}{\mathbf{h}}.</me>
+      </p>
+      <p workspace="0.08in">Notes:</p>
+      <ul>
+        <li workspace="0.1in">
+          <p>This fraction (in either form) is often referred to as the <strong>difference quotient</strong>.</p>
+        </li>
+        <li>
+          <p>We can get the second form of the difference quotient by making the substitution <m>h = </m> <strong><m>x_2 - x_1</m></strong> (note that we need to be sure <m>h \neq 0</m>).</p>
+        </li>
+      </ul>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="def-tangent-line-key">
+      <p workspace="0.1in">
+        <term>Tangent Lines and Instantaneous Rates of Change</term>
+      </p>
+      <p workspace="0.1in">
+        The last thing we need to complete our picture of mathematically representing rates of change is the idea of a <em>tangent line</em>.
+      </p>
+      <p workspace="0.1in">
+        The tangent line to <m>f(x)</m> at <m>x=x_1</m> is the line that <strong>just touches (is tangent to)</strong> the graph of <m>f(x)</m> at the point <m>(x_1,f(x_1))</m>.
+      </p>
+      <p workspace="0.08in">We care about tangent lines because:</p>
+      <ul>
+        <li workspace="0.08in">
+          <p>
+            As <strong><m>x_2</m></strong> approaches <strong><m>x_1</m></strong> (or as <m>h \to 0</m>), the secant line becomes closer to the tangent line at <strong><m>x_1</m></strong> (see <url href="https://www.geogebra.org/m/YvaFWUzY" visual="geogebra.org/m/YvaFWUzY">GeoGebra</url>).
+          </p>
+        </li>
+        <li workspace="0.08in">
+          <p>
+            Recall that the <strong>slope</strong> of a secant line is the <strong>average</strong> rate of change of the function over the interval defined by the points.
+          </p>
+        </li>
+        <li workspace="0.15in">
+          <p>
+            Therefore, the <strong>slope</strong> of a tangent line to a function at <m>x=x_1</m> represents the function's <strong>instantaneous</strong> rate of change at <m>x=x_1</m>.
+          </p>
+        </li>
+      </ul>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-parabola-slopes-key">
+      <p workspace="0.1in">
+        <term>Problem 2</term>
+      </p>
+      <p workspace="0.1in">
+        Consider the parabola <m>f(x)</m>. Use sketches to order the following quantities from smallest to largest:
+      </p>
+
+      <sidebyside widths="56% 38%" valign="top">
+        <stack>
+          <ol marker="A.">
+            <li><p>The slope of the secant line between <m>x=1</m> and <m>x=2</m> (positive, gentle slope)</p></li>
+            <li><p>The slope of the tangent line at <m>x=0</m> (positive, steep slope)</p></li>
+            <li><p>The instantaneous rate of change of <m>f(x)</m> at <m>x=2</m> (horizontal tangent at the vertex, slope <m>= 0</m>)</p></li>
+            <li><p><m>\dfrac{f(4)-f(2)}{2}</m> (slope of the secant line between <m>x=2</m> and <m>x=4</m>, negative slope)</p></li>
+          </ol>
+          <p workspace="0.1in">
+            <em>Answer:</em> <strong>D</strong> <m>\lt</m> <strong>C</strong> <m>\lt</m> <strong>A</strong> <m>\lt</m> <strong>B</strong>
+          </p>
+          <p>
+            Hint: Recall how the slope is related to the steepness and direction of a line (see <url href="https://www.geogebra.org/m/pmaa2Y8T" visual="geogebra.org/m/pmaa2Y8T">GeoGebra</url>).
+          </p>
+        </stack>
+        <image source="pictures/sec21fa24pic1.png">
+          <shortdescription>
+            Graph of a downward-opening parabola f(x) with vertex at x = 2.
+          </shortdescription>
+        </image>
+      </sidebyside>
+
+      <p workspace="0.15in">
+        The study of secant and tangent lines, and how they measure rates of change, is what motivates a lot of Calculus<mdash/>learning this framework is a great start!
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-bridge-exercise-key">
+      <p workspace="0.1in">
+        <term>Problem 3 (Exercise)</term>
+      </p>
+      <p>
+        Suppose you take 2 hours to cross a 1 mile long bridge. How fast do you have to return if you want your average round-trip velocity to be 1 mph?
+      </p>
+      <p>
+        <strong>Answer:</strong> <strong>It is impossible!</strong> The total round-trip distance is <m>1 + 1 = 2\text{ miles}</m>. To achieve an average round-trip speed of <m>1\text{ mph}</m>, the entire trip must take:
+        <me>t_{\text{total}} = \frac{\text{distance}}{\text{speed}} = \frac{2\text{ miles}}{1\text{ mph}} = 2\text{ hours}.</me>
+        Since you already spent <m>2</m> hours crossing the bridge the first time, you have <m>0</m> hours left for the return trip. No finite speed will work.
+      </p>
+    </paragraphs>
+  </page>
+</handout>
