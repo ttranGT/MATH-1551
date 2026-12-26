@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-10-notes-key">
+  <title>Day 10: Sections 3.3b and 4.1a: Derivative Rules (Part II) and Introduction to Absolute and Local Extrema (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      <term>Last Time:</term> We started looking at some derivative rules to help us take derivatives without the limit definition. In particular, we talked about the following rules:
+    </p>
+    <p>
+      <term>The Power Rule:</term> <m>\displaystyle \frac{d}{dx}\,x^n =</m> <strong><m>n x^{n-1}</m></strong>.
+      <term>The Constant Rule:</term> <m>\displaystyle \frac{d}{dx}\,c =</m> <strong><m>0</m></strong>.
+    </p>
+    <p>
+      <term>The Constant Multiple Rule:</term> <m>\displaystyle \frac{d}{dx}\,[c \cdot f(x)] =</m> <strong><m>c \cdot f'(x)</m></strong>.
+    </p>
+    <p>
+      <term>The Sum/Difference Rules:</term> <m>\displaystyle \frac{d}{dx}\,[f(x) \pm g(x)] =</m> <strong><m>f'(x) \pm g'(x)</m></strong>.
+    </p>
+    <p>
+      <term>The Exponent Rule:</term> <m>\displaystyle \frac{d}{dx}\,a^x =</m> <strong><m>a^x \ln(a)</m></strong>. Particularly, <m>\displaystyle \frac{d}{dx}\,e^x =</m> <strong><m>e^x</m></strong>.
+    </p>
+    <p>
+      <term>The Chain Rule:</term> Suppose <m>f</m> and <m>g</m> are both differentiable functions. Then <m>\displaystyle \frac{d}{dx}\,f(g(x)) =</m> <strong><m>f'(g(x)) \cdot g'(x)</m></strong>.
+    </p>
+    <p>
+      By applying the Chain Rule twice, we obtain
+      <me>\frac{d}{dx}\,f\bigl(g(h(x))\bigr) = \mathbf{f'\bigl(g(h(x))\bigr) \cdot g'\bigl(h(x)\bigr) \cdot h'(x)}.</me>
+    </p>
+    <p>
+      <term>Today:</term> We want to talk about our other two big rules, the Product Rule and the Quotient Rule, and do some more practice using rules in combination. We will also begin exploring applications of derivatives, starting with absolute and local extrema.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="rule-product-rule-key">
+      <p workspace="0.1in">
+        <term>The Product Rule and the Quotient Rule</term>
+      </p>
+      <p workspace="0.08in">
+        We want to know how to differentiate products of functions, i.e., functions like <m>h(x) = f(x) \cdot g(x)</m>.
+      </p>
+      <p workspace="0.08in">
+        Recall that products represent areas; suppose our functions <m>f</m> and <m>g</m> give the side lengths of the inner rectangle below:
+      </p>
+
+      <sidebyside widths="42% 54%" margins="0% 0%" valign="middle">
+        <image source="pictures/Day_11.1.PNG">
+          <shortdescription>
+            Geometric area diagram showing a rectangle of side lengths f and g expanded by delta f and delta g to illustrate the Product Rule.
+          </shortdescription>
+        </image>
+      </sidebyside>
+
+      <p>
+        <term>The Product Rule:</term> <m>\displaystyle \frac{d}{dx}\,\bigl(f(x) \cdot g(x)\bigr) =</m> <strong><m>f'(x) \cdot g(x)</m></strong> <m>+</m> <strong><m>f(x) \cdot g'(x)</m></strong>.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="prob-product-rule-key">
+      <p>
+        <term>Problem 1</term>
+      </p>
+      <p>
+        Find <m>f'(x)</m>, given that <m>\displaystyle f(x) = \left(x^2 + \frac{4}{x} - 5\right)\left(3\sqrt{x} - 2^x + \pi\right)</m>.
+      </p>
+      <p>
+        <strong>Solution:</strong> Rewrite as <m>f(x) = \bigl(x^2 + 4x^{-1} - 5\bigr)\bigl(3x^{1/2} - 2^x + \pi\bigr)</m> and apply the Product Rule (noting that <m>\pi</m> is a constant):
+        <md>
+          <mrow>f'(x) \amp = \frac{d}{dx}\bigl(x^2 + 4x^{-1} - 5\bigr)\bigl(3\sqrt{x} - 2^x + \pi\bigr) + \bigl(x^2 + 4x^{-1} - 5\bigr)\frac{d}{dx}\bigl(3x^{1/2} - 2^x + \pi\bigr)</mrow>
+          <mrow>\amp = \mathbf{\left(2x - \frac{4}{x^2}\right)\left(3\sqrt{x} - 2^x + \pi\right) + \left(x^2 + \frac{4}{x} - 5\right)\left(\frac{3}{2\sqrt{x}} - 2^x \ln(2)\right)}.</mrow>
+        </md>
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="rule-quotient-rule-key">
+      <p workspace="0.1in">
+        <term>The Quotient Rule</term>
+      </p>
+      <p>
+        The Product Rule also tells us how to deal with quotients of functions! Suppose we want to find <m>Q'(x)</m> when <m>\displaystyle Q(x) = \frac{f(x)}{g(x)}</m>. We don't know how to do this yet, but we do know how to find the derivative of <m>f(x) = Q(x) \cdot g(x)</m>:
+        <me>f'(x) = Q'(x)g(x) + Q(x)g'(x).</me>
+      </p>
+      <p>
+        Now we can rearrange our terms to solve for <m>Q'(x)</m>!
+        <me>Q'(x)g(x) = f'(x) - Q(x)g'(x) = f'(x) - \frac{f(x)}{g(x)}g'(x) = \frac{f'(x)g(x) - f(x)g'(x)}{g(x)}.</me>
+        Dividing both sides by <m>g(x)</m> gives:
+      </p>
+      <p workspace="0.1in">
+        <term>The Quotient Rule:</term> Where <m>g(x) \neq 0</m>, we have <m>\displaystyle \frac{d}{dx}\,\left(\frac{f(x)}{g(x)}\right) =</m> <strong><m>\dfrac{f'(x)g(x) - f(x)g'(x)}{[g(x)]^2}</m></strong>.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-quotient-rule-key">
+      <p workspace="0.1in">
+        <term>Problem 2</term>
+      </p>
+      <p>
+        Find <m>\displaystyle \frac{d}{dx}\,\left(\frac{e^x - 2x^5 + 5\sqrt[3]{x} + 4}{\dfrac{1}{x^2} + e^{\pi}}\right)</m>.
+      </p>
+      <p>
+        <strong>Solution:</strong> Rewrite <m>5\sqrt[3]{x} = 5x^{1/3}</m> and <m>\frac{1}{x^2} = x^{-2}</m> (note that <m>e^{\pi}</m> is a constant, so its derivative is <m>0</m>). Apply the Quotient Rule:
+        <md>
+          <mrow>\frac{d}{dx}\left(\frac{e^x - 2x^5 + 5x^{1/3} + 4}{x^{-2} + e^{\pi}}\right) \amp = \mathbf{\frac{\left(e^x - 10x^4 + \frac{5}{3}x^{-2/3}\right)\left(\frac{1}{x^2} + e^{\pi}\right) - \left(e^x - 2x^5 + 5\sqrt[3]{x} + 4\right)\left(-\frac{2}{x^3}\right)}{\left(\frac{1}{x^2} + e^{\pi}\right)^2}}.</mrow>
+        </md>
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="p-differentiation-strategy-key">
+      <p workspace="0.1in">
+        <term>Differentiation Strategy</term>
+      </p>
+      <p workspace="0.08in">
+        To finish up derivative rules, let's spend some time talking about strategy and doing a few more examples. Here are some strategy points to remember:
+      </p>
+      <ul>
+        <li workspace="0.08in">
+          <p>Always start by identifying <strong>the structure</strong> of the function you want to differentiate. Is it a product? Composition? Quotient? Are there multiple things happening? Making a plan will give you a direction.</p>
+        </li>
+        <li workspace="0.08in">
+          <p>While differentiating, always work from the <strong>outside in</strong>!</p>
+        </li>
+        <li workspace="0.08in">
+          <p>Stay really organized. Color code, put things in boxes, take derivatives of <strong>pieces</strong> of the function before plugging them into the <strong>big formula</strong>, whatever works for you! Just make sure your work is clear to anyone who looks at it.</p>
+        </li>
+        <li workspace="0.15in">
+          <p>Make sure all <strong>parentheses (grouping symbols)</strong> are correctly placed, as they affect the meaning of the expression. <em>Penalties apply to quizzes and exams.</em></p>
+        </li>
+      </ul>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-derivative-rules-practice-key">
+      <p workspace="0.1in">
+        <term>Problem 3</term>
+      </p>
+      <p workspace="0.08in">
+        Now we can practice the Derivative Rules we've studied with the following functions. For each function, identify the rules to apply, in order. Feel free to work out the details and double-check against the provided answers.
+      </p>
+      <ol marker="a)">
+        <li>
+          <p workspace="0.08in">
+            <m>\displaystyle f(x) = \frac{x e^x}{2x^2 - 3x + 9}</m> <mdash/> <em>Two big rules: <strong>Quotient Rule</strong> and <strong>Product Rule</strong></em>
+          </p>
+          <p>
+            <em>Answer:</em> <m>\displaystyle f'(x) = \frac{(e^x + x e^x)(2x^2 - 3x + 9) - x e^x(4x - 3)}{(2x^2 - 3x + 9)^2}</m>.
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 4 -->
+  <page>
+    <paragraphs xml:id="prob-derivative-rules-practice-cont-key">
+      <p workspace="0.1in">
+        <term>Problem 3 (cont.)</term>
+      </p>
+      <ol marker="a)" start="2">
+        <li>
+          <p workspace="0.08in">
+            <m>\displaystyle g(t) = \left(3t^4 - \frac{1}{t} + 2\right)\left(2t^3 - 3^t - \pi^2\right)^7</m> <mdash/> <em>Two big rules: <strong>Product Rule</strong> and <strong>Chain Rule</strong></em>
+          </p>
+          <p>
+            <em>Answer:</em> <m>\displaystyle g'(t) = \left(12t^3 + \frac{1}{t^2}\right)\left(2t^3 - 3^t - \pi^2\right)^7 + \left(3t^4 - \frac{1}{t} + 2\right) \cdot 7\left(2t^3 - 3^t - \pi^2\right)^6 \left(6t^2 - 3^t \ln(3)\right)</m>.
+          </p>
+        </li>
+        <li>
+          <p workspace="0.08in">
+            <em>(Exercise)</em> <m>\displaystyle h(t) = \left[\left(3t^4 - \frac{1}{t} + 2\right)\left(2t^3 - 3^t - \pi^2\right)\right]^7</m> <mdash/> <em>Two big rules: <strong>Chain Rule</strong> and <strong>Product Rule</strong></em>
+          </p>
+          <p>
+            <em>Answer:</em> <m>\displaystyle h'(t) = 7\left[\left(3t^4 - \frac{1}{t} + 2\right)\left(2t^3 - 3^t - \pi^2\right)\right]^6 \cdot \left[\left(12t^3 + \frac{1}{t^2}\right)\left(2t^3 - 3^t - \pi^2\right) + \left(3t^4 - \frac{1}{t} + 2\right)\left(6t^2 - 3^t \ln(3)\right)\right]</m>.
+          </p>
+        </li>
+        <li>
+          <p workspace="0.08in">
+            <em>(Exercise)</em> <m>\displaystyle r(x) = \frac{(19x - \sqrt[4]{x} + 27)^5}{6x^2 - \pi^e}</m> <mdash/> <em>Two big rules: <strong>Quotient Rule</strong> and <strong>Chain Rule</strong></em>
+          </p>
+          <p>
+            <em>Answer:</em> <m>\displaystyle r'(x) = \frac{5(19x - x^{1/4} + 27)^4 \left(19 - \frac{1}{4}x^{-3/4}\right)(6x^2 - \pi^e) - (19x - x^{1/4} + 27)^5(12x)}{(6x^2 - \pi^e)^2}</m>.
+          </p>
+        </li>
+      </ol>
+      <p>
+        <term>Note:</term> To find the derivative of <m>\displaystyle \frac{f(x)}{g(x)}</m>, we have <m>2</m> options here! We can also use the Product Rule and Chain Rule only, without using the Quotient Rule.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 5 -->
+  <page>
+    <paragraphs xml:id="def-absolute-extrema-key">
+      <p workspace="0.06in">
+        <term>(Preview)</term> Next, we explore how derivatives can be used to determine the absolute/local maxima/minima of a function.
+      </p>
+      <p workspace="0.06in">
+        We use the word <em>extremum</em> to refer to a maximum or minimum without specifying which it is.
+      </p>
+      <p workspace="0.08in">
+        Latin lesson of the day: For the words <q>maximum,</q> <q>minimum,</q> and <q>extremum,</q> the ending <q>-um</q> is singular and the ending <q>-a</q> (for example, <q>minima</q>) is plural.
+      </p>
+      <p workspace="0.08in">
+        <term>Definition:</term> A function <m>f(x)</m> has an <em>absolute/global maximum (minimum)</em> value at <m>x = c</m> if <m>f(c)</m> is the largest (smallest) value of <m>f</m> anywhere <strong>in the (given) domain of <m>f</m></strong>.
+      </p>
+      <p workspace="0.06in">
+        That is,
+      </p>
+      <ol marker="a)">
+        <li workspace="0.08in">
+          <p workspace="0.06in">
+            <m>f</m> has an <em>absolute/global <strong>max</strong>imum</em> value at <m>c</m> if <m>f(c)</m> <strong><m>\geq</m></strong> <m>f(x)</m> for <em>all <m>x</m> in the (given) <strong>domain</strong> of</em> <m>f</m>.
+          </p>
+          <p>
+            Graphically, this is the <strong>highest</strong> point on the graph over its (given) <strong>domain</strong>.
+          </p>
+        </li>
+        <li workspace="0.12in">
+          <p workspace="0.06in">
+            <m>f</m> has an <em>absolute/global <strong>min</strong>imum</em> value at <m>c</m> if <m>f(c)</m> <strong><m>\leq</m></strong> <m>f(x)</m> for <em>all <m>x</m> in the (given) <strong>domain</strong> of</em> <m>f</m>.
+          </p>
+          <p>
+            Graphically, this is the <strong>lowest</strong> point on the graph over its (given) <strong>domain</strong>.
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-extrema-graphs-key">
+      <p workspace="0.1in">
+        <term>Problem 4</term>
+      </p>
+      <p workspace="0.08in">
+        <em>Note:</em> This problem has three parts. For each part, two of the graphs are assigned as exercises.
+      </p>
+      <ol marker="i)">
+        <li>
+          <p workspace="0.06in">For each graph, does <m>f(x)</m> have an absolute minimum and an absolute maximum on <m>[a,b]</m>? If so, where?</p>
+          <sidebyside width="95%">
+            <image source="pictures/maxminpic1.png">
+              <shortdescription>
+                Series of four graphs on the interval from a to b showing different endpoint behaviors, interior peaks, valleys, and discontinuities for analyzing extrema.
+              </shortdescription>
+            </image>
+          </sidebyside>
+          <p>
+            <em>Solution guide:</em> On the closed interval <m>[a,b]</m>, check the <strong>highest</strong> and <strong>lowest</strong> solid points (including endpoints <m>a</m> and <m>b</m>). If a graph has an open hole where its highest or lowest value would be (discontinuous), that extremum does <strong>not</strong> exist.
+          </p>
+        </li>
+        <li>
+          <p workspace="0.06in">For each graph, does <m>f(x)</m> have an absolute minimum and an absolute maximum on <m>(a,b)</m>? If so, where?</p>
+          <sidebyside width="95%">
+            <image source="pictures/maxminpic1.png">
+              <shortdescription>
+                Series of four graphs on the open interval (a, b) showing different endpoint behaviors, interior peaks, valleys, and discontinuities for analyzing extrema.
+              </shortdescription>
+            </image>
+          </sidebyside>
+          <p>
+            <em>Solution guide:</em> On the open interval <m>(a,b)</m>, the endpoints <m>x = a</m> and <m>x = b</m> are <strong>excluded</strong>. Any extremum that occurred only at an endpoint on <m>[a,b]</m> no longer exists on <m>(a,b)</m>; only interior peaks and valleys can be absolute extrema.
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 6 -->
+  <page>
+    <paragraphs xml:id="p-day10-notes-key">
+      <p workspace="0.1in">
+        <term>Notes</term>
+      </p>
+      <ul>
+        <li workspace="0.08in">
+          <p>Finding the absolute maximum or minimum of a function can be a difficult task, especially algebraically.</p>
+        </li>
+        <li workspace="0.08in">
+          <p>Recall that <strong>derivatives</strong> only tell us about the <strong>local</strong> behavior of a function <em>at a point</em>, so we cannot use them alone to find the absolute/global extrema of a function.</p>
+        </li>
+        <li workspace="0.15in">
+          <p>However, <strong>derivatives</strong> are very useful in finding <em><strong>local</strong></em> extrema, so this is often a great way to start.</p>
+        </li>
+      </ul>
+    </paragraphs>
+
+    <paragraphs xml:id="def-local-extrema-key">
+      <p workspace="0.08in">
+        <term>Definition:</term> A <em>local maximum (minimum)</em> point is a point which is at least as <strong>high</strong> (<strong>low</strong>) as the points <strong>nearby</strong>.
+      </p>
+      <p workspace="0.06in">
+        That is,
+      </p>
+      <ol marker="a)">
+        <li workspace="0.08in">
+          <p workspace="0.06in">
+            <m>f</m> has a <em>local</em> maximum value at <m>c</m> if <m>f(c)</m> <strong><m>\geq</m></strong> <m>f(x)</m> <em>for <m>x</m> in some small open <strong>interval</strong> containing</em> <m>c</m> (or a <strong>half-open</strong> interval, if <m>c</m> is an endpoint of a closed or half-open interval domain).
+          </p>
+          <p>
+            Graphically, this corresponds to the <strong>highest</strong> point inside a tall, narrow <strong>rectangle / box</strong> that contains the point (or has it on its boundary).
+          </p>
+        </li>
+        <li workspace="0.08in">
+          <p workspace="0.06in">
+            <m>f</m> has a <em>local</em> minimum value at <m>c</m> if <m>f(c)</m> <strong><m>\leq</m></strong> <m>f(x)</m> <em>for <m>x</m> in some small open <strong>interval</strong> containing</em> <m>c</m> (or a <strong>half-open</strong> interval, if <m>c</m> is an endpoint of a closed or half-open interval domain).
+          </p>
+          <p>
+            Graphically, this corresponds to the <strong>lowest</strong> point inside a tall, narrow <strong>rectangle / box</strong> that contains the point (or has it on its boundary).
+          </p>
+        </li>
+      </ol>
+      <p workspace="0.15in">
+        <term>Note:</term> Absolute/global extrema are also local extrema, but the reverse is not necessarily true.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-extrema-graphs-cont-key">
+      <p workspace="0.1in">
+        <term>Problem 4 (cont.)</term>
+      </p>
+      <p workspace="0.08in">
+        <strong>iii)</strong> For each graph, mark the points that are local maxima and local minima on the interval <m>[a,b]</m>.
+      </p>
+      <sidebyside width="95%">
+        <image source="pictures/maxminpic1.png">
+          <shortdescription>
+            Series of four graphs on the interval [a, b] for marking all local maxima and local minima.
+          </shortdescription>
+        </image>
+      </sidebyside>
+      <p>
+        <em>Solution guide:</em> Mark every interior peak (or sharp upward corner) as a <strong>local maximum</strong>, every interior valley (or sharp downward corner) as a <strong>local minimum</strong>, and check each included endpoint <m>x = a</m> and <m>x = b</m> against nearby points inside <m>[a,b]</m>.
+      </p>
+    </paragraphs>
+  </page>
+</handout>

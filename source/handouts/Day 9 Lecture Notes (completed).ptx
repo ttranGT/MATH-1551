@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-9-notes-key">
+  <title>Day 9: Sections 3.3a, 3.6: Derivative Rules, Part I (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      <term>Last Time:</term> We learned how to find the derivative as a function, explored the concepts of differentiability and non-differentiability, and understood how the derivative function helps us analyze the behavior of a function.
+    </p>
+    <p>
+      <term>Today:</term> We want to spot patterns when finding derivatives! Some function families follow consistent rules, so learning these patterns saves effort compared to using the limit definition every time.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="p-day9-notes-key">
+      <p workspace="0.1in">
+        <term>Notes</term>
+      </p>
+      <ul>
+        <li workspace="0.08in">
+          <p>
+            All the rules we're going to talk about today can be proved using the limit definition of the derivative. For example, we could prove the power rule by using the limit definition to differentiate the generic function <m>x^n</m> (see the link below). For the sake of time, we won't do that<mdash/>but you should know that this careful limit framework is the thing that makes all of our rules work.
+          </p>
+        </li>
+        <li workspace="0.1in">
+          <p>
+            There are going to be lots of rules to memorize today (and more next time)<mdash/>you may find it helpful to organize them into a condensed <q>cheat sheet</q> to use as a quick reference guide while you're studying.
+          </p>
+        </li>
+      </ul>
+      <p workspace="0.1in">
+        Let's start with the following table of derivatives. Do you see a pattern?
+      </p>
+
+      <tabular top="minor" left="minor" right="minor" bottom="minor">
+        <col width="25%" halign="center"/>
+        <col width="45%" halign="left"/>
+        <row bottom="minor">
+          <cell><m>f(x)</m></cell>
+          <cell><m>f'(x)</m></cell>
+        </row>
+        <row bottom="minor">
+          <cell><m>x</m></cell>
+          <cell><m>1 =</m> <strong><m>1 \cdot x^{1-1} = 1 \cdot x^0</m></strong></cell>
+        </row>
+        <row bottom="minor">
+          <cell><m>x^2</m></cell>
+          <cell><m>2x =</m> <strong><m>2 \cdot x^{2-1} = 2x^1</m></strong></cell>
+        </row>
+        <row>
+          <cell><m>x^3</m></cell>
+          <cell><m>3x^2 =</m> <strong><m>3 \cdot x^{3-1}</m></strong></cell>
+        </row>
+      </tabular>
+      <p workspace="0.2in"/>
+    </paragraphs>
+
+    <paragraphs xml:id="rule-power-and-constant-key">
+      <p workspace="0.08in">
+        <term>The Power Rule:</term> <m>\displaystyle \frac{d}{dx} \, x^n =</m> <strong><m>n x^{n-1}</m></strong>, where <m>n</m> is <strong>any real number</strong>.
+      </p>
+      <p workspace="0.08in">
+        If you're happy to believe this rule holds based on our observations, that's great; if you want to see an actual proof of why it's true, there's a good one in <url href="https://tutorial.math.lamar.edu/classes/calci/DerivativeProofs.aspx" visual="tutorial.math.lamar.edu/classes/calci/DerivativeProofs.aspx">Paul's Online Math Notes</url>.
+      </p>
+      <p workspace="0.08in">
+        There is a special case of this rule that's particularly important because it tells us how to differentiate constants:
+      </p>
+      <p workspace="0.08in">
+        <term>The Constant Rule:</term> <m>\displaystyle \frac{d}{dx} \, c =</m> <strong><m>0</m></strong> for any constant <m>c</m>.
+      </p>
+      <p workspace="0.08in">
+        This is true because <m>c =</m> <strong><m>c x^0</m></strong>. Alternatively, the graph of the constant function <m>f(x) = c</m> is a <strong>horizontal</strong> line, which has a slope of <strong><m>0</m></strong>.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="rule-constant-multiple-and-sum-key">
+      <p workspace="0.08in">
+        So now we know how to differentiate constants<mdash/>but what if they show up as <strong>coefficients (multipliers)</strong>?
+      </p>
+      <p workspace="0.08in">
+        And what if we have multiple terms <strong>added (or subtracted)</strong> together? The following rules make these cases really easy to deal with.
+      </p>
+      <p workspace="0.08in">
+        <term>The Constant Multiple Rule:</term>
+        <me>\frac{d}{dx} \, [c \cdot f(x)] = \mathbf{c \cdot f'(x)}</me>
+      </p>
+      <p workspace="0.08in">
+        <term>The Sum Rule:</term>
+        <me>\frac{d}{dx} \, [f(x) + g(x)] = \mathbf{f'(x) + g'(x)}</me>
+      </p>
+      <p workspace="0.08in">
+        <term>Note:</term> This works for subtraction too, since <m>f(x) - g(x) = f(x) + (-1) \cdot g(x)</m>.
+      </p>
+      <p workspace="0.08in">
+        <term>The Difference Rule:</term>
+        <me>\frac{d}{dx} \, [f(x) - g(x)] = \mathbf{f'(x) - g'(x)}</me>
+      </p>
+      <p workspace="0.1in">
+        <term>Note:</term> The constant multiple and sum/difference rules basically work together to tell us that when we want to differentiate a complicated function, we can go one term at a time and any coefficients that show up can just be preserved as coefficients of our answer.
+      </p>
+    </paragraphs>
+
+    <p workspace="0.08in">
+      <term>Checkpoint:</term> These first 5 rules together tell us how to differentiate polynomials and power functions!
+    </p>
+
+    <paragraphs xml:id="prob-polynomial-derivatives-key">
+      <p>
+        <term>Problem 1</term>
+      </p>
+      <ol marker="i)">
+        <li>
+          <p>Find <m>f'(x)</m> given that <m>\displaystyle f(x) = 2\,x^3 - 14\,x^{2/7} + x^e - \frac{5}{x} + 3\sqrt{x} - 4</m>.</p>
+          <p>
+            <strong>Solution:</strong> First rewrite terms as powers of <m>x</m>:
+            <me>f(x) = 2x^3 - 14x^{2/7} + x^e - 5x^{-1} + 3x^{1/2} - 4.</me>
+            Differentiate term by term using the Power, Constant Multiple, Sum/Difference, and Constant Rules:
+            <md>
+              <mrow>f'(x) \amp = 2(3x^2) - 14\left(\frac{2}{7}x^{-5/7}\right) + e x^{e-1} - 5(-1x^{-2}) + 3\left(\frac{1}{2}x^{-1/2}\right) - 0</mrow>
+              <mrow>\amp = \mathbf{6x^2 - 4x^{-5/7} + e x^{e-1} + \frac{5}{x^2} + \frac{3}{2\sqrt{x}}}.</mrow>
+            </md>
+          </p>
+        </li>
+        <li>
+          <p><em>(Exercise)</em> Find <m>g'(x)</m> given that <m>\displaystyle g(x) = x^{96} + 12\,x^{55.5} - 17\,x^{-4/3} + \frac{9}{x^2} - \sqrt[3]{x^2} - \pi^2</m>.</p>
+          <p>
+            <strong>Solution:</strong> Rewrite as <m>g(x) = x^{96} + 12x^{55.5} - 17x^{-4/3} + 9x^{-2} - x^{2/3} - \pi^2</m> (note that <m>\pi^2</m> is a constant). Differentiating term by term:
+            <md>
+              <mrow>g'(x) \amp = 96x^{95} + 12(55.5)x^{54.5} - 17\left(-\frac{4}{3}\right)x^{-7/3} + 9(-2)x^{-3} - \frac{2}{3}x^{-1/3} - 0</mrow>
+              <mrow>\amp = \mathbf{96x^{95} + 666x^{54.5} + \frac{68}{3}x^{-7/3} - \frac{18}{x^3} - \frac{2}{3x^{1/3}}}.</mrow>
+            </md>
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="rule-exponent-key">
+      <p workspace="0.08in">
+        So we know how to differentiate <strong>power</strong> functions (expressions of the form <m>x^n</m>, or <m>\text{variable}^{\text{constant}}</m>).
+      </p>
+      <p workspace="0.08in">
+        What if we swap them to get an <strong>exponential</strong> function<mdash/>something of the form <m>a^x</m>, or <m>(\text{positive constant})^{\text{variable}}</m>?
+      </p>
+
+      <p workspace="0.1in">
+        <em>Remember:</em> An exponential function is one of the form <m>\text{positive constant}^{\text{variable}}</m>, like <m>e^x</m>, <m>2^t</m>, etc. Some exponent properties we need to remember:
+        <md>
+          <mrow>(a^b)(a^c) \amp = \mathbf{a^{b+c}}, \qquad \qquad \frac{a^b}{a^c} = \mathbf{a^{b-c}}</mrow>
+          <mrow>(a^b)^c \amp = \mathbf{a^{bc}}</mrow>
+          <mrow>(a^b)(c^b) \amp = \mathbf{(ac)^b}, \qquad \qquad \frac{a^b}{c^b} = \mathbf{\left(\frac{a}{c}\right)^b}</mrow>
+          <mrow>\text{However, } a^b + a^c \amp = \mathbf{\text{cannot be simplified in general!}}</mrow>
+        </md>
+      </p>
+      <p workspace="0.1in">
+        <term>The Exponent Rule:</term> For any <m>a \gt 0</m> with <m>a \neq 1</m>,
+        <me>\frac{d}{dx} \, a^x = \mathbf{a^x \ln(a)}.</me>
+      </p>
+      <p>
+        An important special case is the natural exponential function: For Euler's number <m>e \approx 2.718</m>,
+        <me>\frac{d}{dx} \, e^x = \mathbf{e^x \ln(e) = e^x}.</me>
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 4 -->
+  <page>
+    <paragraphs xml:id="prob-composite-inner-outer-key">
+      <p workspace="0.06in">
+        We now have the tools to differentiate basic functions, sums, and constant multiples. What remains are more complex combinations of functions<mdash/>we'll start with one today and finish the rest next time.
+      </p>
+      <p workspace="0.06in">
+        <em>Recall:</em> A <em>composite</em> function is a function of the form <m>(f \circ g)(x) = f(g(x))</m>.
+      </p>
+      <p workspace="0.08in">
+        <term>Problem 2</term>
+      </p>
+      <p workspace="0.08in">
+        Identify the <q>inner</q> function <m>g</m> and the <q>outer</q> function <m>f</m> for each of the following composite functions.
+      </p>
+
+      <sidebyside widths="30% 30% 34%" margins="2% 2%" valign="top">
+        <p>
+          <strong>(a)</strong> <m>h(x) = (x^2 + 1)^3</m><br/>
+          Inner: <strong><m>g(x) = x^2 + 1</m></strong><br/>
+          Outer: <strong><m>f(u) = u^3</m></strong>
+        </p>
+        <p>
+          <strong>(b)</strong> <m>s(t) = e^{4t - \pi}</m><br/>
+          Inner: <strong><m>g(t) = 4t - \pi</m></strong><br/>
+          Outer: <strong><m>f(u) = e^u</m></strong>
+        </p>
+        <p>
+          <strong>(c)</strong> <m>r(\theta) = \sin(2\theta + e^{\theta})</m><br/>
+          Inner: <strong><m>g(\theta) = 2\theta + e^{\theta}</m></strong><br/>
+          Outer: <strong><m>f(u) = \sin(u)</m></strong>
+        </p>
+      </sidebyside>
+    </paragraphs>
+
+    <paragraphs xml:id="rule-chain-rule-key">
+      <p workspace="0.1in">
+        <term>The Chain Rule</term>
+      </p>
+      <p workspace="0.08in">
+        Suppose <m>f</m> and <m>g</m> are both differentiable functions. Then
+        <me>\frac{d}{dx} \, (f \circ g)(x) = \frac{d}{dx} \, f(g(x)) = \mathbf{f'(g(x)) \cdot g'(x)}.</me>
+      </p>
+      <p workspace="0.1in">
+        In Leibniz notation, if <m>y = f(u)</m> is a function of <m>u</m> and <m>u = g(x)</m> is a function of <m>x</m>, we can write that <m>\displaystyle \frac{dy}{dx} = \frac{dy}{du} \, \frac{du}{dx}</m>, where <m>dy/du</m> is evaluated at <m>u = g(x)</m>.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-chain-rule-square-key">
+      <p workspace="0.08in">
+        <term>Problem 3</term>
+      </p>
+      <p workspace="0.06in">
+        Let <m>h(x) = (3x - 4)^2</m>.
+      </p>
+      <ol marker="(a)">
+        <li>
+          <p>Find <m>h'(x)</m> using the Chain Rule.</p>
+          <p>
+            <strong>Solution:</strong> With outer function <m>f(u) = u^2</m> and inner function <m>g(x) = 3x - 4</m>:
+            <me>h'(x) = 2(3x - 4) \cdot \frac{d}{dx}(3x - 4) = 2(3x - 4)(3) = \mathbf{6(3x - 4) = 18x - 24}.</me>
+          </p>
+        </li>
+        <li>
+          <p><em>(Exercise)</em> Find <m>h'(x)</m> without using the Chain Rule. <em>Hint: Expand the square.</em></p>
+          <p>
+            <strong>Solution:</strong> Expand first: <m>h(x) = 9x^2 - 24x + 16</m>. Then differentiate term by term:
+            <me>h'(x) = \mathbf{18x - 24}.</me>
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-chain-rule-exponential-key">
+      <p workspace="0.08in">
+        <term>Problem 4</term>
+      </p>
+      <p>
+        Find the derivative of <m>\displaystyle r(s) = 4^{\left(2s^3 + 7\sqrt{s} - \frac{3}{s} + 1\right)}</m>.
+      </p>
+      <p>
+        <strong>Solution:</strong> Apply the Exponent Rule with the Chain Rule (rewriting <m>7\sqrt{s} = 7s^{1/2}</m> and <m>-\frac{3}{s} = -3s^{-1}</m>):
+        <md>
+          <mrow>r'(s) \amp = 4^{\left(2s^3 + 7\sqrt{s} - \frac{3}{s} + 1\right)} \cdot \ln(4) \cdot \frac{d}{ds}\left(2s^3 + 7s^{1/2} - 3s^{-1} + 1\right)</mrow>
+          <mrow>\amp = \mathbf{4^{\left(2s^3 + 7\sqrt{s} - \frac{3}{s} + 1\right)} \ln(4) \left(6s^2 + \frac{7}{2\sqrt{s}} + \frac{3}{s^2}\right)}.</mrow>
+        </md>
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 5 -->
+  <page>
+    <paragraphs xml:id="prob-chain-rule-nested-preview-key">
+      <p workspace="0.1in">
+        <term>Problem 5 (Preview)</term>
+      </p>
+      <p>
+        Find <m>r'(x)</m>, where <m>\displaystyle r(x) = \left(e^{(x^{2/3} - \sqrt{x})} - 1\right)^3</m>, by applying the Chain Rule twice.
+      </p>
+      <p>
+        <strong>Solution:</strong> Differentiate from the outside in:
+        <md>
+          <mrow>r'(x) \amp = 3\left(e^{(x^{2/3} - \sqrt{x})} - 1\right)^2 \cdot \frac{d}{dx}\left(e^{(x^{2/3} - \sqrt{x})} - 1\right)</mrow>
+          <mrow>\amp = 3\left(e^{(x^{2/3} - \sqrt{x})} - 1\right)^2 \cdot e^{(x^{2/3} - \sqrt{x})} \cdot \frac{d}{dx}\left(x^{2/3} - x^{1/2}\right)</mrow>
+          <mrow>\amp = \mathbf{3\left(e^{(x^{2/3} - \sqrt{x})} - 1\right)^2 e^{(x^{2/3} - \sqrt{x})} \left(\frac{2}{3}x^{-1/3} - \frac{1}{2}x^{-1/2}\right)}.</mrow>
+        </md>
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="rule-chain-rule-three-nested-key">
+      <p workspace="0.08in">
+        From Problem 5, we also have:
+      </p>
+      <p workspace="0.1in">
+        <term>The Chain Rule for three nested functions:</term>
+        <me>\frac{d}{dx} (f \circ g \circ h)(x) = \frac{d}{dx} f\bigl(g(h(x))\bigr) = f'\bigl(\mathbf{g(h(x))}\bigr) \cdot g'\bigl(\mathbf{h(x)}\bigr) \cdot h'(x)</me>
+      </p>
+      <p>
+        Fill in the following blanks:
+        <me>r(x) = f\bigl(g(h(x))\bigr),</me>
+        where
+        <md>
+          <mrow>f(x) \amp = \mathbf{(x - 1)^3}</mrow>
+          <mrow>g(x) \amp = \mathbf{e^x}</mrow>
+          <mrow>h(x) \amp = \mathbf{x^{2/3} - \sqrt{x}}</mrow>
+        </md>
+      </p>
+    </paragraphs>
+  </page>
+</handout>

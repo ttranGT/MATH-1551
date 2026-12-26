@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-8-notes-key">
+  <title>Day 8: Sections 3.1 and 3.2: The Derivative at a Point and the Derivative as a Function (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      <term>Previously:</term> So far we've learned about rates of change, how to find limits, and what we can learn about functions by exploring continuity, including discontinuity and the Intermediate Value Theorem.
+    </p>
+    <p>
+      <term>Today:</term> We want to revisit our questions from the beginning of the semester with the new tools limits give us.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="p-recall-aroc-key">
+      <p>
+        We recall that
+      </p>  
+      <ol marker="i)">
+        <li workspace="0.1in">
+          <p>
+            The average rate of change (AROC) of <m>f(x)</m> over the interval <m>[x_1, x_2]</m> is given by
+          </p>
+          <p>
+            <me>\text{AROC} = \mathbf{\frac{f(x_2) - f(x_1)}{x_2 - x_1}} = \mathbf{\frac{f(x_1 + h) - f(x_1)}{h}}</me>
+          </p>
+        </li>
+        <li workspace="0.08in">
+          <p>
+            We can <strong>not</strong> find an <strong>instantaneous</strong> rate of change by using the formula for the AROC.
+          </p>
+        </li>
+        <li workspace="0.08in">
+          <p>
+            We <strong>can</strong> find an AROC over a small interval<mdash/>this gives us an <strong>approximation</strong> of the instantaneous rate of change.
+          </p>
+        </li>
+      </ol>
+      <p workspace="0.15in">
+        Now, <strong>limits and AROC together let us calculate instantaneous rates of change!</strong>
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="def-derivative-at-point-key">
+      <p workspace="0.1in">
+        <term>Definition: The Limit Definition of the Derivative</term>
+      </p>
+      <p workspace="0.08in">
+        The instantaneous rate of change of <m>f(x)</m> at the point <m>x = a</m> is given by
+      </p>
+      <p workspace="0.08in">
+        <me>f'(a) = \mathbf{\lim_{x \to a} \frac{f(x) - f(a)}{x - a}} = \mathbf{\lim_{h \to 0} \frac{f(a + h) - f(a)}{h}} \qquad (\text{provided the limit exists.})</me>
+      </p>
+      <p workspace="0.08in">
+        <term>Notes:</term>
+      </p>
+      <ul>
+        <li workspace="0.08in">
+          <p>The quantity <m>f'(a)</m> is called <em>the <strong>derivative</strong></em> of <strong><m>f</m></strong> at <m>x =</m> <strong><m>a</m></strong>.</p>
+        </li>
+        <li workspace="0.08in">
+          <p>We need to memorize this important definition<mdash/>frequent use will make it stick naturally.</p>
+        </li>
+        <li workspace="0.08in">
+          <p>
+            The second version of the derivative is equivalent to the first one<mdash/>just make the substitution <strong><m>h = x - a</m> (so <m>x = a + h</m>)</strong>. In most cases you can use whichever version you prefer<mdash/>but they often give you different algebra to do, so sometimes one ends up being a little easier.
+          </p>
+        </li>
+      </ul>
+      <p>
+        Let's use the derivative to solve our problem.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="prob-cyclist-velocity-key">
+      <p workspace="0.1in">
+        <term>Problem 1</term>
+      </p>
+      <p workspace="0.05in">
+        Assume that a cyclist's position is given by <m>f(t) = (t+1)^2 - 2</m>. Write an expression for the cyclist's instantaneous velocity at <m>t = 3</m> using limits, and identify the algebraic technique that can be used to evaluate this limit.
+      </p>
+      <p>
+        <strong>Solution:</strong> Using either version of the limit definition at <m>t = 3</m> (where <m>f(3) = (3+1)^2 - 2 = 14</m>):
+        <md>
+          <mrow>f'(3) \amp = \lim_{t \to 3} \frac{\bigl[(t+1)^2 - 2\bigr] - 14}{t - 3} = \lim_{t \to 3} \frac{t^2 + 2t - 15}{t - 3} = \lim_{t \to 3} \frac{(t+5)(t-3)}{t-3} = \lim_{t \to 3} (t+5) = \mathbf{8},</mrow>
+          <mrow>\text{or } f'(3) \amp = \lim_{h \to 0} \frac{\bigl[(3+h+1)^2 - 2\bigr] - 14}{h} = \lim_{h \to 0} \frac{(4+h)^2 - 16}{h} = \lim_{h \to 0} \frac{8h + h^2}{h} = \lim_{h \to 0} (8+h) = \mathbf{8}.</mrow>
+        </md>
+        <strong>Algebraic technique:</strong> <strong>Expanding and factoring</strong> (to cancel the common factor in the numerator and denominator).
+      </p>
+      <p>
+        <em>Note: We leave the details as an exercise, as they provide good practice with the algebraic manipulation tool we covered in the Day 3 lecture.</em>
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="p-derivative-interpretations-key">
+      <p>
+        <term>Interpretations of the Derivative at a Point</term>
+      </p>
+      <p>
+        You might notice we're using a few terms interchangeably<mdash/>let's write down something really important:
+      </p>
+      <ol marker="1.">
+        <li workspace="0.06in"><p><strong>The derivative of <m>f</m> at <m>x = a</m>, written <m>f'(a)</m></strong></p></li>
+        <li workspace="0.06in"><p><strong>IS</strong> <strong>the instantaneous rate of change of <m>f</m> at <m>x = a</m></strong></p></li>
+        <li workspace="0.06in"><p><strong>IS</strong> <strong>the slope of the tangent line to <m>f</m> at <m>x = a</m></strong></p></li>
+      </ol>
+      <p>
+        Right away, derivatives give us a few new ways to talk about functions and describe what they're doing.
+      </p>
+      <p>
+        Recall that the slope of a secant line tells us whether the line is increasing or decreasing:
+      </p>
+      <ul>
+        <li workspace="0.06in"><p>If the slope is <strong>positive</strong>, the line is increasing, i.e., rising as we move from left to right.</p></li>
+        <li workspace="0.06in"><p>If the slope is <strong>negative</strong>, the line is decreasing, i.e., descending as we move from left to right.</p></li>
+      </ul>
+      <p>
+        The slope of a tangent line does the same thing!
+      </p>
+      <ul>
+        <li workspace="0.06in"><p>If <m>f'(a)</m> is <strong>positive (<m>\gt 0</m>)</strong>, then <m>f(x)</m> is <strong>increasing</strong> at <m>x = a</m>.</p></li>
+        <li workspace="0.06in"><p>If <m>f'(a)</m> is <strong>negative (<m>\lt 0</m>)</strong>, then <m>f(x)</m> is <strong>decreasing</strong> at <m>x = a</m>.</p></li>
+      </ul>
+      <p>
+        Algebraically, assume that <m>x_1 \lt x_2</m>:
+      </p>
+      <ul>
+        <li workspace="0.06in"><p>If <m>f</m> is <strong>increasing</strong>, then <m>f(x_1)</m> <strong><m>\lt</m></strong> <m>f(x_2)</m>.</p></li>
+        <li workspace="0.06in"><p>If <m>f</m> is <strong>decreasing</strong>, then <m>f(x_1)</m> <strong><m>\gt</m></strong> <m>f(x_2)</m>.</p></li>
+      </ul>
+      <p>
+        Notice that a function might be increasing in some places and decreasing in others<mdash/>but looking at derivatives can tell us what's happening.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="prob-reciprocal-derivative-key">
+      <p>
+        <term>Problem 2</term>
+      </p>
+      <p>
+        Here's another example.
+      </p>
+      <ol marker="(a)">
+        <li>
+          <p>
+            Use Desmos, if necessary, to sketch the graph of the function <m>\displaystyle f(x) = \frac{1}{x}</m> and add a tangent line at <m>x = 2</m>. Do you think <m>f'(2)</m> is positive or negative?
+          </p>
+          <p>
+            <strong>Answer:</strong> <strong>Negative</strong>, because the graph of <m>f(x) = \dfrac{1}{x}</m> is decreasing (falling from left to right) at <m>x = 2</m>.
+          </p>
+        </li>
+        <li>
+          <p workspace="0.06in">
+            Find the instantaneous rate of change of <m>f(x)</m> at <m>x = a</m>, where <m>a \neq 0</m>.
+          </p>
+          <p>
+            <em>Reminder:</em> <m>\displaystyle f'(a) = \lim_{x \to a} \frac{f(x) - f(a)}{x - a} = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}</m>.
+          </p>
+          <p>
+            <strong>Solution:</strong>
+            <md>
+              <mrow>f'(a) \amp = \lim_{x \to a} \frac{\frac{1}{x} - \frac{1}{a}}{x - a} = \lim_{x \to a} \frac{\frac{a - x}{ax}}{x - a}</mrow>
+              <mrow>\amp = \lim_{x \to a} \frac{-(x - a)}{ax(x - a)} = \lim_{x \to a} \frac{-1}{ax} = \mathbf{-\frac{1}{a^2}}.</mrow>
+            </md>
+          </p>
+        </li>
+        <li>
+          <p>
+            Evaluate <m>f'(2)</m> using part (b). Does your answer match your guess from part (a)?
+          </p>
+          <p>
+            <strong>Answer:</strong> <m>f'(2) = -\dfrac{1}{2^2} = \mathbf{-\dfrac{1}{4}}</m>. Yes, it is negative, matching our guess from part (a).
+          </p>
+        </li>
+        <li>
+          <p workspace="0.06in">
+            What happens to the tangent line to the curve at the point <m>\left(a, \dfrac{1}{a}\right)</m> as <m>a</m> changes? You may use <url href="https://www.desmos.com/calculator/cyca18r1df" visual="desmos.com/calculator/cyca18r1df">Desmos</url> and part (b) to help answer the question.
+          </p>
+          <ul>
+            <li workspace="0.06in"><p>As <m>a</m> approaches infinity or negative infinity, the tangent line gets close to the <strong>horizontal</strong> asymptote <strong><m>y = 0</m></strong>.</p></li>
+            <li workspace="0.06in"><p>As <m>a</m> approaches <m>0</m> from the right or from the left, the tangent line gets close to the <strong>vertical</strong> asymptote <strong><m>x = 0</m></strong>.</p></li>
+            <li workspace="0.08in"><p>Otherwise, the tangent line exists with slope <strong><m>-\dfrac{1}{a^2}</m></strong>.</p></li>
+          </ul>
+        </li>
+      </ol>
+      <p>
+        <term>Key Takeaway:</term> As we noticed in Problem 2<mdash/>parts (b<ndash/>d), we can find infinitely <strong>many</strong> derivatives all at once. That is, we want to write the derivative of <m>f</m> as a <strong>function</strong> and plug in points to find the derivative at each point.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 4 -->
+  <page>
+    <paragraphs xml:id="def-derivative-function-key">
+      <p workspace="0.1in">
+        <term>Definition: The Derivative Function</term>
+      </p>
+      <p workspace="0.08in">
+        The derivative of a function <m>f(x)</m> with respect to the variable <m>x</m> is the <strong>function</strong> <m>f'(x)</m>, given by
+        <me>f'(x) = \frac{d}{dx} f(x) = \frac{df}{dx} = \mathbf{\lim_{h \to 0} \frac{f(x + h) - f(x)}{h}}.</me>
+      </p>
+      <p workspace="0.15in">
+        Finding derivatives of functions is powerful<mdash/>rather than choosing a single point and computing the derivative each time, we can find the derivative function once and then evaluate it at as many points as we like.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-sqrt-derivative-key">
+      <p workspace="0.1in">
+        <term>Problem 3</term>
+      </p>
+      <p>
+        Find <m>f'(x)</m> given that <m>f(x) = \sqrt{x}</m>.
+      </p>
+      <p>
+        <strong>Solution:</strong> Multiply numerator and denominator by the conjugate <m>\sqrt{x+h} + \sqrt{x}</m>:
+        <md>
+          <mrow>f'(x) \amp = \lim_{h \to 0} \frac{\sqrt{x+h} - \sqrt{x}}{h} \cdot \frac{\sqrt{x+h} + \sqrt{x}}{\sqrt{x+h} + \sqrt{x}}</mrow>
+          <mrow>\amp = \lim_{h \to 0} \frac{(x+h) - x}{h\bigl(\sqrt{x+h} + \sqrt{x}\bigr)} = \lim_{h \to 0} \frac{h}{h\bigl(\sqrt{x+h} + \sqrt{x}\bigr)}</mrow>
+          <mrow>\amp = \lim_{h \to 0} \frac{1}{\sqrt{x+h} + \sqrt{x}} = \frac{1}{\sqrt{x} + \sqrt{x}} = \mathbf{\frac{1}{2\sqrt{x}}} \quad (\text{for } x \gt 0).</mrow>
+        </md>
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="derivative-terms-key">
+      <term>Differentiability - Nondifferentiability</term>
+      <p workspace="0.08in">
+        So we know how to find derivatives, but since they rely on limits, they don't <strong>always</strong> exist.
+      </p>
+      <p workspace="0.08in">
+        Moreover, since derivatives are <strong>functions</strong>, they are defined only on their <strong>domain</strong>. Let's explore!
+      </p>
+      <ul>
+        <li workspace="0.08in"><p>If the limit that defines <m>f'(a)</m> does not exist, or if the derivative function <m>f'(x)</m> is not defined at <m>x = a</m>, we say that <m>f(x)</m> is <strong>not</strong> <strong>differentiable</strong> at <m>x = a</m>.</p></li>
+        <li workspace="0.08in"><p>Similarly, if the limit that defines <m>f'(a)</m> exists, or if <m>x = a</m> is in the domain of the derivative function <m>f'(x)</m>, we say that <m>f(x)</m> is <strong>differentiable</strong> at <m>x = a</m>.</p></li>
+        <li><p>If <m>f(x)</m> is differentiable for all values of <m>x</m>, we simply say that <m>f(x)</m> is <strong>differentiable</strong>.</p></li>
+      </ul>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 5 -->
+  <page>
+    <paragraphs xml:id="prob-nondifferentiability-examples-key">
+      <p workspace="0.1in">
+        <term>Problem 4</term>
+      </p>
+      <ol marker="a)">
+        <li>
+          <p>
+            Continuing with Problem 3, is <m>f(x)</m> differentiable at <m>x = 0</m>? Why or why not?
+          </p>
+          <p>
+            <strong>Answer: No.</strong> The derivative <m>f'(x) = \dfrac{1}{2\sqrt{x}}</m> is undefined at <m>x = 0</m> (division by zero; also <m>f(x) = \sqrt{x}</m> is not defined for <m>x \lt 0</m>, so the two-sided limit defining <m>f'(0)</m> does not exist).
+          </p>
+        </li>
+        <li>
+          <p workspace="0.06in">
+            Find <m>g'(0)</m> for <m>g(x) = |x|</m>, or explain why it does not exist.
+          </p>
+          <p workspace="0.06in">
+            <em>Reminder:</em> <m>\displaystyle g'(a) = \lim_{x \to a} \frac{g(x) - g(a)}{x - a} = \lim_{h \to 0} \frac{g(a+h) - g(a)}{h}</m>.
+          </p>
+          <p>
+            <strong>Solution:</strong> Evaluate the one-sided limits of <m>\dfrac{|x| - |0|}{x - 0} = \dfrac{|x|}{x}</m>:
+            <me>\lim_{x \to 0^-} \frac{|x|}{x} = \lim_{x \to 0^-} \frac{-x}{x} = -1, \qquad \lim_{x \to 0^+} \frac{|x|}{x} = \lim_{x \to 0^+} \frac{x}{x} = 1.</me>
+            Since <m>-1 \neq 1</m>, the two-sided limit <strong>does not exist (DNE)</strong>.
+          </p>
+          <p workspace="0.06in">
+            If <m>g'(0)</m> does not exist, fill in the following blanks:
+          </p>
+          <ul>
+            <li workspace="0.06in"><p>The derivative function <m>g'(x)</m> is <strong>undefined</strong> at <m>x = 0</m>.</p></li>
+            <li workspace="0.06in"><p>That is, the function <m>g(x)</m> is <strong>not differentiable</strong> at <m>x = 0</m>.</p></li>
+          </ul>
+        </li>
+        <li>
+          <p workspace="0.06in">
+            <em>(Exercise)</em> Find <m>k'(0)</m> for <m>k(x) = x^{1/3}</m>, or explain why it does not exist.
+          </p>
+          <p workspace="0.06in">
+            <em>Reminder:</em> <m>\displaystyle k'(a) = \lim_{x \to a} \frac{k(x) - k(a)}{x - a} = \lim_{h \to 0} \frac{k(a+h) - k(a)}{h}</m>.
+          </p>
+          <p>
+            <strong>Solution:</strong>
+            <me>k'(0) = \lim_{x \to 0} \frac{x^{1/3} - 0}{x - 0} = \lim_{x \to 0} \frac{1}{x^{2/3}} = \left(\frac{1}{0^+}\right) = \infty \text{ (DNE)}.</me>
+            Because the limit is infinite (vertical tangent line at <m>x = 0</m>), <m>k'(0)</m> <strong>does not exist</strong>.
+          </p>
+          <p workspace="0.06in">
+            If <m>k'(0)</m> does not exist, fill in the following blanks:
+          </p>
+          <ul>
+            <li workspace="0.06in"><p>The derivative function <m>k'(x)</m> is <strong>undefined</strong> at <m>x = 0</m>.</p></li>
+            <li><p>That is, the function <m>k(x)</m> is <strong>not differentiable</strong> at <m>x = 0</m>.</p></li>
+          </ul>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 6 -->
+  <page>
+    <paragraphs xml:id="p-preview-nondiff-key">
+      <p workspace="0.1in">
+        <term>Preview</term>
+      </p>
+      <p workspace="0.08in">
+        Let's graph these functions to see if we can figure out what the problems are: <url href="https://www.desmos.com/calculator/ayca03j0ll" visual="desmos.com/calculator/ayca03j0ll">Desmos</url>.
+      </p>
+
+      <sidebyside widths="28% 28% 28%" margins="3% 3%" valign="top">
+        <image source="pictures/sqrtx.png">
+          <shortdescription>Graph of f(x) = sqrt(x) starting at the origin with a vertical tangent at x = 0.</shortdescription>
+        </image>
+        <image source="pictures/sec25pic4.png">
+          <shortdescription>Graph of g(x) = |x| showing a sharp V-shaped corner at the origin.</shortdescription>
+        </image>
+        <image source="pictures/sec25pic5.png">
+          <shortdescription>Graph of k(x) = x^(1/3) passing through the origin with a vertical tangent line.</shortdescription>
+        </image>
+      </sidebyside>
+
+      <p workspace="0.08in">
+        So we can see that when we have <strong>a sharp corner (or cusp)</strong> or <strong>a vertical tangent line</strong>, the derivative doesn't exist.
+      </p>
+      <p workspace="0.15in">
+        This should make some sense, since <em>the derivative at a point is the <strong>slope</strong> of the tangent line at that point</em><mdash/>we can't find the slope in either of those cases.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-identify-8-nondiff-key">
+      <p workspace="0.1in">
+        <term>Problem 5</term>
+      </p>
+      <p>
+        Identify the 8 values of <m>x</m> where the following function is not differentiable:
+      </p>
+      <sidebyside width="70%">
+        <image source="pictures/Nondifferentibility.png">
+          <shortdescription>
+            Graph of a piecewise function containing 8 points of nondifferentiability including corners, cusps, vertical tangents, and discontinuities.
+          </shortdescription>
+        </image>
+      </sidebyside>
+      <p>
+        <em>Check the graph for every <m>x</m>-value with a <strong>corner</strong>, <strong>cusp</strong>, <strong>vertical tangent line</strong>, or <strong>discontinuity</strong> (hole, jump, or vertical asymptote).</em>
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 7 -->
+  <page>
+    <paragraphs xml:id="p-summary-nondiff-key">
+      <p>
+        <term>Summary: When a Function Is Not Differentiable</term>
+      </p>
+      <p>
+        When (at least) one of the following things is true, <m>f</m> is <strong>not</strong> differentiable at <m>x = a</m>:
+      </p>
+
+      <sidebyside widths="32% 32%" margins="4% 4%" valign="top">
+        <stack>
+          <image source="pictures/sec31pic4.png">
+            <shortdescription>Graph illustrating a corner at x = a where left-hand and right-hand secant slopes approach different finite values.</shortdescription>
+          </image>
+          <p><strong>1.</strong> a <strong>corner</strong>, where the one-sided derivatives differ.</p>
+        </stack>
+
+        <stack>
+          <image source="pictures/sec31pic5.png">
+            <shortdescription>Graph illustrating a cusp at x = a where secant slopes approach infinity from one side and negative infinity from the other.</shortdescription>
+          </image>
+          <p><strong>2.</strong> a <strong>cusp</strong>, where the slope of <m>PQ</m> approaches <m>\infty</m> from one side and <m>-\infty</m> from the other.</p>
+        </stack>
+      </sidebyside>
+
+      <sidebyside widths="30% 36%" margins="4% 4%" valign="top">
+        <stack>
+          <image source="pictures/sec31pic2.png">
+            <shortdescription>Graph illustrating a vertical tangent at x = a where secant slopes approach negative infinity from both sides.</shortdescription>
+          </image>
+          <p><strong>3.</strong> a <strong>vertical tangent</strong>, where the slope of <m>PQ</m> approaches <m>\infty</m> or <m>-\infty</m> from both sides (here, <m>-\infty</m>).</p>
+        </stack>
+
+        <stack>
+          <image source="pictures/sec31pic3.png">
+            <shortdescription>Two graphs illustrating jump and removable discontinuities at x = a.</shortdescription>
+          </image>
+          <p><strong>4.</strong> a <strong>discontinuity</strong>: (two examples: jump (left) and removable (right) discontinuities).</p>
+        </stack>
+      </sidebyside>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 8 -->
+  <page>
+    <paragraphs xml:id="thm-differentiability-continuity-key">
+      <p workspace="0.1in">
+        <term>Differentiability Implies Continuity</term>
+      </p>
+      <ul>
+        <li workspace="0.08in"><p>If <m>f</m> is <strong>differentiable</strong> at <m>x = a</m>, then <m>f</m> is <strong>continuous</strong> at <m>x = a</m>.</p></li>
+        <li workspace="0.08in"><p>If <m>f</m> is <strong>not continuous</strong> at <m>x = a</m>, then <m>f(x)</m> is <strong>not differentiable</strong> at <m>x = a</m>.</p></li>
+        <li workspace="0.15in"><p>If <m>f</m> is continuous at <m>x = a</m>, then <m>f(x)</m> is <strong>not</strong> necessarily differentiable at <m>x = a</m>.</p></li>
+      </ul>
+    </paragraphs>
+
+    <paragraphs xml:id="p-increasing-decreasing-key">
+      <p workspace="0.1in">
+        <term>Increasing / Decreasing Functions</term>
+      </p>
+      <p workspace="0.08in">
+        We can now use the derivative function <m>f'(x)</m> to study the behavior of the graph of <m>f(x)</m>.
+      </p>
+      <ul>
+        <li workspace="0.08in"><p>If <m>f'(x)</m> is <strong>positive</strong> at every point on <m>(a,b)</m>, then <m>f(x)</m> is <strong>increasing</strong> on <m>(a,b)</m>.</p></li>
+        <li workspace="0.1in"><p>If <m>f'(x)</m> is <strong>negative</strong> at every point on <m>(a,b)</m>, then <m>f(x)</m> is <strong>decreasing</strong> on <m>(a,b)</m>.</p></li>
+      </ul>
+
+      <sidebyside widths="36% 60%" valign="top">
+        <image source="pictures/sec32fa24pic1.png">
+          <shortdescription>
+            Graph of the cubic function f(x) = x^3 - 12x - 5 showing increasing intervals before x = -2 and after x = 2, and a decreasing interval between -2 and 2.
+          </shortdescription>
+        </image>
+        <stack>
+          <ul>
+            <li workspace="0.08in">
+              <p>A function that is increasing or decreasing on an interval is said to be <em>monotonic</em> on the interval.</p>
+            </li>
+            <li>
+              <p>
+                For example, the function <m>f(x) = x^3 - 12x - 5</m> is monotonic on three separate intervals: It is increasing on <strong><m>(-\infty, -2)</m></strong> and <strong><m>(2, \infty)</m></strong>, and decreasing on <strong><m>(-2, 2)</m></strong>.
+              </p>
+            </li>
+          </ul>
+        </stack>
+      </sidebyside>
+    </paragraphs>
+  </page>
+</handout>

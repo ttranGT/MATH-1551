@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-6-notes-key">
+  <title>Day 6: The Sandwich Theorem (cont.) and Introduction to Continuity (Section 2.5a) (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      <term>Last Time:</term> We learned how to connect asymptotes with limits and how to evaluate limits at infinity. We also addressed a few loose ends and strange situations using the Sandwich Theorem.
+    </p>
+    <p>
+      <term>Today:</term> We'll wrap up a fact takeaway from the Sandwich Theorem before transitioning from evaluating limits to exploring the powerful things they enable. Then, we'll begin discussing what it means for a function to be continuous.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="thm-sandwich-recall-key">
+      <p workspace="0.1in">
+        <term>The Sandwich (or Squeeze) Theorem</term>
+      </p>
+      <p workspace="0.1in">
+        We recall <em>the Sandwich Theorem (or Squeeze Theorem):</em>
+      </p>
+
+      <sidebyside widths="38% 58%" valign="top">
+        <image source="pictures/sec26fa24pic4.png">
+          <shortdescription>
+            Diagram illustrating the Sandwich Theorem with f(x) trapped between upper function h(x) and lower function g(x), all meeting at L.
+          </shortdescription>
+        </image>
+        <stack>
+          <p workspace="0.1in">
+            Suppose <m>g(x) \leq</m> <strong><m>f(x)</m></strong> <m>\leq h(x)</m> on some interval containing <m>c</m> (except possibly at <m>c</m> itself). If
+          </p>
+          <p workspace="0.1in">
+            <m>\displaystyle \lim_{x \to c} g(x)</m> <strong><m>=</m></strong> <m>\displaystyle \lim_{x \to c} h(x)</m> <strong><m>=</m></strong> <m>L</m>,
+          </p>
+          <p workspace="0.1in">
+            then we must have <m>\displaystyle \lim_{x \to c} f(x) =</m> <strong><m>L</m></strong> also.
+          </p>
+          <p workspace="0.2in">
+            <term>Note:</term> In the theorem, <m>c</m> can be finite or infinite.
+          </p>
+        </stack>
+      </sidebyside>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-sandwich-exercise-key">
+      <p workspace="0.1in">
+        <term>Checkpoint (Exercise)</term>
+      </p>
+      <sidebyside widths="40% 56%" valign="top">
+        <image source="pictures/sec25afa24pic1.png">
+          <shortdescription>
+            Graph showing a function u(x) bounded between two functions that meet at x = 0.
+          </shortdescription>
+        </image>
+        <stack>
+          <p>
+            Given the figure on the left, find <m>\displaystyle \lim_{x \to 0} u(x)</m>.
+          </p>
+          <p>
+            <strong>Answer:</strong> Read the common <m>y</m>-value where the lower and upper bounding functions meet at <m>x = 0</m> (often <m>L = 0</m> or <m>L = 1</m> depending on the curve labels). Since <m>u(x)</m> is trapped between them near <m>x = 0</m>, by the <strong>Sandwich Theorem</strong>, <m>\displaystyle \lim_{x \to 0} u(x)</m> equals that same value <m>L</m>.
+          </p>
+        </stack>
+      </sidebyside>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="fact-sin-theta-over-theta-key">
+      <p>
+        <term>A Consequence of the Sandwich Theorem</term>
+      </p>
+      <p>
+        Applying the Sandwich Theorem, we have the following useful <em>fact</em>:
+      </p>
+
+      <sidebyside widths="40% 56%" valign="middle">
+        <p>
+          <m>\displaystyle \lim_{\theta \to 0} \frac{\sin(\theta)}{\theta} =</m> <strong><m>1</m></strong>.
+        </p>
+        <image source="pictures/sec26fa24pic5.png">
+          <shortdescription>
+            Unit circle geometric diagram illustrating the inequality used to prove the limit of sin(theta)/theta as theta approaches 0.
+          </shortdescription>
+        </image>
+      </sidebyside>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-sin-2x-key">
+      <p workspace="0.1in">
+        <term>Problem 1</term>
+      </p>
+      <p>
+        Find <m>\displaystyle \lim_{x \to 0} \frac{\sin(2x)}{x}</m>.
+      </p>
+      <p>
+        <strong>Solution:</strong> Multiply numerator and denominator by <m>2</m> so the denominator matches the argument <m>2x</m>, then substitute <m>\theta = 2x</m> (as <m>x \to 0</m>, <m>\theta \to 0</m>):
+        <me>\lim_{x \to 0} \frac{\sin(2x)}{x} = \lim_{x \to 0} 2 \cdot \frac{\sin(2x)}{2x} = 2 \cdot \lim_{\theta \to 0} \frac{\sin(\theta)}{\theta} = 2 \cdot 1 = \mathbf{2}.</me>
+      </p>
+      <p workspace="0.15in">
+        That's the end of evaluating limits<mdash/>we have all the building blocks we need to evaluate lots of things at this point.
+      </p>
+      <p>
+        We can start exploring how limits enable us to do many powerful things<mdash/>in some ways, limits are the machinery that actually makes calculus work.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="p-recall-limits-continuity-key">
+      <p workspace="0.1in">
+        <term>Continuity</term>
+      </p>
+      <p workspace="0.08in">
+        Before moving on from limits, let's revisit the relationship between one- and two-sided limits and what limits can<mdash/>and cannot<mdash/>tell us about functions.
+      </p>
+      <p workspace="0.08in">
+        We recall that the two-sided limit <m>\displaystyle \lim_{x \to a} f(x)</m> <strong>exists</strong> if and only if (exactly when):
+      </p>
+      <ol marker="1.">
+        <li workspace="0.06in">
+          <p>The right-hand limit <m>\displaystyle \lim_{x \to a^+} f(x)</m> <strong>exists</strong></p>
+        </li>
+        <li workspace="0.06in">
+          <p>AND The left-hand limit <m>\displaystyle \lim_{x \to a^-} f(x)</m> <strong>exists</strong></p>
+        </li>
+        <li workspace="0.08in">
+          <p>AND <m>\displaystyle \lim_{x \to a^+} f(x)</m> <strong><m>=</m></strong> <m>\displaystyle \lim_{x \to a^-} f(x)</m></p>
+        </li>
+      </ol>
+      <p workspace="0.15in">
+        We also recall that the existence of <m>\displaystyle \lim_{x \to a} f(x)</m> can <strong>not</strong> tell us what <m>f(a)</m> is, or whether this is even a point that exists. Let's look at some possibilities.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="checkpoint-match-continuity-graphs-key">
+      <p workspace="0.1in">
+        <term>Problem 2</term>
+      </p>
+      <p workspace="0.1in">
+        Match each of the following conditions to a graph that satisfies it:
+      </p>
+
+      <ol marker="(a)" cols="2">
+        <li><p><m>\displaystyle \lim_{x \to a} f(x)</m> and <m>f(a)</m> both exist and are equal</p></li>
+        <li><p><m>\displaystyle \lim_{x \to a} f(x)</m> and <m>f(a)</m> both exist but are not equal</p></li>
+        <li><p><m>\displaystyle \lim_{x \to a} f(x)</m> exists but <m>f(a)</m> is undefined</p></li>
+        <li><p><m>\displaystyle \lim_{x \to a} f(x)</m> does not exist but <m>f(a)</m> is defined</p></li>
+      </ol>
+
+      <sidebyside widths="44% 44%" margins="3% 3%" valign="top">
+        <stack>
+          <image source="pictures/continuity3.png">
+            <shortdescription>Figure 1: Graph of a function at x = a illustrating one of the four limit and function value cases.</shortdescription>
+          </image>
+          <p><strong>Figure 1:</strong> <em>Match to (a), (b), (c), or (d) by checking for a hole, displaced dot, jump, or smooth curve at <m>x=a</m>.</em></p>
+
+          <image source="pictures/continuity1.png">
+            <shortdescription>Figure 3: Graph of a function at x = a illustrating one of the four limit and function value cases.</shortdescription>
+          </image>
+          <p><strong>Figure 3:</strong> <em>Match to (a), (b), (c), or (d).</em></p>
+        </stack>
+
+        <stack>
+          <image source="pictures/continuity4.png">
+            <shortdescription>Figure 2: Graph of a function at x = a illustrating one of the four limit and function value cases.</shortdescription>
+          </image>
+          <p><strong>Figure 2:</strong> <em>Match to (a), (b), (c), or (d).</em></p>
+
+          <image source="pictures/continuity2.png">
+            <shortdescription>Figure 4: Graph of a function at x = a illustrating one of the four limit and function value cases.</shortdescription>
+          </image>
+          <p><strong>Figure 4:</strong> <em>Match to (a), (b), (c), or (d).</em></p>
+        </stack>
+      </sidebyside>
+
+      <p>
+        Of the functions above, which do you like best? Why? Which one is it easiest to find limits for?
+      </p>
+      <p>
+        You probably said the <strong>continuous</strong> figure (case <strong>(a)</strong>, where there is no hole, jump, or displaced dot at <m>x = a</m>)<mdash/>what we've discovered here is the idea of
+      </p>
+      <p>
+        <m>\hspace{2in}</m> <strong>continuity at a point</strong>.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 4 -->
+  <page>
+    <paragraphs xml:id="def-continuity-at-point-key">
+      <p workspace="0.1in">
+        <term>Definition:</term> A function <m>f(x)</m> is <em>continuous</em> at the point <m>x=a</m> if and only if (exactly when):
+      </p>
+      <ol marker="1.">
+        <li workspace="0.06in">
+          <p>The limit <strong><m>\displaystyle \lim_{x \to a} f(x)</m></strong> exists</p>
+        </li>
+        <li workspace="0.06in">
+          <p>AND The value <strong><m>f(a)</m></strong> is defined</p>
+        </li>
+        <li workspace="0.08in">
+          <p>AND <strong><m>\displaystyle \lim_{x \to a} f(x)</m></strong> <m>=</m> <strong><m>f(a)</m></strong>.</p>
+        </li>
+      </ol>
+      <p workspace="0.08in">
+        <term>Notes:</term>
+      </p>
+      <ul>
+        <li workspace="0.06in">
+          <p>To prove that <m>f</m> is continuous at <m>x=a</m>, we need to check that <strong>all three</strong> conditions above are met.</p>
+        </li>
+        <li workspace="0.06in">
+          <p>To show <m>f</m> is <em>not</em> continuous at <m>x=a</m>, we need to check that <strong>at least one</strong> of the conditions is <em>not</em> met.</p>
+        </li>
+        <li workspace="0.06in">
+          <p>If <m>f(x)</m> is continuous at every point <m>x=a</m> in its domain, we say simply that <m>f</m> is <strong>continuous</strong>.</p>
+        </li>
+        <li workspace="0.08in">
+          <p>Intuitively, a continuous function is one you can sketch <strong>without</strong> lifting your pencil off the paper.</p>
+        </li>
+      </ul>
+      <p workspace="0.15in">
+        Let's work together to practice using this definition:
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-rational-continuity-key">
+      <p workspace="0.1in">
+        <term>Problem 3</term>
+      </p>
+      <p>
+        Show that <m>f(t)=\dfrac{4}{t-5}</m> is continuous at <m>t=9</m>. Is this function continuous <em>everywhere</em> (i.e., at every point on the number line), or is there any point at which the function is not continuous?
+      </p>
+      <p>
+        <strong>Solution:</strong> Checking the three conditions of continuity at <m>t = 9</m>:
+      </p>
+      <ol marker="1.">
+        <li><p><m>\displaystyle \lim_{t \to 9} \frac{4}{t-5} = \frac{4}{9-5} = \frac{4}{4} = 1</m> (exists).</p></li>
+        <li><p><m>f(9) = \dfrac{4}{9-5} = 1</m> (is defined).</p></li>
+        <li><p><m>\displaystyle \lim_{t \to 9} f(t) = 1 = f(9)</m>.</p></li>
+      </ol>
+      <p>
+        Therefore, <m>f(t)</m> is continuous at <m>t = 9</m>. However, it is <strong>not</strong> continuous everywhere on <m>(-\infty, \infty)</m>: at <strong><m>t = 5</m></strong>, the denominator is zero, so <m>f(5)</m> is undefined (it has an infinite discontinuity / vertical asymptote there).
+      </p>
+      <p>
+        For many functions (like this one), there may be some points where the function is continuous and others where it's not. There are some families of functions that are really nice and are continuous everywhere!
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 5 -->
+  <page>
+    <paragraphs xml:id="fact-continuous-families-key">
+      <p workspace="0.1in">
+        <term>Continuous Functions</term>
+      </p>
+      <p workspace="0.08in">
+        The following functions are continuous at every point in their <strong>domain</strong>:
+      </p>
+      <ul>
+        <li><p>Polynomials</p></li>
+        <li><p>Exponential Functions</p></li>
+        <li><p>Logarithmic Functions</p></li>
+        <li><p>Trig Functions (the 6 basic ones<mdash/>the domain is an important qualifier here!)</p></li>
+        <li><p>Sums, differences, products, and compositions of continuous functions.</p></li>
+        <li workspace="0.08in"><p>Quotients of continuous functions wherever the denominator is not <strong>zero</strong>.</p></li>
+      </ul>
+      <p workspace="0.08in">
+        We care about continuity because if we know a function is <strong>continuous at <m>x = a</m></strong>,
+      </p>
+      <p workspace="0.08in">
+        <m>\hspace{1in}</m> finding a limit is as simple as using <strong>direct substitution</strong><mdash/>just plug in the point!
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-piecewise-continuity-constant-key">
+      <p workspace="0.1in">
+        <term>Problem 4</term>
+      </p>
+      <p>
+        Let <m>a</m> be a constant. Find the value of <m>a</m> that makes the following function continuous on <m>(-\infty, \infty)</m>.
+        <me>f(x)=\begin{cases}x^2\,2^x-e^x+2 \amp \text{if } x \lt 0\\ a\,\cos(x)-\ln(x+1) \amp \text{if } x \geq 0\end{cases}</me>
+        <em>Hint: It suffices to find the value of <m>a</m> that makes <m>f(x)</m> continuous at <m>x=0</m>.</em>
+      </p>
+      <p>
+        <strong>Solution:</strong> Each piece is continuous on its own open interval (<m>(-\infty, 0)</m> and <m>(0, \infty)</m>, since <m>x+1 \gt 0</m> for <m>x \geq 0</m>). For <m>f(x)</m> to be continuous at <m>x = 0</m>, we need <m>\displaystyle \lim_{x \to 0^-} f(x) = \lim_{x \to 0^+} f(x) = f(0)</m>:
+      </p>
+      <md>
+        <mrow>\lim_{x \to 0^-} f(x) \amp = \lim_{x \to 0^-} \bigl(x^2\,2^x - e^x + 2\bigr) = 0^2 \cdot 2^0 - e^0 + 2 = 0 - 1 + 2 = 1,</mrow>
+        <mrow>\lim_{x \to 0^+} f(x) \amp = f(0) = a\cos(0) - \ln(0+1) = a(1) - 0 = a.</mrow>
+      </md>
+      <p>
+        Setting the two equal gives <strong><m>a = 1</m></strong>.
+      </p>
+      <p>
+        Next time we'll think about what it means for a function to be <em>discontinuous</em>, and whether there's anything we can learn from that. We'll also talk about another theorem that continuity helps us with.
+      </p>
+    </paragraphs>
+  </page>
+</handout>
