@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-3-notes-key">
+  <title>Day 3: Section 2.2 - Limit of a Function (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      <term>Last Time:</term> We talked about average and instantaneous rates of change, and how they can be represented as the slopes of secant and tangent lines. In particular, we had an idea that secant lines <q>approach</q> tangent lines as the two points that define them get close together.
+    </p>
+    <p>
+      <term>Today:</term> We want to make that idea of one function <q>approaching</q> or <q>becoming</q> another a concrete thing we can do carefully. This is the idea of a <em>limit</em>.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="def-limit-key">
+      <p workspace="0.1in">
+        <term>Definition:</term> The <strong>limit</strong> of <m>f(x)</m> as <m>x</m> approaches <m>a</m>, written
+        <me>\lim_{x \to a} f(x),</me>
+        is the <strong>number</strong> that <m>f(x)</m> <strong>gets infinitely close</strong> to as <m>x</m> approaches <m>a</m>.
+      </p>
+
+      <sidebyside widths="35% 60%" valign="top">
+        <image source="pictures/sec22pic1.png">
+          <shortdescription>
+            Numerical table of values showing f(x) approaching 2 as x approaches 1 from both sides.
+          </shortdescription>
+        </image>
+        <stack>
+          <ul>
+            <li workspace="0.08in">
+              <p>
+                If there <strong>is</strong> such a number, we say this limit <strong>exists</strong> and <strong>is equal</strong> to that number.
+              </p>
+            </li>
+            <li workspace="0.08in">
+              <p>
+                If there <strong>is not</strong>, we say the limit <strong>does not exist (DNE)</strong>.
+              </p>
+            </li>
+            <li workspace="0.08in">
+              <p>
+                <q><m>x</m> approaches <m>a</m></q> but <strong>is not equal</strong> to <m>a</m>. That is, <strong><m>f(a)</m> does not matter</strong> in computing the limit <m>\displaystyle \lim_{x \to a} f(x)</m>.
+              </p>
+            </li>
+            <li workspace="0.25in">
+              <p>
+                For example (numerical approach): The table on the left indicates that
+                <me>\lim_{x \to 1} \frac{x^2-1}{x-1} = \mathbf{2}</me>
+              </p>
+            </li>
+          </ul>
+        </stack>
+      </sidebyside>
+    </paragraphs>
+
+    <paragraphs xml:id="p-limits-with-graphs-key">
+      <p workspace="0.1in">
+        <term>Finding Limits with Graphs</term>
+      </p>
+      <p workspace="0.1in">
+        If we have a good (well-labeled and detailed) graph of <m>y=f(x)</m>, we can find the limit <m>\displaystyle \lim_{x \to a} f(x)</m> by observing the number that <m>y</m> gets infinitely close to as <m>x</m> approaches <m>a</m>.
+      </p>
+      <p workspace="0.1in">
+        For example: Let's revisit the function <m>f(x)=\dfrac{x^2-1}{x-1}</m> introduced above. Its graph is shown below.
+      </p>
+
+      <sidebyside widths="35% 60%" valign="top">
+        <image source="pictures/Day3fa25pic1.png">
+          <shortdescription>
+            Graph of the line y = x + 1 with an open hole at the point (1, 2).
+          </shortdescription>
+        </image>
+        <stack>
+          <ul>
+            <li workspace="0.15in">
+              <p>From which directions can <m>x</m> approach <m>1</m> along the <m>x</m>-axis?</p>
+              <p><strong>Answer:</strong> From the <strong>left</strong> (values less than <m>1</m>) and from the <strong>right</strong> (values greater than <m>1</m>).</p>
+            </li>
+            <li>
+              <p>Now,</p>
+              <ul>
+                <li workspace="0.08in">
+                  <p>As <m>x</m> approaches <m>1</m> from the <strong>left</strong>, <m>f(x)</m> gets infinitely close to <strong><m>2</m></strong>.</p>
+                </li>
+                <li workspace="0.08in">
+                  <p>As <m>x</m> approaches <m>1</m> from the <strong>right</strong>, <m>f(x)</m> gets infinitely close to <strong><m>2</m></strong>.</p>
+                </li>
+              </ul>
+            </li>
+            <li workspace="0.25in">
+              <p>Thus, as <m>x</m> approaches <m>1</m>, the limit of <m>f(x)</m> is <strong><m>2</m></strong>.</p>
+            </li>
+          </ul>
+        </stack>
+      </sidebyside>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-graphical-limits-key">
+      <p workspace="0.1in">
+        <term>Problem 1</term>
+      </p>
+      <ol marker="i)">
+        <li>
+          <p>
+            For each of the following functions, find <m>f(0)</m> and <m>\displaystyle \lim_{x \to 0} f(x)</m>.
+          </p>
+          <sidebyside widths="31% 31% 31%" margins="1% 1%">
+            <image source="pictures/Day3fa25pic2.png">
+              <shortdescription>First graph of a function near x = 0 for finding f(0) and the limit as x approaches 0.</shortdescription>
+            </image>
+            <image source="pictures/Day3fa25pic3.png">
+              <shortdescription>Second graph of a function near x = 0 for finding f(0) and the limit as x approaches 0.</shortdescription>
+            </image>
+            <image source="pictures/Day3fa25pic4.png">
+              <shortdescription>Third graph of a function near x = 0 for finding f(0) and the limit as x approaches 0.</shortdescription>
+            </image>
+          </sidebyside>
+          <p>
+            <em>Note:</em> Read <m>f(0)</m> from the solid dot (or note if it is undefined/open hole) and read <m>\displaystyle \lim_{x \to 0} f(x)</m> from the <m>y</m>-value the curve approaches from both sides of <m>x = 0</m>.
+          </p>
+        </li>
+        <li>
+          <p>
+            Based on part i), work with your neighbor to decide whether the following statements are true or false. Remember that a true statement must be ALWAYS true, but a false statement could be either always false or sometimes true (it's just not necessarily always true).
+          </p>
+          <ol marker="a)">
+            <li>
+              <p>If <m>f(a)</m> is not defined, then <m>\displaystyle \lim_{x \to a} f(x)</m> does not exist.</p>
+              <p><strong>Answer: False.</strong> A function can have a hole (undefined point) at <m>x = a</m> and still have a limit (e.g., <m>f(x) = \frac{x^2-1}{x-1}</m> at <m>x = 1</m> has limit <m>2</m>).</p>
+            </li>
+            <li>
+              <p>If <m>f(a)</m> is defined, then <m>\displaystyle\lim_{x \to a} f(x) = f(a)</m>.</p>
+              <p><strong>Answer: False.</strong> A function can have a removable discontinuity where the solid dot is placed at a different <m>y</m>-value than the limit, or a jump discontinuity where the limit does not exist.</p>
+            </li>
+            <li>
+              <p>If <m>\displaystyle \lim_{x \to a} f(x)</m> exists, then the values of <m>f(x)</m> must steadily get close to that limit as <m>x</m> approaches <m>a</m>, without fluctuating or oscillating away from it at any point.</p>
+              <p><strong>Answer: False.</strong> A function can oscillate and still approach a limit (for example, <m>f(x) = x^2 \sin(1/x)</m> approaches <m>0</m> as <m>x \to 0</m> while oscillating).</p>
+            </li>
+            <li>
+              <p>Our ability to find limits using graphs depends on the availability of a good (well-labelled and detailed) graph.</p>
+              <p><strong>Answer: True.</strong> Visual estimation can be misleading without clear scale, labels, and detail.</p>
+            </li>
+          </ol>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="p-limits-algebraically-key">
+      <p workspace="0.1in">
+        <term>Finding Limits Algebraically</term>
+      </p>
+      <p workspace="0.1in">
+        Because graphs depend on visual precision, they are best for <em>estimating</em> limits rather than distinguishing between values like <m>5</m> and <m>5.0000001</m>. To find <em>exact</em> limits, we use algebra.
+      </p>
+      <p workspace="0.1in">
+        <term>Step 1: Direct Substitution</term> <em><mdash/> try plugging in the value that <m>x</m> is approaching.</em>
+      </p>
+      <p workspace="0.25in">
+        Often (especially for common functions), we can find a limit simply by substituting <m>x=a</m> in our function. This method is effective for functions that are <em>continuous</em> at the point of interest.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-direct-substitution-key">
+      <p workspace="0.1in">
+        <term>Problem 2</term>
+      </p>
+      <ol marker="i)">
+        <li>
+          <p>
+            Find <m>\displaystyle \lim_{x \to 2} (x^2-x+5)</m>.
+          </p>
+          <p>
+            <strong>Step 1: Direct Substitution:</strong>
+            <me>\lim_{x \to 2} (x^2 - x + 5) = 2^2 - 2 + 5 = 4 - 2 + 5 = \mathbf{7}</me>
+          </p>
+        </li>
+        <li>
+          <p>
+            Find <m>\displaystyle \lim_{x \to 1} \dfrac{x^2-1}{x-1}</m> (<em>Numerically and graphically, we observed that the limit is 2. How about finding it algebraically?</em>)
+          </p>
+          <p>
+            <strong>Step 1: Direct Substitution:</strong>
+            <me>\frac{1^2 - 1}{1 - 1} = \mathbf{\left(\frac{0}{0}\right)}</me>
+            This is an indeterminate form, so we must use algebraic manipulation before substituting.
+          </p>
+        </li>
+      </ol>
+
+      <p workspace="0.1in">
+        What do we do with something that looks like <m>\left(\dfrac{0}{0}\right)</m>? This is an <strong>indeterminate</strong> form, meaning we can't determine what's going on<mdash/>we don't even know whether the limit exists!
+      </p>
+      <p workspace="0.1in">
+        <term>Step 2: Algebraic Manipulation</term> <em><mdash/> try simplifying the function <m>f(x)</m> using algebraic techniques while evaluating the limit.</em>
+      </p>
+      <p workspace="0.1in">
+        If, by using algebraic manipulation, we can get rid of the <strong>indeterminate</strong> form, we can try Step 1 again.
+      </p>
+      <p workspace="0.1in">
+        We are reviewing the following 3 common ways to deal with this issue of a <m>\left(\dfrac{0}{0}\right)</m> form:
+      </p>
+      <ol cols="3">
+        <li><p><term>Factoring</term></p></li>
+        <li><p><term>Finding a Common Denominator</term></p></li>
+        <li><p><term>Multiplying by a Conjugate</term></p></li>
+      </ol>
+
+      <p workspace="0.3in">
+        In many of the problems we'll do this semester, some combination or variation of these techniques will be sufficient to find limits algebraically. But it takes lots of practice, and there are a few weird cases to consider.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="p-notation-warning-key">
+      <p workspace="0.1in">
+        <term>Notation Warning:</term> Make sure every step of your work has <strong>both</strong> a limit operator (<m>\displaystyle \lim_{x \to a}</m>) and an argument (<m>f(x)</m>) until you've successfully <strong>evaluated</strong> the limit.
+      </p>
+      <p>
+        That is, the variable and the operator should always disappear in the same step.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="checkpoint-algebraic-limits-key">
+      <p workspace="0.1in">
+        <term>Problem 3</term>
+      </p>
+      <ol marker="i)">
+        <li>
+          <p workspace="0.08in">
+            <term>Factoring:</term> <m>\displaystyle \lim_{x \to 1} \dfrac{x^2-1}{x-1}</m>
+          </p>
+          <p>
+            <em>Note that:</em> <m>a^2-b^2 =</m> <strong><m>(a-b)(a+b)</m></strong>.
+          </p>
+          <p>
+            <strong>Solution:</strong>
+            <me>\lim_{x \to 1} \frac{x^2-1}{x-1} = \lim_{x \to 1} \frac{(x-1)(x+1)}{x-1} = \lim_{x \to 1} (x+1) = 1 + 1 = \mathbf{2}</me>
+          </p>
+        </li>
+        <li>
+          <p workspace="0.08in">
+            <term>Finding a Common Denominator:</term> <m>\displaystyle \lim_{x \to -1} \dfrac{\frac{1}{4x+5}-\frac{1}{x^2}}{x+1}</m>
+          </p>
+          <p>
+            <em>Note that:</em> <m>\dfrac{a/b}{c/d} =</m> <strong><m>\dfrac{a}{b} \cdot \dfrac{d}{c}</m></strong> <m>=</m> <strong><m>\dfrac{ad}{bc}</m></strong>.
+          </p>
+          <p>
+            <strong>Solution:</strong> Direct substitution gives <m>\dfrac{\frac{1}{1} - \frac{1}{1}}{0} = \left(\dfrac{0}{0}\right)</m>. Combining the fractions in the numerator:
+            <md>
+              <mrow>\lim_{x \to -1} \frac{\frac{1}{4x+5}-\frac{1}{x^2}}{x+1} \amp = \lim_{x \to -1} \frac{\frac{x^2 - (4x+5)}{x^2(4x+5)}}{x+1}</mrow>
+              <mrow>\amp = \lim_{x \to -1} \frac{x^2 - 4x - 5}{x^2(4x+5)(x+1)}</mrow>
+              <mrow>\amp = \lim_{x \to -1} \frac{(x-5)(x+1)}{x^2(4x+5)(x+1)}</mrow>
+              <mrow>\amp = \lim_{x \to -1} \frac{x-5}{x^2(4x+5)}</mrow>
+              <mrow>\amp = \frac{-1-5}{(-1)^2(4(-1)+5)} = \frac{-6}{1(1)} = \mathbf{-6}</mrow>
+            </md>
+          </p>
+        </li>
+        <li>
+          <p workspace="0.08in">
+            <term>Multiplying by a Conjugate:</term> <em>(Exercise)</em> <m>\displaystyle \lim_{x \to 4} \dfrac{\sqrt{x}-2}{x-4}</m>
+          </p>
+          <p>
+            <em>Note that:</em> The conjugate of <m>(a-b)</m> is <strong><m>(a+b)</m></strong> and vice versa.
+          </p>
+          <p>
+            <strong>Solution:</strong> Direct substitution gives <m>\dfrac{\sqrt{4}-2}{4-4} = \left(\dfrac{0}{0}\right)</m>. Multiplying numerator and denominator by the conjugate <m>\sqrt{x}+2</m>:
+            <md>
+              <mrow>\lim_{x \to 4} \frac{\sqrt{x}-2}{x-4} \amp = \lim_{x \to 4} \frac{\sqrt{x}-2}{x-4} \cdot \frac{\sqrt{x}+2}{\sqrt{x}+2}</mrow>
+              <mrow>\amp = \lim_{x \to 4} \frac{x-4}{(x-4)(\sqrt{x}+2)}</mrow>
+              <mrow>\amp = \lim_{x \to 4} \frac{1}{\sqrt{x}+2}</mrow>
+              <mrow>\amp = \frac{1}{\sqrt{4}+2} = \mathbf{\frac{1}{4}}</mrow>
+            </md>
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+</handout>
