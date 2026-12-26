@@ -8065,6 +8065,213 @@ var ptx_lunr_docs = [
   "body": "Notation Warning "
 },
 {
+  "id": "day-5-notes-key",
+  "level": "1",
+  "url": "day-5-notes-key.html",
+  "type": "Handout",
+  "number": "",
+  "title": "Day 5: Limits and Asymptotes (Section 2.6b) and the Sandwich Theorem (Completed Notes)",
+  "body": " Day 5: Limits and Asymptotes (Section 2.6b) and the Sandwich Theorem (Completed Notes)    Last Time: We learned about one-sided and infinite limits, and how to determine when limits exist.   Today: We want to find the relationships between limits and asymptotes, and learn how to deal with a few last strange cases.       Vertical Asymptotes   We saw last time (Day 4) that when we have a vertical asymptote, we also get an infinite limit, which takes the form after direct substitution. This relationship is even closer than that we can use limits to prove the existence of vertical asymptotes.     Definition: A line is a vertical asymptote of the graph of a function if either      or        Problem 1   Find all vertical asymptotes of the function . Be sure to justify your answers using limits.    Step 1: Note that an infinite limit could occur when the denominator is :       Step 2: We can now use limits to verify vertical asymptotes.    At : Since the limit is finite (a removable discontinuity \/ hole), there is no vertical asymptote at .    At : Since the one-sided limits are infinite, is a vertical asymptote .      So we see that finding places where the denominator of a rational function is gives us a good start on values we should check for asymptotes, but we really need to use limits to prove that we actually have one.        Limits at Infinity   Let's shift gears a little here: we have a decent understanding now of how to evaluate limits that end up being equal to  but what about limits at infinity? That is, how do we think about things of the form   The trick here is that just like vertical asymptotes capture what's going on when our function gets arbitrarily large (positive or negative) in the direction, horizontal asymptotes are really giving us information about what happens to as becomes arbitrarily large (positive or negative).     Definition: A line is a horizontal asymptote of the graph of a function if either     or       To find all possible horizontal asymptotes, we compute both  and .    A function has at most  two distinct horizontal asymptotes.     Example:     Graph illustrating an exponential function approaching a horizontal asymptote as x approaches positive or negative infinity.    Again, this idea is hopefully intuitive based on a graph, but how do we discover what's going on by looking at a function algebraically? Here are 2 sets of limits that help us find horizontal asymptotes:        Problem 2   Find all horizontal asymptotes of by computing the following limits:     (a)    Dividing every term by :      (b)   (exercise!)   Dividing every term by :   Therefore, the only horizontal asymptote is .   Graph of y = 1\/x showing both branches approaching y = 0 as x approaches positive and negative infinity.    Hint: Recall the graph of .        Strategy   Let's write down generally the strategy that we used above:     Strategy: If direct substitution yields an indeterminate form of , divide every term in both the numerator and denominator by the largest term (in absolute value) in the entire function.     Alternative: Dividing by the largest term (in absolute value) in the denominator also works it simply gives a different-looking (but equivalent) expression.           Problem 3   Find all horizontal asymptotes of .   Recall that:  .     (a)  (Exercise) Consider   Hint: Let's use the alternative approach.  Dividing every term by (the largest term in the denominator): So there is no horizontal asymptote as .     (b) Consider   Hint: How the exponential function behaves as approaches negative infinity.  Since as , we can substitute directly: So is a horizontal asymptote as .       Recap   Whenever we find asymptotes, we look for     infinite limits to find vertical asymptotes.      limits at infinity to find horizontal asymptotes.           Problem 4   Let's consider the following problem to get thinking about limits again. Find all horizontal asymptotes of the function .    Recall that:     oscillates between  and  with a period of .      ,  , , etc.      Graph of y = cos(x) oscillating periodically between y = -1 and y = 1 with period 2 pi.    First, look at (a graph might help you may use Desmos):   Answer: As , , so oscillates between arbitrarily large positive and negative values. Therefore,  DNE .  So there is no horizontal asymptote in the negative -direction.  This shows another way a limit fails to exist: If our function oscillates without getting infinitely close to a single number, the limit DNE .     Two Interesting Phenomena of Limits      Graph of a function oscillating with unbounded amplitude so it never approaches a single number.    Oscillating without getting infinitely close to a single number  The limit DNE.      Graph of a damped oscillating function whose amplitude shrinks toward one as x approaches negative infinity.    Oscillating and getting infinitely close to a single number  The limit exists .          Now to make sure we have all horizontal asymptotes, we also check . Based on the graph, this limit appears to be , but we need a careful algebraic method to confirm it.  Here's an effective way to handle limits with bounded oscillations:     The Sandwich (or Squeeze) Theorem     Diagram illustrating the Sandwich Theorem with f(x) trapped between upper function h(x) and lower function g(x), all meeting at L.    Suppose   on some interval containing (except possibly at itself). If       ,  then we must have  also.   Note: In the theorem, can be finite or infinite.    This theorem will help us finish our problem. We'll look again at :   Solution: Since for all and , we can divide the inequality by : Now compute the limits of the bounding functions as : By the Sandwich Theorem , Therefore, is a horizontal asymptote (as ).    "
+},
+{
+  "id": "day-5-notes-key-2-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#day-5-notes-key-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Last Time: "
+},
+{
+  "id": "day-5-notes-key-2-2",
+  "level": "2",
+  "url": "day-5-notes-key.html#day-5-notes-key-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Today: "
+},
+{
+  "id": "p-vertical-asymptotes-key-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#p-vertical-asymptotes-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Vertical Asymptotes "
+},
+{
+  "id": "def-vertical-asymptote-key-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#def-vertical-asymptote-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Definition: "
+},
+{
+  "id": "checkpoint-vertical-asymptotes-key-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#checkpoint-vertical-asymptotes-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 "
+},
+{
+  "id": "checkpoint-vertical-asymptotes-key-3-1-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#checkpoint-vertical-asymptotes-key-3-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 1: "
+},
+{
+  "id": "checkpoint-vertical-asymptotes-key-3-2-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#checkpoint-vertical-asymptotes-key-3-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Step 2: "
+},
+{
+  "id": "infinite-limits-key-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#infinite-limits-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Limits at Infinity "
+},
+{
+  "id": "def-horizontal-asymptote-key-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#def-horizontal-asymptote-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Definition: "
+},
+{
+  "id": "def-horizontal-asymptote-key-4",
+  "level": "2",
+  "url": "day-5-notes-key.html#def-horizontal-asymptote-key-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Example: "
+},
+{
+  "id": "checkpoint-rational-horizontal-asymptotes-key-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#checkpoint-rational-horizontal-asymptotes-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 "
+},
+{
+  "id": "p-horizontal-asymptote-strategy-key-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#p-horizontal-asymptote-strategy-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Strategy "
+},
+{
+  "id": "p-horizontal-asymptote-strategy-key-3-1-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#p-horizontal-asymptote-strategy-key-3-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Strategy: "
+},
+{
+  "id": "p-horizontal-asymptote-strategy-key-3-2-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#p-horizontal-asymptote-strategy-key-3-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Alternative: "
+},
+{
+  "id": "checkpoint-exponential-horizontal-asymptotes-key-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#checkpoint-exponential-horizontal-asymptotes-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 "
+},
+{
+  "id": "checkpoint-vertical-horizontal-asymptotes-key-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#checkpoint-vertical-horizontal-asymptotes-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Recap "
+},
+{
+  "id": "checkpoint-vertical-horizontal-asymptotes-key-3-1-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#checkpoint-vertical-horizontal-asymptotes-key-3-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "infinite limits to find vertical asymptotes. "
+},
+{
+  "id": "checkpoint-vertical-horizontal-asymptotes-key-3-2-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#checkpoint-vertical-horizontal-asymptotes-key-3-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "limits at infinity to find horizontal asymptotes. "
+},
+{
+  "id": "checkpoint-oscillating-asymptote-key-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#checkpoint-oscillating-asymptote-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 "
+},
+{
+  "id": "p-oscillating-phenomena-key-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#p-oscillating-phenomena-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Two Interesting Phenomena of Limits "
+},
+{
+  "id": "thm-sandwich-theorem-key-1",
+  "level": "2",
+  "url": "day-5-notes-key.html#thm-sandwich-theorem-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Sandwich (or Squeeze) Theorem "
+},
+{
+  "id": "thm-sandwich-theorem-key-2-2-4",
+  "level": "2",
+  "url": "day-5-notes-key.html#thm-sandwich-theorem-key-2-2-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Note: "
+},
+{
   "id": "homework",
   "level": "1",
   "url": "homework.html",
