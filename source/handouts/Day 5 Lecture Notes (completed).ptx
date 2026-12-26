@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-5-notes-key">
+  <title>Day 5: Limits and Asymptotes (Section 2.6b) and the Sandwich Theorem (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      <term>Last Time:</term> We learned about one-sided and infinite limits, and how to determine when limits exist.
+    </p>
+    <p>
+      <term>Today:</term> We want to find the relationships between limits and asymptotes, and learn how to deal with a few last strange cases.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="p-vertical-asymptotes-key">
+      <p>
+        <term>Vertical Asymptotes</term>
+      </p>
+      <p>
+        We saw last time (Day 4) that when we have a vertical asymptote, we also get an <strong>infinite</strong> limit, which takes the form <m>\left(\dfrac{\text{nonzero \#}}{0}\right)</m> after direct substitution. This relationship is even closer than that<mdash/>we can use limits to prove the existence of vertical asymptotes.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="def-vertical-asymptote-key">
+      <p>
+        <term>Definition:</term> A line <m>x=a</m> is a <strong>vertical</strong> asymptote of the graph of a function <m>f(x)</m> if either
+      </p>
+      <sidebyside widths="44% 8% 44%" valign="middle">
+        <p><m>\hspace{1in}</m> <m>\displaystyle \lim_{x \to a^+} f(x) =</m> <strong><m>\pm \infty</m></strong></p>
+        <p>or</p>
+        <p><m>\displaystyle \lim_{x \to a^-} f(x) =</m> <strong><m>\pm \infty</m></strong></p>
+      </sidebyside>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-vertical-asymptotes-key">
+      <p>
+        <term>Problem 1</term>
+      </p>
+      <p workspace="0.1in">
+        Find all vertical asymptotes of the function <m>f(x)=\dfrac{x+1}{x^2-1}</m>. Be sure to justify your answers using limits.
+      </p>
+      <ul>
+        <li>
+          <p><term>Step 1:</term> Note that an infinite limit could occur when <strong>the denominator is <m>0</m></strong>:</p>
+          <p>
+            <me>x^2 - 1 = 0 \implies (x-1)(x+1) = 0 \implies x = 1 \text{ or } x = -1.</me>
+          </p>
+        </li>
+        <li>
+          <p><term>Step 2:</term> We can now use limits to verify vertical asymptotes.</p>
+          <ul>
+            <li>
+              <p>
+                At <m>x = -1</m>:
+                <me>\lim_{x \to -1} \frac{x+1}{x^2-1} = \lim_{x \to -1} \frac{x+1}{(x-1)(x+1)} = \lim_{x \to -1} \frac{1}{x-1} = \frac{1}{-2} = -\frac{1}{2}.</me>
+                Since the limit is finite (a removable discontinuity / hole), there is <strong>no vertical asymptote</strong> at <m>x = -1</m>.
+              </p>
+            </li>
+            <li>
+              <p>
+                At <m>x = 1</m>:
+                <me>\lim_{x \to 1^+} \frac{1}{x-1} = \left(\frac{1}{0^+}\right) = \infty, \qquad \lim_{x \to 1^-} \frac{1}{x-1} = \left(\frac{1}{0^-}\right) = -\infty.</me>
+                Since the one-sided limits are infinite, <strong><m>x = 1</m> is a vertical asymptote</strong>.
+              </p>
+            </li>
+          </ul>
+        </li>
+      </ul>
+      <p>
+        So we see that finding places where the <strong>denominator</strong> of a rational function is <m>0</m> gives us a good start on <m>x</m> values we should check for asymptotes, but we really need to use <strong>limits</strong> to prove that we actually have one.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="infinite-limits-key">
+      <p workspace="0.1in">
+        <term>Limits at Infinity</term>
+      </p>
+      <p workspace="0.1in">
+        Let's shift gears a little here: we have a decent understanding now of how to evaluate limits that end up being <em>equal to</em> <m>\pm \infty</m><mdash/>but what about limits <em>at</em> infinity? That is, how do we think about things of the form
+        <me>\displaystyle \lim_{\mathbf{x \to \infty}} f(x) \qquad \text{or} \qquad \displaystyle \lim_{\mathbf{x \to -\infty}} f(x)?</me>
+      </p>
+      <p workspace="0.25in">
+        The <q>trick</q> here is that just like vertical asymptotes capture what's going on when our function gets arbitrarily large (positive or negative) in the <m>y</m> direction, <strong>horizontal</strong> asymptotes are really giving us information about what happens to <m>f(x)</m> as <m>x</m> becomes arbitrarily large (positive or negative).
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="def-horizontal-asymptote-key">
+      <p workspace="0.1in">
+        <term>Definition:</term> A line <m>y=b</m> is a <strong>horizontal</strong> asymptote of the graph of a function <m>f(x)</m> if either
+      </p>
+      <sidebyside widths="40% 8% 40%" valign="middle">
+        <p><m>\displaystyle \lim_{x \to \infty} f(x) =</m> <strong><m>b</m></strong></p>
+        <p>or</p>
+        <p><m>\displaystyle \lim_{x \to -\infty} f(x) =</m> <strong><m>b</m></strong></p>
+      </sidebyside>
+
+      <ul>
+        <li workspace="0.08in">
+          <p>
+            To find all possible horizontal asymptotes, we compute <strong>both</strong> <m>\displaystyle \lim_{x \to \infty} f(x)</m> and <m>\displaystyle \lim_{x \to -\infty} f(x)</m>.
+          </p>
+        </li>
+        <li workspace="0.1in">
+          <p>
+            A function has <strong>at most</strong> <strong>two</strong> distinct horizontal asymptotes.
+          </p>
+        </li>
+      </ul>
+
+      <p workspace="0.08in">
+        <term>Example:</term>
+      </p>
+      <sidebyside width="45%">
+        <image source="pictures/sec26bfa24pic1.png">
+          <shortdescription>
+            Graph illustrating an exponential function approaching a horizontal asymptote as x approaches positive or negative infinity.
+          </shortdescription>
+        </image>
+      </sidebyside>
+      <p>
+        Again, this idea is hopefully intuitive based on a graph, but how do we discover what's going on by looking at a function algebraically? Here are 2 sets of limits that help us find horizontal asymptotes:
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="checkpoint-rational-horizontal-asymptotes-key">
+      <p workspace="0.1in">
+        <term>Problem 2</term>
+      </p>
+      <p workspace="0.1in">
+        Find all horizontal asymptotes of <m>g(x)=\dfrac{x^2-2x+4}{3x^2-5}</m> by computing the following limits:
+      </p>
+
+      <sidebyside widths="55% 40%" valign="top">
+        <stack>
+          <p>
+            <strong>(a)</strong> <m>\displaystyle \lim_{x \to \infty} \dfrac{x^2-2x+4}{3x^2-5}</m>
+          </p>
+          <p>
+            Dividing every term by <m>x^2</m>:
+            <md>
+              <mrow>\lim_{x \to \infty} \frac{\frac{x^2}{x^2}-\frac{2x}{x^2}+\frac{4}{x^2}}{\frac{3x^2}{x^2}-\frac{5}{x^2}} \amp = \lim_{x \to \infty} \frac{1-\frac{2}{x}+\frac{4}{x^2}}{3-\frac{5}{x^2}}</mrow>
+              <mrow>\amp = \frac{1-0+0}{3-0} = \mathbf{\frac{1}{3}}</mrow>
+            </md>
+          </p>
+        </stack>
+        <stack>
+          <p>
+            <strong>(b)</strong> <m>\displaystyle \lim_{x \to -\infty} \dfrac{x^2-2x+4}{3x^2-5}</m> <em>(exercise!)</em>
+          </p>
+          <p>
+            Dividing every term by <m>x^2</m>:
+            <me>\lim_{x \to -\infty} \frac{1-\frac{2}{x}+\frac{4}{x^2}}{3-\frac{5}{x^2}} = \frac{1-0+0}{3-0} = \mathbf{\frac{1}{3}}</me>
+          </p>
+          <p>
+            Therefore, the only horizontal asymptote is <strong><m>y = \dfrac{1}{3}</m></strong>.
+          </p>
+          <image source="pictures/sec26fa24pic8.png">
+            <shortdescription>
+              Graph of y = 1/x showing both branches approaching y = 0 as x approaches positive and negative infinity.
+            </shortdescription>
+          </image>
+          <p workspace="0.15in">
+            <em>Hint: Recall the graph of <m>\dfrac{1}{x}</m>.</em>
+          </p>
+        </stack>
+      </sidebyside>
+    </paragraphs>
+
+    <paragraphs xml:id="p-horizontal-asymptote-strategy-key">
+      <p workspace="0.1in">
+        <term>Strategy</term>
+      </p>
+      <p workspace="0.08in">
+        Let's write down generally the strategy that we used above:
+      </p>
+      <ul>
+        <li workspace="0.12in">
+          <p>
+            <term>Strategy:</term> If direct substitution yields an indeterminate form of <m>\left(\pm\dfrac{\infty}{\infty}\right)</m>, divide <strong>every</strong> term in both the numerator and denominator by the <strong>largest</strong> term (in absolute value) in the entire function.
+          </p>
+        </li>
+        <li>
+          <p>
+            <em><term>Alternative:</term> Dividing by the <strong>largest</strong> term (in absolute value) in the <strong>denominator</strong> also works<mdash/>it simply gives a different-looking (but equivalent) expression.</em>
+          </p>
+        </li>
+      </ul>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 4 -->
+  <page>
+    <paragraphs xml:id="checkpoint-exponential-horizontal-asymptotes-key">
+      <p workspace="0.1in">
+        <term>Problem 3</term>
+      </p>
+      <p workspace="0.08in">
+        Find all horizontal asymptotes of <m>f(x)=\dfrac{2^{3x} - 2^x + 5}{2^{2x}+7}</m>.
+      </p>
+
+      <p workspace="0.15in">
+        <em>Recall that:</em> <m>\dfrac{2^a}{2^b} = 2^{a-b} = \dfrac{1}{2^{b-a}}</m>.
+      </p>
+
+      <sidebyside widths="50% 46%" valign="top">
+        <stack>
+          <p>
+            <strong>(a)</strong> <em>(Exercise)</em> Consider <m>\displaystyle \lim_{x \to \infty} f(x)</m>
+          </p>
+          <p><em>Hint: Let's use the alternative approach.</em></p>
+          <p>
+            Dividing every term by <m>2^{2x}</m> (the largest term in the denominator):
+            <md>
+              <mrow>\lim_{x \to \infty} \frac{2^{3x}-2^x+5}{2^{2x}+7} \amp = \lim_{x \to \infty} \frac{2^x - \frac{1}{2^x} + \frac{5}{2^{2x}}}{1 + \frac{7}{2^{2x}}}</mrow>
+              <mrow>\amp = \left(\frac{\infty - 0 + 0}{1 + 0}\right) = \mathbf{\infty}</mrow>
+            </md>
+            So there is <strong>no horizontal asymptote</strong> as <m>x \to \infty</m>.
+          </p>
+        </stack>
+        <stack>
+          <p>
+            <strong>(b)</strong> Consider <m>\displaystyle \lim_{x \to -\infty} f(x)</m>
+          </p>
+          <p><em>Hint: How the exponential function <m>2^x</m> behaves as <m>x</m> approaches negative infinity.</em></p>
+          <p>
+            Since <m>2^x \to 0</m> as <m>x \to -\infty</m>, we can substitute directly:
+            <me>\lim_{x \to -\infty} \frac{2^{3x}-2^x+5}{2^{2x}+7} = \frac{0 - 0 + 5}{0 + 7} = \mathbf{\frac{5}{7}}</me>
+            So <strong><m>y = \dfrac{5}{7}</m> is a horizontal asymptote</strong> as <m>x \to -\infty</m>.
+          </p>
+        </stack>
+      </sidebyside>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-vertical-horizontal-asymptotes-key">
+      <p workspace="0.1in">
+        <term>Recap</term>
+      </p>
+      <p>
+        Whenever we find asymptotes, we look for
+      </p>
+      <ul>
+        <li workspace="0.1in">
+          <p>
+            <term>infinite limits to find <strong>vertical</strong> asymptotes.</term>
+          </p>
+        </li>
+        <li workspace="0.1in">
+          <p>
+            <term>limits at infinity to find <strong>horizontal</strong> asymptotes.</term>
+          </p>
+        </li>
+      </ul>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 5 -->
+  <page>
+    <paragraphs xml:id="checkpoint-oscillating-asymptote-key">
+      <p workspace="0.1in">
+        <term>Problem 4</term>
+      </p>
+      <p workspace="0.1in">
+        Let's consider the following problem to get thinking about limits again. Find all horizontal asymptotes of the function <m>f(x)=\dfrac{\cos(x)}{e^x}</m>.
+      </p>
+
+      <sidebyside widths="46% 48%" valign="top">
+        <stack>
+          <p workspace="0.08in">Recall that:</p>
+          <ul>
+            <li workspace="0.1in">
+              <p>
+                <m>\cos(x)</m> oscillates between <m>y =</m> <strong><m>-1</m></strong> and <m>y =</m> <strong><m>1</m></strong> with a period of <strong><m>2\pi</m></strong>.
+              </p>
+            </li>
+            <li>
+              <p>
+                <m>\cos(0) =</m> <strong><m>1</m></strong>, <m>\cos(\pi/2) =</m> <strong><m>0</m></strong>, <m>\cos(\pi) = -</m><strong><m>1</m></strong>, etc.
+              </p>
+            </li>
+          </ul>
+        </stack>
+        <image source="pictures/sec26fa24pic7.png">
+          <shortdescription>
+            Graph of y = cos(x) oscillating periodically between y = -1 and y = 1 with period 2 pi.
+          </shortdescription>
+        </image>
+      </sidebyside>
+
+      <p>
+        First, look at <m>\displaystyle \lim_{x \to -\infty} \dfrac{\cos(x)}{e^x}</m> (a graph might help<mdash/>you may use Desmos):
+      </p>
+      <p>
+        <strong>Answer:</strong> As <m>x \to -\infty</m>, <m>e^{-x} = \dfrac{1}{e^x} \to \infty</m>, so <m>f(x) = e^{-x}\cos(x)</m> oscillates between arbitrarily large positive and negative values. Therefore, <m>\displaystyle \lim_{x \to -\infty} \frac{\cos(x)}{e^x}</m> <strong>DNE</strong>.
+      </p>
+      <p workspace="0.1in">
+        So there is <strong>no</strong> horizontal asymptote in the negative <m>x</m>-direction.
+      </p>
+      <p workspace="0.2in">
+        This shows another way a limit fails to exist: If our function oscillates <strong>without</strong> getting infinitely close to a single number, the limit <strong>DNE</strong>.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="p-oscillating-phenomena-key">
+      <p workspace="0.1in">
+        <term>Two Interesting Phenomena of Limits</term>
+      </p>
+
+      <sidebyside widths="34% 34%" margins="8% 8%" valign="top">
+        <stack>
+          <image source="pictures/sec26fa24pic6.png">
+            <shortdescription>
+              Graph of a function oscillating with unbounded amplitude so it never approaches a single number.
+            </shortdescription>
+          </image>
+          <ul>
+            <li><p>Oscillating without getting infinitely close to a single number</p></li>
+            <li><p>The limit DNE.</p></li>
+          </ul>
+        </stack>
+        <stack>
+          <image source="pictures/sec26fa24pic3.png">
+            <shortdescription>
+              Graph of a damped oscillating function whose amplitude shrinks toward one as x approaches negative infinity.
+            </shortdescription>
+          </image>
+          <ul>
+            <li workspace="0.08in"><p>Oscillating and <strong>getting</strong> infinitely close to a single number</p></li>
+            <li><p>The limit <strong>exists</strong>.</p></li>
+          </ul>
+        </stack>
+      </sidebyside>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 6 -->
+  <page>
+    <paragraphs xml:id="p-bounded-oscillations-intro-key">
+      <p workspace="0.1in">
+        Now to make sure we have all horizontal asymptotes, we also check <m>\displaystyle \lim_{x \to \infty} f(x)</m>. Based on the graph, this limit appears to be <strong><m>0</m></strong>, but we need a careful algebraic method to confirm it.
+      </p>
+      <p workspace="0.1in">
+        Here's an effective way to handle limits with bounded oscillations:
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="thm-sandwich-theorem-key">
+      <p workspace="0.1in">
+        <term>The Sandwich (or Squeeze) Theorem</term>
+      </p>
+
+      <sidebyside widths="36% 60%" valign="top">
+        <image source="pictures/sec26fa24pic4.png">
+          <shortdescription>
+            Diagram illustrating the Sandwich Theorem with f(x) trapped between upper function h(x) and lower function g(x), all meeting at L.
+          </shortdescription>
+        </image>
+        <stack>
+          <p workspace="0.1in">
+            Suppose <m>g(x) \leq</m> <strong><m>f(x)</m></strong> <m>\leq h(x)</m> on some interval containing <m>c</m> (except possibly at <m>c</m> itself). If
+          </p>
+          <p workspace="0.1in">
+            <m>\displaystyle \lim_{x \to c} g(x)</m> <strong><m>=</m></strong> <m>\displaystyle \lim_{x \to c} h(x)</m> <strong><m>=</m></strong> <m>L</m>,
+          </p>
+          <p workspace="0.1in">
+            then we must have <m>\displaystyle \lim_{x \to c} f(x) =</m> <strong><m>L</m></strong> also.
+          </p>
+          <p>
+            <term>Note:</term> In the theorem, <m>c</m> can be finite or infinite.
+          </p>
+        </stack>
+      </sidebyside>
+
+      <p>
+        This theorem will help us finish our problem. We'll look again at <m>\displaystyle \lim_{x \to \infty} \dfrac{\cos(x)}{e^x}</m>:
+      </p>
+      <p>
+        <strong>Solution:</strong> Since <m>-1 \leq \cos(x) \leq 1</m> for all <m>x</m> and <m>e^x \gt 0</m>, we can divide the inequality by <m>e^x</m>:
+        <me>-\frac{1}{e^x} \leq \frac{\cos(x)}{e^x} \leq \frac{1}{e^x}.</me>
+        Now compute the limits of the bounding functions as <m>x \to \infty</m>:
+        <me>\lim_{x \to \infty} \left(-\frac{1}{e^x}\right) = 0 \qquad \text{and} \qquad \lim_{x \to \infty} \frac{1}{e^x} = 0.</me>
+        By the <strong>Sandwich Theorem</strong>,
+        <me>\lim_{x \to \infty} \frac{\cos(x)}{e^x} = \mathbf{0}.</me>
+        Therefore, <strong><m>y = 0</m> is a horizontal asymptote</strong> (as <m>x \to \infty</m>).
+      </p>
+    </paragraphs>
+  </page>
+</handout>
