@@ -2584,13 +2584,256 @@ var ptx_lunr_docs = [
   "body": "  Find the equation of the secant line through the points on where and .   "
 },
 {
-  "id": "worksheet-3",
+  "id": "sp27-worksheet-2",
   "level": "1",
-  "url": "worksheet-3.html",
+  "url": "sp27-worksheet-2.html",
   "type": "Handout",
   "number": "",
-  "title": "Worksheet 3: Limits and Asymptotes (Section 2.6b) and the Sandwich Theorem",
-  "body": " Worksheet 3: Limits and Asymptotes (Section 2.6b) and the Sandwich Theorem    Reference  For reference as you go:    Factoring quadratics: where     Some algebraic identities:     Graphs of exponential and functions.    Graphs of exponential functions e^x, 2^x, and 3^x showing growth as x increases and approach to y = 0 as x approaches negative infinity.    Graph of y = 1\/x showing both branches approaching y = 0 as x approaches positive and negative infinity.      Trigonometry    The function oscillates between and with a period of  , , , etc.    The function oscillates between and with a period of  , , , etc.        Problem 1  Answer the following. Remember that looking at one-sided limits might be helpful!   (a) Evaluate . Does the limit result in a vertical asymptote at for ? Why or why not?   (c) Evaluate . Does the limit result in a horizontal asymptote as approaches negative infinity for ? Why or why not?    Problem 2  Knowing possibilities will help us build intuition and check whether we have correct answers!    How many horizontal asymptotes could a function have?    How many vertical asymptotes could a function have?      Problem 3  Find the horizontal and vertical asymptotes of the following function, if they exist. Be sure to justify your answers with limits.   b)      Problem 4  Find the limit . Hint: Can you make a sandwich?       Additional Practice Problems (to be completed outside of studio)    Problem 1 (cont.)  Answer the following. Remember that looking at one-sided limits might be helpful!   (b) Evaluate . Does the limit result in a horizontal asymptote as approaches infinity for ? Why or why not?    Problem 3 (cont.)  Find the horizontal and vertical asymptotes of the following function, if they exist. Be sure to justify your answers with limits.   a)      Problem 5  One limit that it's really convenient to know (and you may want to remember) is . Let's calculate it!    Try plugging in the limit. What happens? What else can you try?    When approaches from the right, we know that . Use this fact and the Sandwich Theorem to find .    Similarly, when approaches from the left, we know that . Use this fact and the Sandwich Theorem to find .    Using your answers from (b) and (c), what is ?      "
+  "title": "Worksheet 2: Section 2.2 - Limit of a Function",
+  "body": " Worksheet 2: Section 2.2 - Limit of a Function    Problem 1  Find the following limits. Be sure to show your work carefully and get in the habit of practicing proper notation !   (a)     (b)     (c)     (d) Additional Practice:     (e) Additional Practice:   Note: Does it have the form ?     Problem 2  The graph of a function is given below:    Graph of a piecewise function g(x) showing removable, jump, and continuous behaviors at x = -1, 0, 1, 2, and 4.     (a) Find and    (b) Find and    (c) Find and      (d) Based on your answers in previous parts, fill in the blanks:  The limit of the function as approaches is not necessarily to the value of the function at . That is, in general,    (e) Here are some limits that don't exist. Looking at the picture above, explain what you think the problem is in each case. Can you state a fact about the existence of limits based on any patterns you observe by filling in the blanks below?   A fact about the existence of limits:  The limit of a function as approaches does not exist if the values of get infinitely close to numbers from the and from the of .     "
+},
+{
+  "id": "sp27-ws2-prob1-2",
+  "level": "2",
+  "url": "sp27-worksheet-2.html#sp27-ws2-prob1-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "proper notation "
+},
+{
+  "id": "sp27-ws2-prob1-3",
+  "level": "2",
+  "url": "sp27-worksheet-2.html#sp27-ws2-prob1-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(a) "
+},
+{
+  "id": "sp27-ws2-prob1-4",
+  "level": "2",
+  "url": "sp27-worksheet-2.html#sp27-ws2-prob1-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(b) "
+},
+{
+  "id": "sp27-ws2-prob1-5",
+  "level": "2",
+  "url": "sp27-worksheet-2.html#sp27-ws2-prob1-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(c) "
+},
+{
+  "id": "sp27-ws2-prob1-6",
+  "level": "2",
+  "url": "sp27-worksheet-2.html#sp27-ws2-prob1-6",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(d) Additional Practice: "
+},
+{
+  "id": "sp27-ws2-prob1-7",
+  "level": "2",
+  "url": "sp27-worksheet-2.html#sp27-ws2-prob1-7",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(e) Additional Practice: "
+},
+{
+  "id": "sp27-ws2-prob2-3-2-1",
+  "level": "2",
+  "url": "sp27-worksheet-2.html#sp27-ws2-prob2-3-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(a) "
+},
+{
+  "id": "sp27-ws2-prob2-3-2-2",
+  "level": "2",
+  "url": "sp27-worksheet-2.html#sp27-ws2-prob2-3-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(b) "
+},
+{
+  "id": "sp27-ws2-prob2-3-2-3",
+  "level": "2",
+  "url": "sp27-worksheet-2.html#sp27-ws2-prob2-3-2-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(c) "
+},
+{
+  "id": "sp27-ws2-prob2-4",
+  "level": "2",
+  "url": "sp27-worksheet-2.html#sp27-ws2-prob2-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(d) "
+},
+{
+  "id": "sp27-ws2-prob2-6",
+  "level": "2",
+  "url": "sp27-worksheet-2.html#sp27-ws2-prob2-6",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(e) "
+},
+{
+  "id": "sp27-worksheet-3",
+  "level": "1",
+  "url": "sp27-worksheet-3.html",
+  "type": "Handout",
+  "number": "",
+  "title": "Worksheet 3: Sections 2.4, 2.6 - One-Sided and Infinite Limits, Limits and Asymptotes",
+  "body": " Worksheet 3: Sections 2.4, 2.6 - One-Sided and Infinite Limits, Limits and Asymptotes     Problem 1  Evaluate the following limit. Remember that looking at one-sided limits might be helpful!   (a)      Problem 2  Let and be constants, and consider the function    (a) Find the value of such that exists, if applicable.    Problem 3  Consider the graphs of two functions (left) and (right) depicted below. Note that .    Graph of function f(x) showing vertical asymptote and limit behavior near x = 0 and x = 1.    Graph of function g(x) showing vertical asymptote and limit behavior near x = 0 and x = 1.    Answer the following question based on these two graphs:   (a)          Problem 4  Answer the following. Remember that looking at one-sided limits might be helpful!   (a) Evaluate . Does the limit result in a vertical asymptote at for ? Why or why not?   (b) Evaluate . Does the limit result in a horizontal asymptote as approaches negative infinity for ? Why or why not?    Problem 5  Describe the necessary steps to find the horizontal and vertical asymptotes of the following function, if they exist. No need to work out the problem in detail.   (b)          Additional Practice Problems (to be completed outside of studio)    Problem 1 (cont.)  Evaluate the following limit. Remember that looking at one-sided limits might be helpful!   (b)      Problem 2 (cont.)  Let and be constants, and consider the function    (b) Find the value of such that exists, if applicable.   (c) Find the values of and such that exists, if applicable.    Problem 3 (cont.)  Consider the graphs of two functions (left) and (right) depicted below. Note that .    Graph of function f(x) showing vertical asymptote and limit behavior near x = 0 and x = 1.    Graph of function g(x) showing vertical asymptote and limit behavior near x = 0 and x = 1.    Answer the following questions based on these two graphs:   (b)     (c)      Problem 4  Knowing possibilities will help us build intuition and check whether we have correct answers!   (a) How many horizontal asymptotes could a function have?   (b) How many vertical asymptotes could a function have?    Problem 5  Answer the following. Remember that looking at one-sided limits might be helpful!   (a) Evaluate . Does the limit result in a horizontal asymptote as approaches infinity for ? Why or why not?    Problem 6  Find the horizontal and vertical asymptotes of the following function, if they exist. Be sure to justify your answers with limits.   (a)       "
+},
+{
+  "id": "sp27-ws3-prob1-3",
+  "level": "2",
+  "url": "sp27-worksheet-3.html#sp27-ws3-prob1-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(a) "
+},
+{
+  "id": "sp27-ws3-prob2-3",
+  "level": "2",
+  "url": "sp27-worksheet-3.html#sp27-ws3-prob2-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(a) "
+},
+{
+  "id": "sp27-ws3-prob3-5",
+  "level": "2",
+  "url": "sp27-worksheet-3.html#sp27-ws3-prob3-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(a) "
+},
+{
+  "id": "sp27-ws3-prob4-3",
+  "level": "2",
+  "url": "sp27-worksheet-3.html#sp27-ws3-prob4-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(a) "
+},
+{
+  "id": "sp27-ws3-prob4-4",
+  "level": "2",
+  "url": "sp27-worksheet-3.html#sp27-ws3-prob4-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(b) "
+},
+{
+  "id": "sp27-ws3-prob5-3",
+  "level": "2",
+  "url": "sp27-worksheet-3.html#sp27-ws3-prob5-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(b) "
+},
+{
+  "id": "sp27-ws3-extra-prob1-3",
+  "level": "2",
+  "url": "sp27-worksheet-3.html#sp27-ws3-extra-prob1-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(b) "
+},
+{
+  "id": "sp27-ws3-extra-prob2-3",
+  "level": "2",
+  "url": "sp27-worksheet-3.html#sp27-ws3-extra-prob2-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(b) "
+},
+{
+  "id": "sp27-ws3-extra-prob2-4",
+  "level": "2",
+  "url": "sp27-worksheet-3.html#sp27-ws3-extra-prob2-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(c) "
+},
+{
+  "id": "sp27-ws3-extra-prob3-5",
+  "level": "2",
+  "url": "sp27-worksheet-3.html#sp27-ws3-extra-prob3-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(b) "
+},
+{
+  "id": "sp27-ws3-extra-prob3-6",
+  "level": "2",
+  "url": "sp27-worksheet-3.html#sp27-ws3-extra-prob3-6",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(c) "
+},
+{
+  "id": "sp27-ws3-extra-prob4-3",
+  "level": "2",
+  "url": "sp27-worksheet-3.html#sp27-ws3-extra-prob4-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(a) "
+},
+{
+  "id": "sp27-ws3-extra-prob4-4",
+  "level": "2",
+  "url": "sp27-worksheet-3.html#sp27-ws3-extra-prob4-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(b) "
+},
+{
+  "id": "sp27-ws3-extra-prob5-3",
+  "level": "2",
+  "url": "sp27-worksheet-3.html#sp27-ws3-extra-prob5-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(a) "
+},
+{
+  "id": "sp27-ws3-extra-prob6-3",
+  "level": "2",
+  "url": "sp27-worksheet-3.html#sp27-ws3-extra-prob6-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(a) "
 },
 {
   "id": "worksheet-4",
