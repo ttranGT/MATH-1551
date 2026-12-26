@@ -7705,6 +7705,78 @@ var ptx_lunr_docs = [
   "body": "Problem 5 "
 },
 {
+  "id": "day-2-notes-key",
+  "level": "1",
+  "url": "day-2-notes-key.html",
+  "type": "Handout",
+  "number": "",
+  "title": "Day 2: Section 2.1 - Rates of Change, Secant and Tangent Lines (Completed Notes)",
+  "body": " Day 2: Section 2.1 - Rates of Change, Secant and Tangent Lines (Completed Notes)   Today we want to start thinking about rates of change one of the most foundational ideas in all of Calculus. We'll start by reviewing how to calculate rates of change, what physical quantities they represent, and how to visualize them on a graph.  More importantly, we want to build an intuition for what these calculations actually mean. So many real-world situations can be modeled by functions. If we can develop better tools to study the math, we can solve much more complex problems in the real world. Let's look at the following example.       Problem 1   The following table shows the position (in meters) of a cyclist as a function of time (in seconds).    (seconds)  (meters)    0  0    1  1.5    2  5.1    3  10.5    4  17.7    5  25.8      Find the average velocity over the time period . Include units in your answer. Recall that average velocity is given by the change in position divided by the elapsed time.   Answer:      Suppose you'd like to know the cyclist's instantaneous velocity at the moment . Can we compute the average velocity over the time period ? Why or why not?   Answer:  No. Computing the average velocity over gives which is undefined because we cannot divide by zero (elapsed time is ).    We can use average velocities over appropriate intervals to approximate an instantaneous velocity. What are some specific intervals near that would help estimate the instantaneous velocity at ?   Answer: From the table, the closest intervals to are and (with even smaller intervals like or being ideal if more data were available). On the given table:   On :  On :        Key Details   Let's write down a few key details to help us synthesize our approach to the problem above.    The average rate of change (AROC) of over the interval is given by     We can not find an instantaneous rate of change by using the formula for the average rate of change.    We can find an average rate of change over a small interval this gives us an approximation (or estimate) of the instantaneous rate of change.          Secant Lines and Average Rates of Change   Let's think about what average and instantaneous velocities look like on a graph. Here's a generic graph of our situation:    Generic curve showing two points connected by a secant line illustrating average rate of change.      Graphically, when we calculate average velocity over a time interval, we're really finding the average rate of change as we move from one point on the position function to another point .    Let's look at the slope of the line between those points:       Remember that a line connecting two points on a function is called a secant line.  We've really discovered an important relationship here:  The slope of a secant line is the average  rate of change of the function over the interval defined by our points.  In our example above, we were looking at the average rate of change of position, which is just another way of saying average velocity. It's a nice example!  We'll do a lot with the formula associated with this idea, so let's write it down:     Average Rate of Change Formula   The average rate of change (AROC) of with respect to over the interval is   Notes:    This fraction (in either form) is often referred to as the difference quotient .    We can get the second form of the difference quotient by making the substitution  (note that we need to be sure ).          Tangent Lines and Instantaneous Rates of Change   The last thing we need to complete our picture of mathematically representing rates of change is the idea of a tangent line .  The tangent line to at is the line that just touches (is tangent to) the graph of at the point .  We care about tangent lines because:    As approaches (or as ), the secant line becomes closer to the tangent line at (see GeoGebra ).    Recall that the slope of a secant line is the average rate of change of the function over the interval defined by the points.    Therefore, the slope of a tangent line to a function at represents the function's instantaneous rate of change at .       Problem 2   Consider the parabola . Use sketches to order the following quantities from smallest to largest:     The slope of the secant line between and (positive, gentle slope)  The slope of the tangent line at (positive, steep slope)  The instantaneous rate of change of at (horizontal tangent at the vertex, slope )  (slope of the secant line between and , negative slope)    Answer:  D   C   A   B   Hint: Recall how the slope is related to the steepness and direction of a line (see GeoGebra ).    Graph of a downward-opening parabola f(x) with vertex at x = 2.    The study of secant and tangent lines, and how they measure rates of change, is what motivates a lot of Calculus learning this framework is a great start!     Problem 3 (Exercise)   Suppose you take 2 hours to cross a 1 mile long bridge. How fast do you have to return if you want your average round-trip velocity to be 1 mph?   Answer:  It is impossible! The total round-trip distance is . To achieve an average round-trip speed of , the entire trip must take: Since you already spent hours crossing the bridge the first time, you have hours left for the return trip. No finite speed will work.    "
+},
+{
+  "id": "checkpoint-cyclist-velocity-key-1",
+  "level": "2",
+  "url": "day-2-notes-key.html#checkpoint-cyclist-velocity-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 "
+},
+{
+  "id": "p-aroc-synthesis-key-1",
+  "level": "2",
+  "url": "day-2-notes-key.html#p-aroc-synthesis-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Key Details "
+},
+{
+  "id": "p-secant-lines-key-1",
+  "level": "2",
+  "url": "day-2-notes-key.html#p-secant-lines-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Secant Lines and Average Rates of Change "
+},
+{
+  "id": "formula-aroc-key-1",
+  "level": "2",
+  "url": "day-2-notes-key.html#formula-aroc-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Average Rate of Change Formula "
+},
+{
+  "id": "def-tangent-line-key-1",
+  "level": "2",
+  "url": "day-2-notes-key.html#def-tangent-line-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tangent Lines and Instantaneous Rates of Change "
+},
+{
+  "id": "checkpoint-parabola-slopes-key-1",
+  "level": "2",
+  "url": "day-2-notes-key.html#checkpoint-parabola-slopes-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 "
+},
+{
+  "id": "checkpoint-bridge-exercise-key-1",
+  "level": "2",
+  "url": "day-2-notes-key.html#checkpoint-bridge-exercise-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 (Exercise) "
+},
+{
   "id": "homework",
   "level": "1",
   "url": "homework.html",
