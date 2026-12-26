@@ -1,150 +1,178 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<handout xml:id="worksheet-3">
-  <title>Worksheet 3: Limits and Asymptotes (Section 2.6b) and the Sandwich Theorem</title>
+<handout xml:id="sp27-worksheet-3">
+  <title>Worksheet 3: Sections 2.4, 2.6 - One-Sided and Infinite Limits, Limits and Asymptotes</title>
 
+  <!-- PAGE 1: STUDIO PROBLEMS 1–3 -->
   <page>
-    <paragraphs xml:id="ws3-reference">
-      <title>Reference</title>
-      <p>
-        For reference as you go:
-      </p>
-      <ol marker="a)">
-        <li>
-          <p>
-            Factoring quadratics:
-            <me>ax^2+bx+c = a(x-x_1)(x-x_2),</me>
-            where
-            <me>x_1 = \frac{-b+\sqrt{b^2-4ac}}{2a} \qquad \text{and} \qquad x_2 = \frac{-b-\sqrt{b^2-4ac}}{2a}.</me>
-          </p>
-        </li>
-        <li>
-          <p>
-            Some algebraic identities:
-            <md>
-              <mrow>a^2-b^2 \amp = (a-b)(a+b), \qquad e^0 = 1</mrow>
-              <mrow>(a-b)(a+b) \amp = a^2-b^2, \qquad \ln(1) = 0.</mrow>
-            </md>
-          </p>
-        </li>
-        <li>
-          <p>
-            Graphs of exponential <m>e^x, 2^x, 3^x,</m> and <m>\dfrac{1}{x}</m> functions.
-          </p>
-          <sidebyside widths="44% 44%" margins="4% 4%" valign="top">
-            <image source="pictures/sec26bfa24pic2.png">
-              <shortdescription>Graphs of exponential functions e^x, 2^x, and 3^x showing growth as x increases and approach to y = 0 as x approaches negative infinity.</shortdescription>
-            </image>
-            <image source="pictures/sec26fa24pic8.png">
-              <shortdescription>Graph of y = 1/x showing both branches approaching y = 0 as x approaches positive and negative infinity.</shortdescription>
-            </image>
-          </sidebyside>
-        </li>
-        <li>
-          <p>Trigonometry</p>
-          <sidebyside widths="46% 48%" valign="top">
-            <ul>
-              <li><p>The function <m>\cos(x)</m> oscillates between <m>y=-1</m> and <m>y=1</m> with a period of <m>2\pi</m></p></li>
-              <li><p><m>\cos(0)=1</m>, <m>\cos(\pi/2)=0</m>, <m>\cos(\pi)=-1</m>, etc.</p></li>
-            </ul>
-            <ul>
-              <li><p>The function <m>\sin(x)</m> oscillates between <m>y=-1</m> and <m>y=1</m> with a period of <m>2\pi</m></p></li>
-              <li><p><m>\sin(0)=0</m>, <m>\sin(\pi/2)=1</m>, <m>\sin(\pi/4)=\dfrac{\sqrt{2}}{2}</m>, etc.</p></li>
-            </ul>
-          </sidebyside>
-        </li>
-      </ol>
-    </paragraphs>
-
-    <paragraphs xml:id="ws3-prob1">
+    <paragraphs xml:id="sp27-ws3-prob1">
       <title>Problem 1</title>
-      <p>
-        Answer the following. Remember that looking at one-sided limits might be helpful!
+      <p workspace="0.06in">
+        Evaluate the following limit. Remember that looking at one-sided limits might be helpful!
       </p>
-      <p workspace="1.3in">
-        <strong>(a)</strong> Evaluate <m>\displaystyle \lim_{x \to -3} \frac{9-x^2}{(x+3)^2}</m>. Does the limit result in a vertical asymptote at <m>x=-3</m> for <m>\dfrac{9-x^2}{(x+3)^2}</m>? Why or why not?
-      </p>
-      <p workspace="1.3in">
-        <strong>(c)</strong> Evaluate <m>\displaystyle \lim_{x \to -\infty} \frac{e^x - 3x^2 + 1}{2x^2 - x + 1}</m>. Does the limit result in a horizontal asymptote as <m>x</m> approaches negative infinity for <m>\dfrac{e^x - 3x^2 + 1}{2x^2 - x + 1}</m>? Why or why not?
+      <p workspace="1.8in">
+        <term>(a)</term> <m>\displaystyle \lim_{x \to 4} \frac{2x}{x - 4}</m>
       </p>
     </paragraphs>
 
-    <paragraphs xml:id="ws3-prob2">
+    <paragraphs xml:id="sp27-ws3-prob2">
       <title>Problem 2</title>
-      <p>
-        Knowing possibilities will help us build intuition and check whether we have correct answers!
+      <p workspace="0.08in">
+        Let <m>b</m> and <m>c</m> be constants, and consider the function
+        <me>g(x)=\begin{cases}
+        x^2+\dfrac{25}{x^2}-4+b\,e^{5-x} \amp \text{if } x \leq 5 \\[8pt]
+        \ln(x-4)+\sqrt{5x}-b \amp \text{if } 5 \lt x \lt 8 \\[8pt]
+        3\ln\left(\dfrac{x}{8}-1\right) - x^{2/3} + c\,x \amp \text{if } x \gt 8
+        \end{cases}.</me>
       </p>
-      <ol marker="(a)">
-        <li workspace="0.8in">
-          <p>How many horizontal asymptotes could a function have?</p>
-        </li>
-        <li workspace="0.8in">
-          <p>How many vertical asymptotes could a function have?</p>
-        </li>
-      </ol>
+      <p workspace="2.0in">
+        <term>(a)</term> Find the value of <m>b</m> such that <m>\displaystyle \lim_{x \to 5} g(x)</m> exists, if applicable.
+      </p>
     </paragraphs>
 
-    <paragraphs xml:id="ws3-prob3">
+    <paragraphs xml:id="sp27-ws3-prob3">
       <title>Problem 3</title>
-      <p>
-        Find the horizontal and vertical asymptotes of the following function, if they exist. Be sure to justify your answers with limits.
+      <p workspace="0.08in">
+        Consider the graphs of two functions <m>f(x)</m> (left) and <m>g(x)</m> (right) depicted below. Note that <m>\left(\dfrac{1}{\pm \infty} = 0\right)</m>.
       </p>
-      <p workspace="1.6in">
-        <strong>b)</strong> <m>\displaystyle g(x) = \frac{4^x - 3 \cdot 2^x + 5}{2^x + 1}</m>
-      </p>
-    </paragraphs>
 
-    <paragraphs xml:id="ws3-prob4">
-      <title>Problem 4</title>
-      <p workspace="1.6in">
-        Find the limit <m>\displaystyle \lim_{x \to 0} \left[x^2 \sin\left(\frac{1}{x}\right)\right]</m>. <em>Hint: Can you make a sandwich?</em>
+      <sidebyside widths="44% 44%" margins="4% 4%" valign="top">
+        <image source="pictures/finalpic13.png">
+          <shortdescription>Graph of function f(x) showing vertical asymptote and limit behavior near x = 0 and x = 1.</shortdescription>
+        </image>
+        <image source="pictures/finalpic14.png">
+          <shortdescription>Graph of function g(x) showing vertical asymptote and limit behavior near x = 0 and x = 1.</shortdescription>
+        </image>
+      </sidebyside>
+
+      <p workspace="0.06in">
+        Answer the following question based on these two graphs:
+      </p>
+      <p workspace="1.4in">
+        <term>(a)</term> <m>\displaystyle \lim_{x \to 0} \bigl(f(x)g(x)\bigr)</m>
       </p>
     </paragraphs>
+    <p workspace="stretch"/>
   </page>
 
+  <!-- PAGE 2: STUDIO PROBLEMS 4–5 -->
   <page>
-    <paragraphs xml:id="ws3-extra-heading">
+    <paragraphs xml:id="sp27-ws3-prob4">
+      <title>Problem 4</title>
+      <p workspace="0.08in">
+        Answer the following. Remember that looking at one-sided limits might be helpful!
+      </p>
+      <p workspace="2.2in">
+        <term>(a)</term> Evaluate <m>\displaystyle \lim_{x \to -3} \frac{9 - x^2}{(x + 3)^2}</m>. Does the limit result in a vertical asymptote at <m>x = -3</m> for <m>\displaystyle \frac{9 - x^2}{(x + 3)^2}</m>? Why or why not?
+      </p>
+      <p workspace="2.2in">
+        <term>(b)</term> Evaluate <m>\displaystyle \lim_{x \to -\infty} \frac{e^x - 3x^2 + 1}{2x^2 - x + 1}</m>. Does the limit result in a horizontal asymptote as <m>x</m> approaches negative infinity for <m>\displaystyle \frac{e^x - 3x^2 + 1}{2x^2 - x + 1}</m>? Why or why not?
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="sp27-ws3-prob5">
+      <title>Problem 5</title>
+      <p workspace="0.08in">
+        Describe the necessary steps to find the horizontal and vertical asymptotes of the following function, if they exist. No need to work out the problem in detail.
+      </p>
+      <p workspace="2.2in">
+        <term>(b)</term> <m>\displaystyle g(x) = \frac{4^x - 3 \cdot 2^x + 5}{2^x + 1}</m>
+      </p>
+    </paragraphs>
+    <p workspace="stretch"/>
+  </page>
+
+  <!-- PAGE 3: ADDITIONAL PRACTICE PROBLEMS -->
+  <page>
+    <paragraphs xml:id="sp27-ws3-extra-heading">
       <title>Additional Practice Problems (to be completed outside of studio)</title>
     </paragraphs>
 
-    <paragraphs xml:id="ws3-extra-prob1">
+    <paragraphs xml:id="sp27-ws3-extra-prob1">
       <title>Problem 1 (cont.)</title>
-      <p>
+      <p workspace="0.06in">
+        Evaluate the following limit. Remember that looking at one-sided limits might be helpful!
+      </p>
+      <p workspace="1.5in">
+        <term>(b)</term> <m>\displaystyle \lim_{x \to -2^-} \frac{x}{(x+2)^2}\left(\frac{2e^{-x}+5}{x^2+\ln(x+3)}\right)</m>
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="sp27-ws3-extra-prob2">
+      <title>Problem 2 (cont.)</title>
+      <p workspace="0.06in">
+        Let <m>b</m> and <m>c</m> be constants, and consider the function
+        <me>g(x)=\begin{cases}
+        x^2+\dfrac{25}{x^2}-4+b\,e^{5-x} \amp \text{if } x \leq 5 \\[8pt]
+        \ln(x-4)+\sqrt{5x}-b \amp \text{if } 5 \lt x \lt 8 \\[8pt]
+        3\ln\left(\dfrac{x}{8}-1\right) - x^{2/3} + c\,x \amp \text{if } x \gt 8
+        \end{cases}.</me>
+      </p>
+      <p workspace="1.4in">
+        <term>(b)</term> Find the value of <m>b</m> such that <m>\displaystyle \lim_{x \to 0} g(x)</m> exists, if applicable.
+      </p>
+      <p workspace="1.6in">
+        <term>(c)</term> Find the values of <m>b</m> and <m>c</m> such that <m>\displaystyle \lim_{x \to 8} g(x)</m> exists, if applicable.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="sp27-ws3-extra-prob3">
+      <title>Problem 3 (cont.)</title>
+      <p workspace="0.06in">
+        Consider the graphs of two functions <m>f(x)</m> (left) and <m>g(x)</m> (right) depicted below. Note that <m>\left(\dfrac{1}{\pm \infty} = 0\right)</m>.
+      </p>
+
+      <sidebyside widths="44% 44%" margins="4% 4%" valign="top">
+        <image source="pictures/finalpic13.png">
+          <shortdescription>Graph of function f(x) showing vertical asymptote and limit behavior near x = 0 and x = 1.</shortdescription>
+        </image>
+        <image source="pictures/finalpic14.png">
+          <shortdescription>Graph of function g(x) showing vertical asymptote and limit behavior near x = 0 and x = 1.</shortdescription>
+        </image>
+      </sidebyside>
+
+      <p workspace="0.06in">
+        Answer the following questions based on these two graphs:
+      </p>
+      <p workspace="1.1in">
+        <term>(b)</term> <m>\displaystyle \lim_{x \to 1} \frac{f(x)}{g(x)}</m>
+      </p>
+      <p workspace="1.1in">
+        <term>(c)</term> <m>\displaystyle \lim_{x \to 1^+} \frac{g(x)}{f(x)}</m>
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="sp27-ws3-extra-prob4">
+      <title>Problem 4</title>
+      <p workspace="0.06in">
+        Knowing possibilities will help us build intuition and check whether we have correct answers!
+      </p>
+      <p workspace="0.7in">
+        <term>(a)</term> How many horizontal asymptotes could a function have?
+      </p>
+      <p workspace="0.7in">
+        <term>(b)</term> How many vertical asymptotes could a function have?
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="sp27-ws3-extra-prob5">
+      <title>Problem 5</title>
+      <p workspace="0.06in">
         Answer the following. Remember that looking at one-sided limits might be helpful!
       </p>
       <p workspace="1.6in">
-        <strong>(b)</strong> Evaluate <m>\displaystyle \lim_{x \to \infty} \frac{5x^3 - 3x^2 + 1}{x^2 + 2x + 4}</m>. Does the limit result in a horizontal asymptote as <m>x</m> approaches infinity for <m>\dfrac{5x^3 - 3x^2 + 1}{x^2 + 2x + 4}</m>? Why or why not?
+        <term>(a)</term> Evaluate <m>\displaystyle \lim_{x \to \infty} \frac{5x^3 - 3x^2 + 1}{x^2 + 2x + 4}</m>. Does the limit result in a horizontal asymptote as <m>x</m> approaches infinity for <m>\displaystyle \frac{5x^3 - 3x^2 + 1}{x^2 + 2x + 4}</m>? Why or why not?
       </p>
     </paragraphs>
 
-    <paragraphs xml:id="ws3-extra-prob3">
-      <title>Problem 3 (cont.)</title>
-      <p>
+    <paragraphs xml:id="sp27-ws3-extra-prob6">
+      <title>Problem 6</title>
+      <p workspace="0.06in">
         Find the horizontal and vertical asymptotes of the following function, if they exist. Be sure to justify your answers with limits.
       </p>
       <p workspace="1.8in">
-        <strong>a)</strong> <m>\displaystyle f(x) = \frac{x^2 + x - 2}{2x^2 + 4x}</m>
+        <term>(a)</term> <m>\displaystyle f(x) = \frac{x^2 + x - 2}{2x^2 + 4x}</m>
       </p>
     </paragraphs>
-
-    <paragraphs xml:id="ws3-extra-prob5">
-      <title>Problem 5</title>
-      <p>
-        One limit that it's really convenient to know (and you may want to remember) is <m>\displaystyle \lim_{x \to 0} \frac{\sin x}{x}</m>. Let's calculate it!
-      </p>
-      <ol marker="(a)">
-        <li workspace="1in">
-          <p>Try plugging in the limit. What happens? What else can you try?</p>
-        </li>
-        <li workspace="1.2in">
-          <p>When <m>x</m> approaches <m>0</m> from the right, we know that <m>1 \geq \dfrac{\sin x}{x} \geq \cos x</m>. Use this fact and the Sandwich Theorem to find <m>\displaystyle \lim_{x \to 0^+} \frac{\sin x}{x}</m>.</p>
-        </li>
-        <li workspace="1.2in">
-          <p>Similarly, when <m>x</m> approaches <m>0</m> from the left, we know that <m>1 \geq \dfrac{\sin x}{x} \geq \cos x</m>. Use this fact and the Sandwich Theorem to find <m>\displaystyle \lim_{x \to 0^-} \frac{\sin x}{x}</m>.</p>
-        </li>
-        <li workspace="0.8in">
-          <p>Using your answers from (b) and (c), what is <m>\displaystyle \lim_{x \to 0} \frac{\sin x}{x}</m>?</p>
-        </li>
-      </ol>
-    </paragraphs>
+    <p workspace="stretch"/>
   </page>
 </handout>
