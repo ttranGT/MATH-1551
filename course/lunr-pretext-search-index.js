@@ -2836,13 +2836,175 @@ var ptx_lunr_docs = [
   "body": "(a) "
 },
 {
-  "id": "worksheet-4",
+  "id": "sp27-worksheet-4",
   "level": "1",
-  "url": "worksheet-4.html",
+  "url": "sp27-worksheet-4.html",
   "type": "Handout",
   "number": "",
-  "title": "Worksheet 4: Continuity, Discontinuity, and the Intermediate Value Theorem - Sections 2.5a and 2.5b",
-  "body": " Worksheet 4: Continuity, Discontinuity, and the Intermediate Value Theorem - Sections 2.5a and 2.5b    Problem 1  Show that is continuous at by:    Using the limit definition of continuity.    Using the fact of continuous functions (see Day 6 - Page 4).      Problem 2  Find and classify all discontinuities of the following functions. Be sure to justify your answers!   (c)  . Hint: Note that and    (d)      Problem 4  Sketch or provide an example of a function that has each of the following sets of characteristics, or explain why such a function cannot exist.    has a jump discontinuity at but is continuous everywhere else. Hint: Try sketching such a function and draw a conclusion based on your observation.    has an infinite discontinuity at and a removable discontinuity at . Hint: Try sketching such a function and draw a conclusion based on your observation.    is a rational function of the form , where and are nonzero constants, that is continuous everywhere. Hint: When is a rational function not defined? Then use the fact of continuous functions.        Additional Practice Problems (to be completed outside of studio)    Problem 2 (cont.)  Find and classify all discontinuities of the following functions. Be sure to justify your answers!            Problem 3  Consider the function . Use the Intermediate Value Theorem (IVT) to answer the following questions. Caution: It's possible for a function to do something even when the Intermediate Value Theorem doesn't say it has to!     Use the IVT to show that is equal to for some on the interval . Find such value(s) of .    Find and . Can the IVT tell you about the behavior of on the interval ?    Now look at . What can the IVT guarantee about the root of on the interval ?      Problem 4 (cont.)  Sketch or provide an example of a function that has each of the following sets of characteristics, or explain why such a function cannot exist.   (d)  goes through the points and . Hint: Try sketching such a function and draw a conclusion based on your observation.    (e)  is continuous on , goes through the points and , and is never equal to . Hint: Try sketching such a function and draw a conclusion based on your observation.     "
+  "title": "Worksheet 4: The Sandwich Theorem, Continuity, Discontinuity, and the Intermediate Value Theorem - Sections 2.5a and 2.5b",
+  "body": " Worksheet 4: The Sandwich Theorem, Continuity, Discontinuity, and the Intermediate Value Theorem - Sections 2.5a and 2.5b     Problem 1  Find the limit . Hint: Can you make a sandwich?     Problem 2  Show that is continuous at by:   (a) Using the limit definition of continuity.   (b) Using the fact of continuous functions (see Day 6 - Page 4).    Problem 3  Find and classify all discontinuities of the following function. Be sure to justify your answers!   (a)  . Hint: Note that and     Problem 4  Consider the function . Use the Intermediate Value Theorem (IVT) to answer the following question. Caution: It's possible for a function to do something even when the Intermediate Value Theorem doesn't say it has to!    (a) Use the IVT to show that is equal to for some on the interval . Find such value(s) of .        Additional Practice Problems (to be completed outside of studio)    Problem 1  One limit that it's really convenient to know (and you may want to remember) is . Let's calculate it!   (a) Try plugging in the limit. What happens? What else can you try?   (b) When approaches from the right, we know that . Use this fact and the Sandwich Theorem to find .   (c) Similarly, when approaches from the left, we know that . Use this fact and the Sandwich Theorem to find .   (d) Using your answers from (b) and (c), what is ?    Problem 2  Find and classify all discontinuities of the following functions. Be sure to justify your answers!   (b)     (c)     (d)      Problem 3  Consider the function . Use the Intermediate Value Theorem (IVT) to answer the following questions. Caution: It's possible for a function to do something even when the Intermediate Value Theorem doesn't say it has to!    (b) Find and . Can the IVT tell you about the behavior of on the interval ?   (c) Now look at . What can the IVT guarantee about the root of on the interval ?    Problem 4  Sketch or provide an example of a function that has each of the following sets of characteristics, or explain why such a function cannot exist.   (a)  has a jump discontinuity at but is continuous everywhere else. Hint: Try sketching such a function and draw a conclusion based on your observation.    (b)  has an infinite discontinuity at and a removable discontinuity at . Hint: Try sketching such a function and draw a conclusion based on your observation.    (c)  is a rational function of the form , where and are nonzero constants, that is continuous everywhere. Hint: When is a rational function not defined? Then use the fact of continuous functions.    (d)  goes through the points and . Hint: Try sketching such a function and draw a conclusion based on your observation.    (e)  is continuous on , goes through the points and , and is never equal to . Hint: Try sketching such a function and draw a conclusion based on your observation.      "
+},
+{
+  "id": "sp27-ws4-prob2-3",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-prob2-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(a) "
+},
+{
+  "id": "sp27-ws4-prob2-4",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-prob2-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(b) "
+},
+{
+  "id": "sp27-ws4-prob3-3",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-prob3-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(a) "
+},
+{
+  "id": "sp27-ws4-prob4-3",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-prob4-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(a) "
+},
+{
+  "id": "sp27-ws4-extra-prob1-3",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-extra-prob1-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(a) "
+},
+{
+  "id": "sp27-ws4-extra-prob1-4",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-extra-prob1-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(b) "
+},
+{
+  "id": "sp27-ws4-extra-prob1-5",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-extra-prob1-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(c) "
+},
+{
+  "id": "sp27-ws4-extra-prob1-6",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-extra-prob1-6",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(d) "
+},
+{
+  "id": "sp27-ws4-extra-prob2-3",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-extra-prob2-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(b) "
+},
+{
+  "id": "sp27-ws4-extra-prob2-4",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-extra-prob2-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(c) "
+},
+{
+  "id": "sp27-ws4-extra-prob2-5",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-extra-prob2-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(d) "
+},
+{
+  "id": "sp27-ws4-extra-prob3-3",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-extra-prob3-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(b) "
+},
+{
+  "id": "sp27-ws4-extra-prob3-4",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-extra-prob3-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(c) "
+},
+{
+  "id": "sp27-ws4-extra-prob4-3",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-extra-prob4-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(a) "
+},
+{
+  "id": "sp27-ws4-extra-prob4-4",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-extra-prob4-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(b) "
+},
+{
+  "id": "sp27-ws4-extra-prob4-5",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-extra-prob4-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(c) "
+},
+{
+  "id": "sp27-ws4-extra-prob4-6",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-extra-prob4-6",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(d) "
+},
+{
+  "id": "sp27-ws4-extra-prob4-7",
+  "level": "2",
+  "url": "sp27-worksheet-4.html#sp27-ws4-extra-prob4-7",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(e) "
 },
 {
   "id": "worksheet-5",
