@@ -8272,6 +8272,852 @@ var ptx_lunr_docs = [
   "body": "Note: "
 },
 {
+  "id": "day-6-notes-key",
+  "level": "1",
+  "url": "day-6-notes-key.html",
+  "type": "Handout",
+  "number": "",
+  "title": "Day 6: The Sandwich Theorem (cont.) and Introduction to Continuity (Section 2.5a) (Completed Notes)",
+  "body": " Day 6: The Sandwich Theorem (cont.) and Introduction to Continuity (Section 2.5a) (Completed Notes)    Last Time: We learned how to connect asymptotes with limits and how to evaluate limits at infinity. We also addressed a few loose ends and strange situations using the Sandwich Theorem.   Today: We'll wrap up a fact takeaway from the Sandwich Theorem before transitioning from evaluating limits to exploring the powerful things they enable. Then, we'll begin discussing what it means for a function to be continuous.       The Sandwich (or Squeeze) Theorem   We recall the Sandwich Theorem (or Squeeze Theorem):     Diagram illustrating the Sandwich Theorem with f(x) trapped between upper function h(x) and lower function g(x), all meeting at L.    Suppose   on some interval containing (except possibly at itself). If       ,  then we must have  also.   Note: In the theorem, can be finite or infinite.       Checkpoint (Exercise)     Graph showing a function u(x) bounded between two functions that meet at x = 0.    Given the figure on the left, find .   Answer: Read the common -value where the lower and upper bounding functions meet at (often or depending on the curve labels). Since is trapped between them near , by the Sandwich Theorem , equals that same value .          A Consequence of the Sandwich Theorem   Applying the Sandwich Theorem, we have the following useful fact :     .   Unit circle geometric diagram illustrating the inequality used to prove the limit of sin(theta)\/theta as theta approaches 0.       Problem 1   Find .   Solution: Multiply numerator and denominator by so the denominator matches the argument , then substitute (as , ):   That's the end of evaluating limits we have all the building blocks we need to evaluate lots of things at this point.  We can start exploring how limits enable us to do many powerful things in some ways, limits are the machinery that actually makes calculus work.     Continuity   Before moving on from limits, let's revisit the relationship between one- and two-sided limits and what limits can and cannot tell us about functions.  We recall that the two-sided limit  exists if and only if (exactly when):    The right-hand limit  exists    AND The left-hand limit  exists    AND      We also recall that the existence of can not tell us what is, or whether this is even a point that exists. Let's look at some possibilities.        Problem 2   Match each of the following conditions to a graph that satisfies it:   and both exist and are equal  and both exist but are not equal  exists but is undefined  does not exist but is defined      Figure 1: Graph of a function at x = a illustrating one of the four limit and function value cases.   Figure 1:  Match to (a), (b), (c), or (d) by checking for a hole, displaced dot, jump, or smooth curve at .   Figure 3: Graph of a function at x = a illustrating one of the four limit and function value cases.   Figure 3:  Match to (a), (b), (c), or (d).     Figure 2: Graph of a function at x = a illustrating one of the four limit and function value cases.   Figure 2:  Match to (a), (b), (c), or (d).   Figure 4: Graph of a function at x = a illustrating one of the four limit and function value cases.   Figure 4:  Match to (a), (b), (c), or (d).    Of the functions above, which do you like best? Why? Which one is it easiest to find limits for?  You probably said the continuous figure (case (a) , where there is no hole, jump, or displaced dot at ) what we've discovered here is the idea of    continuity at a point .        Definition: A function is continuous at the point if and only if (exactly when):    The limit exists    AND The value is defined    AND   .     Notes:     To prove that is continuous at , we need to check that all three conditions above are met.    To show is not continuous at , we need to check that at least one of the conditions is not met.    If is continuous at every point in its domain, we say simply that is continuous .    Intuitively, a continuous function is one you can sketch without lifting your pencil off the paper.    Let's work together to practice using this definition:     Problem 3   Show that is continuous at . Is this function continuous everywhere (i.e., at every point on the number line), or is there any point at which the function is not continuous?   Solution: Checking the three conditions of continuity at :   (exists).  (is defined).  .   Therefore, is continuous at . However, it is not continuous everywhere on : at , the denominator is zero, so is undefined (it has an infinite discontinuity \/ vertical asymptote there).  For many functions (like this one), there may be some points where the function is continuous and others where it's not. There are some families of functions that are really nice and are continuous everywhere!        Continuous Functions   The following functions are continuous at every point in their domain :   Polynomials  Exponential Functions  Logarithmic Functions  Trig Functions (the 6 basic ones the domain is an important qualifier here!)  Sums, differences, products, and compositions of continuous functions.  Quotients of continuous functions wherever the denominator is not zero .   We care about continuity because if we know a function is continuous at ,   finding a limit is as simple as using direct substitution just plug in the point!     Problem 4   Let be a constant. Find the value of that makes the following function continuous on .  Hint: It suffices to find the value of that makes continuous at .    Solution: Each piece is continuous on its own open interval ( and , since for ). For to be continuous at , we need :   Setting the two equal gives .  Next time we'll think about what it means for a function to be discontinuous , and whether there's anything we can learn from that. We'll also talk about another theorem that continuity helps us with.    "
+},
+{
+  "id": "day-6-notes-key-2-1",
+  "level": "2",
+  "url": "day-6-notes-key.html#day-6-notes-key-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Last Time: "
+},
+{
+  "id": "day-6-notes-key-2-2",
+  "level": "2",
+  "url": "day-6-notes-key.html#day-6-notes-key-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Today: "
+},
+{
+  "id": "thm-sandwich-recall-key-1",
+  "level": "2",
+  "url": "day-6-notes-key.html#thm-sandwich-recall-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Sandwich (or Squeeze) Theorem "
+},
+{
+  "id": "thm-sandwich-recall-key-3-2-4",
+  "level": "2",
+  "url": "day-6-notes-key.html#thm-sandwich-recall-key-3-2-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Note: "
+},
+{
+  "id": "checkpoint-sandwich-exercise-key-1",
+  "level": "2",
+  "url": "day-6-notes-key.html#checkpoint-sandwich-exercise-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Checkpoint (Exercise) "
+},
+{
+  "id": "fact-sin-theta-over-theta-key-1",
+  "level": "2",
+  "url": "day-6-notes-key.html#fact-sin-theta-over-theta-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "A Consequence of the Sandwich Theorem "
+},
+{
+  "id": "checkpoint-sin-2x-key-1",
+  "level": "2",
+  "url": "day-6-notes-key.html#checkpoint-sin-2x-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 "
+},
+{
+  "id": "p-recall-limits-continuity-key-1",
+  "level": "2",
+  "url": "day-6-notes-key.html#p-recall-limits-continuity-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Continuity "
+},
+{
+  "id": "checkpoint-match-continuity-graphs-key-1",
+  "level": "2",
+  "url": "day-6-notes-key.html#checkpoint-match-continuity-graphs-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 "
+},
+{
+  "id": "def-continuity-at-point-key-1",
+  "level": "2",
+  "url": "day-6-notes-key.html#def-continuity-at-point-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Definition: "
+},
+{
+  "id": "def-continuity-at-point-key-3",
+  "level": "2",
+  "url": "day-6-notes-key.html#def-continuity-at-point-key-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Notes: "
+},
+{
+  "id": "checkpoint-rational-continuity-key-1",
+  "level": "2",
+  "url": "day-6-notes-key.html#checkpoint-rational-continuity-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 "
+},
+{
+  "id": "fact-continuous-families-key-1",
+  "level": "2",
+  "url": "day-6-notes-key.html#fact-continuous-families-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Continuous Functions "
+},
+{
+  "id": "checkpoint-piecewise-continuity-constant-key-1",
+  "level": "2",
+  "url": "day-6-notes-key.html#checkpoint-piecewise-continuity-constant-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 "
+},
+{
+  "id": "day-7-notes-key",
+  "level": "1",
+  "url": "day-7-notes-key.html",
+  "type": "Handout",
+  "number": "",
+  "title": "Day 7: Section 2.5b: Discontinuities and the Intermediate Value Theorem (Completed Notes)",
+  "body": " Day 7: Section 2.5b: Discontinuities and the Intermediate Value Theorem (Completed Notes)    Last Time: We learned a fact takeaway from the Sandwich Theorem, and the idea of continuity continuous functions are really nice, especially for finding limits!   Today: Continuing our discussion of continuity, we want to explore the ways in which a function can fail to be continuous and how to detect them. We'll also talk about another theorem that continuity helps us with.       Continuity Revisit   A function is continuous at the point if and only if (exactly when):    exists    AND is defined    AND      There are 4 ways that a function can be discontinuous , 3 that are common and one that's really rare.     1 - Removable Discontinuity   A removable discontinuity is one that can be removed algebraically.  Graphically, it looks like a hole  in an otherwise nice function (see the left figure). The missing point may or may not be defined elsewhere. Now, draw a second figure on the right by modifying the figure on the left, while keeping the removable discontinuity.    Graph of a continuous curve with a single open hole showing a removable discontinuity.    Blank coordinate grid for sketching a modified graph with a removable discontinuity.       Problem 1   We observe that the function is not continuous at because is undefined .  So there is a discontinuity here, but notice that still exists .  In fact,  . So, is a removable discontinuity.        How do we remove a removable discontinuity?   Since the limit exists, you can remove the removable discontinuity entirely just by filling in that single missing point with a piecewise definition:   Let's see what this function looks like on a graph: Desmos Example .     Removable Discontinuity Recap   So removable discontinuities can be recognized geometrically as places where we can fill in a single point to remove the discontinuity.  That is, these are places where  exists but is undefined or is not equal to the limit.     2 - Infinite Discontinuity   Looking at our last problem Desmos Example , do you see another spot that looks like a discontinuity?  As we lift our pencil, vertical asymptotes also represent discontinuities !  Vertical asymptotes occur at values of where at least one one-sided limit is infinite . We call them infinite discontinuities .  In order to claim we have a vertical asymptote, we must show that the limit is from either the right-hand or left-hand side!  In the previous problem, has an infinite discontinuity at  due to a vertical asymptote at  . Indeed,   Vertical asymptotes result in discontinuities because infinite limits do not exist . What's another way a limit could fail to exist?        3 - Jump Discontinuity   A jump discontinuity occurs at a value where fails to exist because both one-sided limits, and , exist but are not equal .  That is,   , where and are real numbers (see the left figure). This can happen whether or not is defined, or what it is.  Now, draw a second and third figure on the right by modifying the figure on the left, while keeping the discontinuity.    Left graph illustrating a jump discontinuity with different left-hand and right-hand limits at x = a.    Middle graph template for modifying the jump discontinuity at x = a.    Right graph template for modifying the jump discontinuity at x = a.    Jump discontinuities happen most often in piecewise functions.     Problem 2    Find all jump discontinuities in the function    How many discontinuities do you think we have in this function? Let's sanity check with a graph: Desmos .  Based on our graph, it looks like we have discontinuity. Let's use limits to prove this is true:     At :  Since both one-sided limits exist and equal , is continuous at (no jump discontinuity here).     At :  Since both one-sided limits exist and are finite, but , there is a jump discontinuity at .       Jump Discontinuity Recap   So to find a jump discontinuity, we show that we have both one-sided limits that exist but are not equal .  For piecewise functions (including absolute value functions), these discontinuities could be at the -values where the function changes its formula.        4 - Wild Oscillation Discontinuity   The last type of discontinuity is rare, and you probably won't come across another example. Let's look at the graph of .    Graph of the Topologist's Sine Curve f(x) = sin(1\/x) oscillating infinitely rapidly between -1 and 1 as x approaches 0.      This function is called the Topologist's Sine Curve .    What is ?    This limit DNE since is simultaneously getting infinitely close to every -value between and . We call such behavior a wild oscillation discontinuity .    We do not expect you to find and identify many of these, but we do want you to know they exist.         Discontinuity Recap    That concludes our study of discontinuities.   When a problem asks to find and classify discontinuities, you must identify the point(s) of discontinuity with justification and state their type using limits .       Introduction to the Intermediate Value Theorem   Our last topic for the day is the Intermediate Value Theorem . This is a theorem that tells us something really powerful about the way continuous functions behave. Answer the following:    Can you draw a function that   Goes through the points and .  Never crosses the -axis?   Answer: Yes. For example, a function with a jump discontinuity or a vertical asymptote (like ) passes through and without ever crossing the -axis.    Can you draw a continuous function on that does all of these things?  Answer: No. Because you cannot lift your pencil, moving from to forces the graph to cross the -axis ( ) at least once.          The Intermediate Value Theorem (IVT)   If is a continuous function on a closed interval , then attains every value between and somewhere on the interval .    In other words, you can not continuously move from one point to another in the direction without also going through every -value between your starting  -value and your ending  -value.    It is exactly like physical movement. If you start a drive at an elevation of feet (i.e., ), dip down into a lower valley, climb over a -foot peak, and finally stop at a -foot pass (i.e., ), you can not magically skip the -foot mark (i.e., ). You had to pass through it at some exact moment in time (i.e., ).      Graph illustrating the Intermediate Value Theorem where a continuous curve from (a, f(a)) to (b, f(b)) intersects the horizontal line y = y_0 at least once at x = c.      Algebraically, by applying the Intermediate Value Theorem, the equation  has at least one solution on  if    .    That is, the IVT is helpful because it can prove that a function has to hit a certain  value without forcing us to actually find the point where that happens.         Problem 4   Show that has a root on the interval .     Recall: A root of a function is a number that makes the value of equal to . In other words, it is a solution to the equation .      Later in the semester, we will learn a tool to show that has exactly one root.      Solution:     Since is a polynomial, it is continuous everywhere, and in particular on the closed interval .    Evaluate at the endpoints:     Since , i.e., , by the Intermediate Value Theorem (IVT) , there exists at least one such that . Thus, has a root on .      "
+},
+{
+  "id": "day-7-notes-key-2-1",
+  "level": "2",
+  "url": "day-7-notes-key.html#day-7-notes-key-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Last Time: "
+},
+{
+  "id": "day-7-notes-key-2-2",
+  "level": "2",
+  "url": "day-7-notes-key.html#day-7-notes-key-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Today: "
+},
+{
+  "id": "p-recall-continuity-key-1",
+  "level": "2",
+  "url": "day-7-notes-key.html#p-recall-continuity-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Continuity Revisit "
+},
+{
+  "id": "p-removable-discontinuity-key-1",
+  "level": "2",
+  "url": "day-7-notes-key.html#p-removable-discontinuity-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "1 - Removable Discontinuity "
+},
+{
+  "id": "checkpoint-removable-discontinuity-key-1",
+  "level": "2",
+  "url": "day-7-notes-key.html#checkpoint-removable-discontinuity-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 "
+},
+{
+  "id": "checkpoint-how-to-remove-a-removable-discontinuity-key-1",
+  "level": "2",
+  "url": "day-7-notes-key.html#checkpoint-how-to-remove-a-removable-discontinuity-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "How do we remove a removable discontinuity? "
+},
+{
+  "id": "recap-removable-discontinuity-key-1",
+  "level": "2",
+  "url": "day-7-notes-key.html#recap-removable-discontinuity-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Removable Discontinuity Recap "
+},
+{
+  "id": "p-infinite-discontinuity-key-1",
+  "level": "2",
+  "url": "day-7-notes-key.html#p-infinite-discontinuity-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "2 - Infinite Discontinuity "
+},
+{
+  "id": "p-jump-discontinuity-key-1",
+  "level": "2",
+  "url": "day-7-notes-key.html#p-jump-discontinuity-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "3 - Jump Discontinuity "
+},
+{
+  "id": "checkpoint-jump-discontinuities-key-1",
+  "level": "2",
+  "url": "day-7-notes-key.html#checkpoint-jump-discontinuities-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 "
+},
+{
+  "id": "recap-jump-discontinuity-key-1",
+  "level": "2",
+  "url": "day-7-notes-key.html#recap-jump-discontinuity-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Jump Discontinuity Recap "
+},
+{
+  "id": "p-wild-oscillation-discontinuity-key-1",
+  "level": "2",
+  "url": "day-7-notes-key.html#p-wild-oscillation-discontinuity-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "4 - Wild Oscillation Discontinuity "
+},
+{
+  "id": "recap-all-discontinuity-key-1",
+  "level": "2",
+  "url": "day-7-notes-key.html#recap-all-discontinuity-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Discontinuity Recap "
+},
+{
+  "id": "checkpoint-ivt-intro-key-1",
+  "level": "2",
+  "url": "day-7-notes-key.html#checkpoint-ivt-intro-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Introduction to the Intermediate Value Theorem "
+},
+{
+  "id": "thm-intermediate-value-key-1",
+  "level": "2",
+  "url": "day-7-notes-key.html#thm-intermediate-value-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Intermediate Value Theorem (IVT) "
+},
+{
+  "id": "checkpoint-ivt-root-key-1",
+  "level": "2",
+  "url": "day-7-notes-key.html#checkpoint-ivt-root-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 "
+},
+{
+  "id": "day-8-notes-key",
+  "level": "1",
+  "url": "day-8-notes-key.html",
+  "type": "Handout",
+  "number": "",
+  "title": "Day 8: Sections 3.1 and 3.2: The Derivative at a Point and the Derivative as a Function (Completed Notes)",
+  "body": " Day 8: Sections 3.1 and 3.2: The Derivative at a Point and the Derivative as a Function (Completed Notes)    Previously: So far we've learned about rates of change, how to find limits, and what we can learn about functions by exploring continuity, including discontinuity and the Intermediate Value Theorem.   Today: We want to revisit our questions from the beginning of the semester with the new tools limits give us.      We recall that    The average rate of change (AROC) of over the interval is given by       We can not find an instantaneous rate of change by using the formula for the AROC.    We can find an AROC over a small interval this gives us an approximation of the instantaneous rate of change.    Now, limits and AROC together let us calculate instantaneous rates of change!      Definition: The Limit Definition of the Derivative   The instantaneous rate of change of at the point is given by      Notes:     The quantity is called the derivative of at  .    We need to memorize this important definition frequent use will make it stick naturally.    The second version of the derivative is equivalent to the first one just make the substitution (so ) . In most cases you can use whichever version you prefer but they often give you different algebra to do, so sometimes one ends up being a little easier.    Let's use the derivative to solve our problem.        Problem 1   Assume that a cyclist's position is given by . Write an expression for the cyclist's instantaneous velocity at using limits, and identify the algebraic technique that can be used to evaluate this limit.   Solution: Using either version of the limit definition at (where ):  Algebraic technique:  Expanding and factoring (to cancel the common factor in the numerator and denominator).   Note: We leave the details as an exercise, as they provide good practice with the algebraic manipulation tool we covered in the Day 3 lecture.      Interpretations of the Derivative at a Point   You might notice we're using a few terms interchangeably let's write down something really important:   The derivative of at , written  IS  the instantaneous rate of change of at  IS  the slope of the tangent line to at   Right away, derivatives give us a few new ways to talk about functions and describe what they're doing.  Recall that the slope of a secant line tells us whether the line is increasing or decreasing:   If the slope is positive , the line is increasing, i.e., rising as we move from left to right.  If the slope is negative , the line is decreasing, i.e., descending as we move from left to right.   The slope of a tangent line does the same thing!   If is positive ( ) , then is increasing at .  If is negative ( ) , then is decreasing at .   Algebraically, assume that :   If is increasing , then   .  If is decreasing , then   .   Notice that a function might be increasing in some places and decreasing in others but looking at derivatives can tell us what's happening.        Problem 2   Here's another example.    Use Desmos, if necessary, to sketch the graph of the function and add a tangent line at . Do you think is positive or negative?   Answer:  Negative , because the graph of is decreasing (falling from left to right) at .    Find the instantaneous rate of change of at , where .   Reminder:  .   Solution:      Evaluate using part (b). Does your answer match your guess from part (a)?   Answer:  . Yes, it is negative, matching our guess from part (a).    What happens to the tangent line to the curve at the point as changes? You may use Desmos and part (b) to help answer the question.   As approaches infinity or negative infinity, the tangent line gets close to the horizontal asymptote .  As approaches from the right or from the left, the tangent line gets close to the vertical asymptote .  Otherwise, the tangent line exists with slope .      Key Takeaway: As we noticed in Problem 2 parts (b d), we can find infinitely many derivatives all at once. That is, we want to write the derivative of as a function and plug in points to find the derivative at each point.        Definition: The Derivative Function   The derivative of a function with respect to the variable is the function  , given by   Finding derivatives of functions is powerful rather than choosing a single point and computing the derivative each time, we can find the derivative function once and then evaluate it at as many points as we like.     Problem 3   Find given that .   Solution: Multiply numerator and denominator by the conjugate :     Differentiability - Nondifferentiability  So we know how to find derivatives, but since they rely on limits, they don't always exist.  Moreover, since derivatives are functions , they are defined only on their domain . Let's explore!   If the limit that defines does not exist, or if the derivative function is not defined at , we say that is not  differentiable at .  Similarly, if the limit that defines exists, or if is in the domain of the derivative function , we say that is differentiable at .  If is differentiable for all values of , we simply say that is differentiable .         Problem 4     Continuing with Problem 3, is differentiable at ? Why or why not?   Answer: No. The derivative is undefined at (division by zero; also is not defined for , so the two-sided limit defining does not exist).    Find for , or explain why it does not exist.   Reminder:  .   Solution: Evaluate the one-sided limits of : Since , the two-sided limit does not exist (DNE) .  If does not exist, fill in the following blanks:   The derivative function is undefined at .  That is, the function is not differentiable at .      (Exercise) Find for , or explain why it does not exist.   Reminder:  .   Solution:  Because the limit is infinite (vertical tangent line at ),  does not exist .  If does not exist, fill in the following blanks:   The derivative function is undefined at .  That is, the function is not differentiable at .           Preview   Let's graph these functions to see if we can figure out what the problems are: Desmos .    Graph of f(x) = sqrt(x) starting at the origin with a vertical tangent at x = 0.    Graph of g(x) = |x| showing a sharp V-shaped corner at the origin.    Graph of k(x) = x^(1\/3) passing through the origin with a vertical tangent line.    So we can see that when we have a sharp corner (or cusp) or a vertical tangent line , the derivative doesn't exist.  This should make some sense, since the derivative at a point is the slope of the tangent line at that point we can't find the slope in either of those cases.     Problem 5   Identify the 8 values of where the following function is not differentiable:    Graph of a piecewise function containing 8 points of nondifferentiability including corners, cusps, vertical tangents, and discontinuities.     Check the graph for every -value with a corner , cusp , vertical tangent line , or discontinuity (hole, jump, or vertical asymptote).         Summary: When a Function Is Not Differentiable   When (at least) one of the following things is true, is not differentiable at :     Graph illustrating a corner at x = a where left-hand and right-hand secant slopes approach different finite values.   1. a corner , where the one-sided derivatives differ.     Graph illustrating a cusp at x = a where secant slopes approach infinity from one side and negative infinity from the other.   2. a cusp , where the slope of approaches from one side and from the other.       Graph illustrating a vertical tangent at x = a where secant slopes approach negative infinity from both sides.   3. a vertical tangent , where the slope of approaches or from both sides (here, ).     Two graphs illustrating jump and removable discontinuities at x = a.   4. a discontinuity : (two examples: jump (left) and removable (right) discontinuities).          Differentiability Implies Continuity    If is differentiable at , then is continuous at .  If is not continuous at , then is not differentiable at .  If is continuous at , then is not necessarily differentiable at .      Increasing \/ Decreasing Functions   We can now use the derivative function to study the behavior of the graph of .   If is positive at every point on , then is increasing on .  If is negative at every point on , then is decreasing on .     Graph of the cubic function f(x) = x^3 - 12x - 5 showing increasing intervals before x = -2 and after x = 2, and a decreasing interval between -2 and 2.      A function that is increasing or decreasing on an interval is said to be monotonic on the interval.    For example, the function is monotonic on three separate intervals: It is increasing on and , and decreasing on .        "
+},
+{
+  "id": "day-8-notes-key-2-1",
+  "level": "2",
+  "url": "day-8-notes-key.html#day-8-notes-key-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Previously: "
+},
+{
+  "id": "day-8-notes-key-2-2",
+  "level": "2",
+  "url": "day-8-notes-key.html#day-8-notes-key-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Today: "
+},
+{
+  "id": "def-derivative-at-point-key-1",
+  "level": "2",
+  "url": "day-8-notes-key.html#def-derivative-at-point-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Definition: The Limit Definition of the Derivative "
+},
+{
+  "id": "def-derivative-at-point-key-4",
+  "level": "2",
+  "url": "day-8-notes-key.html#def-derivative-at-point-key-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Notes: "
+},
+{
+  "id": "prob-cyclist-velocity-key-1",
+  "level": "2",
+  "url": "day-8-notes-key.html#prob-cyclist-velocity-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 "
+},
+{
+  "id": "p-derivative-interpretations-key-1",
+  "level": "2",
+  "url": "day-8-notes-key.html#p-derivative-interpretations-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Interpretations of the Derivative at a Point "
+},
+{
+  "id": "prob-reciprocal-derivative-key-1",
+  "level": "2",
+  "url": "day-8-notes-key.html#prob-reciprocal-derivative-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 "
+},
+{
+  "id": "prob-reciprocal-derivative-key-4",
+  "level": "2",
+  "url": "day-8-notes-key.html#prob-reciprocal-derivative-key-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Key Takeaway: "
+},
+{
+  "id": "def-derivative-function-key-1",
+  "level": "2",
+  "url": "day-8-notes-key.html#def-derivative-function-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Definition: The Derivative Function "
+},
+{
+  "id": "prob-sqrt-derivative-key-1",
+  "level": "2",
+  "url": "day-8-notes-key.html#prob-sqrt-derivative-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 "
+},
+{
+  "id": "prob-nondifferentiability-examples-key-1",
+  "level": "2",
+  "url": "day-8-notes-key.html#prob-nondifferentiability-examples-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 "
+},
+{
+  "id": "p-preview-nondiff-key-1",
+  "level": "2",
+  "url": "day-8-notes-key.html#p-preview-nondiff-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Preview "
+},
+{
+  "id": "prob-identify-8-nondiff-key-1",
+  "level": "2",
+  "url": "day-8-notes-key.html#prob-identify-8-nondiff-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 5 "
+},
+{
+  "id": "p-summary-nondiff-key-1",
+  "level": "2",
+  "url": "day-8-notes-key.html#p-summary-nondiff-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Summary: When a Function Is Not Differentiable "
+},
+{
+  "id": "thm-differentiability-continuity-key-1",
+  "level": "2",
+  "url": "day-8-notes-key.html#thm-differentiability-continuity-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Differentiability Implies Continuity "
+},
+{
+  "id": "p-increasing-decreasing-key-1",
+  "level": "2",
+  "url": "day-8-notes-key.html#p-increasing-decreasing-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Increasing \/ Decreasing Functions "
+},
+{
+  "id": "day-9-notes-key",
+  "level": "1",
+  "url": "day-9-notes-key.html",
+  "type": "Handout",
+  "number": "",
+  "title": "Day 9: Sections 3.3a, 3.6: Derivative Rules, Part I (Completed Notes)",
+  "body": " Day 9: Sections 3.3a, 3.6: Derivative Rules, Part I (Completed Notes)    Last Time: We learned how to find the derivative as a function, explored the concepts of differentiability and non-differentiability, and understood how the derivative function helps us analyze the behavior of a function.   Today: We want to spot patterns when finding derivatives! Some function families follow consistent rules, so learning these patterns saves effort compared to using the limit definition every time.       Notes     All the rules we're going to talk about today can be proved using the limit definition of the derivative. For example, we could prove the power rule by using the limit definition to differentiate the generic function (see the link below). For the sake of time, we won't do that but you should know that this careful limit framework is the thing that makes all of our rules work.    There are going to be lots of rules to memorize today (and more next time) you may find it helpful to organize them into a condensed cheat sheet to use as a quick reference guide while you're studying.    Let's start with the following table of derivatives. Do you see a pattern?                             The Power Rule:   , where is any real number .  If you're happy to believe this rule holds based on our observations, that's great; if you want to see an actual proof of why it's true, there's a good one in Paul's Online Math Notes .  There is a special case of this rule that's particularly important because it tells us how to differentiate constants:   The Constant Rule:   for any constant .  This is true because  . Alternatively, the graph of the constant function is a horizontal line, which has a slope of .       So now we know how to differentiate constants but what if they show up as coefficients (multipliers) ?  And what if we have multiple terms added (or subtracted) together? The following rules make these cases really easy to deal with.   The Constant Multiple Rule:     The Sum Rule:     Note: This works for subtraction too, since .   The Difference Rule:     Note: The constant multiple and sum\/difference rules basically work together to tell us that when we want to differentiate a complicated function, we can go one term at a time and any coefficients that show up can just be preserved as coefficients of our answer.    Checkpoint: These first 5 rules together tell us how to differentiate polynomials and power functions!    Problem 1     Find given that .   Solution: First rewrite terms as powers of : Differentiate term by term using the Power, Constant Multiple, Sum\/Difference, and Constant Rules:     (Exercise) Find given that .   Solution: Rewrite as (note that is a constant). Differentiating term by term:          So we know how to differentiate power functions (expressions of the form , or ).  What if we swap them to get an exponential function something of the form , or ?   Remember: An exponential function is one of the form , like , , etc. Some exponent properties we need to remember:    The Exponent Rule: For any with ,   An important special case is the natural exponential function: For Euler's number ,        We now have the tools to differentiate basic functions, sums, and constant multiples. What remains are more complex combinations of functions we'll start with one today and finish the rest next time.   Recall: A composite function is a function of the form .   Problem 2   Identify the inner function and the outer function for each of the following composite functions.    (a)  Inner: Outer:    (b)  Inner: Outer:    (c)  Inner: Outer:       The Chain Rule   Suppose and are both differentiable functions. Then   In Leibniz notation, if is a function of and is a function of , we can write that , where is evaluated at .     Problem 3   Let .    Find using the Chain Rule.   Solution: With outer function and inner function :     (Exercise) Find without using the Chain Rule. Hint: Expand the square.   Solution: Expand first: . Then differentiate term by term:        Problem 4   Find the derivative of .   Solution: Apply the Exponent Rule with the Chain Rule (rewriting and ):         Problem 5 (Preview)   Find , where , by applying the Chain Rule twice.   Solution: Differentiate from the outside in:     From Problem 5, we also have:   The Chain Rule for three nested functions:    Fill in the following blanks: where     "
+},
+{
+  "id": "day-9-notes-key-2-1",
+  "level": "2",
+  "url": "day-9-notes-key.html#day-9-notes-key-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Last Time: "
+},
+{
+  "id": "day-9-notes-key-2-2",
+  "level": "2",
+  "url": "day-9-notes-key.html#day-9-notes-key-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Today: "
+},
+{
+  "id": "p-day9-notes-key-1",
+  "level": "2",
+  "url": "day-9-notes-key.html#p-day9-notes-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Notes "
+},
+{
+  "id": "rule-power-and-constant-key-1",
+  "level": "2",
+  "url": "day-9-notes-key.html#rule-power-and-constant-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Power Rule: "
+},
+{
+  "id": "rule-power-and-constant-key-4",
+  "level": "2",
+  "url": "day-9-notes-key.html#rule-power-and-constant-key-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Constant Rule: "
+},
+{
+  "id": "rule-constant-multiple-and-sum-key-3",
+  "level": "2",
+  "url": "day-9-notes-key.html#rule-constant-multiple-and-sum-key-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Constant Multiple Rule: "
+},
+{
+  "id": "rule-constant-multiple-and-sum-key-4",
+  "level": "2",
+  "url": "day-9-notes-key.html#rule-constant-multiple-and-sum-key-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Sum Rule: "
+},
+{
+  "id": "rule-constant-multiple-and-sum-key-5",
+  "level": "2",
+  "url": "day-9-notes-key.html#rule-constant-multiple-and-sum-key-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Note: "
+},
+{
+  "id": "rule-constant-multiple-and-sum-key-6",
+  "level": "2",
+  "url": "day-9-notes-key.html#rule-constant-multiple-and-sum-key-6",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Difference Rule: "
+},
+{
+  "id": "rule-constant-multiple-and-sum-key-7",
+  "level": "2",
+  "url": "day-9-notes-key.html#rule-constant-multiple-and-sum-key-7",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Note: "
+},
+{
+  "id": "day-9-notes-key-4-2",
+  "level": "2",
+  "url": "day-9-notes-key.html#day-9-notes-key-4-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Checkpoint: "
+},
+{
+  "id": "prob-polynomial-derivatives-key-1",
+  "level": "2",
+  "url": "day-9-notes-key.html#prob-polynomial-derivatives-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 "
+},
+{
+  "id": "rule-exponent-key-4",
+  "level": "2",
+  "url": "day-9-notes-key.html#rule-exponent-key-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Exponent Rule: "
+},
+{
+  "id": "prob-composite-inner-outer-key-3",
+  "level": "2",
+  "url": "day-9-notes-key.html#prob-composite-inner-outer-key-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 "
+},
+{
+  "id": "rule-chain-rule-key-1",
+  "level": "2",
+  "url": "day-9-notes-key.html#rule-chain-rule-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Chain Rule "
+},
+{
+  "id": "prob-chain-rule-square-key-1",
+  "level": "2",
+  "url": "day-9-notes-key.html#prob-chain-rule-square-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 "
+},
+{
+  "id": "prob-chain-rule-exponential-key-1",
+  "level": "2",
+  "url": "day-9-notes-key.html#prob-chain-rule-exponential-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 "
+},
+{
+  "id": "prob-chain-rule-nested-preview-key-1",
+  "level": "2",
+  "url": "day-9-notes-key.html#prob-chain-rule-nested-preview-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 5 (Preview) "
+},
+{
+  "id": "rule-chain-rule-three-nested-key-2",
+  "level": "2",
+  "url": "day-9-notes-key.html#rule-chain-rule-three-nested-key-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Chain Rule for three nested functions: "
+},
+{
+  "id": "day-10-notes-key",
+  "level": "1",
+  "url": "day-10-notes-key.html",
+  "type": "Handout",
+  "number": "",
+  "title": "Day 10: Sections 3.3b and 4.1a: Derivative Rules (Part II) and Introduction to Absolute and Local Extrema (Completed Notes)",
+  "body": " Day 10: Sections 3.3b and 4.1a: Derivative Rules (Part II) and Introduction to Absolute and Local Extrema (Completed Notes)    Last Time: We started looking at some derivative rules to help us take derivatives without the limit definition. In particular, we talked about the following rules:   The Power Rule:   . The Constant Rule:   .   The Constant Multiple Rule:   .   The Sum\/Difference Rules:   .   The Exponent Rule:   . Particularly,  .   The Chain Rule: Suppose and are both differentiable functions. Then  .  By applying the Chain Rule twice, we obtain    Today: We want to talk about our other two big rules, the Product Rule and the Quotient Rule, and do some more practice using rules in combination. We will also begin exploring applications of derivatives, starting with absolute and local extrema.       The Product Rule and the Quotient Rule   We want to know how to differentiate products of functions, i.e., functions like .  Recall that products represent areas; suppose our functions and give the side lengths of the inner rectangle below:    Geometric area diagram showing a rectangle of side lengths f and g expanded by delta f and delta g to illustrate the Product Rule.     The Product Rule:     .        Problem 1   Find , given that .   Solution: Rewrite as and apply the Product Rule (noting that is a constant):      The Quotient Rule   The Product Rule also tells us how to deal with quotients of functions! Suppose we want to find when . We don't know how to do this yet, but we do know how to find the derivative of :   Now we can rearrange our terms to solve for ! Dividing both sides by gives:   The Quotient Rule: Where , we have  .     Problem 2   Find .   Solution: Rewrite and (note that is a constant, so its derivative is ). Apply the Quotient Rule:         Differentiation Strategy   To finish up derivative rules, let's spend some time talking about strategy and doing a few more examples. Here are some strategy points to remember:    Always start by identifying the structure of the function you want to differentiate. Is it a product? Composition? Quotient? Are there multiple things happening? Making a plan will give you a direction.    While differentiating, always work from the outside in !    Stay really organized. Color code, put things in boxes, take derivatives of pieces of the function before plugging them into the big formula , whatever works for you! Just make sure your work is clear to anyone who looks at it.    Make sure all parentheses (grouping symbols) are correctly placed, as they affect the meaning of the expression. Penalties apply to quizzes and exams.       Problem 3   Now we can practice the Derivative Rules we've studied with the following functions. For each function, identify the rules to apply, in order. Feel free to work out the details and double-check against the provided answers.       Two big rules: Quotient Rule and Product Rule    Answer:  .          Problem 3 (cont.)        Two big rules: Product Rule and Chain Rule    Answer:  .     (Exercise)    Two big rules: Chain Rule and Product Rule    Answer:  .     (Exercise)    Two big rules: Quotient Rule and Chain Rule    Answer:  .     Note: To find the derivative of , we have options here! We can also use the Product Rule and Chain Rule only, without using the Quotient Rule.        (Preview) Next, we explore how derivatives can be used to determine the absolute\/local maxima\/minima of a function.  We use the word extremum to refer to a maximum or minimum without specifying which it is.  Latin lesson of the day: For the words maximum,  minimum, and extremum, the ending -um is singular and the ending -a (for example, minima ) is plural.   Definition: A function has an absolute\/global maximum (minimum) value at if is the largest (smallest) value of anywhere in the (given) domain of .  That is,     has an absolute\/global max imum value at if   for all in the (given) domain of  .  Graphically, this is the highest point on the graph over its (given) domain .     has an absolute\/global min imum value at if   for all in the (given) domain of  .  Graphically, this is the lowest point on the graph over its (given) domain .       Problem 4    Note: This problem has three parts. For each part, two of the graphs are assigned as exercises.    For each graph, does have an absolute minimum and an absolute maximum on ? If so, where?    Series of four graphs on the interval from a to b showing different endpoint behaviors, interior peaks, valleys, and discontinuities for analyzing extrema.     Solution guide: On the closed interval , check the highest and lowest solid points (including endpoints and ). If a graph has an open hole where its highest or lowest value would be (discontinuous), that extremum does not exist.    For each graph, does have an absolute minimum and an absolute maximum on ? If so, where?    Series of four graphs on the open interval (a, b) showing different endpoint behaviors, interior peaks, valleys, and discontinuities for analyzing extrema.     Solution guide: On the open interval , the endpoints and are excluded . Any extremum that occurred only at an endpoint on no longer exists on ; only interior peaks and valleys can be absolute extrema.          Notes     Finding the absolute maximum or minimum of a function can be a difficult task, especially algebraically.    Recall that derivatives only tell us about the local behavior of a function at a point , so we cannot use them alone to find the absolute\/global extrema of a function.    However, derivatives are very useful in finding local extrema, so this is often a great way to start.       Definition: A local maximum (minimum) point is a point which is at least as high ( low ) as the points nearby .  That is,     has a local maximum value at if    for in some small open interval containing  (or a half-open interval, if is an endpoint of a closed or half-open interval domain).  Graphically, this corresponds to the highest point inside a tall, narrow rectangle \/ box that contains the point (or has it on its boundary).     has a local minimum value at if    for in some small open interval containing  (or a half-open interval, if is an endpoint of a closed or half-open interval domain).  Graphically, this corresponds to the lowest point inside a tall, narrow rectangle \/ box that contains the point (or has it on its boundary).     Note: Absolute\/global extrema are also local extrema, but the reverse is not necessarily true.     Problem 4 (cont.)    iii) For each graph, mark the points that are local maxima and local minima on the interval .    Series of four graphs on the interval [a, b] for marking all local maxima and local minima.     Solution guide: Mark every interior peak (or sharp upward corner) as a local maximum , every interior valley (or sharp downward corner) as a local minimum , and check each included endpoint and against nearby points inside .    "
+},
+{
+  "id": "day-10-notes-key-2-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#day-10-notes-key-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Last Time: "
+},
+{
+  "id": "day-10-notes-key-2-2",
+  "level": "2",
+  "url": "day-10-notes-key.html#day-10-notes-key-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Power Rule: The Constant Rule: "
+},
+{
+  "id": "day-10-notes-key-2-3",
+  "level": "2",
+  "url": "day-10-notes-key.html#day-10-notes-key-2-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Constant Multiple Rule: "
+},
+{
+  "id": "day-10-notes-key-2-4",
+  "level": "2",
+  "url": "day-10-notes-key.html#day-10-notes-key-2-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Sum\/Difference Rules: "
+},
+{
+  "id": "day-10-notes-key-2-5",
+  "level": "2",
+  "url": "day-10-notes-key.html#day-10-notes-key-2-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Exponent Rule: "
+},
+{
+  "id": "day-10-notes-key-2-6",
+  "level": "2",
+  "url": "day-10-notes-key.html#day-10-notes-key-2-6",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Chain Rule: "
+},
+{
+  "id": "day-10-notes-key-2-8",
+  "level": "2",
+  "url": "day-10-notes-key.html#day-10-notes-key-2-8",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Today: "
+},
+{
+  "id": "rule-product-rule-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#rule-product-rule-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Product Rule and the Quotient Rule "
+},
+{
+  "id": "rule-product-rule-key-5",
+  "level": "2",
+  "url": "day-10-notes-key.html#rule-product-rule-key-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Product Rule: "
+},
+{
+  "id": "prob-product-rule-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#prob-product-rule-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 "
+},
+{
+  "id": "rule-quotient-rule-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#rule-quotient-rule-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Quotient Rule "
+},
+{
+  "id": "rule-quotient-rule-key-4",
+  "level": "2",
+  "url": "day-10-notes-key.html#rule-quotient-rule-key-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Quotient Rule: "
+},
+{
+  "id": "prob-quotient-rule-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#prob-quotient-rule-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 "
+},
+{
+  "id": "p-differentiation-strategy-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#p-differentiation-strategy-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Differentiation Strategy "
+},
+{
+  "id": "prob-derivative-rules-practice-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#prob-derivative-rules-practice-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 "
+},
+{
+  "id": "prob-derivative-rules-practice-cont-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#prob-derivative-rules-practice-cont-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 (cont.) "
+},
+{
+  "id": "prob-derivative-rules-practice-cont-key-3",
+  "level": "2",
+  "url": "day-10-notes-key.html#prob-derivative-rules-practice-cont-key-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Note: "
+},
+{
+  "id": "def-absolute-extrema-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#def-absolute-extrema-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(Preview) "
+},
+{
+  "id": "def-absolute-extrema-key-4",
+  "level": "2",
+  "url": "day-10-notes-key.html#def-absolute-extrema-key-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Definition: "
+},
+{
+  "id": "prob-extrema-graphs-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#prob-extrema-graphs-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 "
+},
+{
+  "id": "p-day10-notes-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#p-day10-notes-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Notes "
+},
+{
+  "id": "def-local-extrema-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#def-local-extrema-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Definition: "
+},
+{
+  "id": "def-local-extrema-key-4",
+  "level": "2",
+  "url": "day-10-notes-key.html#def-local-extrema-key-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Note: "
+},
+{
+  "id": "prob-extrema-graphs-cont-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#prob-extrema-graphs-cont-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 (cont.) "
+},
+{
   "id": "homework",
   "level": "1",
   "url": "homework.html",
