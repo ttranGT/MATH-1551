@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-4-notes-key">
+  <title>Day 4 - Sections 2.4 and 2.6a: One-Sided and Infinite Limits (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      <term>Last Time:</term> We learned how to find limits of relatively nice functions, using graphs and algebra.
+    </p>
+    <p>
+      <term>Today:</term> We'll learn about one-sided limits, when limits exist, and how to deal with infinity.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="checkpoint-warmup-limits-key">
+      <p>
+        <term>Problem 1 (Warm Up)</term>
+      </p>
+      <p>
+        The graph of a function <m>f(x)</m> is shown below. Find the following limits. If you aren't sure what the answer should be, discuss with a neighbor.
+      </p>
+
+      <sidebyside widths="55% 40%" valign="top">
+        <image source="pictures/secs2224pic1.png">
+          <shortdescription>
+            Graph of a piecewise function f(x) showing continuous behavior near x = 2 and a jump discontinuity at x = 0.
+          </shortdescription>
+        </image>
+        <stack>
+          <ol marker="1)">
+            <li>
+              <p><m>\displaystyle \lim_{x \to 2} f(x)</m></p>
+              <p><strong>Answer:</strong> Read the <m>y</m>-value the curve approaches from both sides at <m>x = 2</m> (since the function is continuous there, it equals <m>f(2)</m>).</p>
+            </li>
+            <li>
+              <p><m>\displaystyle \lim_{x \to 0} f(x)</m></p>
+              <p><strong>Answer: DNE (Does Not Exist).</strong> Because of the jump discontinuity at <m>x = 0</m>, the function approaches two different <m>y</m>-values from the left and the right.</p>
+            </li>
+          </ol>
+        </stack>
+      </sidebyside>
+
+      <p>
+        The first limit above should be straightforward, but the other is a new situation we want to learn about today.
+      </p>
+      <p workspace="0.15in">
+        The issue we see with part 2) of the problem above is also a really important one. What do we do with a limit when it approaches different values from the left and right?
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="def-one-sided-limits-key">
+      <p>
+        <term>Definition:</term> A <strong>one-sided</strong> limit is a limit <m>\displaystyle \lim_{x \to a} f(x)</m> that only considers the case <strong><m>x \lt a</m></strong> or <strong><m>x \gt a</m></strong>.
+      </p>
+      <ol marker="i)">
+        <li>
+          <p>
+            <m>\displaystyle \lim_{x \to a^-} f(x)</m> is the limit of <m>f(x)</m> as <m>x</m> approaches <m>a</m> from the <strong>left</strong>. It is called the <strong>left-hand</strong> limit.
+          </p>
+        </li>
+        <li>
+          <p>
+            <m>\displaystyle \lim_{x \to a^+} f(x)</m> is the limit of <m>f(x)</m> as <m>x</m> approaches <m>a</m> from the <strong>right</strong>. It is called the <strong>right-hand</strong> limit.
+          </p>
+        </li>
+      </ol>
+      <p>
+        <term>Note:</term> We recall that for <m>\displaystyle \lim_{x \to a} f(x) = L</m>, where <m>L</m> is a real number, the values of <m>f(x)</m> must get infinitely close to <m>L</m> as <m>x</m> approaches <m>a</m> from <strong>both</strong> left-hand and right-hand sides.
+      </p>
+      <p>
+        For this reason, the ordinary limit <m>\displaystyle \lim_{x \to a} f(x)</m> is called a <strong>two-sided</strong> limit.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="fact-two-sided-limit-key">
+      <p>
+        Now, the definitions of two-sided and one-sided limits, together with the warm-up problem, lead us to an important fact:
+      </p>
+      <p>
+        <term>Fact:</term> The two-sided limit <m>\displaystyle \lim_{x \to a} f(x)</m> exists if and only if (exactly when):
+      </p>
+      <ol marker="1.">
+        <li>
+          <p workspace="0.08in">The <strong>left-hand limit</strong> exists</p>
+        </li>
+        <li>
+          <p workspace="0.08in">AND The <strong>right-hand limit</strong> exists</p>
+        </li>
+        <li>
+          <p workspace="0.08in">AND <strong><m>\displaystyle \lim_{x \to a^-} f(x)</m></strong> <m>=</m> <strong><m>\displaystyle \lim_{x \to a^+} f(x)</m></strong></p>
+        </li>
+      </ol>
+      <p workspace="0.2in">
+        That is, any time our one-sided limits <strong>exist and</strong> match, the two-sided limit <strong>exists</strong>.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="p-piecewise-one-sided-key">
+      <p>
+        <term>One-Sided Limits of Piecewise Functions</term>
+      </p>
+      <p workspace="0.15in">
+        One common place where one-sided limits appear is in <strong>piecewise</strong> functions.
+      </p>
+      <p workspace="0.1in">
+        In such cases, we evaluate the limit using the <strong>piece (formula)</strong> of the function that corresponds to the appropriate side (left or right) of <m>a</m> as <m>x</m> approaches <m>a</m>. For example:
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-piecewise-limit-key">
+      <p>
+        <term>Problem 2</term>
+      </p>
+      <p>
+        Given that
+        <me>f(x)=\begin{cases}e^x-2 \amp \text{if } x \leq 0\\ x^2-\ln(x+1)+1 \amp \text{if } x \gt 0\end{cases},</me>
+        find <m>\displaystyle \lim_{x \to 0^+} f(x)</m>, <m>\displaystyle \lim_{x \to 0^-} f(x)</m>, and <m>\displaystyle \lim_{x \to 0} f(x)</m>.
+      </p>
+      <p>
+        <strong>Solution:</strong>
+      </p>
+      <ul>
+        <li>
+          <p>
+            <m>\displaystyle \lim_{x \to 0^+} f(x) = \lim_{x \to 0^+} \bigl(x^2 - \ln(x+1) + 1\bigr) = 0^2 - \ln(0+1) + 1 = 0 - 0 + 1 = \mathbf{1}</m>.
+          </p>
+        </li>
+        <li>
+          <p>
+            <m>\displaystyle \lim_{x \to 0^-} f(x) = \lim_{x \to 0^-} (e^x - 2) = e^0 - 2 = 1 - 2 = \mathbf{-1}</m>.
+          </p>
+        </li>
+        <li>
+          <p>
+            Since <m>\displaystyle \lim_{x \to 0^+} f(x) = 1 \neq -1 = \lim_{x \to 0^-} f(x)</m>, the two-sided limit <m>\displaystyle \lim_{x \to 0} f(x)</m> <strong>DNE (does not exist)</strong>.
+          </p>
+        </li>
+      </ul>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="checkpoint-graph-infinite-limits-key">
+      <p>
+        <term>Problem 3</term>
+      </p>
+      <p>
+        Next, let's examine the following problem and explore the interaction between infinite and one-sided limits a bit. Consider the function <m>f(x)</m> below. Find each limit.
+      </p>
+
+      <sidebyside widths="55% 40%" valign="top">
+        <image source="pictures/Day4fa25pic1.png">
+          <shortdescription>
+            Graph of a function f(x) exhibiting a jump discontinuity at x = 1, vertical asymptotes at x = -1 and x = 5, with opposite infinite behaviors at x = -1 and matching infinite behavior at x = 5.
+          </shortdescription>
+        </image>
+        <stack>
+          <ol marker="1.">
+            <li><p><m>\displaystyle \lim_{x \to 1^-} f(x) =</m> <em>(read left <m>y</m>-value from graph)</em></p></li>
+            <li><p><m>\displaystyle \lim_{x \to 1^+} f(x) =</m> <em>(read right <m>y</m>-value from graph)</em></p></li>
+            <li><p><m>\displaystyle \lim_{x \to 1} f(x) =</m> <strong>DNE</strong></p></li>
+            <li><p><m>\displaystyle \lim_{x \to -1^-} f(x) =</m> <em><m>\mathbf{\infty}</m> or <m>\mathbf{-\infty}</m> (from graph)</em></p></li>
+            <li><p><m>\displaystyle \lim_{x \to -1^+} f(x) =</m> <em>opposite sign of (4)</em></p></li>
+            <li><p><m>\displaystyle \lim_{x \to -1} f(x) =</m> <strong>DNE</strong></p></li>
+            <li><p><m>\displaystyle \lim_{x \to 5^-} f(x) =</m> <strong><m>\infty</m></strong> <em>(or <m>-\infty</m> per graph)</em></p></li>
+            <li><p><m>\displaystyle \lim_{x \to 5^+} f(x) =</m> <strong><m>\infty</m></strong> <em>(same sign as (7))</em></p></li>
+            <li><p><m>\displaystyle \lim_{x \to 5} f(x) =</m> <strong><m>\infty</m></strong> <em>(same sign as (7) and (8))</em></p></li>
+          </ol>
+        </stack>
+      </sidebyside>
+
+      <p>
+        So we see that <strong>none</strong> of the three two-sided limits (parts 3, 6, and 9) above exist, but the amount of information we can give about them varies, and our final answer is always as informative as possible.
+      </p>
+      <p>
+        We can guess from the graph that <m>\displaystyle \lim_{x \to 5} f(x) =</m> <strong><m>\infty</m></strong> <em>(or <m>-\infty</m>, matching the graph)</em>.
+      </p>
+      <p>
+        But what does it mean for a limit to be <strong>infinite</strong>?
+      </p>
+      <p workspace="0.2in">
+        We say that <m>\displaystyle \lim_{x \to a} f(x) = \pm \infty</m> if <m>f(x)</m> becomes arbitrarily <strong>large</strong> and <strong>positive</strong> / <strong>negative</strong> as <m>x</m> approaches <m>a</m>.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="fact-infinite-limits-key">
+      <p>
+        <term>Infinite Limits</term>
+      </p>
+      <p workspace="0.08in">
+        But wait... <m>\infty</m> is not a <strong>real number</strong>! Our definition says that a limit exists only if it's equal to <strong>a real number</strong>. That means we have an important distinction to make here:
+      </p>
+      <p>
+        <strong>Infinite limits</strong> <strong>do not exist (DNE)</strong>.
+      </p>
+      <p>
+        That is, saying <m>\displaystyle \lim_{x \to a} f(x) = \pm\infty</m> is just a <strong>more</strong> <strong>informative</strong> way of saying that <m>\displaystyle \lim_{x \to a} f(x)</m> DNE<mdash/>and we always want to be as specific as possible!
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 4 -->
+  <page>
+    <paragraphs xml:id="p-algebraic-infinite-limits-key">
+      <p>
+        <term>Finding Infinite Limits Algebraically</term>
+      </p>
+      <p>
+        We'll spend the rest of the day looking at how we can find limits of this type algebraically<mdash/>they're easy to recognize on a graph, but we want to be able to do both.
+      </p>
+      <p>
+        Let's consider the following limit. First, we can use direct substitution to observe that
+        <me>\displaystyle \lim_{x \to 3}\frac{x^2-9}{(x-3)^2} = \Big( \mathbf{\frac{0}{0}} \Big),</me>
+        and then applying <strong>factoring</strong> to simplify:
+        <me>\displaystyle \lim_{x \to 3}\frac{x^2-9}{(x-3)^2} = \mathbf{\lim_{x \to 3}\frac{(x-3)(x+3)}{(x-3)^2}} = \mathbf{\lim_{x \to 3}\frac{x+3}{x-3}} = \Big( \mathbf{\frac{6}{0}} \Big)</me>
+      </p>
+      <p>
+        <strong>Q:</strong> What do we do with something that looks like <m>\left(\dfrac{\text{nonzero \#}}{0}\right)</m>?
+      </p>
+      <p>
+        <strong>A:</strong> Answers like this are a sign that we have an <strong>infinite</strong> limit!
+      </p>
+      <p>
+        As we saw in parts (4)<mdash/>(6) and (7)<mdash/>(9) of Problem 3, to be as specific as possible, an infinite limit has three possible outcomes:
+      </p>
+      <ol marker="i)">
+        <li>
+          <p>If the one-sided limits are both <strong><m>\infty</m></strong>, the corresponding two-sided limit is <strong><m>\infty</m></strong>.</p>
+        </li>
+        <li>
+          <p>If the one-sided limits are both <strong><m>-\infty</m></strong>, the corresponding two-sided limit is <strong><m>-\infty</m></strong>.</p>
+        </li>
+        <li>
+          <p>If the one-sided limits are infinite with <strong>opposite</strong> signs (or only one is infinite), the corresponding two-sided limit <strong>DNE</strong>.</p>
+        </li>
+      </ol>
+      <p>
+        Thus our approach in this case will be to evaluate <strong>one-sided</strong> limits and see what we can learn.
+      </p>
+      <p>
+        So let's keep going, looking at the one-sided limits of <strong><m>\dfrac{x+3}{x-3}</m></strong> to see what we can learn:
+      </p>
+      <md>
+        <mrow>\lim_{x \to 3^-}\frac{x+3}{x-3} \amp = \left(\frac{6}{0^-}\right) = \mathbf{-\infty},</mrow>
+        <mrow>\lim_{x \to 3^+}\frac{x+3}{x-3} \amp = \left(\frac{6}{0^+}\right) = \mathbf{\infty}.</mrow>
+      </md>
+      <p>
+        Thus, the limit <strong><m>\displaystyle \lim_{x \to 3}\frac{x+3}{x-3}</m></strong> <strong>DNE</strong>. And so <m>\displaystyle \lim_{x \to 3}\dfrac{x^2-9}{(x-3)^2}</m> <strong>DNE</strong>.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 5 -->
+  <page>
+    <paragraphs xml:id="p-big-idea-day-4-key">
+      <p>
+        <term>Big Idea of the Day</term>
+      </p>
+      <p workspace="0.1in">
+        Whenever
+      </p>
+      <ol marker="a)">
+        <li>
+          <p><strong>infinite</strong> limits are involved,</p>
+        </li>
+        <li>
+          <p><em>or</em> you encounter a limit that you are <strong>not</strong> sure how to evaluate algebraically,</p>
+        </li>
+      </ol>
+      <p workspace="0.2in">
+        then looking at the <strong>one-sided</strong> limits at that point can be a very helpful strategy.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="p-notation-warning-day-4-key">
+      <p>
+        <term>Notation Warning</term>
+      </p>
+      <ul>
+        <li>
+          <p workspace="0.1in">
+            When finding a limit, be sure to use <strong>parentheses</strong> around <strong>expressions (or fractions)</strong> that involve undefined notations (e.g., <m>0^+</m>, <m>0^-</m>, <m>\infty</m>, <m>-\infty</m>, or <m>0</m> in the denominator) in <em>any intermediate substitution</em>, before arriving at the final answer for the limit.
+          </p>
+        </li>
+        <li>
+          <p>
+            Points will be deducted on quizzes and midterms for incorrect or improper use of mathematical notation.
+          </p>
+        </li>
+        <li>
+          <p>Here are some examples:</p>
+        </li>
+      </ul>
+
+      <p>
+        <md>
+          <mrow>\displaystyle \lim_{x \to 3}\frac{x^2-9}{(x-3)^2} \amp = \Big( \frac{0}{0} \Big) = \text{DNE},</mrow>
+          <mrow>\displaystyle \lim_{x \to 3^-}\frac{x}{(x-3)^2} \amp = \left( \frac{3}{0^+} \right) = \infty, \qquad \displaystyle \lim_{x \to 3^+}\frac{x-4}{(x-3)^3} = \left( \frac{-1}{0^+} \right) = -\infty,</mrow>
+          <mrow>\displaystyle \lim_{x \to \infty}\frac{2^{3x} - 2^x + 5}{2^{2x}+7} \amp = \left( \frac{\infty}{\infty} \right) = \ldots \text{(studied later)} \ldots = \left( \frac{1-0+0}{0^++0^+} \right) = \left( \frac{1}{0^+} \right) = \infty,</mrow>
+          <mrow>\text{and } \displaystyle \lim_{x \to -\infty}\frac{x^2-2x+4}{3x^2-5} \amp = \left( \frac{\infty}{\infty} \right) = \ldots \text{(studied later)} \ldots = \frac{1}{3}</mrow>
+        </md>
+      </p>
+    </paragraphs>
+  </page>
+</handout>
