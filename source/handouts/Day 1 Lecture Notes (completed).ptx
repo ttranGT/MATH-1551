@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-1-notes-key">
+  <title>Day 1: Syllabus, Important Facts, and a Review of Functions (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      Welcome to Differential Calculus! Each day, we'll provide you with partially filled-in notes to complete during lecture. This ensures you don't miss key concepts and cuts down on writing so you can focus on following along.
+    </p>
+    <p>
+      You can print these notes to write on paper, or if you have a tablet, feel free to annotate them digitally. Completed lecture notes will also be posted after class. Please let us know if you have any constructive feedback on how we can make them better!
+    </p>
+    <p>
+      Let's start with some basic facts about the course that you should know<mdash/>they'll help you as you have questions throughout the semester.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="p-math-in-community-key">
+      <p>
+        <term>Math in Community</term>
+      </p>
+      <p workspace="stretch">
+        One thing people often don't realize is that it can be really helpful to do math <em>in community</em>. We all bring valuable ideas and perspectives to the class! We want to actively practice appreciating each others' input this semester.
+      </p>
+    </paragraphs>
+    <p workspace="stretch"/>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="p-functions-domain-range-key">
+      <p workspace="0.1in">
+        <term>Functions, Domain, and Range</term>
+      </p>
+      <p workspace="0.1in">
+        Let's review the formal definition of a function and how functions can be represented.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="def-function-key">
+      <p workspace="0.1in">
+        <term>Definition:</term> A <em>function</em> <m>f</m> from a set <m>D</m> to a set <m>Y</m> is a rule that assigns a <strong>unique</strong> element <m>f(x)</m> in <m>Y</m> to each element <m>x</m> in <m>D</m>.
+      </p>
+
+      <sidebyside width="40%">
+        <image source="pictures/pic1-2.png">
+          <shortdescription>
+            Arrow diagram of a function mapping four elements in set D to three elements in set Y, with two elements in D mapping to f(a) and x mapping to f(x).
+          </shortdescription>
+          <description>
+            <p>
+              Two irregular shaded regions represent two sets side by side. The left region is labeled <m>D = \text{domain set}</m> and contains four red dots, two of which are labeled <m>x</m> and <m>a</m>. The right region is labeled <m>Y = \text{set containing the range}</m> and contains three blue dots, two of which are labeled <m>f(a)</m> and <m>f(x)</m>.
+            </p>
+            <p>
+              Curved red arrows point from each element in <m>D</m> to an element in <m>Y</m>:
+            </p>
+            <ul>
+              <li><p>The dot labeled <m>x</m> maps to the dot labeled <m>f(x)</m>.</p></li>
+              <li><p>A second unlabeled dot in <m>D</m> maps to the middle unlabeled dot in <m>Y</m>.</p></li>
+              <li><p>Both the dot labeled <m>a</m> and a fourth unlabeled dot in <m>D</m> map to the same dot labeled <m>f(a)</m>, illustrating that two distinct inputs in the domain can share the same output in a function.</p></li>
+            </ul>
+          </description>
+        </image>
+      </sidebyside>
+
+      <ul>
+        <li>
+          <p>Some common ways to describe functions: a corresponding diagram, a table, or an equation.</p>
+        </li>
+      </ul>
+
+      <sidebyside widths="22% 30%" valign="middle">
+        <image source="pictures/sec11page1.png">
+          <shortdescription>
+            Mapping diagram illustrating a function as an input-output correspondence between two sets.
+          </shortdescription>
+        </image>
+        <stack>
+          <p>
+            <md>
+              <mrow>f(x) \amp = 2x-1</mrow>
+              <mrow>y \amp = x^2+x-2</mrow>
+              <mrow>g(t) \amp = \sqrt{t^3-8}</mrow>
+            </md>
+          </p>
+        </stack>
+      </sidebyside>
+
+      <sidebyside widths="55%" valign="middle">
+        <image source="pictures/sec11page2.png">
+          <shortdescription>
+            Table of input and output values representing a function.
+          </shortdescription>
+        </image>
+      </sidebyside>
+
+      <ul>
+        <li>
+          <p workspace="0.08in">
+            One nice way to check graphically that something is a function is the <strong>Vertical Line Test</strong>, which says that:
+          </p>
+          <p workspace="0.08in">
+            A curve is the graph of a function if no vertical line intersects it more than <strong>once</strong>.
+          </p>
+          <sidebyside width="50%">
+            <image source="pictures/pic3.png">
+              <shortdescription>
+                Coordinate graphs comparing a curve intersected once by a vertical line against a curve intersected twice.
+              </shortdescription>
+              <description>
+                <p>
+                  Two coordinate graphs illustrate the vertical line test: one shows a function where every vertical line crosses the graph at most once, and the other shows a non-function (such as a circle or sideways parabola) where a vertical line crosses the graph at two points.
+                </p>
+              </description>
+            </image>
+          </sidebyside>
+        </li>
+      </ul>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="checkpoint-circle-key">
+      <p>
+        <term>Checkpoint</term>
+      </p>
+      <ol marker="a)">
+        <li>
+          <p>How would you describe the circle algebraically?</p>
+          <p>
+            <strong>Answer:</strong> A circle centered at the origin with radius <m>r</m> is given by <m>x^2 + y^2 = r^2</m> (for the unit circle, <m>x^2 + y^2 = 1</m>). Note that this is <em>not</em> a function of <m>x</m> because solving for <m>y</m> gives <m>y = \pm \sqrt{r^2 - x^2}</m>, failing the vertical line test.
+          </p>
+        </li>
+        <li>
+          <p>How would you describe the upper half of the circle algebraically?</p>
+          <p>
+            <strong>Answer:</strong> <m>y = \sqrt{r^2 - x^2}</m> (for the unit circle, <m>y = \sqrt{1 - x^2}</m>). Restricting to <m>y \geq 0</m> yields a single output for each <m>x \in [-r, r]</m>, so it <em>is</em> a function.
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+
+    <paragraphs xml:id="def-domain-range-key">
+      <p>
+        <term>Finding the Domain</term>
+      </p>
+      <ol marker="i)">
+        <li workspace="0.08in">
+          <p>The <strong>domain</strong> of a function is the set of its <strong>inputs</strong> <m>x</m>.</p>
+        </li>
+        <li workspace="0.08in">
+          <p>
+            A strategy for finding the <em>domain</em> of a function is to look for <strong>restrictions</strong>!
+          </p>
+        </li>
+      </ol>
+
+      <p>Common ones include:</p>
+      <ol>
+        <li workspace="0.08in"><p><strong>No division by zero</strong> (denominators cannot equal <m>0</m>).</p></li>
+        <li workspace="0.08in"><p><strong>No even roots of negative numbers</strong> (radicand inside <m>\sqrt{\phantom{x}}, \sqrt[4]{\phantom{x}}, \dots</m> must be <m>\geq 0</m>).</p></li>
+        <li workspace="0.08in"><p><strong>Logarithms require strictly positive inputs</strong> (argument inside <m>\ln(\phantom{x})</m> or <m>\log(\phantom{x})</m> must be <m>\gt 0</m>).</p></li>
+      </ol>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-domain-functions-key">
+      <p>
+        <term>Problem 1</term>
+      </p>
+      <p>
+        Find the domains of <m>f(x)=\ln(x+1)</m> and <m>g(x) = \dfrac{1}{\sqrt{4-x^2}}</m>.
+      </p>
+      <p>
+        <strong>Solution for <m>f(x)</m>:</strong> The argument of the natural logarithm must be strictly positive:
+        <me>x + 1 \gt 0 \implies x \gt -1.</me>
+        Domain of <m>f</m>: <m>(-1, \infty)</m>.
+      </p>
+      <p>
+        <strong>Solution for <m>g(x)</m>:</strong> The expression under the square root must be non-negative, and since it is in the denominator, it cannot be zero. Thus:
+        <me>4 - x^2 \gt 0 \implies x^2 \lt 4 \implies -2 \lt x \lt 2.</me>
+        Domain of <m>g</m>: <m>(-2, 2)</m>.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="p-ranges-and-graphs-key">
+      <p>
+        <term>Ranges and Graphs</term>
+      </p>
+      <ol marker="i)">
+        <li>
+          <p>The <strong>range</strong> of a function is the set of its <strong>outputs</strong> <m>y</m> or <m>f(x)</m>.</p>
+        </li>
+        <li>
+          <p>
+            Ranges can be a little trickier. It helps to look at <strong>graphs</strong>, so knowing the common ones (polynomial, power, exponential, logarithmic, trigonometric, and absolute value functions) is helpful.
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 4: Graphs 1 (x^2), 5 (ln(x)), 3 (e^x), and 7 (x^3) -->
+  <page>
+    <paragraphs xml:id="checkpoint-match-graphs-p1-key">
+      <p workspace="0.1in">
+        <term>Problem 2</term>
+      </p>
+      <p workspace="0.1in">
+        Match each graph below with its corresponding function from the bank, and state its domain and range.
+      </p>
+
+      <ol marker="a)" cols="4">
+        <li><p><m>y=x^2</m></p></li>
+        <li><p><m>y=x^3</m></p></li>
+        <li><p><m>y=\sqrt{x}</m></p></li>
+        <li><p><m>y=\sin(x)</m></p></li>
+        <li><p><m>y=\cos(x)</m></p></li>
+        <li><p><m>y=e^x</m></p></li>
+        <li><p><m>y=\ln(x)</m></p></li>
+        <li><p><m>y=|x|</m></p></li>
+      </ol>
+
+      <sidebyside widths="30% 30%" margins="6% 6%">
+        <!-- Left Column: Graphs 1 (x^2) & 5 (ln(x)) -->
+        <stack>
+          <p>
+            <strong>Graph 1:</strong> <strong>a) <m>y = x^2</m></strong><br/>
+            Domain: <strong><m>(-\infty, \infty)</m></strong><br/>
+            Range: <strong><m>[0, \infty)</m></strong>
+          </p>
+          <image>
+            <shortdescription>
+              Graph of an upward-opening parabola with vertex at the origin (0,0) passing through (-1,1), (1,1), (-2,4), and (2,4).
+            </shortdescription>
+            <latex-image>
+              \begin{tikzpicture}[scale=0.18]
+                \draw[very thin, gray!30] (-3,-1) grid (3,4);
+                \draw[->, thin] (-3,0) -- (3,0);
+                \draw[->, thin] (0,-1) -- (0,4);
+                \draw[thick, blue!80!black, domain=-2:2, samples=60] plot (\x, {\x*\x});
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+
+          <p>
+            <strong>Graph 5:</strong> <strong>g) <m>y = \ln(x)</m></strong><br/>
+            Domain: <strong><m>(0, \infty)</m></strong><br/>
+            Range: <strong><m>(-\infty, \infty)</m></strong>
+          </p>
+          <image>
+            <shortdescription>
+              Graph of an increasing curve staying entirely to the right of the y-axis, passing through (1,0) and (e,1), with a vertical asymptote along the negative y-axis.
+            </shortdescription>
+            <latex-image>
+              \begin{tikzpicture}[scale=0.18]
+                \draw[very thin, gray!30] (-1,-3) grid (4,2);
+                \draw[->, thin] (-1,0) -- (4,0);
+                \draw[->, thin] (0,-3) -- (0,2);
+                \draw[thick, blue!80!black, domain=0.05:4, samples=80] plot (\x, {ln(\x)});
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+        </stack>
+
+        <!-- Right Column: Graphs 3 (e^x) & 7 (x^3) -->
+        <stack>
+          <p>
+            <strong>Graph 3:</strong> <strong>f) <m>y = e^x</m></strong><br/>
+            Domain: <strong><m>(-\infty, \infty)</m></strong><br/>
+            Range: <strong><m>(0, \infty)</m></strong>
+          </p>
+          <image>
+            <shortdescription>
+              Graph of an increasing exponential curve staying entirely above the x-axis, passing through (0,1) and (1,e), with a horizontal asymptote along the negative x-axis.
+            </shortdescription>
+            <latex-image>
+              \begin{tikzpicture}[scale=0.18]
+                \draw[very thin, gray!30] (-3,-1) grid (2,4);
+                \draw[->, thin] (-3,0) -- (2,0);
+                \draw[->, thin] (0,-1) -- (0,4);
+                \draw[thick, blue!80!black, domain=-3:1.38, samples=80] plot (\x, {exp(\x)});
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+
+          <p>
+            <strong>Graph 7:</strong> <strong>b) <m>y = x^3</m></strong><br/>
+            Domain: <strong><m>(-\infty, \infty)</m></strong><br/>
+            Range: <strong><m>(-\infty, \infty)</m></strong>
+          </p>
+          <image>
+            <shortdescription>
+              Graph of an S-shaped cubic curve passing through (-1,-1), the origin (0,0) with a horizontal inflection point, and (1,1), decreasing into quadrant three and increasing into quadrant one.
+            </shortdescription>
+            <latex-image>
+              \begin{tikzpicture}[scale=0.18]
+                \draw[very thin, gray!30] (-2,-2) grid (2,2);
+                \draw[->, thin] (-2,0) -- (2,0);
+                \draw[->, thin] (0,-2) -- (0,2);
+                \draw[thick, blue!80!black, domain=-1.26:1.26, samples=80] plot (\x, {\x*\x*\x});
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+        </stack>
+      </sidebyside>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 5: Remaining Graphs 2 (sqrt(x)), 6 (cos(x)), 4 (|x|), 8 (sin(x)) & Problem 3 -->
+  <page>
+    <paragraphs xml:id="checkpoint-match-graphs-p2-key">
+      <p workspace="0.1in">
+        <term>Problem 2 (continued)</term>
+      </p>
+
+      <sidebyside widths="40% 40%" margins="1% 1%">
+        <!-- Left Column: Graphs 2 & 6 -->
+        <stack>
+          <p>
+            <strong>Graph 2:</strong> <strong>c) <m>y = \sqrt{x}</m></strong><br/>
+            Domain: <strong><m>[0, \infty)</m></strong><br/>
+            Range: <strong><m>[0, \infty)</m></strong>
+          </p>
+          <image>
+            <shortdescription>
+              Graph of a concave-down increasing curve starting at a solid endpoint at the origin (0,0) and passing through (1,1) and (4,2) in the first quadrant.
+            </shortdescription>
+            <latex-image>
+              \begin{tikzpicture}[scale=0.38]
+                \draw[very thin, gray!30] (-1,-1) grid (5,3);
+                \draw[->, thick] (-1.3,0) -- (5.4,0) node[right, font=\scriptsize] {$x$};
+                \draw[->, thick] (0,-1.3) -- (0,3.4) node[above, font=\scriptsize] {$y$};
+                \foreach \x in {1,2,3,4,5} \draw (\x,0.12) -- (\x,-0.12) node[below, font=\tiny] {$\x$};
+                \foreach \y in {1,2,3} \draw (0.12,\y) -- (-0.12,\y) node[left, font=\tiny] {$\y$};
+                \draw[very thick, blue!80!black, domain=0:5, samples=80] plot (\x, {sqrt(\x)});
+                \fill[blue!80!black] (0,0) circle (3pt);
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+
+          <p>
+            <strong>Graph 6:</strong> <strong>e) <m>y = \cos(x)</m></strong><br/>
+            Domain: <strong><m>(-\infty, \infty)</m></strong><br/>
+            Range: <strong><m>[-1, 1]</m></strong>
+          </p>
+          <image>
+            <shortdescription>
+              Graph of a smooth periodic wave peaking at (0,1), crossing zero at (-pi/2, 0) and (pi/2, 0), and reaching a minimum at (-pi, -1) and (pi, -1).
+            </shortdescription>
+            <latex-image>
+              \begin{tikzpicture}[scale=0.38]
+                \draw[very thin, gray!30] (-3.5,-1.5) grid (3.5,1.5);
+                \draw[->, thick] (-3.8,0) -- (3.8,0) node[right, font=\scriptsize] {$x$};
+                \draw[->, thick] (0,-1.9) -- (0,1.9) node[above, font=\scriptsize] {$y$};
+                \draw (1.57,0.12) -- (1.57,-0.12) node[below, font=\tiny] {$\frac{\pi}{2}$};
+                \draw (3.14,0.12) -- (3.14,-0.12) node[below, font=\tiny] {$\pi$};
+                \draw (-1.57,0.12) -- (-1.57,-0.12) node[below, font=\tiny] {$-\frac{\pi}{2}$};
+                \draw (-3.14,0.12) -- (-3.14,-0.12) node[below, font=\tiny] {$-\pi$};
+                \foreach \y in {-1,1} \draw (0.12,\y) -- (-0.12,\y) node[left, font=\tiny] {$\y$};
+                \draw[very thick, blue!80!black, domain=-3.5:3.5, samples=80] plot (\x, {cos(\x r)});
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+        </stack>
+
+        <!-- Right Column: Graphs 4 & 8 -->
+        <stack>
+          <p>
+            <strong>Graph 4:</strong> <strong>h) <m>y = |x|</m></strong><br/>
+            Domain: <strong><m>(-\infty, \infty)</m></strong><br/>
+            Range: <strong><m>[0, \infty)</m></strong>
+          </p>
+          <image>
+            <shortdescription>
+              Graph of a V-shaped curve with a sharp corner at the origin (0,0), consisting of two rays of slope -1 for negative x and slope 1 for positive x.
+            </shortdescription>
+            <latex-image>
+              \begin{tikzpicture}[scale=0.38]
+                \draw[very thin, gray!30] (-3,-1) grid (3,4);
+                \draw[->, thick] (-3.3,0) -- (3.3,0) node[right, font=\scriptsize] {$x$};
+                \draw[->, thick] (0,-1.3) -- (0,4.4) node[above, font=\scriptsize] {$y$};
+                \foreach \x in {-2,-1,1,2} \draw (\x,0.12) -- (\x,-0.12) node[below, font=\tiny] {$\x$};
+                \foreach \y in {1,2,3,4} \draw (0.12,\y) -- (-0.12,\y) node[left, font=\tiny] {$\y$};
+                \draw[very thick, blue!80!black, domain=-3:3, samples=60] plot (\x, {abs(\x)});
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+
+          <p>
+            <strong>Graph 8:</strong> <strong>d) <m>y = \sin(x)</m></strong><br/>
+            Domain: <strong><m>(-\infty, \infty)</m></strong><br/>
+            Range: <strong><m>[-1, 1]</m></strong>
+          </p>
+          <image>
+            <shortdescription>
+              Graph of a smooth periodic wave passing through the origin (0,0), peaking at (pi/2, 1), crossing zero at (pi, 0), and reaching a minimum at (-pi/2, -1).
+            </shortdescription>
+            <latex-image>
+              \begin{tikzpicture}[scale=0.38]
+                \draw[very thin, gray!30] (-3.5,-1.5) grid (3.5,1.5);
+                \draw[->, thick] (-3.8,0) -- (3.8,0) node[right, font=\scriptsize] {$x$};
+                \draw[->, thick] (0,-1.9) -- (0,1.9) node[above, font=\scriptsize] {$y$};
+                \draw (1.57,0.12) -- (1.57,-0.12) node[below, font=\tiny] {$\frac{\pi}{2}$};
+                \draw (3.14,0.12) -- (3.14,-0.12) node[below, font=\tiny] {$\pi$};
+                \draw (-1.57,0.12) -- (-1.57,-0.12) node[below, font=\tiny] {$-\frac{\pi}{2}$};
+                \draw (-3.14,0.12) -- (-3.14,-0.12) node[below, font=\tiny] {$-\pi$};
+                \foreach \y in {-1,1} \draw (0.12,\y) -- (-0.12,\y) node[left, font=\tiny] {$\y$};
+                \draw[very thick, blue!80!black, domain=-3.5:3.5, samples=80] plot (\x, {sin(\x r)});
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+        </stack>
+      </sidebyside>
+      <p workspace="0.25in"/>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-sketch-piecewise-key">
+      <p workspace="0.1in">
+        <term>Problem 3</term>
+      </p>
+      <p workspace="0.1in">
+        Sketch the graph of the piecewise function below on the provided coordinate plane, and find its domain and range. (Remember, this is called a piecewise function!)
+      </p>
+      <sidebyside widths="48% 46%" valign="middle">
+        <stack>
+          <p>
+            <me>y=\begin{cases}\sqrt{x} \amp \text{if } x\geq 0\\ -x \amp \text{if } x\lt 0\end{cases}</me>
+          </p>
+          <p workspace="0.08in">Domain: <strong><m>(-\infty, \infty)</m></strong></p>
+          <p>Range: <strong><m>[0, \infty)</m></strong></p>
+        </stack>
+        <image>
+          <shortdescription>
+            Coordinate grid showing the piecewise graph: a straight line y = -x for x less than 0 approaching the origin, and the square root curve y = sqrt(x) starting with a solid dot at (0,0) and passing through (1,1) and (4,2).
+          </shortdescription>
+          <latex-image>
+            \begin{tikzpicture}[scale=0.55]
+              \draw[very thin, gray!35] (-4,-1) grid (5,3);
+              \draw[->, thick] (-4.3,0) -- (5.4,0) node[right] {$x$};
+              \draw[->, thick] (0,-1.3) -- (0,3.4) node[above] {$y$};
+              \foreach \x in {-4,-3,-2,-1,1,2,3,4,5}
+                \draw (\x,0.12) -- (\x,-0.12) node[below, font=\tiny] {$\x$};
+              \foreach \y in {-1,1,2,3}
+                \draw (0.12,\y) -- (-0.12,\y) node[left, font=\tiny] {$\y$};
+              \draw[very thick, blue!80!black, domain=-3:0, samples=30] plot (\x, {-\x});
+              \draw[very thick, blue!80!black, domain=0:5, samples=80] plot (\x, {sqrt(\x)});
+              \fill[blue!80!black] (0,0) circle (3pt);
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+      </sidebyside>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 6 -->
+  <page>
+    <paragraphs xml:id="p-function-transformations-key">
+      <p>
+       <term>(Self-Review) Function Transformations:</term> We can stretch functions and move them around in the coordinate plane by making changes to their equations.
+      </p>
+
+      <p><term>Shift Formulas:</term> Given the graph of <m>y=f(x)</m>. Then,</p>
+      <sidebyside widths="48% 48%" valign="top">
+        <stack>
+          <p>Vertical Shifts: <m>y=f(x)+k</m></p>
+          <ul>
+            <li><p><m>k \gt 0</m>: Shifts the graph of <m>f</m> <strong>up</strong> <m>k</m> units.</p></li>
+            <li><p><m>k \lt 0</m>: Shifts the graph of <m>f</m> <strong>down</strong> <m>k</m> units.</p></li>
+          </ul>
+        </stack>
+        <stack>
+          <p>Horizontal Shifts: <m>y=f(x+h)</m></p>
+          <ul>
+            <li><p><m>h \gt 0</m>: Shifts the graph of <m>f</m> <strong>left</strong> <m>h</m> units.</p></li>
+            <li><p><m>h \lt 0</m>: Shifts the graph of <m>f</m> <strong>right</strong> <m>h</m> units.</p></li>
+          </ul>
+        </stack>
+      </sidebyside>
+
+      <p><term>Vertical Scaling Formulas:</term> Given the graph of <m>y=f(x)</m>. Then, for <m>c \gt 1</m>, the graph is scaled:</p>
+      <ul>
+        <li>
+          <p><m>y=c \cdot f(x)</m>: <strong>Stretches</strong> the graph of <m>f</m> <strong>vertically</strong> by a factor of <m>c</m>.</p>
+        </li>
+        <li>
+          <p><m>y=\dfrac{1}{c} \cdot f(x)</m>: <strong>Compresses</strong> the graph of <m>f</m> <strong>vertically</strong> by a factor of <m>c</m>.</p>
+        </li>
+      </ul>
+
+      <p><term>Horizontal Scaling Formulas:</term> Given the graph of <m>y=f(x)</m>. Then, for <m>c \gt 1</m>, the graph is scaled:</p>
+      <ul>
+        <li>
+          <p><m>y=f(cx)</m>: Compresses the graph of <m>f</m> <strong>horizontally</strong> by a factor of <m>c</m>.</p>
+        </li>
+        <li>
+          <p><m>y=f\left(\dfrac{x}{c}\right)</m>: Stretches the graph of <m>f</m> <strong>horizontally</strong> by a factor of <m>c</m>.</p>
+        </li>
+      </ul>
+
+      <p><term>Reflecting Formulas:</term> Given the graph of <m>y=f(x)</m>. Then, for <m>c = -1</m>, the graph is reflected:</p>
+      <ul>
+        <li>
+          <p><m>y=-f(x)</m>: Reflects the graph of <m>f</m> across the <strong><m>x</m></strong>-axis.</p>
+        </li>
+        <li>
+          <p><m>y=f(-x)</m>: Reflects the graph of <m>f</m> across the <strong><m>y</m></strong>-axis.</p>
+        </li>
+      </ul>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-function-transformations-key">
+      <p>
+        <term>Checkpoint:</term> Let <m>a</m> be a positive constant and <m>c \gt 1</m>. Match the descriptive and algebraic changes below (you might find it helpful to look at some of the equations above in a graphing calculator like <url href="https://www.desmos.com/calculator" visual="desmos.com/calculator">Desmos.com</url>).
+      </p>
+      <sidebyside widths="52% 44%" valign="top">
+        <ol marker="1.">
+          <li><p>Shift <m>f(x)</m> <m>a</m> units to the right <mdash/> <strong>F</strong></p></li>
+          <li><p>Stretch <m>f(x)</m> vertically by a factor of <m>c</m> <mdash/> <strong>B</strong></p></li>
+          <li><p>Reflect <m>f(x)</m> across the <m>x</m>-axis <mdash/> <strong>D</strong></p></li>
+          <li><p>Reflect <m>f(x)</m> across the <m>y</m>-axis <mdash/> <strong>A</strong></p></li>
+          <li><p>Shift <m>f(x)</m> <m>a</m> units upwards <mdash/> <strong>E</strong></p></li>
+          <li><p>Stretch <m>f(x)</m> horizontally by a factor of <m>c</m> <mdash/> <strong>C</strong></p></li>
+        </ol>
+        <ol marker="A.">
+          <li><p><m>f(x)</m> becomes <m>f(-x)</m></p></li>
+          <li><p><m>f(x)</m> becomes <m>c\cdot f(x)</m></p></li>
+          <li><p><m>f(x)</m> becomes <m>f\left(\dfrac{x}{c}\right)</m></p></li>
+          <li><p><m>f(x)</m> becomes <m>-f(x)</m></p></li>
+          <li><p><m>f(x)</m> becomes <m>f(x)+a</m></p></li>
+          <li><p><m>f(x)</m> becomes <m>f(x-a)</m></p></li>
+        </ol>
+      </sidebyside>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 7 -->
+  <page>
+    <paragraphs xml:id="p-function-composition-key">
+      <p workspace="0.1in">
+        <term>Function Composition</term>
+      </p>
+      <p workspace="0.25in">
+        In addition to function transformations and basic arithmetic operations (addition, subtraction, multiplication, and division), functions can also be combined using composition.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="def-composition-key">
+      <p workspace="0.1in">
+        <term>Definition:</term> If <m>f</m> and <m>g</m> are functions, the <strong>composite</strong> function <m>f \circ g</m> (<q><m>f</m> composed with <m>g</m></q>) is defined by
+        <m>(f \circ g)(x) = </m> <strong><m>f(g(x))</m></strong>.
+      </p>
+
+      <sidebyside widths="40% 50%" valign="middle">
+        <image source="pictures/pic12.png">
+          <shortdescription>Machine diagram representing function composition f(g(x)).</shortdescription>
+        </image>
+        <image source="pictures/pic13.png">
+          <shortdescription>Arrow diagram illustrating domain mapping under composition of g followed by f.</shortdescription>
+        </image>
+      </sidebyside>
+
+      <ul>
+        <li workspace="0.25in">
+          <p>
+            The domain of <m>f \circ g</m> consists of all values of <m>x</m> in the <strong>domain of <m>g</m></strong> for which <strong><m>g(x)</m></strong> lies in the <strong>domain of <m>f</m></strong>.
+          </p>
+        </li>
+      </ul>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-composite-functions-1-key">
+      <p workspace="0.1in">
+        <term>Problem 4</term>
+      </p>
+      <p workspace="0.1in">
+        If <m>f(x)=\sqrt{x}</m> and <m>g(x)=x+1</m>, find the following composite functions and their domains.
+      </p>
+      <ol marker="a)" cols="2">
+        <li>
+          <p><m>(f \circ g)(x)</m></p>
+          <p>
+            <strong>Answer:</strong>
+            <me>(f \circ g)(x) = f(g(x)) = \sqrt{x+1}</me>
+            Domain: <m>x + 1 \geq 0 \implies x \geq -1</m>, so <m>[-1, \infty)</m>.
+          </p>
+        </li>
+        <li>
+          <p><m>(g \circ f)(x)</m></p>
+          <p>
+            <strong>Answer:</strong>
+            <me>(g \circ f)(x) = g(f(x)) = \sqrt{x} + 1</me>
+            Domain: <m>x \geq 0</m>, so <m>[0, \infty)</m>.
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+
+    <paragraphs xml:id="checkpoint-composite-functions-2-key">
+      <p workspace="0.1in">
+        <term>Problem 5</term>
+      </p>
+      <p>
+        If <m>k(x)=x^2</m> and <m>h(x)=\sqrt{x}</m>, find <m>k \circ h</m> and its domain.
+      </p>
+      <p>
+        <strong>Answer:</strong>
+        <me>(k \circ h)(x) = k(h(x)) = \bigl(\sqrt{x}\bigr)^2 = x</me>
+        Because the inner function <m>h(x) = \sqrt{x}</m> is only defined for <m>x \geq 0</m>, the domain of <m>k \circ h</m> is <strong><m>[0, \infty)</m></strong> (not all real numbers).
+      </p>
+    </paragraphs>
+  </page>
+</handout>
