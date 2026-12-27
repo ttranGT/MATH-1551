@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: denver                         *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Days 22 &amp; 23a: Section 4.2: Rolle’s Theorem and Mean Value Theorem (Completed Notes)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends lower-alpha; prefix: ''; suffix: ') '; }
+@counter-style ptx-marker-2 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-3 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-4 { system: extends lower-roman; prefix: ''; suffix: ') '; }
+@counter-style ptx-marker-5 { system: extends upper-alpha; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-6 { system: extends decimal; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-7 { system: extends decimal; prefix: ''; suffix: ') '; }
+@counter-style ptx-marker-8 { system: extends lower-roman; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-9 { system: extends upper-alpha; prefix: ''; suffix: ') '; }
+</style>
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Differential Calculus">
+<meta property="og:title" content="Differential Calculus">
+<meta property="book:title" content="Differential Calculus">
+<meta name="twitter:description" content="MATH 1551 - Spring 2027">
+<meta property="og:description" content="MATH 1551 - Spring 2027">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.56"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.56"></script><!--** eBookCongig is necessary to configure interactive       **-->
+<!--** Runestone components to run locally in reader's browser **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.isInstructor = false;
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.readings = null;
+eBookConfig.activities = null;
+eBookConfig.downloadsEnabled = false;
+eBookConfig.allow_pairs = false;
+eBookConfig.enableScratchAC = false;
+eBookConfig.build_info = "";
+eBookConfig.python3 = null;
+eBookConfig.runestone_version = '8.4.8';
+eBookConfig.jobehost = '';
+eBookConfig.proxyuri_runs = '';
+eBookConfig.proxyuri_files = '';
+eBookConfig.enable_chatcodes =  false;
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="root-1-2.html"><span class="title">Differential Calculus</span> <span class="subtitle">MATH 1551 - Spring 2027</span></a></div>
+<p class="byline">Thomas Tran</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-embed-button" class="ptx-embed-button button" title="Embed this page"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe86f;</span><span class="name">Embed</span></button><dialog class="ptx-dialog ptx-embed-popup" id="ptx-embed-popup"><div class="ptx-embed-popup-controls">
+<p>Copy the code below to embed this page in your own website or LMS page.</p>
+<button class="ptx-embed-close-button button" id="ptx-embed-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-embed-code-container">
+<textarea class="ptx-embed-code-textbox" id="ptx-embed-code-textbox" readonly aria-label="Embed"><iframe src="https://example.com/embed" width="100%" height="1000"></iframe></textarea><button autofocus="autofocus" class="ptx-embed-copy-button button" id="ptx-embed-copy-button" title="Copy"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe14d;</span><span class="name">Copy</span></button>
+</div></dialog><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="day-21-notes-key.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="handouts.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="day-23-notes-key.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter"><div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div></li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="course-documents.html" class="internal"><span class="title">Course Documents</span></a></div>
+<ul id="ptx-toc-group-course-documents" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="homepage-math-1551.html" class="internal"><span class="title">Welcome to MATH 1551!</span></a></div>
+<ul id="ptx-toc-group-homepage-math-1551" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="homepage-math-1551.html#homepage-helpful-links" class="internal"><span class="title">Helpful Links</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="homepage-math-1551.html#homepage-office-hours" class="internal"><span class="title">Office Hours</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="homepage-math-1551.html#homepage-common-questions" class="internal"><span class="title">Common Course Questions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="homepage-math-1551.html#homepage-homework" class="internal"><span class="title">Homework</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="homepage-math-1551.html#homepage-help-resources" class="internal"><span class="title">Help and Resources</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="syllabus-fall-2026.html" class="internal"><span class="title">MATH 1551 Syllabus (Fall 2026)</span></a></div>
+<ul id="ptx-toc-group-syllabus-fall-2026" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus-fall-2026.html#syllabus-instructor-info" class="internal"><span class="title">Instructor Information</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus-fall-2026.html#syllabus-general-info" class="internal"><span class="title">General Course Information</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus-fall-2026.html#syllabus-grading-policy" class="internal"><span class="title">Grading Policy</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus-fall-2026.html#syllabus-course-policies" class="internal"><span class="title">Course Policies</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus-fall-2026.html#syllabus-campus-resources" class="internal"><span class="title">Campus Resources for Students</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="syllabus-fall-2026.html#syllabus-course-schedule" class="internal"><span class="title">Tentative Course Schedule and Assessments</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sp27-syllabus-spring-2027.html" class="internal"><span class="title">MATH 1551 Syllabus: Differential Calculus (Spring 2027)</span></a></div>
+<ul id="ptx-toc-group-sp27-syllabus-spring-2027" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sp27-syllabus-spring-2027.html#sp27-general-course-information" class="internal"><span class="title">General Course Information</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sp27-syllabus-spring-2027.html#sp27-grading-policy" class="internal"><span class="title">Grading Policy</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sp27-syllabus-spring-2027.html#sp27-course-policies" class="internal"><span class="title">Course Policies</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sp27-syllabus-spring-2027.html#sp27-campus-resources" class="internal"><span class="title">Campus Resources for Students</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sp27-syllabus-spring-2027.html#sp27-tentative-course-schedule" class="internal"><span class="title">Tentative Course Schedule and Assessments</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="activities.html" class="internal"><span class="title">Worksheets &amp; Practice Exercises</span></a></div>
+<ul id="ptx-toc-group-activities" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="activities-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-1.html" class="internal"><span class="title">Worksheet 1: Sections 1.1, 1.2, 2.1 - Review of Functions, Rates of Change, Secant and Tangent Lines</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="sp27-worksheet-2.html" class="internal"><span class="title">Worksheet 2: Section 2.2 - Limit of a Function</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="sp27-worksheet-3.html" class="internal"><span class="title">Worksheet 3: Sections 2.4, 2.6 - One-Sided and Infinite Limits, Limits and Asymptotes</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="sp27-worksheet-4.html" class="internal"><span class="title">Worksheet 4: The Sandwich Theorem, Continuity, Discontinuity, and the Intermediate Value Theorem - Sections 2.5a and 2.5b</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="worksheet-5.html" class="internal"><span class="title">Worksheet 5: Sections 3.2b, 3.3ab, 3.6, and 4.1a - Derivative Functions, Derivative Rules, and Global/Local Extrema (Geometrically)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="worksheet-6.html" class="internal"><span class="title">Worksheet 6: Sections 4.1a, 4.3, and 4.4a - Absolute/Local Extrema</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="worksheet-7.html" class="internal"><span class="title">Worksheet 7: Sections 4.4a, 4.1b, and 4.6 - Local/Absolute Extrema (Part II) and Optimization</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="worksheet-8.html" class="internal"><span class="title">Worksheet 8: Sections 4.7, 1.3, 3.4, and 3.5 - Newton’s Method, Derivatives of Trig Functions, and Derivatives as Rates of Change</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="worksheet-9.html" class="internal"><span class="title">Worksheet 9 - Sections 3.7 and 3.10: Implicit Differentiation and Related Rates</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="worksheet-10.html" class="internal"><span class="title">Worksheet 10 - Sections 1.6, 3.8, 3.9, and 4.4b: Logarithmic Differentiation, Derivatives of Inverse Trigonometric Functions, and Curve Sketching (Part I)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="worksheet-11.html" class="internal"><span class="title">Worksheet 11: Sections 4.2b and 4.8: Mean Value Theorem and Antiderivatives</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="handouts.html" class="internal"><span class="title">Guided Lecture Notes</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-handouts">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="handouts-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-1-notes.html" class="internal"><span class="title">Day 1: Syllabus, Important Facts, and a Review of Functions</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-2-notes.html" class="internal"><span class="title">Day 2: Section 2.1 - Rates of Change, Secant and Tangent Lines</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-3-notes.html" class="internal"><span class="title">Day 3: Section 2.2 - Limit of a Function</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-4-notes.html" class="internal"><span class="title">Day 4 - Sections 2.4 and 2.6a: One-Sided and Infinite Limits</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-5-notes.html" class="internal"><span class="title">Day 5: Limits and Asymptotes (Section 2.6b) and the Sandwich Theorem</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-6-notes.html" class="internal"><span class="title">Day 6: The Sandwich Theorem (cont.) and Introduction to Continuity (Section 2.5a)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-7-notes.html" class="internal"><span class="title">Day 7: Section 2.5b: Discontinuities and the Intermediate Value Theorem</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-8-notes.html" class="internal"><span class="title">Day 8: Sections 3.1 and 3.2: The Derivative at a Point and the Derivative as a Function</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-9-notes.html" class="internal"><span class="title">Day 9: Sections 3.3a, 3.6: Derivative Rules, Part I</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-10-notes.html" class="internal"><span class="title">Day 10: Sections 3.3b and 4.1a: Derivative Rules (Part II) and Introduction to Absolute and Local Extrema</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-11-notes.html" class="internal"><span class="title">Day 11: Sections 4.3 and 4.4a: Absolute/Local Extrema of Functions</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-12-13-notes.html" class="internal"><span class="title">Days 12 &amp; 13: Sections 4.1b and 4.6 - Extreme Value Theorem, Closed Interval Method, and Introduction to Optimization Problems</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-14-notes.html" class="internal"><span class="title">Day 14: Section 3.11: Linear Approximation</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-15-notes.html" class="internal"><span class="title">Day 15: Sections 4.7 and 3.4a: Newton’s Method and Derivatives as Rates of Change (Part 1)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-16-notes.html" class="internal"><span class="title">Day 16: Sections 1.3, 3.4b, 3.5: Derivatives of Trigonometric Functions and Derivatives as Rates of Change</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-17-notes.html" class="internal"><span class="title">Day 17: Section 3.7: Implicit Differentiation</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-18-notes.html" class="internal"><span class="title">Day 18: Section 3.10: Related Rates</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-19-notes.html" class="internal"><span class="title">Day 19: Sections 3.8, 1.6, and 3.9: Logarithmic Differentiation and Derivatives of Inverse Trigonometric Functions (Preview)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-20-notes.html" class="internal"><span class="title">Day 20: Section 4.4b: Curve Sketching (Part I)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-21-notes.html" class="internal"><span class="title">Day 21: Curve Sketching (Part II)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-22-notes.html" class="internal"><span class="title">Days 22 &amp; 23a: Section 4.2: Rolle’s Theorem and Mean Value Theorem</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-23-notes.html" class="internal"><span class="title">Days 23b &amp; 24: Section 4.8: Antiderivatives</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-1-notes-key.html" class="internal"><span class="title">Day 1: Syllabus, Important Facts, and a Review of Functions (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-2-notes-key.html" class="internal"><span class="title">Day 2: Section 2.1 - Rates of Change, Secant and Tangent Lines (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-3-notes-key.html" class="internal"><span class="title">Day 3: Section 2.2 - Limit of a Function (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-4-notes-key.html" class="internal"><span class="title">Day 4 - Sections 2.4 and 2.6a: One-Sided and Infinite Limits (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-5-notes-key.html" class="internal"><span class="title">Day 5: Limits and Asymptotes (Section 2.6b) and the Sandwich Theorem (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-6-notes-key.html" class="internal"><span class="title">Day 6: The Sandwich Theorem (cont.) and Introduction to Continuity (Section 2.5a) (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-7-notes-key.html" class="internal"><span class="title">Day 7: Section 2.5b: Discontinuities and the Intermediate Value Theorem (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-8-notes-key.html" class="internal"><span class="title">Day 8: Sections 3.1 and 3.2: The Derivative at a Point and the Derivative as a Function (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-9-notes-key.html" class="internal"><span class="title">Day 9: Sections 3.3a, 3.6: Derivative Rules, Part I (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-11-notes-key.html" class="internal"><span class="title">Day 11: Sections 4.3 and 4.4a: Absolute/Local Extrema of Functions (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-12-13-notes-key.html" class="internal"><span class="title">Days 12 &amp; 13: Sections 4.1b and 4.6 - Extreme Value Theorem, Closed Interval Method, and Introduction to Optimization Problems (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-14-notes-key.html" class="internal"><span class="title">Day 14: Section 3.11: Linear Approximation (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-15-notes-key.html" class="internal"><span class="title">Day 15: Sections 4.7 and 3.4a: Newton’s Method and Derivatives as Rates of Change (Part 1) (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-16-notes-key.html" class="internal"><span class="title">Day 16: Sections 1.3, 3.4b, 3.5: Derivatives of Trigonometric Functions and Derivatives as Rates of Change (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-17-notes-key.html" class="internal"><span class="title">Day 17: Section 3.7: Implicit Differentiation (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-18-notes-key.html" class="internal"><span class="title">Day 18: Section 3.10: Related Rates (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-19-notes-key.html" class="internal"><span class="title">Day 19: Sections 3.8, 1.6, and 3.9: Logarithmic Differentiation and Derivatives of Inverse Trigonometric Functions (Preview) (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-20-notes-key.html" class="internal"><span class="title">Day 20: Section 4.4b: Curve Sketching (Part I) (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-21-notes-key.html" class="internal"><span class="title">Day 21: Curve Sketching (Part II) (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout active"><div class="toc-title-box"><a href="day-22-notes-key.html" class="internal"><span class="title">Days 22 &amp; 23a: Section 4.2: Rolle’s Theorem and Mean Value Theorem (Completed Notes)</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="day-23-notes-key.html" class="internal"><span class="title">Days 23b &amp; 24: Section 4.8: Antiderivatives (Completed Notes)</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter"><div class="toc-title-box"><a href="homework.html" class="internal"><span class="title">Homework</span></a></div></li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<div class="print-preview-header">
+<h2 class="print-preview">Print preview</h2>
+<div class="print-controls">
+<button type="button" id="ptx-print-options-button" class="ptx-print-options-button button" title="Printing options"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Printing options</span></button><dialog class="ptx-dialog ptx-print-options-popup" id="ptx-print-options-popup"><div class="ptx-print-options-popup-controls">
+<h2 class="heading">Printing options</h2>
+<button type="button" class="ptx-print-options-close-button button" id="ptx-print-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-print-options-group">
+<div class="print-option-row papersize-select" id="papersize-select" role="radiogroup" aria-labelledby="ptx-print-papersize-label">
+<span class="print-option-label" id="ptx-print-papersize-label"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe873;</span><span>Paper size</span></span><span class="papersize-choices"><label><input type="radio" name="papersize" value="a4"><span>A4</span></label><label><input type="radio" name="papersize" value="letter"><span>Letter</span></label></span>
+</div>
+<div class="print-option-row">
+<label for="ptx-print-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Font size</span></label><select id="ptx-print-font-size"><option value="10">10 pt</option>
+<option value="" selected>11 pt (standard)</option>
+<option value="12">12 pt</option>
+<option value="14">14 pt</option>
+<option value="16">16 pt</option>
+<option value="18">18 pt</option>
+<option value="20">20 pt</option></select>
+</div>
+<div class="print-option-row">
+<label for="ptx-print-line-spacing"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line spacing</span></label><select id="ptx-print-line-spacing"><option value="1.15">1.15</option>
+<option value="" selected>1.35 (standard)</option>
+<option value="1.5">1.5</option>
+<option value="1.75">1.75</option>
+<option value="2">2</option>
+<option value="2.5">2.5</option></select>
+</div>
+<div class="print-option-row">
+<label for="ptx-print-letter-spacing"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf773;</span><span>Letter spacing</span></label><select id="ptx-print-letter-spacing"><option value="" selected>Standard</option>
+<option value="wide">Wide</option>
+<option value="wider">Wider</option>
+<option value="widest">Widest</option></select>
+</div>
+<div class="print-option-row">
+<label for="ptx-print-font"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe167;</span><span>Font</span></label><select id="ptx-print-font"><option value="" selected>Serif (standard)</option>
+<option value="sans-serif">Sans serif</option>
+<option value="hyperlegible">Atkinson Hyperlegible</option>
+<option value="lexend">Lexend</option>
+<option value="andika">Andika</option></select>
+</div>
+</div>
+<div class="ptx-print-options-group header-footer-options">
+<div class="header-option">
+<span class="title">Print headers</span><label><input type="checkbox" id="print-first-page-header-checkbox" checked><span>First page</span></label><label><input type="checkbox" id="print-running-header-checkbox" checked><span>Running</span></label>
+</div>
+<div class="footer-option">
+<span class="title">Print footers</span><label><input type="checkbox" id="print-first-page-footer-checkbox" checked><span>First page</span></label><label><input type="checkbox" id="print-running-footer-checkbox" checked><span>Running</span></label>
+</div>
+</div>
+<div class="ptx-print-options-group highlight-workspace-option"><label for="highlight-workspace-checkbox"><input type="checkbox" id="highlight-workspace-checkbox"><span>Highlight workspace</span></label></div>
+<div class="ptx-print-options-group"><button type="button" class="ptx-print-options-reset-button button" id="ptx-print-options-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog><button class="print-button" title="Print" onClick="window.print()"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8ad;</span><span class="name">Print</span></button>
+</div>
+</div>
+<section class="handout" id="day-22-notes-key" data-margins="0.75in 0.75in 0.75in 0.75in">
+<h1 class="heading hide-type">
+<span class="type">Handout</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Days 22 &amp; 23a: Section 4.2: Rolle’s Theorem and Mean Value Theorem (Completed Notes)</span><div class="print-links"><a href="?printpreview=day-22-notes-key" class="print-link" title="Print preview"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8ad;</span></a></div>
+</h1>
+<section class="introduction" id="day-22-notes-key-2">
+<div class="para" id="day-22-notes-key-2-1">
+<dfn class="terminology">Last Time:</dfn> We studied curve sketching by extracting key features of graphs from first and second derivatives, along with the idea of symmetry.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-22-notes-key-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="day-22-notes-key-2-2">
+<dfn class="terminology">Today:</dfn> We explore our final applications of derivatives: Rolle’s Theorem and the Mean Value Theorem.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#day-22-notes-key-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="day-22-notes-key-3">
+<section class="paragraphs" id="p-secant-tangent-recap-key">
+<div class="para" id="p-secant-tangent-recap-key-1">
+<dfn class="terminology">Secant Lines, Tangent Lines, and Rates of Change - Revisit:</dfn> We have worked with secant lines and tangent lines multiple times in different contexts. Recall how they connect to rates of change by filling in the blanks below:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-secant-tangent-recap-key-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:55.1020408163265% 35.7142857142857%;column-gap:9%;">
+<div class="sbspanel sbspanel--top top" style="">
+<ol class="lower-roman" style="list-style: ptx-marker-4;" id="p-secant-tangent-recap-key-2-1">
+<li id="p-secant-tangent-recap-key-2-1-1">
+<div class="para" id="p-secant-tangent-recap-key-2-1-1-1">The slope of the secant line is the average rate of change.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-secant-tangent-recap-key-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="0.2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#p-secant-tangent-recap-key-2-1-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
+</li>
+<li id="p-secant-tangent-recap-key-2-1-2">
+<div class="para" id="p-secant-tangent-recap-key-2-1-2-1">The slope of the tangent line is the instantaneous rate of change.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-secant-tangent-recap-key-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="0.2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#p-secant-tangent-recap-key-2-1-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
+</li>
+<li id="p-secant-tangent-recap-key-2-1-3">
+<div class="para" id="p-secant-tangent-recap-key-2-1-3-1">The limit of the average rate of change is the instantaneous rate of change.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-secant-tangent-recap-key-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="0.2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item iii"><a tabindex="-1" href="#p-secant-tangent-recap-key-2-1-3" title="Copy heading and permalink for Item iii" aria-label="Copy heading and permalink for Item iii">🔗</a></div>
+</li>
+</ol>
+</div>
+<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/pictures/sec42pic4.png" class="contained" alt="Graph showing a curve y = f(x) with a secant line connecting two points and a tangent line at a single point, illustrating average versus instantaneous rate of change."></div></div>
+</div>
+</div>
+<div class="para" id="p-secant-tangent-recap-key-3">Today we want to see how secant and tangent lines relate to each other on the graph of a continuous and differentiable function. Suppose <span class="process-math">\(f(x)\)</span> is a function defined on <span class="process-math">\([a, b]\)</span> satisfying the following:<div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-secant-tangent-recap-key-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-secant-tangent-recap-key-4">
+<dfn class="terminology">Condition 1:</dfn> <span class="process-math">\(f\)</span> is continuous on the closed interval <span class="process-math">\([a, b]\text{,}\)</span><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-secant-tangent-recap-key-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-secant-tangent-recap-key-5">
+<dfn class="terminology">Condition 2:</dfn> <span class="process-math">\(f\)</span> is differentiable on the open interval <span class="process-math">\((a, b)\text{,}\)</span> and<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-secant-tangent-recap-key-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-secant-tangent-recap-key-6">
+<dfn class="terminology">Condition 3:</dfn> <span class="process-math">\(f(a) =\)</span> <span class="process-math">\(f(b)\)</span>.<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-secant-tangent-recap-key-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:48.9795918367347% 48.9795918367347%;column-gap:2%;">
+<div class="sbspanel sbspanel--top top" style="">
+<div class="para" id="p-secant-tangent-recap-key-7-1-1">Here’s a sketch of our coordinate plane, with a function that satisfies all these three properties.<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-secant-tangent-recap-key-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box"><img src="external/pictures/Rolle's%20Theorem.png" class="contained" alt="Graph of a continuous and differentiable curve on [a, b] with f(a) = f(b) and a horizontal tangent line at an interior point c in (a, b)."></div>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<div class="para" id="p-secant-tangent-recap-key-7-2-1">
+<dfn class="terminology">Questions:</dfn><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-secant-tangent-recap-key-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ol class="lower-roman" style="list-style: ptx-marker-4;" id="p-secant-tangent-recap-key-7-2-2">
+<li id="p-secant-tangent-recap-key-7-2-2-1">
+<div class="para" id="p-secant-tangent-recap-key-7-2-2-1-1">Is the secant line through the endpoints <span class="process-math">\(\bigl(a, f(a)\bigr)\)</span> and <span class="process-math">\(\bigl(b, f(b)\bigr)\)</span> horizontal? Yes<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-secant-tangent-recap-key-7-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#p-secant-tangent-recap-key-7-2-2-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
+</li>
+<li id="p-secant-tangent-recap-key-7-2-2-2">
+<div class="para" id="p-secant-tangent-recap-key-7-2-2-2-1">Is it possible to draw a horizontal tangent line at some number <span class="process-math">\(c\)</span> in <span class="process-math">\((a, b)\text{?}\)</span> Yes<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-secant-tangent-recap-key-7-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#p-secant-tangent-recap-key-7-2-2-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
+</li>
+<li id="p-secant-tangent-recap-key-7-2-2-3">
+<div class="para" id="p-secant-tangent-recap-key-7-2-2-3-1">
+<em class="emphasis">Conclusion:</em> Given the three conditions, there is at least one number <span class="process-math">\(c\)</span> in <span class="process-math">\((a, b)\)</span> where the slope of the tangent line is <span class="process-math">\(0\)</span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-secant-tangent-recap-key-7-2-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item iii"><a tabindex="-1" href="#p-secant-tangent-recap-key-7-2-2-3" title="Copy heading and permalink for Item iii" aria-label="Copy heading and permalink for Item iii">🔗</a></div>
+</li>
+</ol>
+</div>
+</div>
+</div>
+<div class="para" id="p-secant-tangent-recap-key-8">This visual observation holds for the graph of any continuous and differentiable function whose endpoints are at the same height. We formalize this guarantee below:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-secant-tangent-recap-key-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#p-secant-tangent-recap-key" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section></section><section class="onepage" id="day-22-notes-key-4">
+<section class="paragraphs" id="thm-rolles-theorem-key">
+<div class="para" id="thm-rolles-theorem-key-1">
+<dfn class="terminology">Rolle’s Theorem:</dfn> Suppose <span class="process-math">\(f(x)\)</span> is<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-rolles-theorem-key-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="thm-rolles-theorem-key-2">
+<dfn class="terminology">Condition 1:</dfn> a continuous function on <span class="process-math">\([a, b]\text{,}\)</span><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-rolles-theorem-key-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="thm-rolles-theorem-key-3">
+<dfn class="terminology">Condition 2:</dfn> differentiable over <span class="process-math">\((a, b)\text{,}\)</span> and<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-rolles-theorem-key-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="thm-rolles-theorem-key-4">
+<dfn class="terminology">Condition 3:</dfn> <span class="process-math">\(f(a) =\)</span> <span class="process-math">\(f(b)\)</span>.<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-rolles-theorem-key-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="thm-rolles-theorem-key-5">Then there is at least one value <span class="process-math">\(c\)</span> in <span class="process-math">\((a, b)\)</span> at which <span class="process-math">\(f'(c) =\)</span> <span class="process-math">\(0\)</span>.<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-rolles-theorem-key-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="thm-rolles-theorem-key-6">Geometrically, under these three conditions, there must be at least one number <span class="process-math">\(c\)</span> inside the interval where the slope of the tangent line is equal to <span class="process-math">\(0\)</span>.<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-rolles-theorem-key-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#thm-rolles-theorem-key" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section>
+<section class="paragraphs" id="cont-prob-unique-root-rolles-key">
+<div class="para" id="cont-prob-unique-root-rolles-key-1">
+<dfn class="terminology">Application: Proving a Unique Root</dfn><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="cont-prob-unique-root-rolles-key-2">One classic use of Rolle’s Theorem is proving that an equation has <dfn class="terminology">exactly</dfn> one solution on an interval. To prove this, we split the job between two theorems:<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="cont-prob-unique-root-rolles-key-3">
+<dfn class="terminology">Step 1:</dfn> <em class="emphasis">Existence (at least one):</em> Use the <em class="emphasis">Intermediate Value Theorem</em> to show the equation has a solution.<div class="workspace" data-space="0.04in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="cont-prob-unique-root-rolles-key-4">
+<dfn class="terminology">Step 2:</dfn> <em class="emphasis">Uniqueness (at most one):</em> Use <em class="emphasis">Rolle’s Theorem</em> to show the equation cannot have two solutions.<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="cont-prob-unique-root-rolles-key-5">
+<dfn class="terminology">Problem 1:</dfn> Show that the equation <span class="process-math">\(x^3 + x - 2 = 0\)</span> has <dfn class="terminology">exactly</dfn> one solution on <span class="process-math">\([0, 2]\text{.}\)</span><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="cont-prob-unique-root-rolles-key-6">
+<dfn class="terminology">Step 1:</dfn> <em class="emphasis">Existence (at least one solution):</em> Let <span class="process-math">\(f(x) = x^3 + x - 2\text{.}\)</span> Explain why the Intermediate Value Theorem applies to <span class="process-math">\(f(x)\)</span> on <span class="process-math">\([0, 2]\text{,}\)</span> and use it to show that <span class="process-math">\(f(x) = 0\)</span> has at least one solution in this interval. Fill in the blanks.<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="cont-prob-unique-root-rolles-key-7">Since <span class="process-math">\(f(x)\)</span> is a polynomial, it is continuous everywhere, so the Intermediate Value Theorem applies on <span class="process-math">\([0, 2]\text{.}\)</span> Also, <span class="process-math">\(f(0) =\)</span> <span class="process-math">\(-2\)</span> <span class="process-math">\(\lt\)</span> <span class="process-math">\(0\)</span> <span class="process-math">\(\lt f(2) =\)</span> <span class="process-math">\(8\)</span>. Therefore, the theorem guarantees that <span class="process-math">\(f(x) =\)</span> <span class="process-math">\(0\)</span> has at least one solution on <span class="process-math">\([0, 2]\text{.}\)</span><div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="cont-prob-unique-root-rolles-key-8">
+<dfn class="terminology">Step 2:</dfn> <em class="emphasis">Uniqueness (at most one solution):</em> Suppose, by contradiction, that <span class="process-math">\(f(x) = 0\)</span> has <em class="emphasis">two</em> distinct solutions <span class="process-math">\(a\)</span> and <span class="process-math">\(b\)</span> in <span class="process-math">\([0, 2]\text{,}\)</span> with <span class="process-math">\(a \lt b\text{.}\)</span><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ol class="lower-roman" style="list-style: ptx-marker-4;" id="cont-prob-unique-root-rolles-key-9">
+<li id="cont-prob-unique-root-rolles-key-9-1">
+<div class="para" id="cont-prob-unique-root-rolles-key-9-1-1">Since <span class="process-math">\(a\)</span> and <span class="process-math">\(b\)</span> are solutions of <span class="process-math">\(f(x) = 0\text{,}\)</span> what are the values of <span class="process-math">\(f(a)\)</span> and <span class="process-math">\(f(b)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-9-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="cont-prob-unique-root-rolles-key-9-1-2">Solution: <span class="process-math">\(\mathbf{f(a) = 0}\)</span> and <span class="process-math">\(\mathbf{f(b) = 0}\)</span> (so <span class="process-math">\(f(a) = f(b)\)</span>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-9-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-9-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
+</li>
+<li id="cont-prob-unique-root-rolles-key-9-2">
+<div class="para" id="cont-prob-unique-root-rolles-key-9-2-1">Since <span class="process-math">\(f(x)\)</span> is a polynomial, it is continuous on <span class="process-math">\([a, b]\)</span> and differentiable on <span class="process-math">\((a, b)\text{.}\)</span> Combining this with part (i), what does Rolle’s Theorem guarantee about <span class="process-math">\(f'(x)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="cont-prob-unique-root-rolles-key-9-2-2">Solution: Rolle’s Theorem guarantees that there is at least one number <span class="process-math">\(c\)</span> in <span class="process-math">\((a, b)\)</span> such that <span class="process-math">\(f'(c) = 0\)</span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-9-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-9-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
+</li>
+<li id="cont-prob-unique-root-rolles-key-9-3">
+<div class="para" id="cont-prob-unique-root-rolles-key-9-3-1">
+<em class="emphasis">Finding the contradiction:</em> Compute <span class="process-math">\(f'(x)\text{.}\)</span> Based on your formula for <span class="process-math">\(f'(x)\text{,}\)</span> is the guarantee from part (ii) actually possible? Explain why or why not.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-9-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="cont-prob-unique-root-rolles-key-9-3-2">Solution: <span class="process-math">\(f'(x) = \mathbf{3x^2 + 1}\text{.}\)</span> Since <span class="process-math">\(x^2 \geq 0\)</span> for all real numbers <span class="process-math">\(x\text{,}\)</span> we have <span class="process-math">\(3x^2 + 1 \geq 1 \gt 0\)</span> everywhere. Therefore, <span class="process-math">\(f'(c) = 0\)</span> is impossible (a contradiction!).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-9-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item iii"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-9-3" title="Copy heading and permalink for Item iii" aria-label="Copy heading and permalink for Item iii">🔗</a></div>
+</li>
+<li id="cont-prob-unique-root-rolles-key-9-4">
+<div class="para" id="cont-prob-unique-root-rolles-key-9-4-1">
+<em class="emphasis">Conclusion:</em> Since part (iii) gave us a contradiction, our initial assumption in part (ii) must be false—meaning <span class="process-math">\(f(x) = 0\)</span> cannot have two solutions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-9-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="cont-prob-unique-root-rolles-key-9-4-2">Combining this with Step 1, which showed <span class="process-math">\(f(x) = 0\)</span> has at least one solution on <span class="process-math">\([0, 2]\text{,}\)</span> we conclude that the solution is unique (there is exactly one solution on <span class="process-math">\([0, 2]\)</span>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-9-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item iv"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key-9-4" title="Copy heading and permalink for Item iv" aria-label="Copy heading and permalink for Item iv">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#cont-prob-unique-root-rolles-key" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section></section><section class="onepage" id="day-22-notes-key-5">
+<section class="paragraphs" id="p-rolles-hypothesis-fails-key">
+<div class="para" id="p-rolles-hypothesis-fails-key-1">
+<dfn class="terminology">Quick Check: What Happens When a Hypothesis Fails?</dfn><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-rolles-hypothesis-fails-key-2">Rolle’s Theorem only <em class="emphasis">guarantees</em> a number <span class="process-math">\(c\)</span> in <span class="process-math">\((a, b)\)</span> where <span class="process-math">\(f'(c) = 0\)</span> when all three conditions hold. If even one condition fails, that guarantee disappears—<em class="emphasis">meaning there might be no such <span class="process-math">\(c\text{,}\)</span> or one might still exist anyway</em>!<div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:2%;margin-right:2%;grid-template-columns:41.6666666666667% 41.6666666666667%;column-gap:16%;">
+<div class="sbspanel sbspanel--top top" style="">
+<div class="image-box"><img src="generated/latex-image/p-rolles-hypothesis-fails-key-3-1-1.svg" role="img" class="contained" alt="V-shaped absolute value graph from (-1, 1) to (0, 0) to (1, 1) with a sharp corner at x = 0."></div>
+<ul class="disc" id="p-rolles-hypothesis-fails-key-3-1-2">
+<li id="p-rolles-hypothesis-fails-key-3-1-2-1">
+<div class="para" id="p-rolles-hypothesis-fails-key-3-1-2-1-1">Condition 2 fails: Not differentiable on <span class="process-math">\((-1, 1)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-3-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="0.04in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-3-1-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="p-rolles-hypothesis-fails-key-3-1-2-2">
+<div class="para" id="p-rolles-hypothesis-fails-key-3-1-2-2-1">Does <span class="process-math">\(f'(c) = 0\)</span> hold anywhere in <span class="process-math">\((-1, 1)\text{?}\)</span> No<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-3-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-3-1-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<div class="image-box"><img src="generated/latex-image/p-rolles-hypothesis-fails-key-3-2-1.svg" role="img" class="contained" alt="Piecewise parabolic curve from (-1, 1) to (1, 1) with corners at x = -0.5 and x = 0.5 and a smooth local maximum with horizontal tangent at x = 0."></div>
+<ul class="disc" id="p-rolles-hypothesis-fails-key-3-2-2">
+<li id="p-rolles-hypothesis-fails-key-3-2-2-1">
+<div class="para" id="p-rolles-hypothesis-fails-key-3-2-2-1-1">Condition 2 fails: Not differentiable on <span class="process-math">\((-1, 1)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-3-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="0.04in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-3-2-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="p-rolles-hypothesis-fails-key-3-2-2-2">
+<div class="para" id="p-rolles-hypothesis-fails-key-3-2-2-2-1">Does <span class="process-math">\(f'(c) = 0\)</span> hold anywhere in <span class="process-math">\((-1, 1)\text{?}\)</span> Yes (at <span class="process-math">\(c = 0\)</span>)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-3-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-3-2-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="para" id="p-rolles-hypothesis-fails-key-4">
+<div class="workspace" data-space="0.12in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:2%;margin-right:2%;grid-template-columns:41.6666666666667% 41.6666666666667%;column-gap:16%;">
+<div class="sbspanel sbspanel--top top" style="">
+<div class="image-box"><img src="generated/latex-image/p-rolles-hypothesis-fails-key-5-1-1.svg" role="img" class="contained" alt="Straight increasing line segment from (-1, 0.3) to an open circle at (1, 1.3) with a filled endpoint dot at (1, 0.3), showing a jump discontinuity at x = 1."></div>
+<ul class="disc" id="p-rolles-hypothesis-fails-key-5-1-2">
+<li id="p-rolles-hypothesis-fails-key-5-1-2-1">
+<div class="para" id="p-rolles-hypothesis-fails-key-5-1-2-1-1">Condition 1 fails: Not continuous on <span class="process-math">\([-1, 1]\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-5-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="0.04in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-5-1-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="p-rolles-hypothesis-fails-key-5-1-2-2">
+<div class="para" id="p-rolles-hypothesis-fails-key-5-1-2-2-1">Does <span class="process-math">\(f'(c) = 0\)</span> hold anywhere in <span class="process-math">\((-1, 1)\text{?}\)</span> No<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-5-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-5-1-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+</div>
+<div class="sbspanel sbspanel--top top" style="">
+<div class="image-box"><img src="generated/latex-image/p-rolles-hypothesis-fails-key-5-2-1.svg" role="img" class="contained" alt="Parabolic curve from (-1, 1) dipping smoothly to a horizontal tangent at (0, 0.3) and rising to an open circle at (1, 1.6) with a filled endpoint dot at (1, 1)."></div>
+<ul class="disc" id="p-rolles-hypothesis-fails-key-5-2-2">
+<li id="p-rolles-hypothesis-fails-key-5-2-2-1">
+<div class="para" id="p-rolles-hypothesis-fails-key-5-2-2-1-1">Condition 1 fails: Not continuous on <span class="process-math">\([-1, 1]\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-5-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="0.04in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-5-2-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="p-rolles-hypothesis-fails-key-5-2-2-2">
+<div class="para" id="p-rolles-hypothesis-fails-key-5-2-2-2-1">Does <span class="process-math">\(f'(c) = 0\)</span> hold anywhere in <span class="process-math">\((-1, 1)\text{?}\)</span> Yes (at <span class="process-math">\(c = 0\)</span>)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-5-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key-5-2-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#p-rolles-hypothesis-fails-key" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section></section><section class="onepage" id="day-22-notes-key-6">
+<section class="paragraphs" id="thm-mean-value-theorem-key">
+<div class="para" id="thm-mean-value-theorem-key-1">
+<dfn class="terminology">From Rolle’s Theorem to the Mean Value Theorem</dfn><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-mean-value-theorem-key-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="thm-mean-value-theorem-key-2">Notice that in Rolle’s theorem, the conditions that <span class="process-math">\(f\)</span> is continuous and differentiable are important in forcing the function to behave the way we want it to.<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-mean-value-theorem-key-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:53.0612244897959% 44.8979591836735%;column-gap:2%;">
+<div class="sbspanel sbspanel--middle middle" style="">
+<ul class="disc" id="thm-mean-value-theorem-key-3-1">
+<li id="thm-mean-value-theorem-key-3-1-1">
+<div class="para" id="thm-mean-value-theorem-key-3-1-1-1">But the only reason we needed <span class="process-math">\(f(a) = f(b)\)</span> was to get a horizontal secant line for our tangent lines to be parallel to.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-mean-value-theorem-key-3-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#thm-mean-value-theorem-key-3-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+</div>
+<div class="sbspanel sbspanel--middle middle" style=""><div class="image-box"><img src="generated/latex-image/thm-mean-value-theorem-key-3-2.svg" role="img" class="contained" alt="Sinusoidal wave curve passing through two points (a, f(a)) and (b, f(b)) at equal heights."></div></div>
+</div>
+</div>
+<ul class="disc" id="thm-mean-value-theorem-key-4">
+<li id="thm-mean-value-theorem-key-4-1">
+<div class="para" id="thm-mean-value-theorem-key-4-1-1">In fact, we can draw a straight line connecting <em class="emphasis">any</em> two points, and the line does <em class="emphasis">not</em> need to be horizontal; that is, its slope does <em class="emphasis">not</em> need to be zero.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-mean-value-theorem-key-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="thm-mean-value-theorem-key-4-1-2">If we drop the third condition, <span class="process-math">\(f(a) = f(b)\text{,}\)</span> we obtain the <em class="emphasis">Mean Value Theorem</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-mean-value-theorem-key-4-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="0.1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#thm-mean-value-theorem-key-4-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:53.0612244897959% 44.8979591836735%;column-gap:2%;">
+<div class="sbspanel sbspanel--middle middle" style="">
+<div class="para" id="thm-mean-value-theorem-key-5-1-1">
+<dfn class="terminology">Mean Value Theorem (MVT):</dfn> Suppose <span class="process-math">\(f(x)\)</span> is<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-mean-value-theorem-key-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="thm-mean-value-theorem-key-5-1-2">
+<dfn class="terminology">Condition 1:</dfn> a continuous function on <span class="process-math">\([a, b]\)</span><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-mean-value-theorem-key-5-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="thm-mean-value-theorem-key-5-1-3">
+<dfn class="terminology">Condition 2:</dfn> and is differentiable over <span class="process-math">\((a, b)\text{.}\)</span><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-mean-value-theorem-key-5-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="thm-mean-value-theorem-key-5-1-4">
+<div class="para">Then there is at least one value <span class="process-math">\(c\)</span> in <span class="process-math">\((a, b)\)</span> at which</div>
+<div class="displaymath process-math" id="thm-mean-value-theorem-key-5-1-4-4">
+\begin{equation*}
+f'(c) = \mathbf{\frac{f(b) - f(a)}{b - a}}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-mean-value-theorem-key-5-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--middle middle" style=""><div class="image-box"><img src="generated/latex-image/thm-mean-value-theorem-key-5-2.svg" role="img" class="contained" alt="Smooth curve passing through two points (a, f(a)) and (b, f(b)) at different heights, illustrating the Mean Value Theorem."></div></div>
+</div>
+</div>
+<div class="para" id="thm-mean-value-theorem-key-6">Geometrically, under these two conditions, there must be at least one number <span class="process-math">\(c\)</span> inside the interval where the slope of the tangent line at <span class="process-math">\(c\)</span> is equal to the slope of the secant line passing through the endpoints.<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-mean-value-theorem-key-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#thm-mean-value-theorem-key" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section></section><section class="onepage" id="day-22-notes-key-7">
+<section class="paragraphs" id="prob-trucker-speeding-mvt-key">
+<div class="para" id="prob-trucker-speeding-mvt-key-1">
+<dfn class="terminology">Application: How Can We Use the MVT in Real Life?</dfn><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-trucker-speeding-mvt-key-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-trucker-speeding-mvt-key-2">The following is a simple application of the MVT, but it’s powerful—it is the exact math behind automated toll-road and highway speeding tickets!<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-trucker-speeding-mvt-key-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="sidebyside">
+<div class="sbsrow" style="margin-left:1%;margin-right:1%;grid-template-columns:51.0204081632653% 44.8979591836735%;column-gap:4%;">
+<div class="sbspanel sbspanel--top top" style="">
+<div class="para" id="prob-trucker-speeding-mvt-key-3-1">
+<dfn class="terminology">Problem 2:</dfn> A trucker drives west a distance of <span class="process-math">\(244\)</span> miles, stopping only once to get gas. She begins the trip parked at a truck stop and ends the trip parked at another truck stop. The trip takes her <span class="process-math">\(4\)</span> hours. Let <span class="process-math">\(s(t)\)</span> be the truck’s position (in miles west of the starting truck stop) after <span class="process-math">\(t\)</span> hours, as shown in the graph.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-trucker-speeding-mvt-key-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="generated/latex-image/prob-trucker-speeding-mvt-key-3-2.svg" role="img" class="contained" alt="Position-versus-time graph s(t) starting at (0, 0), flattening horizontally during a mid-trip gas stop, and ending at (4, 244)."></div></div>
+</div>
+</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="prob-trucker-speeding-mvt-key-4">
+<li id="prob-trucker-speeding-mvt-key-4-1">
+<div class="para" id="prob-trucker-speeding-mvt-key-4-1-1">Compute the trucker’s <em class="emphasis">average velocity</em> over the <span class="process-math">\(4\)</span>-hour trip (include units):<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-trucker-speeding-mvt-key-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-trucker-speeding-mvt-key-4-1-2">Solution: <span class="process-math">\(\displaystyle \text{Average velocity} = \frac{s(4) - s(0)}{4 - 0} = \frac{244 - 0}{4} = \mathbf{61\text{ mph}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-trucker-speeding-mvt-key-4-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#prob-trucker-speeding-mvt-key-4-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="prob-trucker-speeding-mvt-key-4-2">
+<div class="para" id="prob-trucker-speeding-mvt-key-4-2-1">Explain why the Mean Value Theorem applies to <span class="process-math">\(s(t)\)</span> on <span class="process-math">\([0, 4]\text{,}\)</span> and state what it guarantees in the context of this problem:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-trucker-speeding-mvt-key-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-trucker-speeding-mvt-key-4-2-2">Solution: A truck’s position function <span class="process-math">\(s(t)\)</span> is continuous on <span class="process-math">\([0, 4]\)</span> (it cannot teleport) and differentiable on <span class="process-math">\((0, 4)\)</span> (it has a well-defined instantaneous velocity at every moment). By the MVT, there must be at least one time <span class="process-math">\(c \in (0, 4)\)</span> at which the trucker’s instantaneous velocity <span class="process-math">\(s'(c) = v(c)\)</span> is exactly <span class="process-math">\(61\text{ mph}\)</span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-trucker-speeding-mvt-key-4-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#prob-trucker-speeding-mvt-key-4-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+<li id="prob-trucker-speeding-mvt-key-4-3">
+<div class="para" id="prob-trucker-speeding-mvt-key-4-3-1">Did she ever exceed the <span class="process-math">\(60\text{ mph}\)</span> speed limit? Explain your reasoning clearly.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-trucker-speeding-mvt-key-4-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-trucker-speeding-mvt-key-4-3-2">Solution: Yes. Because the MVT guarantees her instantaneous velocity was <span class="process-math">\(61\text{ mph}\)</span> at least once during the trip, she definitely exceeded the <span class="process-math">\(60\text{ mph}\)</span> speed limit.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-trucker-speeding-mvt-key-4-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item c"><a tabindex="-1" href="#prob-trucker-speeding-mvt-key-4-3" title="Copy heading and permalink for Item c" aria-label="Copy heading and permalink for Item c">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#prob-trucker-speeding-mvt-key" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section></section><section class="onepage" id="day-22-notes-key-8">
+<section class="paragraphs" id="prob-algebraic-mvt-key">
+<div class="para" id="prob-algebraic-mvt-key-1">Let’s finish with a few algebraic problems and some mathematical consequences of our theorem.<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-algebraic-mvt-key-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-algebraic-mvt-key-2">
+<dfn class="terminology">Problem 3:</dfn> Determine whether each of the following functions meets the conditions of the Mean Value Theorem (MVT) on the given interval. If it does, find the value(s) <span class="process-math">\(c\)</span> guaranteed by the theorem.<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-algebraic-mvt-key-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="prob-algebraic-mvt-key-3">
+<li id="prob-algebraic-mvt-key-3-1">
+<div class="para" id="prob-algebraic-mvt-key-3-1-1">
+<span class="process-math">\(\displaystyle f(x) = \frac{x}{x+1}\)</span> on <span class="process-math">\([0, 3]\text{.}\)</span><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ol class="lower-roman" style="list-style: ptx-marker-4;" id="prob-algebraic-mvt-key-3-1-2">
+<li id="prob-algebraic-mvt-key-3-1-2-1">
+<div class="para" id="prob-algebraic-mvt-key-3-1-2-1-1">Is <span class="process-math">\(f(x)\)</span> continuous on <span class="process-math">\([0, 3]\text{?}\)</span> Why or why not? <em class="emphasis">Hint: What is the domain of <span class="process-math">\(\displaystyle \frac{x}{x+1}\text{?}\)</span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-algebraic-mvt-key-3-1-2-1-2">Solution: Yes. <span class="process-math">\(f\)</span> is a rational function whose domain is all real numbers except <span class="process-math">\(x = -1\text{.}\)</span> Since <span class="process-math">\(-1 \notin [0, 3]\text{,}\)</span> <span class="process-math">\(f\)</span> is continuous on <span class="process-math">\([0, 3]\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-1-2-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a.i"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-1-2-1" title="Copy heading and permalink for Item a.i" aria-label="Copy heading and permalink for Item a.i">🔗</a></div>
+</li>
+<li id="prob-algebraic-mvt-key-3-1-2-2">
+<div class="para" id="prob-algebraic-mvt-key-3-1-2-2-1">Is <span class="process-math">\(f(x)\)</span> differentiable on <span class="process-math">\((0, 3)\text{?}\)</span> Why or why not? <em class="emphasis">Hint: Is <span class="process-math">\(f'(x)\)</span> defined on <span class="process-math">\((0, 3)\text{?}\)</span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-algebraic-mvt-key-3-1-2-2-2">Solution: Yes. Using the Quotient Rule, <span class="process-math">\(f'(x) = \dfrac{(x+1)(1) - x(1)}{(x+1)^2} = \dfrac{1}{(x+1)^2}\text{,}\)</span> which is defined everywhere except <span class="process-math">\(x = -1\text{.}\)</span> Since <span class="process-math">\(-1 \notin (0, 3)\text{,}\)</span> <span class="process-math">\(f\)</span> is differentiable on <span class="process-math">\((0, 3)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-1-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a.ii"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-1-2-2" title="Copy heading and permalink for Item a.ii" aria-label="Copy heading and permalink for Item a.ii">🔗</a></div>
+</li>
+<li id="prob-algebraic-mvt-key-3-1-2-3">
+<div class="para" id="prob-algebraic-mvt-key-3-1-2-3-1">If YES for both parts i) and ii), fill in the following blanks: By the MVT, there is at least one value <span class="process-math">\(c\)</span> in <span class="process-math">\((0, 3)\)</span> at which <span class="process-math">\(f'(c) =\)</span> <span class="process-math">\(\dfrac{1}{4}\)</span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-1-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="prob-algebraic-mvt-key-3-1-2-3-2">
+<em class="emphasis">(Check: <span class="process-math">\(\dfrac{f(3) - f(0)}{3 - 0} = \dfrac{3/4 - 0}{3} = \dfrac{1}{4}\text{.}\)</span>)</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-1-2-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a.iii"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-1-2-3" title="Copy heading and permalink for Item a.iii" aria-label="Copy heading and permalink for Item a.iii">🔗</a></div>
+</li>
+<li id="prob-algebraic-mvt-key-3-1-2-4">
+<div class="para" id="prob-algebraic-mvt-key-3-1-2-4-1">Find all such values of <span class="process-math">\(c\)</span> in <span class="process-math">\((0, 3)\text{:}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-1-2-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="prob-algebraic-mvt-key-3-1-2-4-2">
+<div class="para">Solution: Solve <span class="process-math">\(f'(c) = \dfrac{1}{4}\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="prob-algebraic-mvt-key-3-1-2-4-2-3">
+\begin{equation*}
+\frac{1}{(c+1)^2} = \frac{1}{4} \implies (c+1)^2 = 4 \implies c + 1 = \pm 2 \implies c = 1 \text{ or } c = -3.
+\end{equation*}
+</div>
+<div class="para">Only <span class="process-math">\(\mathbf{c = 1}\)</span> lies in the open interval <span class="process-math">\((0, 3)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-1-2-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a.iv"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-1-2-4" title="Copy heading and permalink for Item a.iv" aria-label="Copy heading and permalink for Item a.iv">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="prob-algebraic-mvt-key-3-2">
+<div class="para" id="prob-algebraic-mvt-key-3-2-1">
+<em class="emphasis">(Exercise)</em> <span class="process-math">\(\displaystyle g(x) = \sqrt[3]{x-1}\)</span> on <span class="process-math">\([0, 9]\text{.}\)</span> <em class="emphasis">Hint: Check BOTH conditions of the MVT! Is <span class="process-math">\(g(x)\)</span> differentiable on <span class="process-math">\((0, 9)\text{?}\)</span></em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="prob-algebraic-mvt-key-3-2-2">
+<div class="para">Solution: <span class="process-math">\(g(x)\)</span> is continuous on <span class="process-math">\([0, 9]\text{,}\)</span> however its derivative is</div>
+<div class="displaymath process-math" id="prob-algebraic-mvt-key-3-2-2-5">
+\begin{equation*}
+g'(x) = \frac{1}{3(x-1)^{2/3}},
+\end{equation*}
+</div>
+<div class="para">which is undefined at <span class="process-math">\(x = 1\)</span>. Since <span class="process-math">\(1 \in (0, 9)\text{,}\)</span> <span class="process-math">\(g\)</span> is not differentiable on <span class="process-math">\((0, 9)\text{,}\)</span> so the MVT does not apply!</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#prob-algebraic-mvt-key-3-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#prob-algebraic-mvt-key" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section></section><section class="onepage" id="day-22-notes-key-9">
+<section class="paragraphs" id="p-mvt-corollaries-key">
+<div class="para" id="p-mvt-corollaries-key-1">
+<dfn class="terminology">Mathematical Consequences of the Mean Value Theorem</dfn><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-mvt-corollaries-key-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-mvt-corollaries-key-2">Here are a couple of other nice mathematical consequences of the MVT. (Proofs are for your information, not for testing.)<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-mvt-corollaries-key-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-mvt-corollaries-key-3">
+<dfn class="terminology">Corollary 1:</dfn> If <span class="process-math">\(f'(x) = 0\)</span> at every point <span class="process-math">\(x\)</span> in <span class="process-math">\((a, b)\text{,}\)</span> then <span class="process-math">\(f(x) = \mathbf{C}\)</span> for all <span class="process-math">\(x\)</span> in <span class="process-math">\((a, b)\text{,}\)</span> where <span class="process-math">\(C\)</span> is a constant.<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-mvt-corollaries-key-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="p-mvt-corollaries-key-4">
+<div class="para">
+<em class="emphasis">Quick Proof:</em> Pick any two points <span class="process-math">\(x_1 \lt x_2\)</span> in <span class="process-math">\((a, b)\text{.}\)</span> By the MVT, there is some <span class="process-math">\(c\)</span> in <span class="process-math">\((x_1, x_2)\)</span> such that</div>
+<div class="displaymath process-math" id="p-mvt-corollaries-key-4-6">
+\begin{equation*}
+\frac{f(x_2)-f(x_1)}{x_2-x_1} = f'(c) = \mathbf{0} \implies f(x_2) - f(x_1) = \mathbf{0} \implies f(x_1) \, \mathbf{=} \, f(x_2).
+\end{equation*}
+</div>
+<div class="para">Thus <span class="process-math">\(f\)</span> takes the same value everywhere on <span class="process-math">\((a, b)\text{,}\)</span> so <span class="process-math">\(f\)</span> is a constant function!</div>
+<div class="workspace" data-space="0.12in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-mvt-corollaries-key-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-mvt-corollaries-key-5">
+<dfn class="terminology">Corollary 2:</dfn> If <span class="process-math">\(f'(x) = g'(x)\)</span> at every point <span class="process-math">\(x\)</span> in <span class="process-math">\((a, b)\text{,}\)</span> then <span class="process-math">\(f(x) = g(x) + \mathbf{C}\)</span> for all <span class="process-math">\(x\)</span> in <span class="process-math">\((a, b)\text{,}\)</span> where <span class="process-math">\(C\)</span> is a constant.<div class="workspace" data-space="0.08in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-mvt-corollaries-key-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-mvt-corollaries-key-6">
+<em class="emphasis">Quick Proof:</em> Let <span class="process-math">\(h(x) = f(x) - g(x)\text{.}\)</span> Then <span class="process-math">\(h'(x) = f'(x) - g'(x) =\)</span> <span class="process-math">\(0\)</span>. By Corollary 1, <span class="process-math">\(h(x) =\)</span> <span class="process-math">\(C\)</span>, so <span class="process-math">\(f(x) = g(x) +\)</span> <span class="process-math">\(C\)</span>.<div class="workspace" data-space="0.12in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-mvt-corollaries-key-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-mvt-corollaries-key-7">
+<dfn class="terminology">Notes:</dfn><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-mvt-corollaries-key-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ul class="disc" id="p-mvt-corollaries-key-8">
+<li id="p-mvt-corollaries-key-8-1">
+<div class="para" id="p-mvt-corollaries-key-8-1-1">Corollary 2 tells us that if two functions have the same derivative, they differ by a constant.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-mvt-corollaries-key-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-mvt-corollaries-key-8-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="p-mvt-corollaries-key-8-2">
+<div class="para" id="p-mvt-corollaries-key-8-2-1">In other words, given a derivative function <span class="process-math">\(f'(x)\text{,}\)</span> we can find <dfn class="terminology">all</dfn> functions whose derivative is <span class="process-math">\(f'(x)\)</span> (by finding just one and adding <span class="process-math">\(+C\)</span>). This leads directly to <em class="emphasis">antiderivatives</em> (which will be the final topic of this course and studied in more depth in MATH 1552).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-mvt-corollaries-key-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#p-mvt-corollaries-key-8-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#p-mvt-corollaries-key" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section></section><section class="onepage" id="day-22-notes-key-10">
+<section class="paragraphs" id="p-corollary-2-applications-key">
+<div class="para" id="p-corollary-2-applications-key-1">
+<dfn class="terminology">Applications of Corollary 2</dfn><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-corollary-2-applications-key-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ol class="lower-alpha" style="list-style: ptx-marker-1;" id="p-corollary-2-applications-key-2">
+<li id="p-corollary-2-applications-key-2-1">
+<div class="para" id="p-corollary-2-applications-key-2-1-1">
+<em class="emphasis">Antiderivatives — Finding Velocity and Position from Acceleration:</em><div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-corollary-2-applications-key-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-corollary-2-applications-key-2-1-2">
+<em class="emphasis">Example:</em> Suppose a ball is thrown upward with acceleration <span class="process-math">\(a(t) = -32\text{ ft/s}^2\text{,}\)</span> initial velocity <span class="process-math">\(v(0) = 48\text{ ft/s}\text{,}\)</span> and initial height <span class="process-math">\(s(0) = 6\text{ ft}\text{.}\)</span> Find <span class="process-math">\(v(t)\)</span> using the steps below, then find <span class="process-math">\(s(t)\)</span> as an exercise.<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-corollary-2-applications-key-2-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-corollary-2-applications-key-2-1-3">
+<dfn class="terminology">Step 1:</dfn> Recall that <span class="process-math">\(a(t) = v'(t)\text{.}\)</span> Find a function in terms of <span class="process-math">\(t\)</span> whose derivative is <span class="process-math">\(-32\text{:}\)</span> <span class="process-math">\(-32t\)</span>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-corollary-2-applications-key-2-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-corollary-2-applications-key-2-1-4">
+<dfn class="terminology">Step 2:</dfn> By Corollary 2, <span class="process-math">\(v(t) =\)</span> <span class="process-math">\(-32t\)</span> <span class="process-math">\(+ C\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-corollary-2-applications-key-2-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-corollary-2-applications-key-2-1-5">
+<dfn class="terminology">Step 3:</dfn> Now use the initial velocity <span class="process-math">\(v(0) = 48\)</span> to find <span class="process-math">\(C\)</span> and conclude <span class="process-math">\(v(t)\text{:}\)</span> <span class="process-math">\(v(0) = -32(0) + C = 48 \implies C = 48\text{.}\)</span> Thus <span class="process-math">\(\mathbf{v(t) = -32t + 48\text{ ft/s}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-corollary-2-applications-key-2-1-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="p-corollary-2-applications-key-2-1-6">
+<em class="emphasis">(Exercise)</em> Find <span class="process-math">\(s(t)\text{:}\)</span> Solution: Since <span class="process-math">\(s'(t) = v(t) = -32t + 48\text{,}\)</span> one function with this derivative is <span class="process-math">\(-16t^2 + 48t\text{.}\)</span> By Corollary 2, <span class="process-math">\(s(t) = -16t^2 + 48t + D\text{.}\)</span> Using <span class="process-math">\(s(0) = 6\text{,}\)</span> we get <span class="process-math">\(D = 6\text{,}\)</span> so <span class="process-math">\(\mathbf{s(t) = -16t^2 + 48t + 6\text{ ft}}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-corollary-2-applications-key-2-1-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item a"><a tabindex="-1" href="#p-corollary-2-applications-key-2-1" title="Copy heading and permalink for Item a" aria-label="Copy heading and permalink for Item a">🔗</a></div>
+</li>
+<li id="p-corollary-2-applications-key-2-2">
+<div class="para" id="p-corollary-2-applications-key-2-2-1">
+<em class="emphasis">Deriving the Properties of Logarithms</em> (for <span class="process-math">\(b \gt 0\text{,}\)</span> <span class="process-math">\(x \gt 0\text{,}\)</span> and any real number <span class="process-math">\(r\)</span>):<div class="workspace" data-space="0.06in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-corollary-2-applications-key-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<ol class="lower-roman" style="list-style: ptx-marker-4;" id="p-corollary-2-applications-key-2-2-2">
+<li id="p-corollary-2-applications-key-2-2-2-1">
+<div class="para logical" id="p-corollary-2-applications-key-2-2-2-1-1">
+<div class="para">
+<span class="process-math">\(\displaystyle \ln(bx) = \ln(b) + \ln(x)\)</span> Proof: Let <span class="process-math">\(f(x) = \ln(bx)\)</span> and <span class="process-math">\(g(x) = \ln(x)\text{.}\)</span> Differentiate both:</div>
+<div class="displaymath process-math" id="p-corollary-2-applications-key-2-2-2-1-1-6">
+\begin{equation*}
+f'(x) = \frac{1}{bx} \cdot b = \frac{1}{x} = g'(x).
+\end{equation*}
+</div>
+<div class="para">By Corollary 2, <span class="process-math">\(\ln(bx) = \ln(x) + C\text{.}\)</span> Plugging in <span class="process-math">\(x = 1\)</span> gives <span class="process-math">\(\ln(b) = \ln(1) + C = 0 + C \implies C = \ln(b)\text{.}\)</span> Thus <span class="process-math">\(\mathbf{\ln(bx) = \ln(b) + \ln(x)}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-corollary-2-applications-key-2-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b.i"><a tabindex="-1" href="#p-corollary-2-applications-key-2-2-2-1" title="Copy heading and permalink for Item b.i" aria-label="Copy heading and permalink for Item b.i">🔗</a></div>
+</li>
+<li id="p-corollary-2-applications-key-2-2-2-2">
+<div class="para logical" id="p-corollary-2-applications-key-2-2-2-2-1">
+<div class="para">
+<em class="emphasis">(Exercise)</em> <span class="process-math">\(\displaystyle \ln\left(\frac{b}{x}\right) = \ln(b) - \ln(x)\)</span> Proof: Let <span class="process-math">\(f(x) = \ln(b/x)\)</span> and <span class="process-math">\(g(x) = -\ln(x)\text{.}\)</span> Differentiate both:</div>
+<div class="displaymath process-math" id="p-corollary-2-applications-key-2-2-2-2-1-7">
+\begin{equation*}
+f'(x) = \frac{1}{b/x}\cdot\left(-\frac{b}{x^2}\right) = -\frac{1}{x} = g'(x).
+\end{equation*}
+</div>
+<div class="para">By Corollary 2, <span class="process-math">\(\ln(b/x) = -\ln(x) + C\text{.}\)</span> Plugging in <span class="process-math">\(x = 1\)</span> gives <span class="process-math">\(\ln(b) = 0 + C \implies C = \ln(b)\text{.}\)</span> Thus <span class="process-math">\(\mathbf{\ln(b/x) = \ln(b) - \ln(x)}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-corollary-2-applications-key-2-2-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b.ii"><a tabindex="-1" href="#p-corollary-2-applications-key-2-2-2-2" title="Copy heading and permalink for Item b.ii" aria-label="Copy heading and permalink for Item b.ii">🔗</a></div>
+</li>
+<li id="p-corollary-2-applications-key-2-2-2-3">
+<div class="para logical" id="p-corollary-2-applications-key-2-2-2-3-1">
+<div class="para">
+<em class="emphasis">(Exercise)</em> <span class="process-math">\(\displaystyle \ln(x^r) = r\,\ln(x)\)</span> Proof: Let <span class="process-math">\(f(x) = \ln(x^r)\)</span> and <span class="process-math">\(g(x) = r\ln(x)\text{.}\)</span> Differentiate both:</div>
+<div class="displaymath process-math" id="p-corollary-2-applications-key-2-2-2-3-1-7">
+\begin{equation*}
+f'(x) = \frac{1}{x^r}\cdot rx^{r-1} = \frac{r}{x} = g'(x).
+\end{equation*}
+</div>
+<div class="para">By Corollary 2, <span class="process-math">\(\ln(x^r) = r\ln(x) + C\text{.}\)</span> Plugging in <span class="process-math">\(x = 1\)</span> gives <span class="process-math">\(\ln(1) = r\ln(1) + C \implies 0 = 0 + C \implies C = 0\text{.}\)</span> Thus <span class="process-math">\(\mathbf{\ln(x^r) = r\ln(x)}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#p-corollary-2-applications-key-2-2-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item b.iii"><a tabindex="-1" href="#p-corollary-2-applications-key-2-2-2-3" title="Copy heading and permalink for Item b.iii" aria-label="Copy heading and permalink for Item b.iii">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Item b"><a tabindex="-1" href="#p-corollary-2-applications-key-2-2" title="Copy heading and permalink for Item b" aria-label="Copy heading and permalink for Item b">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs"><a tabindex="-1" href="#p-corollary-2-applications-key" title="Copy heading and permalink for Paragraphs" aria-label="Copy heading and permalink for Paragraphs">🔗</a></div>
+</section></section><div class="autopermalink" aria-hidden="true" data-description="Handout: Days 22 &amp; 23a: Section 4.2: Rolle’s Theorem and Mean Value Theorem (Completed Notes)"><a tabindex="-1" href="#day-22-notes-key" title="Copy heading and permalink for Handout: Days 22 &amp; 23a: Section 4.2: Rolle’s Theorem and Mean Value Theorem (Completed Notes)" aria-label="Copy heading and permalink for Handout: Days 22 &amp; 23a: Section 4.2: Rolle’s Theorem and Mean Value Theorem (Completed Notes)">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="day-21-notes-key.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="day-23-notes-key.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHYAAABgCAMAAAD/9nalAAABgFBMVEXqZAYScdXkjhrZKQDpVQvsjRF6aXFYYJFnkJevKwCcRzQxbbGHT1nKLwDeQQo/P38AJP94jYKZmWbhKgD/sBHMmWYAAAABfvYBhP0AfvzSPQr1og/yhwvrRgoAAP/+fgD0lg3/AAAAffUAqv8A///0eAoAfvb1pA4AVf8AfvYAffYAfvb0Rgr8qQPaQAoAffb1Zwq+PgD3WAr//wDGNgXzRgnyhAoAgPrJOQoAh/v2pAwAhfn+VQDyhgkAgfz1pQ4AhfwAg/z1pQ0Ah/oAf7+6NgrSKwDrRgnMOQfLOguqVQDxJAD5VwnyeAn0mg35PQHoRgr0oQ71Zwnyegn0mg0AlP/IOAjzmAwAaP/oJgDpRAvxHQDmRQoAVap/AAC2OBG/fwDHOQr1WAn3VgnyeAn0lgzdQAryiQrEOAnyaQkAkP8BkP/xRwf1eQnylgzaJwDUQg75Zwj1aAn0dwnxmRDxoA4Af38Alf/1WQnyiArxmw7/ugN/fwDTQA/anQD0Ugr9ymCvAAAAgHRSTlMhDVAaUyMOGB0HGhgZhrAEB0oFYP8FAPz9B/z8/vwBA/0BLgMB/NCNA09vr3MF/I39Bf0Bj4p10a0TcC0EirBRbo8uTwSPb08S0AMvjY0QB9GrkHWvLm7MB02sLC8DAnEEUm2rVJHTri9zSP8O0E9YcK/RrXPWAgXMzS4GAokHWscQg/MAAArDSURBVHjavZqJW9rKGodj957l7nfIFEkMRExYpAiCyiIULaJVsa51qbVu97THLlq7ntP+6+ebSQIzkwSw2js+T60KefP75lsnSKjHpWP4B4fD4XH4HsHockvq8XWEE67KgUAgWq6EETJ2/h9YjHAlL7dWCsBKRP/R2AgKAyzgLPh/uUB+vfNDsRgVGKgNzlfobr//YVgd4zxPtclVsDUyDOXHYCMo7qaykqf0H4CNIFN2A8mi38smkC/qXt2xCsZRWWAKkmMAVq4YO4ViPCafMsMYj9OvcNiMpcguY4SvFIsxZtXJcmxcfMmHWvllvg/jq8RGUIql5sF5sYF1RdFhvcc4giPwKlMuo4hydViDJApGaxh9cF1diZBXVS9i5u5YNnhkE214vuwDcGPgBleE5YNHjvsq2gDHi8FNXglW0dn8JMsFxfANM5SXwwq+EizmgkeOIr2jE8R7ltsNy7lxpZPXkBRqosjVYDmHCnfCGkpBjm5g5fJYBbF5ES7aMQUaF5DbEauj8YDM+jF7TS1tLa2NBbm4N7lSZxtz2FiXhLBD5eLLYxUmauUAu7UamtnbW1u7kahLSGN3F2P9sliuvsMVGfupaCx0L0TWKEoz+ftlrKfd7YTFOmfjFCP2KZq5B2t4OBRq/t6Si3WoVuO9lCKp96hlbZxGaxRL5NZRsS039jKFLofFfPGJspumFRu2WGLlFlYx9DjcnnEJrCLkCtaPZ9H/7rWwobaV6a3me/Aqqdd8HMBK+2JFlHVMHAqNfNMWmZxhQnxvKN+L5U1MxEbY6CFiQ3+rU+w++DV7t+DNH74TK1JlVqztUKFtNEqwI8W2lck7q92ThuRL5QYBTiyEzxihHkmzdUK9/xwtsi0OcMERlAtjFReVy7Wa5VChN0idaQJ25GNGY99toArUSOM71Jr8qMVXlrTtUNvgWqNAHbkvsbtLuGaXjk7yHAOqApWvPSjdoDZGT4tom2Ifs1amnVW4c+GQunXG1J+4hFdEe9TGCZKMix+Bev9U1dzRZ3aws+RRdsKCVuECs9ShhocXwbUW0SOCHTxoZyqrUht94Pz+aUPqPlZCDWAb4KdO0JL9LCKJYudR0iUXsrPRM5Z0gDw1rnNjhhO0dVrwtMWP9wE7qCLezLoC1ct/HpO6jpV5rHAHBdrThm1jAgIrU+yBprrK18tYz1hxhpbFgmJXAag7s1a5lyj2DKnuNAeNgdITVlFwgMeKd+wErVNlteLpIGDByqq72TX9xiKp4wztilgwbJqKPZqxN1NFjwE62J9zYRXTf2ZyqY3KgolFsXtUbKuDAitT7CeUcbWdsq9TSUJjzNvYPTxaVWA4JFlbS/T/cUKw/Te9rdwLdoePHqjtQiFxqsDRrNbuIZf7gTpQcmNjrj3yxk7xfiy7uk8raIdDCe33YnpxcVElSyJi+z9JmubWMO49v0idekXo2sQ33W3YxYddJ0DtH7gmZCo6QfkMRVKHxOjeWacKNNF2vf7t+fPnv8Fanh+k2JKYIMlw4pMxRJdiJzyua2OqACk+zRFS32mmGOy3sAMLgjNbm9sdq6CNqOxXAtqt2zC0qImQjaVcugZeCQmSZLyo9+ZK/vHj7rMdh9qEtyVGWmod7Irgy5hcznsUl4Q8yjqULpZLDTXsxJimhXaEE0us/IfLeGZ3rMHGj9sbnCpAxgCtiPbv8zYeCL5zyY3Lqe5YLmzd5nGqAC0+mirtszYGscF1l0+l5KiidDdyuxDIUfFUXEN37zHFR0XFU97GAwOfebm0imL0viu2nS3c1kk7QVt0glg6ZcWC3CEeS3zFO2FIftnC/XLVrgKt4lOkxYcRGzxf4HsbRY96b67kcwxFjIOF2mMNl5AYHUlJJPHY4AM+UxHzxb2O7oR00coWED6KV9CCjZnJQ0UHDBWwQzyW9oPYgyv5JCmwjWBjLW0FbYKdAEjVY8QGg194Z9ZpNZjqiGWTlCtqraAdJjbWuA0vDbTFBoOT2jPeypAf+9zTnyQ6noOtCZnRGeA3eWcFCnDb2CVerULkepwZ+WILaMezCiTax1B0ZYqZ4zY1GBQSJC0H7hNByeeIUVTrVAFIjE+FuMqo6wx2QkiQBop7HJFJPuVWTOGaHbSbrdaN2d6b6y1q8FxMkOSBDharil+WEqJcdRyqrqVdbplENweCDhZC1111XWEhVKCC7N2XO1WAPYNiuZ+DrTUkdpAk92HhKYJfmZejbFegITtoR1Haq0dR0asW9vyL5p4hxZlT8jm25o/K7VnAOq7wWl8Y7mexlSPH6sJDE1+1XE6zB/hQc8ZvTv6KJtpWFrGK66GJX3fBYa0BftjXxpadhxzugnscikMeMFxYO7uzngz9vC4ELVt8XAvS1ZKNnUTP/J8RZTKsWlVNZpASYSoQs7fabGOYuHFTlMGlK/WLxf3Pkmhl0BOFHimiZVSVUat+XqB/TLY/cMB5sjY7dq9xdNSs+ziUY+aFpeD5+bk7hCCGanL+zi0abLQToNjkxNDQxORnBf0jRR+3e/TmM+mZmbtdjk3BFMkvX79+dW+A+q9bUXkD3ZwE0CS5KYqdPbj2ivxmaOLBnVg8StE1LktpzL8duBkHzyKf0Z/vXKPaXh1I5O+Wka/lSvPLwCZ/mbj2z5qZimP1v0nm/RpZ3Z8BZDT4ciGTk/TCrw6W50u5m6REUexiIlG/cZDLlZaXc7l39K4eLFhpL6n2APP0bNW664UHxIzvcrnlUi53cKOeqNt7OzX19+16YnQ0kUjcACz8Nffu3RBlU9dQnyUzF2SqySSHJOvgW4JAvm3v9GE7gNamd3f34E4SwIahdZm+7vCQopMXlM0hD+mVln97TmXV93Z3s3uk6ZAQNmvh23NzTx5mpwH+JkEXYRPlBE3YUiu2e0NOEmSpBB4DRLre7O5OZ9eezF3vK9TCoDZFPqRSrlZWC7/MPfk3ha9Z8EePHs/Pw3sPD5d6kG0jkwS5QpHzjx+NWsTp6ezDJ3OLePVFtUziJCzRjtz6hEy+XK2t4p9AOIFn/3xDNsNmH66sUDZNexlxt1mVKyuUCEiw659Zizgzvlqr5m0OtKUSeSrg/GTDK7XVvpkWHN5N2I/nS8cEPdRy8mdqRkAurawclwiRIHkix4iPw6btkM/FxAMBEf6i8PN1gP+anR7LZi32/NnxsSXbkgu7Tb/ZyOMzS2Q2O0aIW0Cs2Bqd60ZTMfIhPslJRhjgkKBaydGCV0H57bmt1w/hSmNjm5ub+/tv354dr6+vLw3Zu02Q6+ufjs/e7u9vbsKrskTjT75EetgskSNkAzvPAnDBjJWjvHDib4XCLQofo3Bgn518IuwJijx5+9YijmUfzm39UnhRKXNEGYgFbD8lwobOlHmFfChHaSlPxaOi1am/bVF4o3HUbH48PTnp7z85/dhsHjWA+Hpr65ZIDATKKdMm6lOU6HXCqtufCKINbjjmAa/UCji9NUfZjWYzdNRoAHHu+u1CTSBG46maQ8TC4wrPx086hhtzhNdiqaiXv/Vd34IU8+vrres/g6uWAwLRDGOnPcf6RZ7f6syW+/jbi1UnAbSJ5YoZ7rOJEdzbob3HIzADT71v+5todZaYj8ccjTv+xJ6wHv5WMKvxqBP+TnAA0f6wmtGFeAFs29+Mlr9VUiTSAkw4okgvxAtjnedo2IF/CJsXJ9L1F+diDpU1L1tmAAAAAElFTkSuQmCC"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAABgFBMVEUZlkYjHiBJpFaJu4h1s3cmIySYwpZnrGstmUvW5dOqy6ZGRkZaqWIAAAAhHB2307McFxk4oFA4NzfJ3MVRV1GIiYl2eHbl7eKhxp3B2L1HmVTh6t2qq6oVoUtpaGlOZ1G0tbSSl5M7RTowiUtNdlN+t4BwlnEUmkaNqYwAfwEIp09riGwVl0gUmkcUmkctnErr8ec5dEc8V0FOh1fExcMAf383VTo5ZkZdsWVAPj9BPkBdg2FammFVqlUUmkciIB9/f38Afz8A/wA+P0A+SEFIpllJpVpPqWYDhSUOm0YVqj8A/38A//8pnEYomkc6oVA6oE9gXV9ps3V//3////8QCw0AXAAAagAAfBAAixcAghQLiy4NjC4AjUYVlD8RkCwckjgqYDk/fz8qlTwillE8n1A2pFJAQT9fX2BAn1NCo1ZEq2Z/gYBnrW9rtHZ3wIaAf4CAin+BnX+eoKCAtn+/4b3//wDj8d8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACl+HKkAAAAgHRSTlP+//7+/v/+/v7+///+AP/+//7//v////7////+//7///////////9o/wMH/yyzzWn+/////wL/////////A0v/AgQB//+0y60pEgwCATFLssT/zQIB/wsMLwszFkwSDEps/wRtFr1j///cZMn/3Ln0////////Af8AAAAAAAAAADN3ZZgAAAl5SURBVHjatZqJd9q4FodtjMAgbIyQHSDYxkCAhJC1aSZtX+fNTJeZebMvb9/3fV/+/XclL5JsmfacSe85aU5S5/fdTVeSD4aT27cc57s//OPLL5qWZEdHR02ttSXrFdZovHj+249/wMUyM7LvN45z/Ku/tv7Tubg4YHbYyWzIbTwe97l1cxuNWqkVvuTsxvPzn3BBGQDE8y/6/wP1Q7COZKp+jmiV1C05uOZbL86LIIxM//3nfaZ+kJkKyePISYX7UjKV5DV7n546JwLwX+dnzc6BsHIUhT4A+nJ6BOGoVJ1m4xPn3RzwS2dtHQjvq/oFYdzX578K6LUb5847KeBL58cWFFUJQKs/zmusAZT7i7XUJyANgG877zdBcJ//KUC0UDVDVrl/edOegjgDvOgcdg6Ful5+LOm/JqD32TEAbpzzLkge5tapWuq+BiD0/62NAMpwY3z1o790Cv1OR68/VtdY63VKAPqNP/z6K8P5eb8keHjB/5UAr1jDuiZKARCC8b2XJf2LYRJR6s8K/bGqrwXURND4zU+N7/+tM1QACfE8jyCPTmX9/QHUAhofG+d9FRB4LkL+NAmQGQ3z9CgBiAq0rE17tdHoC8C58bJf0kfI+/1sOp1Nyde40NcF0LK2GIHhbW0JGo1PjT8NZcDGNJHp4SnYDHse7tcGYLU2GBGMCTiEV0c1ATQ+M3rDsdB/QDxkmibkfzYLkIu8oLbCrRWTxzhI/hWYaFsHGBhNEcGQJcg0OcGnkCtAbPpdvb5FmD6hLJuBZ271+gwwFhEMcQZA0EiIhe9FAOjqEkQR0/cCDjBdtNoDyId9Z5bpAwGcBwHkEUvxP99oWgnXh2aeQTvceVCHekC/ACQFABAu4YStdom1Yo/9L3geBQF24WlIUrvSQxzQ1wNMkxGI9zutPq8AqJouJNPjScXKIH0dACcgb8MyPxopS6y18ggmbppMhDiAtDUZKgE2KsCERnxk0n4rU5YAAQCgTNKjAiDrq4BhF5dCAAJCSXFIEYAYQYUVXwpArwrI22jc+UcpBMgSJFdMt2LKYQAoz0I/6QIAQBsAwmiJ4EKDeEFXGp/pkIMJRFylI8zHdYCuDIAkmWnVhG+muR2p07n1T0RUAA+ALwRVnwMkQn/cjWEVuwoDujFQpz8rAVa88DD4vl0uV3qAZN3+hpKUIQjIiy15A7aICoBFuQxgLn2OyfVbir4GAD9aq5gqDDaRk4LQbAVuvgpELyDqJwE2l68A8PUKvxhtthS5ouLIQ7GV52mLhD6bFqybYej5lJikreqXAWycpQMB/t0ESCIALVgx+fZS6DN5aKgomU0D/B6Ese1VAL2RAJRX1EbqWsQQmFJKvEd8CqUrERE4gMwSSnhbPS4lqAToVhYsDE2llmyyMZ9dPs/ZsAqmD8B58h6bixp9Bmh1a/Q5gW9sIgo+2lyXfyESJQ9mPsV868z0dYBROvH7o7I863gLe65bmh8QCshjf8adx9ygXI+bVX0OaKX63ao8I2yIOnUQ00d30ZQ5TzJ5VpRls7cX0NWoc8IqYluWcD6t64NpxDPP7Q55ZqzVlwHZKFNmAreAEZCY4OD81MeF82xrduv0GcBKAVXh3DZxEGRZgpkQzIazCAt10Hdz/X2Aen3LWtEg4J0P+aEHF8NU/lEWA/zSpb0afQGw9lkcBZ97KD1p+NA53G9FH6S0+gVgXwBNa4XTJCG21Wdpz7/n+kCoA1j7AuCn2qM48mmaokwWZemHonuZ/qChBzQYoCaA/FWLRSEENvn44AT5YnVBUPMnqRJYHWA0qneeW2yiIFsMsAw8VKwu+GHeK/TtQR2gtU+92aQYu1EQpY3Ej2N590NRhP82mB7Qspr73kFhGiGTZgDI0l3W/fwwNCn0OaASBACaVqu5x9owGEBaApBsuKn6XN42jIEGYO3Vj3zWinmK+IGSsPSwil+X/DfA7Cpgv34CznokkOcRWNq0k6p+icAA9epNWGFMn98CiHQ7ye9Bc0U/AyiEfQDQJ/6G6UMFAmpWDRaxRl8h7AFw/YQXk+mjyr6WE+yBKq8QagFtpp9wfU/VR6VDdcO2KwBB0AP4Wz3Q97k+Tm9h0gFJPlW6lGfIKJktAG2tsfxwfZf4Un3ZEY8oxwDkzieDin5BqANAfwZc33RhHcsHPHI9WWJTIaDYDsMaQg0gX1/5lVm6VPHWXypMhOa3i0GoJdRFMKd+riHSzxIUp5FP5nkQbJH4sMnNf7Eox2FzwEAXAMU+8pCmK7PhMxk0aEaAVe77fvLnCDa5+e3SNiTIoAbQXD4KdPog9jAbPvZgEBcxUJ8h/Igd+Nz5pSETGKBXtieZPhJXwXSQvm0uxfAUBA/7qUE7wLNzqacGAKjot9kRHbHiisMWctPx/2QgZsNgWWQpDcJP/o7ZCzOFUAU0nhCXH9G9Yj6L/SuVz2aPILgedB03ynoiDpU0la1HPZddA6Iof3uUHc+hxg1b6EM9CwIg7lJEZIJni72AxiSmNEbRrHixkL6bA9eu8smWDYcwNt8u7okI1iYvBHKvBnsBzK7xLCoaCcLmJywzLuTzNM9daUi5mEUBNwqykAGTyaQKuPKnyrWAFVkCiMUk70MmIIIELkXeZSgtt8mkipjMpwkp7wAFQMpweJsnKUsUYZPdjY0yoMRY0qkaQQpYViezrfrBEmXWAARj0niIpzNaAaDr6mBWQ0g3bNgkbD0gYwwYYOqXJ4WLNHPfWCC3OlJiGWBXjQOmpfdfyH1m6OxZ9RZqXkqAgQYweEgA4KsbPfgVavTDZTmVUGmpTbUAe4mS6VRaCenEWWgjWJQPHMi8lf9fC7Dn7KV0gpSt8SrUAux5KZXKtDPO9IAF3FZnMgDitg29XcqbR2manhk7PQAIhGLlvdpljb5hXxWHADbj53Imd8a6BgAErxh2iF3l6wJgBMRfwiD27VZZ6GvjNDSq4uLP+G4GX+iyXh8evZzDHGKPPSw1wqnx4S6s/bMFJdwvQuPFPn2OiOmzymPh7kPDWYd7/sxeXF8vFob9Cvn02eoJMlw7xkcnZ6Hxhiw8O/nIuNkbwjcErJ0bwzk+flMhhGfHxw4AnFPjjRBC49RhAOc7ztM3E8FTkOYfGnjHWd9/DKGxzj804DjvQgzhfes/FR97cJwT53QX3iMiDHfKBzcY4Xh9dl+IMDxbH2f6xYdnjh3ng/XuPhIVGrv1B1xQAbAgnJPT9e7sm8mf7danJ07uPtj/AWFeRaMe9pxOAAAAAElFTkSuQmCC"></a>
+</div>
+</body>
+</html>
