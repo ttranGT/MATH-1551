@@ -73,8 +73,8 @@
       <sidebyside widths="22% 30%" valign="middle">
         <image source="pictures/sec11page1.png">
           <shortdescription>
-            Mapping diagram illustrating a function as an input-output correspondence between two sets.
-          </shortdescription>
+  Mapping diagram of a function from set X to set Y. The left blue oval, labeled X, contains points a, b, c, and d. The right pink oval, labeled Y, contains points 1, 2, 3, and 4. Curved arrows connect each input in X to a single output in Y: a maps to 1, both b and c map to 3, and d maps to 4. Point 2 in Y has no arrow pointing to it.
+</shortdescription>
         </image>
         <stack>
           <p>
@@ -90,8 +90,25 @@
       <sidebyside widths="55%" valign="middle">
         <image source="pictures/sec11page2.png">
           <shortdescription>
-            Table of input and output values representing a function.
-          </shortdescription>
+  Table showing the declining percent of adult smokers each year from 1998 (24.1%) through 2004 (20.9%).
+</shortdescription>
+<description>
+  <p>
+    A two-row horizontal data table displays the percentage of adult smokers annually from 1998 to 2004. The first row is labeled Year and the second row is labeled Percent of adult smokers. The entries are:
+  </p>
+  <ul>
+    <li><p>1998: 24.1</p></li>
+    <li><p>1999: 23.5</p></li>
+    <li><p>2000: 23.2</p></li>
+    <li><p>2001: 22.7</p></li>
+    <li><p>2002: 22.4</p></li>
+    <li><p>2003: 21.6</p></li>
+    <li><p>2004: 20.9</p></li>
+  </ul>
+  <p>
+    A note beneath the table reads: Source: Centers for Disease Control, National Health Interview Survey.
+  </p>
+</description>
         </image>
       </sidebyside>
 
@@ -110,13 +127,25 @@
           <sidebyside width="50%">
             <image source="pictures/pic3.png">
               <shortdescription>
-                Coordinate graphs comparing a curve intersected once by a vertical line against a curve intersected twice.
-              </shortdescription>
-              <description>
-                <p>
-                  Two coordinate graphs illustrate the vertical line test: one shows a function where every vertical line crosses the graph at most once, and the other shows a non-function (such as a circle or sideways parabola) where a vertical line crosses the graph at two points.
-                </p>
-              </description>
+  Two graphs illustrating the vertical line test: a full unit circle intersected twice by a vertical line on the left, and an upper semicircle on the right.
+</shortdescription>
+<description>
+  <p>
+    Two x-y coordinate plane graphs are displayed side by side. Both axes have tick marks labeled -1, 0, and 1 along the horizontal x-axis.
+  </p>
+  <ul>
+    <li>
+      <p>
+        <strong>Left graph:</strong> A blue circle of radius 1 is centered at the origin (0, 0), passing through (-1, 0) and (1, 0). A vertical red line positioned to the right of the y-axis (between 0 and 1) crosses the circle at two distinct points marked with red dots—one above the x-axis and one below—illustrating that the full circle is not the graph of a function.
+      </p>
+    </li>
+    <li>
+      <p>
+        <strong>Right graph:</strong> Only the upper half of the blue circle of radius 1 is shown, spanning from (-1, 0) to (1, 0) above the x-axis, with no vertical line intersecting it more than once.
+      </p>
+    </li>
+  </ul>
+</description>
             </image>
           </sidebyside>
         </li>
