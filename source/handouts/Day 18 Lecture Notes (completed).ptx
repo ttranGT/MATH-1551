@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-18-notes-key">
+  <title>Day 18: Section 3.10: Related Rates (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      <term>Last Time:</term> We learned how to use implicit differentiation to differentiate with respect to different variables, particularly to find the derivatives of logarithmic functions.
+    </p>
+    <p>
+      <term>Today:</term> We want to use implicit differentiation to solve related rates problems.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="prob-related-rates-warmup-key">
+      <p workspace="0.06in">
+        <term>Problem 1 (Warm-Up)</term>
+      </p>
+      <p workspace="0.06in">
+        Let's start with a quick warm-up problem to remind ourselves how implicit differentiation works. <em>(We may skip this problem if it was already discussed.)</em>
+      </p>
+      <ol marker="a)">
+        <li>
+          <p>
+            Differentiate both sides of the equation <m>\displaystyle V = \frac{3\pi}{25}\,h^3</m> with respect to <m>t</m>, where <m>V(t)</m> and <m>h(t)</m> are functions of <m>t</m>.
+          </p>
+          <p>
+            <strong>Solution:</strong>
+            <me>\frac{dV}{dt} = \frac{3\pi}{25}\left(3h^2\frac{dh}{dt}\right) = \mathbf{\frac{9\pi}{25}\,h^2\frac{dh}{dt}}.</me>
+          </p>
+        </li>
+        <li>
+          <p>
+            Find <m>\displaystyle \frac{d}{dt}\left(\tan(\theta) = \frac{300}{x}\right)</m>, where <m>\theta</m> and <m>x</m> are functions of <m>t</m>.
+          </p>
+          <p>
+            <strong>Solution:</strong> Rewrite the right side as <m>300x^{-1}</m> and differentiate both sides with respect to <m>t</m>:
+            <me>\mathbf{\sec^2(\theta)\frac{d\theta}{dt} = -\frac{300}{x^2}\frac{dx}{dt}}.</me>
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+
+    <paragraphs xml:id="p-related-rates-intro-key">
+      <p workspace="0.06in">
+        <term>Related Rates</term> problems are application problems that involve <strong>multiple rates of change</strong>.
+      </p>
+      <ul>
+        <li workspace="0.06in">
+          <p>
+            Solving a related rates problem relies heavily on <strong>implicit differentiation</strong> after setting up the problem using algebra, geometry, trigonometry, etc.
+          </p>
+        </li>
+        <li workspace="0.06in">
+          <p>
+            In particular, let's remember that any derivative <m>dy/dx</m> measures the (instantaneous) rate of change of <m>y</m> with respect to <m>x</m>, so finding rates of change is really just finding <strong>derivatives</strong>.
+          </p>
+        </li>
+        <li workspace="0.06in">
+          <p>
+            We'll mostly find rates of change over time—that is, derivatives with respect to <strong><m>t</m></strong>.
+          </p>
+        </li>
+      </ul>
+      <p workspace="0.06in">
+        Here's an example: As a metal cube is heated, its side length expands at a constant rate of <m>0.5~\text{in/min}</m>. How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="p-checkpoint-identify-type-key">
+      <p workspace="0.06in">
+        <term>Identify the Type of Problem Checkpoint</term>
+      </p>
+      <p workspace="0.06in">
+        Select either Option 1 or Option 2 below. Based on the context of the problem and its question, <q>How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?</q>, we aim to:
+      </p>
+      <p>
+        <term>Option 1:</term> Find the volume when its side length is <m>5~\text{in.}</m>
+      </p>
+      <p>
+        <term>Option 2 (Correct):</term> <strong>Find the rate of change of the volume with respect to time <m>t</m> when its side length is <m>5~\text{in.}</m></strong>
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="prob-metal-cube-intro-key">
+      <p workspace="0.08in">
+        <term>Problem 2</term>
+      </p>
+      <p workspace="0.1in">
+        As a metal cube is heated, its side length expands at a constant rate of <m>0.5~\text{in/min}</m>. How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?
+      </p>
+      <p workspace="0.1in">
+        Previously, we identified Problem 2 as an example of Related Rates. Now, to solve the problem, it will be helpful to follow the step-by-step strategy below, just as we have used similar strategies in other topics throughout the course.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="p-related-rates-strategy-key">
+      <p workspace="0.08in">
+        <term>Related Rates Strategy</term>
+      </p>
+      <p workspace="0.12in">
+        <term>Step 1)</term> Draw an <strong>accurate</strong> picture of the physical situation. Label <strong>constant</strong> quantities with numbers and changing over time quantities with <strong>variables</strong>.
+      </p>
+      <p workspace="0.12in">
+        <term>Step 2)</term> Identify your <strong>goal</strong> (finding the rate of change of which <strong>variable</strong> at a <strong>specific</strong> instant) and any rates of change <strong>given</strong> in the problem. Use derivative notation here.
+      </p>
+      <p workspace="0.08in">
+        <term>Step 3)</term> Write an <strong>equation</strong> that relates <em>the variables</em> <strong>from Step 2</strong>. You should <em>not</em> include any rates in this step!
+      </p>
+      <ul>
+        <li workspace="0.12in">
+          <p>
+            <term>3.1 (Useful Hint):</term> You may have to combine two equations to get a single equation that relates the variable whose rate <strong>we are looking for</strong> to the variables whose rates <strong>are given</strong>.
+          </p>
+        </li>
+      </ul>
+      <p workspace="0.12in">
+        <term>Step 4)</term> <strong>Implicitly</strong> differentiate your equation from Step 3) <em>with respect to</em> <strong>time (<m>t</m>)</strong> to find an equation involving rates.
+      </p>
+      <p>
+        <term>Step 5)</term> <strong>Plug in</strong> the given information, including any values from the specific instant, and <strong>solve</strong> for the unknown rate! <em>Include units in your answer.</em>
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="prob-metal-cube-steps-key">
+      <p workspace="0.06in">
+        <term>Problem 2 (Walkthrough)</term>
+      </p>
+      <p workspace="0.06in">
+        Let's work through these 5-step strategy in Problem 2. Here's the statement again:
+      </p>
+      <p workspace="0.08in">
+        As a metal cube is heated, its side length expands at a constant rate of <m>0.5~\text{in/min}</m>. How fast is the volume of the cube increasing when its side length is <m>5~\text{in.}</m>?
+      </p>
+      <p>
+        <term>Step 1:</term> Draw an <strong>accurate</strong> picture and label <strong>constant quantities</strong> and <strong>changing quantities</strong>.<br/>
+        <strong>Solution:</strong> Draw a cube with side length <m>s</m> (changing with time <m>t</m>) and volume <m>V</m> (changing with time <m>t</m>).
+      </p>
+      <p workspace="0.06in">
+        <term>Step 2:</term> Identify your <strong>goal</strong>. Use derivative notation here:
+      </p>
+      <ul>
+        <li workspace="0.06in"><p>Find <strong><m>\dfrac{dV}{dt}</m></strong> when <strong><m>s = 5~\text{in.}</m></strong></p></li>
+        <li workspace="0.08in"><p>Given rate(s) of change in the problem: <strong><m>\dfrac{ds}{dt} = 0.5~\text{in/min}</m></strong></p></li>
+      </ul>
+      <p>
+        <term>Step 3:</term> Relate the variable <strong><m>V</m></strong> whose rate <strong>we are looking for</strong> to the variable(s) <strong><m>s</m></strong> whose rate(s) are <strong>given</strong>.<br/>
+        <strong>Solution:</strong> <m>\mathbf{V = s^3}</m>.
+      </p>
+      <p>
+        <term>Step 4:</term> <strong>Implicitly</strong> differentiate with respect to <strong><m>t</m></strong>.<br/>
+        <strong>Solution:</strong>
+        <me>\frac{dV}{dt} = \mathbf{3s^2\frac{ds}{dt}}.</me>
+      </p>
+      <p>
+        <term>Step 5:</term> Plug in and <strong>solve</strong>! <em>Include units in your answer.</em><br/>
+        <strong>Solution:</strong> Substitute <m>s = 5</m> and <m>\dfrac{ds}{dt} = 0.5</m>:
+        <me>\frac{dV}{dt} = 3(5)^2(0.5) = 3(25)(0.5) = \mathbf{37.5~\text{in}^3/\text{min}}.</me>
+        The volume of the cube is increasing at a rate of <strong><m>37.5~\text{in}^3/\text{min}</m></strong>.
+      </p>
+      <p>
+        There are different pictures that will show up in different related rates problems, and different formulas we'll need to use for the setup<mdash/>this is where being careful in our physical interpretation of the problem is really important.
+      </p>
+      <p>
+        Remember, these problems take practice! Keep working on them and looking for patterns<mdash/>they all follow the same basic framework, which is the 5-step strategy.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 4 -->
+  <page>
+    <paragraphs xml:id="prob-ryan-radar-gun-key">
+      <p workspace="0.08in">
+        <term>Problem 3</term>
+      </p>
+      <p workspace="0.08in">
+        Ryan is parked <m>300</m> feet away from the side of I-75 with their radar gun, patrolling for speeding cars. A Tesla zips by quickly in the left lane, and the batteries in Ryan's radar gun die so they can't get a reading of the car's speed. Using the dashboard camera, they can determine that a few seconds later, the angle between Ryan, the Tesla, and the straight road is <m>\pi/6</m> and changing at a rate of <m>-3\pi</m> radians per minute. How fast is the Tesla driving at this instant?
+      </p>
+      <p>
+        <term>Step 1:</term> Draw an <strong>accurate</strong> picture and label <strong>constant quantities</strong> and <strong>changing quantities</strong>.<br/>
+        <strong>Solution:</strong> Draw a right triangle with Ryan at one vertex, the point on I-75 directly across from Ryan at the right angle, and the Tesla at the third vertex.
+        <ul>
+          <li><p>Constant perpendicular distance from Ryan to I-75: <m>300~\text{ft}</m>.</p></li>
+          <li><p>Changing distance along the road from the right angle to the Tesla: <m>x</m> (ft).</p></li>
+          <li><p>Changing angle at the Tesla (between the road and the line of sight to Ryan): <m>\theta</m> (radians).</p></li>
+        </ul>
+      </p>
+      <p workspace="0.06in">
+        <term>Step 2:</term> Identify your <strong>goal</strong>. Use derivative notation here:
+      </p>
+      <ul>
+        <li workspace="0.06in"><p>Find <strong><m>\dfrac{dx}{dt}</m></strong> when <strong><m>\theta = \dfrac{\pi}{6}</m></strong>.</p></li>
+        <li workspace="0.08in"><p>Given rate(s) of change in the problem: <strong><m>\dfrac{d\theta}{dt} = -3\pi~\text{rad/min}</m></strong>.</p></li>
+      </ul>
+      <p>
+        <term>Step 3:</term> Relate the variable <strong><m>x</m></strong> whose rate <strong>we are looking for</strong> to the variable(s) <strong><m>\theta</m></strong> whose rate(s) are <strong>given</strong>.<br/>
+        <strong>Solution:</strong> Using tangent on the right triangle:
+        <me>\mathbf{\tan(\theta) = \frac{300}{x}}.</me>
+      </p>
+      <p>
+        <term>Step 4:</term> <strong>Implicitly</strong> differentiate with respect to <strong><m>t</m></strong>.<br/>
+        <strong>Solution:</strong> From the warm-up in Problem 1(b):
+        <me>\mathbf{\sec^2(\theta)\frac{d\theta}{dt} = -\frac{300}{x^2}\frac{dx}{dt}}.</me>
+      </p>
+      <p>
+        <term>Step 5:</term> Plug in and <strong>solve</strong>! <em>Include units in your answer.</em><br/>
+        <strong>Solution:</strong> First find <m>x</m> when <m>\theta = \dfrac{\pi}{6}</m>:
+        <me>\tan\!\left(\frac{\pi}{6}\right) = \frac{1}{\sqrt{3}} = \frac{300}{x} \implies x = 300\sqrt{3}~\text{ft}.</me>
+        Also, <m>\cos\!\left(\dfrac{\pi}{6}\right) = \dfrac{\sqrt{3}}{2} \implies \sec^2\!\left(\dfrac{\pi}{6}\right) = \dfrac{4}{3}</m>. Now substitute into the equation from Step 4:
+        <md>
+          <mrow>\frac{4}{3}(-3\pi) \amp = -\frac{300}{(300\sqrt{3})^2}\frac{dx}{dt}</mrow>
+          <mrow>-4\pi \amp = -\frac{300}{300^2 \cdot 3}\frac{dx}{dt} = -\frac{1}{900}\frac{dx}{dt}</mrow>
+          <mrow>\frac{dx}{dt} \amp = \mathbf{3600\pi~\text{ft/min}} \quad (\approx 11{,}309.7~\text{ft/min} \approx 128.5~\text{mph}).</mrow>
+        </md>
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 5 -->
+  <page>
+    <paragraphs xml:id="prob-inverted-cone-preview-key">
+      <p workspace="0.08in">
+        <term>Problem 4 (Preview)</term>
+      </p>
+      <p workspace="0.08in">
+        An oil tank in the shape of an inverted cone has a height of <m>10</m> m and a radius of <m>6</m> m. When the oil is <m>5</m> m deep, the tank is leaking oil from the tip at a rate of <m>2\text{ m}^3</m> per day. How quickly is the depth of the oil in the tank decreasing at this moment?
+      </p>
+      <p>
+        <term>Step 1:</term> Draw an <strong>accurate</strong> picture and label <strong>constant quantities</strong> and <strong>changing quantities</strong>.<br/>
+        <strong>Solution:</strong> Draw an inverted cone with constant total height <m>10~\text{m}</m> and constant top radius <m>6~\text{m}</m>. Inside it, draw the oil level with changing depth <m>h</m> (m), changing surface radius <m>r</m> (m), and changing volume <m>V</m> (<m>\text{m}^3</m>).
+      </p>
+      <p workspace="0.06in">
+        <term>Step 2:</term> Identify your <strong>goal</strong>. Use derivative notation here:
+      </p>
+      <ul>
+        <li workspace="0.06in"><p>Find <strong><m>\dfrac{dh}{dt}</m></strong> when <strong><m>h = 5~\text{m}</m></strong>.</p></li>
+        <li workspace="0.08in"><p>Given rate(s) of change in the problem: <strong><m>\dfrac{dV}{dt} = -2~\text{m}^3/\text{day}</m></strong> (negative because the tank is leaking).</p></li>
+      </ul>
+      <p>
+        <term>Step 3:</term> Relate the variable <strong><m>h</m></strong> whose rate <strong>we are looking for</strong> to the variable(s) <strong><m>V</m></strong> whose rate(s) are <strong>given</strong>.<br/>
+        <strong>Solution:</strong> The volume of a cone is <m>V = \dfrac{1}{3}\pi r^2 h</m>. Since <m>dr/dt</m> is not given, use similar triangles to eliminate <m>r</m>:
+        <me>\frac{r}{h} = \frac{6}{10} = \frac{3}{5} \implies r = \frac{3}{5}h.</me>
+        Substitute into the volume formula:
+        <me>V = \frac{1}{3}\pi\left(\frac{3}{5}h\right)^2 h = \frac{1}{3}\pi\left(\frac{9}{25}h^2\right)h = \mathbf{\frac{3\pi}{25}\,h^3}.</me>
+      </p>
+      <p>
+        <term>Step 4:</term> <strong>Implicitly</strong> differentiate with respect to <strong><m>t</m></strong>.<br/>
+        <strong>Solution:</strong> From the warm-up in Problem 1(a):
+        <me>\mathbf{\frac{dV}{dt} = \frac{9\pi}{25}\,h^2\frac{dh}{dt}}.</me>
+      </p>
+      <p>
+        <term>Step 5:</term> Plug in and <strong>solve</strong>! <em>Include units in your answer.</em><br/>
+        <strong>Solution:</strong> Substitute <m>h = 5</m> and <m>\dfrac{dV}{dt} = -2</m>:
+        <md>
+          <mrow>-2 \amp = \frac{9\pi}{25}(5)^2\frac{dh}{dt} = 9\pi\frac{dh}{dt}</mrow>
+          <mrow>\frac{dh}{dt} \amp = \mathbf{-\frac{2}{9\pi}~\text{m/day}} \quad (\approx -0.0707~\text{m/day}).</mrow>
+        </md>
+        The depth of the oil is decreasing at a rate of <strong><m>\dfrac{2}{9\pi}~\text{m/day}</m></strong> (about <m>0.0707~\text{m/day}</m>).
+      </p>
+    </paragraphs>
+  </page>
+</handout>

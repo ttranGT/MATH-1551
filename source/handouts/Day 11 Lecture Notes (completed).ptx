@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-11-notes-key">
+  <title>Day 11: Sections 4.3 and 4.4a: Absolute/Local Extrema of Functions (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      <term>Last Time:</term> We finished learning about our derivative rules and started practicing combining them. We also studied absolute/local extrema geometrically.
+    </p>
+    <p>
+      <term>Today:</term> We explore how derivatives can be used to determine the absolute/local maxima/minima of a function algebraically.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="def-critical-points-key">
+      <p workspace="0.08in">
+        Often the first step is to check critical points.
+      </p>
+      <p workspace="0.08in">
+        <term>Definition:</term> Critical points are <strong>interior</strong> points <m>c</m> in the <strong>domain</strong> of <m>f(x)</m>
+      </p>
+      <p workspace="0.08in">
+        <m>\hspace{2in}</m> where <strong><m>f'(c) = 0</m></strong> or where <strong><m>f'(c)</m> does not exist</strong>.
+      </p>
+      <p workspace="0.08in">
+        <term>Notes:</term> The only places, in the domain of <m>f(x)</m>, where the function can possibly have an <strong>extreme</strong> value (local or absolute), if they exist, are at:
+      </p>
+      <ol marker="i)">
+        <li workspace="0.08in">
+          <p><strong>critical</strong> points</p>
+        </li>
+        <li workspace="0.15in">
+          <p><strong>OR</strong> at the <strong>endpoints of the domain</strong>.</p>
+        </li>
+      </ol>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-cubic-extrema-key">
+      <p workspace="0.1in">
+        <term>Problem 1</term>
+      </p>
+      <p workspace="0.08in">
+        Let's look at the cubic polynomial <m>f(x) = x^3 + 3x^2 + 1</m>.
+      </p>
+      <ol marker="a)">
+        <li>
+          <p workspace="0.06in">Find all critical points of <m>f</m>.</p>
+          <p><strong>Step 1:</strong> Find <strong><m>f'(x)</m></strong>: <m>f'(x) = 3x^2 + 6x = 3x(x + 2)</m>.</p>
+          <p><strong>Step 2:</strong> Solve <strong><m>f'(x) = 0</m></strong>: <m>3x(x + 2) = 0 \implies \mathbf{x = 0}</m> and <m>\mathbf{x = -2}</m>.</p>
+          <p><strong>Step 3:</strong> Determine where <strong><m>f'(x)</m> does not exist</strong>: <m>f'(x)</m> is a polynomial, so it exists everywhere (none).</p>
+          <p><strong>Step 4:</strong> Understand the <strong>domain</strong> of <m>f(x)</m>, which may be given: <m>(-\infty, \infty)</m>, so both <m>x = -2</m> and <m>x = 0</m> are in the domain.</p>
+          <p><strong>Step 5:</strong> Conclude the <strong>critical points</strong>: <m>\mathbf{x = -2}</m> and <m>\mathbf{x = 0}</m>.</p>
+        </li>
+        <li>
+          <p>
+            Make a sign chart for <m>f'</m> and use this to decide whether each of the critical points you found is a local minimum, a local maximum, or neither. Recall that the values of <m>f'</m> are closely related to whether the function is increasing or decreasing.
+          </p>
+          <p>
+            <strong>Solution:</strong> Test a point in each interval:
+            <ul>
+              <li><p>On <m>(-\infty, -2)</m>, test <m>x = -3</m>: <m>f'(-3) = 3(-3)(-1) = 9 \gt 0</m> (<m>f</m> is increasing).</p></li>
+              <li><p>On <m>(-2, 0)</m>, test <m>x = -1</m>: <m>f'(-1) = 3(-1)(1) = -3 \lt 0</m> (<m>f</m> is decreasing).</p></li>
+              <li><p>On <m>(0, \infty)</m>, test <m>x = 1</m>: <m>f'(1) = 3(1)(3) = 9 \gt 0</m> (<m>f</m> is increasing).</p></li>
+            </ul>
+            Therefore, <m>f(x)</m> has a <strong>local maximum at <m>x = -2</m></strong> (<m>f(-2) = 5</m>) and a <strong>local minimum at <m>x = 0</m></strong> (<m>f(0) = 1</m>).
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="thm-first-derivative-test-key">
+      <p workspace="0.08in">
+        The process we just did in Problem 1(b) is called the <strong>First</strong> Derivative Test to decide whether a critical point is a <em>local</em> minimum, a <em>local</em> maximum, or <em>neither</em>. Let's study it here:
+      </p>
+      <p workspace="0.08in">
+        <term>First Derivative Test:</term> Suppose that <m>c</m> is a <strong>critical point</strong> of a continuous function <m>f(x)</m>, and that <m>f(x)</m> is differentiable at every point in some interval containing <m>c</m> except possibly at <m>c</m> itself.
+      </p>
+      <p workspace="0.08in">
+        Moving across this interval from left to right:
+      </p>
+      <p workspace="0.08in">
+        <strong>Case 1:</strong> If <m>f'(x)</m> changes sign from negative to positive at <m>x = c</m>, <m>f(x)</m> has a <strong>local</strong> <strong>minimum</strong> at <m>x = c</m>.
+      </p>
+      <p workspace="0.08in">
+        <strong>Case 2:</strong> If <m>f'(x)</m> changes sign from positive to negative at <m>x = c</m>, <m>f(x)</m> has a <strong>local</strong> <strong>maximum</strong> at <m>x = c</m>.
+      </p>
+      <p workspace="0.15in">
+        <strong>Case 3:</strong> If <m>f'(x)</m> goes from positive to positive or negative to negative, <m>f(x)</m> has <strong>no</strong> <strong>local</strong> <strong>extremum</strong> at <m>x = c</m>.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-cubic-extrema-revisit-key">
+      <p workspace="0.1in">
+        <term>Problem 1 - Revisit</term>
+      </p>
+      <p workspace="0.08in">
+        Next we will see what the second derivative can tell you about local extrema. Let's revisit the cubic polynomial <m>f(x) = x^3 + 3x^2 + 1</m>.
+      </p>
+      <ol marker="a)">
+        <li>
+          <p>
+            Find all critical points of <m>f</m>. <em>Answer: Applying the 5-step strategy, <m>f(x)</m> has critical points at <m>x = -2</m> and <m>x = 0</m>.</em>
+          </p>
+        </li>
+        <li>
+          <p workspace="0.08in">
+            Make a sign chart for <m>f'</m> and use this to decide whether each of the critical points you found is a local minimum, a local maximum, or neither. <em>Answer: Using testing points on <m>f'</m> and increasing/decreasing properties of <m>f</m>,</em>
+          </p>
+          <sidebyside width="55%">
+            <image source="pictures/maxminpic2.png">
+              <shortdescription>
+                Sign chart for the first derivative f'(x) of f(x) = x^3 + 3x^2 + 1 showing critical points at x = -2 and x = 0 with positive, negative, and positive intervals.
+              </shortdescription>
+            </image>
+          </sidebyside>
+        </li>
+        <li>
+          <p>
+            Now, determine the signs of <m>f''(-2)</m> and <m>f''(0)</m>. What do these signs indicate about the concavity of the function at those points?
+          </p>
+          <p>
+            <strong>Solution:</strong> Since <m>f'(x) = 3x^2 + 6x</m>, we have <m>f''(x) = 6x + 6</m>.
+            <ul>
+              <li><p><m>f''(-2) = 6(-2) + 6 = -6 \lt 0</m> (negative): <m>f</m> is <strong>concave down</strong> at <m>x = -2</m>, indicating a <strong>local maximum</strong>.</p></li>
+              <li><p><m>f''(0) = 6(0) + 6 = 6 \gt 0</m> (positive): <m>f</m> is <strong>concave up</strong> at <m>x = 0</m>, indicating a <strong>local minimum</strong>.</p></li>
+            </ul>
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="prob-x5-x4-concavity-key">
+      <p workspace="0.1in">
+        <term>Problem 2</term>
+      </p>
+      <p workspace="0.08in">
+        Let <m>f(x) = x^5</m> and <m>g(x) = x^4</m>. The graphs of <m>f(x)</m> and <m>g(x)</m> are shown below.
+      </p>
+
+      <sidebyside widths="35% 35%" margins="4% 4%" valign="top">
+        <image source="pictures/sec4143p4.png">
+          <shortdescription>Graph of f(x) = x^5 passing through the origin with a horizontal inflection point at x = 0.</shortdescription>
+        </image>
+        <image source="pictures/sec4143p3.png">
+          <shortdescription>Graph of g(x) = x^4 showing a U-shaped curve with a global and local minimum at the origin (0, 0).</shortdescription>
+        </image>
+      </sidebyside>
+
+      <ol marker="a)">
+        <li>
+          <p workspace="0.06in">From the graphs, we observe the following:</p>
+          <ul>
+            <li workspace="0.06in"><p><m>f(x)</m> has <strong>no</strong> <strong>local</strong> <strong>extremum (neither max nor min)</strong> at <m>x = 0</m>, while</p></li>
+            <li><p><m>g(x)</m> has <strong>a</strong> <strong>local</strong> <strong>(and absolute) minimum</strong> at <m>x = 0</m>.</p></li>
+          </ul>
+        </li>
+        <li>
+          <p workspace="0.06in">Additionally,</p>
+          <sidebyside widths="48% 48%" valign="top">
+            <p>
+              <strong>b-i)</strong> What is <m>f'(0)</m>? <m>f''(0)</m>?<br/>
+              <m>f'(x) = 5x^4 \implies \mathbf{f'(0) = 0}</m>.<br/>
+              <m>f''(x) = 20x^3 \implies \mathbf{f''(0) = 0}</m>.
+            </p>
+            <p>
+              <strong>b-ii)</strong> What is <m>g'(0)</m>? <m>g''(0)</m>?<br/>
+              <m>g'(x) = 4x^3 \implies \mathbf{g'(0) = 0}</m>.<br/>
+              <m>g''(x) = 12x^2 \implies \mathbf{g''(0) = 0}</m>.
+            </p>
+          </sidebyside>
+        </li>
+      </ol>
+    </paragraphs>
+
+    <paragraphs xml:id="thm-second-derivative-test-key">
+      <p workspace="0.08in">
+        Let's summarize what we have learned about the <strong>Second</strong> Derivative Test from Problems 1(c) and 2.
+      </p>
+      <p workspace="0.08in">
+        <term>Second Derivative Test:</term> Suppose <m>f''</m> is continuous on an open interval that contains <m>x = c</m>.
+      </p>
+      <p workspace="0.08in">
+        <strong>Case 1:</strong> If <m>f'(c) = 0</m> <strong>and</strong> <m>f''(c) \gt 0</m>, <m>f(x)</m> has a <strong>local</strong> <strong>minimum</strong> at <m>x = c</m>.
+      </p>
+      <p workspace="0.08in">
+        <strong>Case 2:</strong> If <m>f'(c) = 0</m> <strong>and</strong> <m>f''(c) \lt 0</m>, <m>f(x)</m> has a <strong>local</strong> <strong>maximum</strong> at <m>x = c</m>.
+      </p>
+      <p workspace="0.08in">
+        <strong>Case 3:</strong> If <m>f'(c) = 0</m> <strong>and</strong> <m>f''(c) = 0</m>, the test is <strong>inconclusive</strong>. That is, at <m>x = c</m>, <m>f(x)</m> may have <strong>a local minimum</strong>, <strong>a local maximum</strong>, or <strong>neither</strong>.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 4 -->
+  <page>
+    <paragraphs xml:id="prob-second-deriv-test-ex-key">
+      <p workspace="0.1in">
+        <term>Problem 3</term>
+      </p>
+      <p workspace="0.1in">
+        Let <m>f(x) = x - e^x</m>. Find all critical points of <m>f(x)</m>, and determine whether each critical point is a local minimum, local maximum, or neither by using the Second Derivative Test.
+      </p>
+      <p workspace="0.08in">
+        Recall the 5-step strategy for finding critical points:
+      </p>
+      <p><strong>Step 1:</strong> Find <strong><m>f'(x)</m></strong>: <m>f'(x) = 1 - e^x</m>.</p>
+      <p><strong>Step 2:</strong> Solve <strong><m>f'(x) = 0</m></strong>: <m>1 - e^x = 0 \implies e^x = 1 \implies \mathbf{x = 0}</m>.</p>
+      <p><strong>Step 3:</strong> Determine where <strong><m>f'(x)</m> does not exist</strong>: <m>f'(x) = 1 - e^x</m> is defined everywhere (none).</p>
+      <p><strong>Step 4:</strong> Understand the <strong>domain</strong> of <m>f(x)</m>, which may be given: <m>(-\infty, \infty)</m>, so <m>x = 0</m> is in the domain.</p>
+      <p><strong>Step 5:</strong> Conclude the <strong>critical points</strong>: <m>\mathbf{x = 0}</m>.</p>
+
+      <p workspace="0.12in">
+        Next, we apply the Second Derivative Test to determine local extrema, as requested.
+      </p>
+      <p>
+        <strong>Solution:</strong> Compute the second derivative: <m>f''(x) = -e^x</m>. Evaluating at the critical point <m>x = 0</m>:
+        <me>f''(0) = -e^0 = -1 \lt 0.</me>
+        By the <strong>Second Derivative Test</strong>, <m>f(x)</m> has a <strong>local maximum at <m>x = 0</m></strong> (with value <m>f(0) = 0 - e^0 = -1</m>).
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 5 -->
+  <page>
+    <paragraphs xml:id="prob-first-vs-second-deriv-test-key">
+      <p workspace="0.1in">
+        <term>Problem 4</term>
+      </p>
+      <p workspace="0.1in">
+        Let <m>g(x) = 3\,x^{1/3} + 4x</m>. Find all critical points of <m>g(x)</m>, and determine whether each critical point is a local minimum, local maximum, or neither.
+      </p>
+      <p workspace="0.08in">
+        Recall the 5-step strategy for finding critical points:
+      </p>
+      <p><strong>Step 1:</strong> Find <strong><m>g'(x)</m></strong>: <m>g'(x) = 3 \cdot \frac{1}{3} x^{-2/3} + 4 = \dfrac{1}{x^{2/3}} + 4</m>.</p>
+      <p><strong>Step 2:</strong> Solve <strong><m>g'(x) = 0</m></strong>: <m>\dfrac{1}{x^{2/3}} + 4 = 0 \implies \dfrac{1}{x^{2/3}} = -4</m>, which has <strong>no real solution</strong> because <m>x^{2/3} \gt 0</m> for all <m>x \neq 0</m>.</p>
+      <p><strong>Step 3:</strong> Determine where <strong><m>g'(x)</m> does not exist</strong>: At <m>\mathbf{x = 0}</m> (division by zero).</p>
+      <p><strong>Step 4:</strong> Understand the <strong>domain</strong> of <m>g(x)</m>, which may be given: <m>(-\infty, \infty)</m>, so <m>x = 0</m> is in the domain.</p>
+      <p><strong>Step 5:</strong> Conclude the <strong>critical points</strong>: <m>\mathbf{x = 0}</m>.</p>
+      <p workspace="0.12in">
+        Now, which test should be used to determine local extrema in this case?
+      </p>
+      <p>
+        <strong>Solution:</strong> We must use the <strong>First Derivative Test</strong> because <m>g'(0)</m> does not exist (so the Second Derivative Test does not apply). For every <m>x \neq 0</m>, <m>x^{2/3} \gt 0</m>, which means
+        <me>g'(x) = \frac{1}{x^{2/3}} + 4 \gt 0.</me>
+        Thus <m>g'(x)</m> is positive on <m>(-\infty, 0)</m> and stays positive on <m>(0, \infty)</m>. Since <m>g'(x)</m> does not change sign at <m>x = 0</m>, <m>g(x)</m> has <strong>neither a local maximum nor a local minimum</strong> at <m>x = 0</m>.
+      </p>
+    </paragraphs>
+  </page>
+</handout>

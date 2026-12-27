@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-12-13-notes-key">
+  <title>Days 12 &amp; 13: Sections 4.1b and 4.6 - Extreme Value Theorem, Closed Interval Method, and Introduction to Optimization Problems (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      <term>Last Time:</term> We defined extrema and covered geometric methods for finding them, along with algebraic techniques for local extrema.
+    </p>
+    <p>
+      <term>Today:</term> We'll wrap up the Extreme Value Theorem and the Closed Interval Method for absolute extrema before starting optimization problems and practicing the setup step.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="p-evt-exploration-key">
+      <p workspace="0.1in">
+        First, we examine the conditions sufficient for the existence of both absolute extrema.
+      </p>
+
+      <sidebyside widths="40% 40%" margins="3% 3%" valign="top">
+        <stack>
+          <image source="pictures/extremevaluetheorem1.png">
+            <shortdescription>
+              Graph of f(x) = 1/x on the closed interval [-2, 2], illustrating a vertical asymptote at x = 0 and no absolute maximum or minimum.
+            </shortdescription>
+          </image>
+          <p>
+            Figure 1: <m>\displaystyle f(x) = \frac{1}{x}</m> on <m>-2 \leq x \leq 2</m>.
+          </p>
+        </stack>
+
+        <stack>
+          <image source="pictures/extremevaluetheorem2.png">
+            <shortdescription>
+              Graph of g(x) = x^2 on the open interval (-2, 2) with open circles at (-2, 4) and (2, 4), illustrating an absolute minimum at (0, 0) but no absolute maximum.
+            </shortdescription>
+          </image>
+          <p>
+            Figure 2: <m>g(x) = x^2</m> on <m>-2 \lt x \lt 2</m>.
+          </p>
+        </stack>
+      </sidebyside>
+
+      <p workspace="0.1in">
+        We observe that:
+      </p>
+      <ul>
+        <li workspace="0.08in"><p><strong>Neither</strong> of the two graphs has both absolute extrema.</p></li>
+        <li workspace="0.08in"><p>The function <m>f(x)</m> is <strong>not</strong> continuous on the closed interval <m>[-2, 2]</m>.</p></li>
+        <li workspace="0.12in"><p>The function <m>g(x)</m> is continuous on <m>(-2, 2)</m>, but the interval <m>(-2, 2)</m> is <strong>not</strong> closed.</p></li>
+      </ul>
+      <p>
+        To guarantee both absolute extrema, we can use the <strong>Extreme Value Theorem (EVT)</strong> stated below.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="thm-extreme-value-theorem-key">
+      <p workspace="0.08in">
+        <term>The Extreme Value Theorem (EVT):</term> If <m>f</m> is <strong>continuous</strong> on a <strong>closed interval</strong> <m>[a, b]</m>, then <m>f</m>
+      </p>
+      <p workspace="0.08in">
+        <m>\hspace{1in}</m> attains <em><strong>both</strong></em> an absolute maximum and an absolute minimum on <m>[a, b]</m>.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="p-closed-interval-method-key">
+      <p workspace="0.08in">
+        Now, how can we determine these absolute extreme values?
+      </p>
+      <p workspace="0.08in">
+        Recall that extreme values can only occur at <strong>critical points</strong> or <strong>endpoints</strong>. Therefore, by the Extreme Value Theorem, we can apply the <em>Closed Interval Method</em> below to find them.
+      </p>
+      <p workspace="0.08in">
+        <term>Closed Interval Method:</term> Suppose <m>f</m> is a continuous function on a closed interval <m>[a, b]</m>. To find the absolute maximum and minimum values of <m>f</m> on <m>[a, b]</m>:
+      </p>
+      <p workspace="0.08in">
+        <strong>Step 1)</strong> Find the values of <m>f</m> at all <strong>critical points</strong> in the open interval <m>(a, b)</m>.
+      </p>
+      <p workspace="0.08in">
+        <strong>Step 2)</strong> Find the values of <m>f</m> at the <strong>endpoints <m>a</m> and <m>b</m></strong>.
+      </p>
+      <p workspace="0.08in">
+        <strong>Step 3)</strong> Compare these values from Steps 1) and 2):
+      </p>
+      <ul>
+        <li workspace="0.08in"><p>the <strong>largest</strong> value is the absolute <strong>maximum</strong> value,</p></li>
+        <li workspace="0.08in"><p>and the <strong>smallest</strong> value is the absolute <strong>minimum</strong> value.</p></li>
+      </ul>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-evt-closed-vs-open-intro-key">
+      <p workspace="0.1in">
+        <term>Problem 1</term>
+      </p>
+      <p>
+        It can be verified that the following function has exactly one critical point at <m>r = 4</m> on <m>[1, 8]</m>:
+        <me>f(r) = 2\pi r^2 + \frac{256\pi}{r}.</me>
+      </p>
+      <p workspace="0.08in">
+        <term>Case 1:</term> Does <m>f(r)</m> have an absolute maximum and absolute minimum on <m>[1, 8]</m>? If so, where? Note that <m>f(4) = 96\pi</m>, <m>f(1) = 258\pi</m>, and <m>f(8) = 160\pi</m>.
+      </p>
+      <p>
+        <strong>Solution:</strong> Yes. Since <m>r = 0</m> is not in <m>[1, 8]</m>, <m>f(r)</m> is continuous on the closed interval <m>[1, 8]</m>, so the <strong>Extreme Value Theorem</strong> applies. By the Closed Interval Method, compare <m>f(1) = 258\pi</m>, <m>f(4) = 96\pi</m>, and <m>f(8) = 160\pi</m>:
+        <ul>
+          <li><p><strong>Absolute maximum:</strong> <m>258\pi</m> at <m>r = 1</m>.</p></li>
+          <li><p><strong>Absolute minimum:</strong> <m>96\pi</m> at <m>r = 4</m>.</p></li>
+        </ul>
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="prob-evt-closed-vs-open-key">
+      <p workspace="0.1in">
+        <term>Problem 1 (cont.)</term>
+      </p>
+      <p>
+        It can be verified that the following function has exactly one critical point at <m>r = 4</m> on <m>(0, \infty)</m>:
+        <me>f(r) = 2\pi r^2 + \frac{256\pi}{r}.</me>
+      </p>
+      <p workspace="0.08in">
+        <term>Case 2:</term> Next, does <m>f(r)</m> have an absolute maximum and absolute minimum on <m>(0, \infty)</m>? If so, where? Note that <m>\displaystyle f'(r) = 4\pi r - \frac{256\pi}{r^2} = \frac{4\pi r^3 - 256\pi}{r^2}</m>, <m>f'(4) = 0</m>, <m>f'(5) \gt 0</m>, and <m>f'(3) \lt 0</m>.
+      </p>
+      <p>
+        <strong>Solution:</strong> The function is continuous on <m>(0, \infty)</m>, but the interval is <strong>not closed</strong>, so the Extreme Value Theorem does <em>not</em> apply directly. However, since <m>r = 4</m> is the only critical point on <m>(0, \infty)</m>:
+        <ul>
+          <li><p>On <m>(0, 4)</m>, <m>f'(r) \lt 0</m>, so <m>f</m> is decreasing.</p></li>
+          <li><p>On <m>(4, \infty)</m>, <m>f'(r) \gt 0</m>, so <m>f</m> is increasing.</p></li>
+        </ul>
+        Therefore, <m>f(r)</m> has an <strong>absolute minimum</strong> of <m>f(4) = 96\pi</m> at <m>r = 4</m>. It has <strong>no absolute maximum</strong> on <m>(0, \infty)</m> (since <m>\lim_{r \to 0^+} f(r) = \infty</m> and <m>\lim_{r \to \infty} f(r) = \infty</m>).
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="p-optimization-strategy-recap-key">
+      <p workspace="0.1in">
+        <term>Introduction to Optimization Problems</term>
+      </p>
+      <p workspace="0.08in">
+        Next, we will explore optimization problems and see how to use calculus to solve applied questions.
+      </p>
+      <p workspace="0.08in">
+        First, let's recap our strategy for finding absolute extrema on a given domain in Problem 1.
+      </p>
+      <p workspace="0.06in">
+        <term>Case 1:</term> If the function is continuous on a closed interval domain:
+      </p>
+      <ol marker="a)">
+        <li workspace="0.06in"><p>Find the critical points of <m>f</m>.</p></li>
+        <li workspace="0.06in"><p>Find the endpoints of the interval.</p></li>
+        <li workspace="0.12in"><p>Plug each point you found above into <m>f</m> to find <strong>absolute</strong> extrema: The largest <m>f</m>-value is the absolute maximum value, and the smallest <m>f</m>-value is the absolute minimum value.</p></li>
+      </ol>
+      <p workspace="0.06in">
+        <term>Case 2:</term> If the domain is <strong>not</strong> a closed interval:
+      </p>
+      <ol marker="a)">
+        <li workspace="0.06in"><p>Find the critical points of <m>f</m>.</p></li>
+        <li workspace="0.06in"><p>Use the First or Second Derivative Test at each critical point to determine any <strong>local</strong> extrema.</p></li>
+        <li><p>Consider the behavior (increasing/decreasing or concavity) of the function over the domain, as well as its values or limits at critical points and endpoints, if applicable, to determine any <strong>absolute</strong> extrema.</p></li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 4 -->
+  <page>
+    <paragraphs xml:id="p-optimization-example-setup-key">
+      <p workspace="0.1in">
+        Finding absolute extrema has practical applications in many areas of life. Here is an example:
+      </p>
+      <blockquote>
+        <p>
+          A soda company wants its aluminum soft drink cans to have a volume of <m>128\pi</m> cubic centimeters. The company's factory can only manufacture cans that are at least <m>2</m> cm tall and have a radius of at least <m>1</m> cm. In order to conserve resources, the company wants to minimize the amount of aluminum needed for a single can. What dimensions should they make their cans? Be sure to include units in your answers.
+        </p>
+      </blockquote>
+      <ul>
+        <li workspace="0.1in"><p>This is an example of an optimization word problem.</p></li>
+        <li workspace="0.1in">
+          <p workspace="0.06in">How do we approach this type of problem?</p>
+          <ul>
+            <li workspace="0.06in"><p>Read through the problem carefully, ideally sentence by sentence.</p></li>
+            <li workspace="0.06in"><p>Translate each statement into mathematical expressions.</p></li>
+            <li><p>Identify the primary goal and apply calculus tools to solve it.</p></li>
+          </ul>
+        </li>
+        <li workspace="0.1in">
+          <p workspace="0.06in">While we already have the calculus tools (<strong>Case 1</strong> and <strong>Case 2</strong> mentioned above) to solve these problems, the key challenge lies in the <strong>setup</strong>:</p>
+          <ul>
+            <li><p>translating the given narrative into a single-variable objective function to be maximized or minimized.</p></li>
+          </ul>
+        </li>
+        <li>
+          <p workspace="0.06in">It is helpful to keep a step-by-step strategy in mind and to get plenty of practice.</p>
+          <ul>
+            <li workspace="0.1in"><p>
+              <strong>Step 1)</strong> Carefully read the problem, and identify the <strong>goal</strong>, i.e., the thing you need to optimize.
+            </p></li>
+            <li workspace="0.1in"><p>
+              <strong>Step 2)</strong> Clearly define your <strong>variables</strong>. It's often really helpful to draw a picture to figure out which ones are important and how they're related.
+            </p></li>
+            <li workspace="0.1in"><p>
+              <strong>Step 3)</strong> Write a <strong>formula</strong> for the thing you're optimizing. It's okay if multiple variables are involved.
+            </p></li>
+            <li workspace="0.1in">
+              <p workspace="0.06in">
+                <strong>Step 4)</strong> Express your formula from Step 3) in terms of a <strong>single-variable</strong> function.
+              </p>
+              <ul>
+                <li workspace="0.06in">
+                  <p>This step usually involves using a relationship between variables, known as a <strong>constraint</strong> equation, to make a <strong>substitution</strong>.</p>
+                </li>
+                <li>
+                  <p>The objective function in Step 3 and the constraint equation are fundamentally <strong>different</strong>.</p>
+                </li>
+              </ul>
+            </li>
+            <li workspace="0.1in"><p>
+              <strong>Step 5)</strong> Find the <strong>domain</strong> of the function you're optimizing. It helps to think about what the independent variable in your function represents, and any physical or explicitly stated limitations.
+            </p></li>
+            <li workspace="0.1in"><p>
+              <strong>Step 6)</strong> <strong>Optimize</strong> your function from Step 4) over the domain in Step 5) using the correct method, either Case 1 or Case 2 shown above<mdash/>the strategy for finding absolute extrema of a function <m>f</m> on a given domain.
+            </p></li>
+          </ul>
+        </li>
+        <li workspace="0.08in"><p>The implementation of these steps will look slightly different in every problem, but the structure is always the same. Do lots of practice, keep your critical thinking skills handy, and don't be afraid to ask for help!</p></li>
+      </ul>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 5 -->
+  <page>
+    <paragraphs xml:id="prob-soda-can-setup-key">
+      <p workspace="0.1in">
+        <term>Problem 2</term>
+      </p>
+      <p workspace="0.08in">
+        Suppose we want to solve the following problem:
+      </p>
+      <blockquote>
+        <p>
+          A soda company wants its aluminum soft drink cans to have a volume of <m>128\pi</m> cubic centimeters. The company's factory can only manufacture cans that are at least <m>2</m> cm tall and have a radius of at least <m>1</m> cm. In order to conserve resources, the company wants to minimize the amount of aluminum needed for a single can. What dimensions should they make their cans? Be sure to include units in your answers.
+        </p>
+      </blockquote>
+      <ol marker="i)">
+        <li>
+          <p>What is your <strong>goal</strong> in this problem?</p>
+          <p><strong>Answer:</strong> Minimize the surface area (amount of aluminum) of a cylindrical can.</p>
+        </li>
+        <li>
+          <p>Draw a couple of different possible cans. What are some useful <strong>variables</strong> to label?</p>
+          <p><strong>Answer:</strong> Let <m>r</m> = radius of the circular base (cm), and <m>h</m> = height of the can (cm).</p>
+        </li>
+        <li>
+          <p>Write a <strong>formula</strong> for the quantity you're trying to optimize.</p>
+          <p><strong>Answer:</strong> Surface area (top, bottom, and side): <m>S = 2\pi r^2 + 2\pi r h</m>.</p>
+        </li>
+        <li>
+          <p>Identify a <strong>constraint</strong> in the problem to relate the variables. Then rewrite the formula to be optimized as a <strong>single-variable</strong> function.</p>
+          <p><strong>Answer:</strong> The volume constraint is <m>V = \pi r^2 h = 128\pi \implies h = \dfrac{128}{r^2}</m>. Substituting into <m>S</m>:
+            <me>S(r) = 2\pi r^2 + 2\pi r \left(\frac{128}{r^2}\right) = 2\pi r^2 + \frac{256\pi}{r}.</me>
+          </p>
+        </li>
+        <li>
+          <p>What is the <strong>domain</strong> of the function you wrote down in part iv), in the context of this problem?</p>
+          <p><strong>Answer:</strong> We are given <m>r \geq 1</m> and <m>h \geq 2</m>. Since <m>h = \dfrac{128}{r^2} \geq 2</m>, we get <m>r^2 \leq 64 \implies r \leq 8</m>. Thus the domain is <m>\mathbf{[1, 8]}</m>.</p>
+        </li>
+      </ol>
+      <p workspace="0.08in">
+        We have now set up the optimization problem: <strong>minimize</strong> the function <strong><m>S(r) = 2\pi r^2 + \frac{256\pi}{r}</m></strong> on the domain <strong><m>[1, 8]</m></strong>.
+      </p>
+      <p workspace="0.08in">
+        <strong>vi)</strong> What dimensions should the soda company make their cans? <em>Hint: See Problem 1.</em>
+      </p>
+      <p>
+        <strong>Answer:</strong> From Problem 1 Case 1, the absolute minimum occurs at <m>r = 4</m> cm. Then <m>h = \dfrac{128}{4^2} = 8</m> cm. The cans should have radius <strong>4 cm</strong> and height <strong>8 cm</strong>.
+      </p>
+      <p workspace="0.08in">
+        Suppose the company's factory gets an upgrade so that it can now manufacture cans with any dimensions. How would that change your answers? <em>Hint: See Problem 1.</em>
+      </p>
+      <p>
+        <strong>Answer:</strong> The domain changes to <m>(0, \infty)</m>. From Problem 1 Case 2, the absolute minimum still occurs at <m>r = 4</m> cm and <m>h = 8</m> cm (so the optimal dimensions do not change).
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 7 -->
+  <page>
+    <paragraphs xml:id="prob-optimization-practice-overview-key">
+      <p workspace="0.1in">
+        <term>Problem 3</term>
+      </p>
+      <p workspace="0.1in">
+        <em>Notes:</em> Here are some additional optimization problems to practice using Steps 1 through 5. Step 6 (finding absolute extrema) will be part of your exercises, and the solutions for Step 6 will be posted later.
+      </p>
+      <ul>
+        <li workspace="0.1in"><p><term>Steps 1<ndash/>5:</term> For each problem, identify the goal, draw a diagram to define your variables, write an objective formula, use a constraint equation and a substitution to express it as a single-variable function, and determine its domain.</p></li>
+        <li workspace="0.15in"><p>Step 6: Determine which technique can be used to find the absolute extremum of the single-variable function on its domain. Refer to Problem 1 for details, and the solutions will be posted.</p></li>
+      </ul>
+      <ol marker="a)">
+        <li workspace="0.15in">
+          <p>
+            Sarah wants to fence in a play area in her backyard for her new puppy. She plans to use the house as one side of the rectangular area and buys 40 feet of fencing to make the other three sides. The side along the house cannot exceed the length of the house, which is 30 feet. In order for the puppy to have adequate space, each dimension of the rectangular play area must be at least 5 feet. What is the largest area she could have? Is there a smallest area she could have if she wants to use all 40 feet of fencing? Be sure to include units in your answers.
+          </p>
+        </li>
+        <li>
+          <sidebyside widths="30% 66%" valign="top">
+            <image source="pictures/sp25optimizepic1.jpg">
+              <shortdescription>
+                Diagram showing a rectangle inscribed in the upper semicircle of radius 2 centered at the origin.
+              </shortdescription>
+            </image>
+            <p>
+              A rectangle is to be inscribed in a semicircle of radius <m>2</m>. What is the largest area the rectangle can have, and what are its dimensions? Note that both the width and the length of the rectangle are strictly positive.
+            </p>
+          </sidebyside>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 8 -->
+  <page>
+    <paragraphs xml:id="prob-3a-worksheet-key">
+      <p workspace="0.1in">
+        <term>Problem 3a</term>
+      </p>
+      <p workspace="0.08in">
+        Sarah wants to fence in a play area in her backyard for her new puppy. She plans to use the house as one side of the rectangular area and buys 40 feet of fencing to make the other three sides. The side along the house cannot exceed the length of the house, which is 30 feet. In order for the puppy to have adequate space, each dimension of the rectangular play area must be at least 5 feet. What is the largest area she could have? Is there a smallest area she could have if she wants to use all 40 feet of fencing? Be sure to include units in your answers.
+      </p>
+      <p>
+        <strong>Step 1)</strong> Identify the <strong>goal</strong>: Maximize and minimize the area of the rectangular play area.
+      </p>
+      <p>
+        <strong>Step 2)</strong> Draw a diagram to develop intuition and define your <strong>variables</strong>: Let <m>x</m> = length of each side perpendicular to the house (ft), and <m>y</m> = length of the side parallel to the house (ft).
+      </p>
+      <p>
+        <strong>Step 3)</strong> Write a <strong>formula</strong> for the thing you're optimizing: <m>A = x \cdot y</m>.
+      </p>
+      <p>
+        <strong>Step 4)</strong> Express your formula from Step 3) in terms of a <strong>single-variable</strong> function by using a <strong>constraint</strong> equation and <strong>substitution</strong>:
+        <me>2x + y = 40 \implies y = 40 - 2x \implies A(x) = x(40 - 2x) = 40x - 2x^2.</me>
+      </p>
+      <p>
+        <strong>Step 5)</strong> Find the <strong>domain</strong> of the function you're optimizing: We need <m>x \geq 5</m> and <m>5 \leq y \leq 30</m>. Thus <m>5 \leq 40 - 2x \leq 30 \implies -35 \leq -2x \leq -10 \implies 5 \leq x \leq 17.5</m>. Domain: <m>\mathbf{[5, 17.5]}</m>.
+      </p>
+      <p>
+        <strong>Step 6)</strong> <strong>Optimize</strong> your function from Step 4) over the domain in Step 5) using the correct method: <strong>Case 1 (Closed Interval Method)</strong>.
+        <me>A'(x) = 40 - 4x = 0 \implies x = 10.</me>
+        Evaluate at critical point and endpoints: <m>A(5) = 5(30) = 150\text{ ft}^2</m>, <m>A(10) = 10(20) = 200\text{ ft}^2</m>, <m>A(17.5) = 17.5(5) = 87.5\text{ ft}^2</m>.
+        <ul>
+          <li><p><strong>Largest area:</strong> <m>200\text{ ft}^2</m> (when <m>x = 10\text{ ft}</m> and <m>y = 20\text{ ft}</m>).</p></li>
+          <li><p><strong>Smallest area:</strong> <m>87.5\text{ ft}^2</m> (when <m>x = 17.5\text{ ft}</m> and <m>y = 5\text{ ft}</m>).</p></li>
+        </ul>
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 9 -->
+  <page>
+    <paragraphs xml:id="prob-3b-worksheet-key">
+      <p workspace="0.1in">
+        <term>Problem 3b</term>
+      </p>
+      <sidebyside widths="30% 66%" valign="top">
+        <image source="pictures/sp25optimizepic1.jpg">
+          <shortdescription>
+            Diagram showing a rectangle inscribed in the upper semicircle of radius 2 centered at the origin.
+          </shortdescription>
+        </image>
+        <p>
+          A rectangle is to be inscribed in a semicircle of radius <m>2</m>. What is the largest area the rectangle can have, and what are its dimensions? Note that both the width and the length of the rectangle are strictly positive.
+        </p>
+      </sidebyside>
+      <p>
+        <strong>Step 1)</strong> Identify the <strong>goal</strong>: Maximize the area of the inscribed rectangle.
+      </p>
+      <p>
+        <strong>Step 2)</strong> Draw a diagram to develop intuition and define your <strong>variables</strong>: Place the semicircle centered at the origin, <m>x^2 + y^2 = 4</m> (<m>y \geq 0</m>). Let <m>(x, y)</m> be the top-right corner of the rectangle in Quadrant I. Then the rectangle has width <m>2x</m> and height <m>y</m>.
+      </p>
+      <p>
+        <strong>Step 3)</strong> Write a <strong>formula</strong> for the thing you're optimizing: <m>A = (2x)y = 2xy</m>.
+      </p>
+      <p>
+        <strong>Step 4)</strong> Express your formula from Step 3) in terms of a <strong>single-variable</strong> function by using a <strong>constraint</strong> equation and <strong>substitution</strong>:
+        <me>x^2 + y^2 = 4 \implies y = \sqrt{4 - x^2} \implies A(x) = 2x\sqrt{4 - x^2}.</me>
+      </p>
+      <p>
+        <strong>Step 5)</strong> Find the <strong>domain</strong> of the function you're optimizing: Since both width <m>2x</m> and height <m>y</m> are strictly positive, <m>0 \lt x \lt 2</m>. Domain: <m>\mathbf{(0, 2)}</m>.
+      </p>
+      <p>
+        <strong>Step 6)</strong> <strong>Optimize</strong> your function from Step 4) over the domain in Step 5) using the correct method: <strong>Case 2</strong>.
+        <me>A'(x) = 2\sqrt{4 - x^2} + 2x\left(\frac{-2x}{2\sqrt{4 - x^2}}\right) = \frac{8 - 4x^2}{\sqrt{4 - x^2}} = 0 \implies x^2 = 2 \implies x = \sqrt{2}.</me>
+        Since <m>A'(x) \gt 0</m> on <m>(0, \sqrt{2})</m> and <m>A'(x) \lt 0</m> on <m>(\sqrt{2}, 2)</m>, <m>x = \sqrt{2}</m> gives the absolute maximum.
+        <ul>
+          <li><p><strong>Dimensions:</strong> width <m>= 2x = 2\sqrt{2}</m>, height <m>= y = \sqrt{4 - 2} = \sqrt{2}</m>.</p></li>
+          <li><p><strong>Largest area:</strong> <m>A(\sqrt{2}) = 2\sqrt{2} \cdot \sqrt{2} = 4</m>.</p></li>
+        </ul>
+      </p>
+    </paragraphs>
+  </page>
+</handout>

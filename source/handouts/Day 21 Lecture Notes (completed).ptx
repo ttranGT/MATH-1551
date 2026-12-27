@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-21-notes-key">
+  <title>Day 21: Curve Sketching (Part II) (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      <term>Last Time:</term> We revisited concavity to study inflection points and reviewed how to extract important features of graphs from first and second derivatives.
+    </p>
+    <p>
+      <term>Today:</term> We will also pick up another tool that can be really helpful when it applies: the idea of <em>symmetry</em>.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="p-symmetry-definition-key">
+      <p workspace="0.1in">
+        <term>Definition:</term> A mathematical object has a <term>symmetry</term> if it remains <strong>unchanged</strong> after undergoing a transformation, such as a reflection or a rotation. For example,
+      </p>
+
+      <sidebyside widths="40% 42%" margins="2% 2%" valign="top">
+        <stack>
+          <image>
+            <shortdescription>
+              Symmetric isosceles triangle centered on a vertical axis of reflection, illustrating that reflecting across the axis maps the triangle directly back onto itself.
+            </shortdescription>
+            <latex-image>
+              \begin{tikzpicture}[scale=1.2]
+                \coordinate (A) at (-1.2,0);
+                \coordinate (B) at (1.2,0);
+                \coordinate (C) at (0,2.1);
+                \draw[thick, fill=blue!15] (A) -- (B) -- (C) -- cycle;
+                \draw[dashed, red!80!black, thick] (0,-0.3) -- (0,2.5) node[above] {\small Axis of Reflection};
+                \draw[&lt;-&gt;, &gt;=stealth, blue!80!black, thick] (-0.6,0.7) -- (0.6,0.7);
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+          <p>
+            <em>Figure 1: Reflecting across the axis maps the object directly back onto itself.</em>
+          </p>
+        </stack>
+
+        <stack>
+          <image>
+            <shortdescription>
+              Asymmetric triangle to the left of a vertical axis of reflection mapped to a dashed mirror-image triangle on the right, showing a distinct object in a different position.
+            </shortdescription>
+            <latex-image>
+              \begin{tikzpicture}[scale=1.2]
+                \coordinate (A) at (-1.4,0.3);
+                \coordinate (B) at (-0.2,0);
+                \coordinate (C) at (-0.8,1.9);
+                \coordinate (A') at (1.4,0.3);
+                \coordinate (B') at (0.2,0);
+                \coordinate (C') at (0.8,1.9);
+                \draw[thick, fill=orange!25] (A) -- (B) -- (C) -- cycle;
+                \draw[thick, dashed, orange!80!black, fill=orange!5] (A') -- (B') -- (C') -- cycle;
+                \draw[dashed, red!80!black, thick] (0,-0.3) -- (0,2.5) node[above] {\small Axis of Reflection};
+                \draw[-&gt;, &gt;=stealth, gray!70, semithick] (A) -- (A');
+                \draw[-&gt;, &gt;=stealth, gray!70, semithick] (C) -- (C');
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+          <p>
+            <em>Figure 2: Reflecting across the axis creates a distinct object in a different position.</em>
+          </p>
+        </stack>
+      </sidebyside>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="p-even-odd-functions-key">
+      <p workspace="0.06in">
+        <term>Even/Odd Functions and Their Symmetries</term>
+      </p>
+      <p>
+        Applying these geometric ideas to functions, there are two primary symmetries a function's graph can have:
+      </p>
+      <ul>
+        <li workspace="0.08in">
+          <p>
+            An <term>even function</term> <m>f(x)</m> satisfies the algebraic condition <m>f(-x) =</m> <strong><m>f(x)</m></strong>.
+          </p>
+          <p>
+            Graphically, its graph is unchanged under reflection across <strong>the <m>y</m>-axis</strong>.
+          </p>
+          <p>
+            That is, it is symmetric about <strong>the <m>y</m>-axis</strong>.
+          </p>
+        </li>
+        <li workspace="0.1in">
+          <p>
+            An <term>odd function</term> <m>f(x)</m> satisfies the algebraic condition <m>f(-x) =</m> <strong><m>-f(x)</m></strong>.
+          </p>
+          <p>
+            Graphically, its graph is unchanged after a <m>180^\circ</m> rotation about <strong>the origin <m>(0, 0)</m></strong>.
+          </p>
+          <p>
+            That is, it is symmetric about <strong>the origin</strong>.
+          </p>
+        </li>
+      </ul>
+
+      <sidebyside widths="40% 40%" margins="2% 2%" valign="top">
+        <stack>
+          <image>
+            <shortdescription>
+              Graph of y = x^2 showing symmetric points (-x, y) and (x, y) reflected across the y-axis.
+            </shortdescription>
+            <latex-image>
+              \begin{tikzpicture}[scale=1.1]
+                \draw[-&gt;, &gt;=stealth, thick] (-2.2,0) -- (2.2,0) node[right] {$x$};
+                \draw[-&gt;, &gt;=stealth, thick] (0,-0.4) -- (0,2.5) node[above] {$y$};
+                \node[below left] at (0,0) {$0$};
+                \draw[cyan!80!black, ultra thick, domain=-1.45:1.45, samples=100] plot (\x, {\x*\x});
+                \node[above right] at (1, 2.2) {$y = x^2$};
+                \coordinate (P1) at (-1.1, 1.21);
+                \coordinate (P2) at (1.1, 1.21);
+                \draw[&lt;-&gt;, &gt;=stealth, red!80!black, thick] (P1) -- (P2);
+                \fill[cyan!80!black] (P1) circle (2pt) node[left=2pt, black] {$(-x, y)$};
+                \fill[cyan!80!black] (P2) circle (2pt) node[right=2pt, black] {$(x, y)$};
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+          <p><term><strong>Even</strong> Function:</term></p>
+          <p>Geometrically: Symmetric about <strong>the <m>y</m>-axis</strong>.</p>
+          <p>Algebraically: Satisfies <m>f(-x) =</m> <strong><m>f(x)</m></strong>. Indeed, <m>f(-x) = (-x)^2 = x^2 = f(x)</m>.</p>
+        </stack>
+
+        <stack>
+          <image>
+            <shortdescription>
+              Graph of y = x^3 showing symmetric points (-x, -y) and (x, y) rotated 180 degrees about the origin.
+            </shortdescription>
+            <latex-image>
+              \begin{tikzpicture}[scale=1.1]
+                \draw[-&gt;, &gt;=stealth, thick] (-2.0,0) -- (2.0,0) node[right] {$x$};
+                \draw[-&gt;, &gt;=stealth, thick] (0,-2.0) -- (0,2.0) node[above] {$y$};
+                \node[below right] at (0,0) {$0$};
+                \draw[cyan!80!black, ultra thick, domain=-1.22:1.22, samples=100] plot (\x, {\x*\x*\x});
+                \node[above left] at (2, 2) {$y = x^3$};
+                \coordinate (P1) at (-1.05, -1.157);
+                \coordinate (P2) at (1.05, 1.157);
+                \draw[&lt;-&gt;, &gt;=stealth, red!80!black, thick] (P1) -- (P2);
+                \fill[cyan!80!black] (P1) circle (2pt) node[left=2pt, black] {$(-x, -y)$};
+                \fill[cyan!80!black] (P2) circle (2pt) node[right=2pt, black] {$(x, y)$};
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+          <p><term><strong>Odd</strong> Function:</term></p>
+          <p>Geometrically: Symmetric about <strong>the origin</strong>.</p>
+          <p>Algebraically: Satisfies <m>f(-x) =</m> <strong><m>-f(x)</m></strong>. Indeed, <m>f(-x) = (-x)^3 = -x^3 = -f(x)</m>.</p>
+        </stack>
+      </sidebyside>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="p-why-symmetry-helpful-key">
+      <p workspace="0.06in">
+        <term>Why Is Symmetry Helpful in Curve Sketching?</term>
+      </p>
+      <p workspace="0.06in">
+        Identifying whether a function is even or odd streamlines the entire curve sketching process:
+      </p>
+      <ul>
+        <li workspace="0.08in">
+          <p>
+            <term>Cuts the work in half:</term> You can just sketch the left or right half of the graph and then reflect it across the <m>y</m>-axis (even) or rotate it <m>180^\circ</m> about the origin (odd) to complete the curve.
+          </p>
+        </li>
+      </ul>
+
+      <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
+        <stack>
+          <image>
+            <shortdescription>
+              Graph of y = x^2 with a solid curve for x greater than or equal to 0 and a dashed reflected curve for x less than 0.
+            </shortdescription>
+            <latex-image>
+              \begin{tikzpicture}[scale=1.0]
+                \draw[-&gt;, &gt;=stealth, thick] (-2.2,0) -- (2.2,0) node[right] {$x$};
+                \draw[-&gt;, &gt;=stealth, thick] (0,-0.4) -- (0,2.5) node[above] {$y$};
+                \node[below left] at (0,0) {$0$};
+                \draw[cyan!80!black, ultra thick, dashed, domain=-1.45:0, samples=50] plot (\x, {\x*\x});
+                \draw[cyan!80!black, ultra thick, domain=0:1.45, samples=50] plot (\x, {\x*\x});
+                \node[above right] at (1, 2.2) {$y = x^2$};
+                \coordinate (P1) at (-1.1, 1.21);
+                \coordinate (P2) at (1.1, 1.21);
+                \draw[&lt;-&gt;, &gt;=stealth, red!80!black, thick] (P1) -- (P2);
+                \fill[cyan!80!black] (P1) circle (2pt) node[left=2pt, black] {$(-x, y)$};
+                \fill[cyan!80!black] (P2) circle (2pt) node[right=2pt, black] {$(x, y)$};
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+          <p><term>Even Function</term></p>
+        </stack>
+
+        <stack>
+          <image>
+            <shortdescription>
+              Graph of y = x^3 with a solid curve for x greater than or equal to 0 and a dashed rotated curve for x less than 0.
+            </shortdescription>
+            <latex-image>
+              \begin{tikzpicture}[scale=1.0]
+                \draw[-&gt;, &gt;=stealth, thick] (-2.0,0) -- (2.0,0) node[right] {$x$};
+                \draw[-&gt;, &gt;=stealth, thick] (0,-2.0) -- (0,2.0) node[above] {$y$};
+                \node[below right] at (0,0) {$0$};
+                \draw[cyan!80!black, ultra thick, dashed, domain=-1.22:0, samples=50] plot (\x, {\x*\x*\x});
+                \draw[cyan!80!black, ultra thick, domain=0:1.22, samples=50] plot (\x, {\x*\x*\x});
+                \node[above left] at (2, 2) {$y = x^3$};
+                \coordinate (P1) at (-1.05, -1.157);
+                \coordinate (P2) at (1.05, 1.157);
+                \draw[&lt;-&gt;, &gt;=stealth, red!80!black, thick] (P1) -- (P2);
+                \fill[cyan!80!black] (P1) circle (2pt) node[left=2pt, black] {$(-x, -y)$};
+                \fill[cyan!80!black] (P2) circle (2pt) node[right=2pt, black] {$(x, y)$};
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+          <p><term>Odd Function</term></p>
+        </stack>
+      </sidebyside>
+
+      <p>
+        <term>Domain and Symmetry:</term>
+      </p>
+      <ul>
+        <li workspace="0.04in"><p>A function's domain is <em><strong>symmetric</strong> about <m>0</m></em> if <m>-x</m> is in the domain whenever <m>x</m> is.</p></li>
+        <li workspace="0.04in"><p>If the domain is <strong>not</strong> symmetric about <m>0</m> (e.g., <m>[0, \infty)</m> or <m>x \neq 2</m>), the function is <strong>neither even nor odd</strong>.</p></li>
+      </ul>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-symmetry-sketch-intro-key">
+      <p workspace="0.06in">
+        <term>Problem 1:</term> We'd like to get an accurate graph of <m>\displaystyle f(x) = \frac{x^2 - 3}{x^3}</m>. Use the steps below to analyze and sketch its graph.
+      </p>
+      <ol marker="a)">
+        <li>
+          <p workspace="0.06in">What is the domain of <m>f(x)</m>? <strong><m>(-\infty, 0) \cup (0, \infty)</m> (all <m>x \neq 0</m>)</strong></p>
+        </li>
+        <li>
+          <p>Does <m>f(x)</m> have any useful symmetry?</p>
+          <p>
+            <strong>Solution:</strong> The domain <m>(-\infty, 0) \cup (0, \infty)</m> is symmetric about <m>0</m>. Check <m>f(-x)</m>:
+            <me>f(-x) = \frac{(-x)^2 - 3}{(-x)^3} = \frac{x^2 - 3}{-x^3} = -\frac{x^2 - 3}{x^3} = -f(x).</me>
+            Therefore, <m>f(x)</m> is an <strong>odd function</strong> (symmetric about the origin).
+          </p>
+        </li>
+        <li>
+          <p workspace="0.04in">Now analyze the function on <strong><m>(0, \infty)</m></strong> and sketch that half of the graph, and then use symmetry to complete the rest.</p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 4 -->
+  <page>
+    <paragraphs xml:id="prob-symmetry-sketch-cont-key">
+      <p workspace="0.04in">
+        <term>Curve Sketching Procedure:</term> Before part c), let's recap how to sketch <m>y = f(x)</m>:
+      </p>
+      <p workspace="0.04in"><term>Step 1:</term> Identify the domain of <m>f</m> and any symmetries the curve may have.</p>
+      <p workspace="0.04in"><term>Step 2:</term> Use <m>f'</m> to find critical points, where <m>f</m> increases or decreases, and local extrema.</p>
+      <p workspace="0.04in"><term>Step 3:</term> Use <m>f''</m> to find inflection points and where <m>f</m> is concave up or down.</p>
+      <p workspace="0.04in"><term>Step 4:</term> Identify any asymptotes and <m>x</m>- and <m>y</m>-intercepts.</p>
+      <p><term>Step 5:</term> Sketch the curve (using symmetry from Step 1 if applicable).</p>
+
+      <p workspace="0.08in">
+        <term>Problem 1c (cont.):</term> We'd like to get an accurate graph of <m>\displaystyle f(x) = \frac{x^2 - 3}{x^3} = x^{-1} - 3x^{-3}</m>.
+      </p>
+      <p workspace="0.04in">
+        <term>c)</term> Now analyze the function on <em><m>(0, \infty)</m></em> and sketch that half of the graph, and then use symmetry to complete the rest.
+      </p>
+      <p>
+        <term>Step 2:</term> Use <m>f'</m> to find critical points, where <m>f</m> increases or decreases, and local extrema.<br/>
+        <strong>Solution:</strong>
+        <me>f'(x) = -x^{-2} + 9x^{-4} = \frac{9 - x^2}{x^4} = \frac{(3 - x)(3 + x)}{x^4}.</me>
+        On <m>(0, \infty)</m>, <m>f'(x) = 0</m> at <m>\mathbf{x = 3}</m> (<m>x = 0</m> is not in the domain). Since <m>x^4 \gt 0</m> and <m>3 + x \gt 0</m> for <m>x \gt 0</m>:
+        <ul>
+          <li><p>On <m>(0, 3)</m>: <m>f'(x) \gt 0 \implies</m> <strong>increasing</strong>.</p></li>
+          <li><p>On <m>(3, \infty)</m>: <m>f'(x) \lt 0 \implies</m> <strong>decreasing</strong>.</p></li>
+          <li><p><strong>Local maximum</strong> at <m>x = 3</m>: <m>f(3) = \dfrac{9 - 3}{27} = \mathbf{\dfrac{2}{9}}</m>.</p></li>
+        </ul>
+      </p>
+      <p>
+        <term>Step 3:</term> Use <m>f''</m> to find inflection points and where <m>f</m> is concave up or down.<br/>
+        <strong>Solution:</strong>
+        <me>f''(x) = 2x^{-3} - 36x^{-5} = \frac{2x^2 - 36}{x^5} = \frac{2(x^2 - 18)}{x^5}.</me>
+        On <m>(0, \infty)</m>, <m>f''(x) = 0</m> at <m>x = \sqrt{18} = \mathbf{3\sqrt{2}}</m>. Since <m>x^5 \gt 0</m> for <m>x \gt 0</m>:
+        <ul>
+          <li><p>On <m>(0, \sqrt{18})</m>: <m>f''(x) \lt 0 \implies</m> <strong>concave down</strong>.</p></li>
+          <li><p>On <m>(\sqrt{18}, \infty)</m>: <m>f''(x) \gt 0 \implies</m> <strong>concave up</strong>.</p></li>
+          <li><p><strong>Inflection point</strong> at <m>x = \sqrt{18} = 3\sqrt{2}</m>: <m>f(3\sqrt{2}) = \dfrac{18 - 3}{18\cdot 3\sqrt{2}} = \dfrac{15}{54\sqrt{2}} = \dfrac{5}{18\sqrt{2}} = \mathbf{\dfrac{5\sqrt{2}}{36}}</m>.</p></li>
+        </ul>
+      </p>
+      <p>
+        <term>Step 4:</term> Identify any asymptotes and <m>x</m>- and <m>y</m>-intercepts.<br/>
+        <strong>Solution:</strong>
+        <ul>
+          <li><p><strong>Vertical asymptote:</strong> <m>\mathbf{x = 0}</m> (since <m>\lim_{x \to 0^+} \frac{x^2 - 3}{x^3} = -\infty</m>).</p></li>
+          <li><p><strong>Horizontal asymptote:</strong> <m>\mathbf{y = 0}</m> (since <m>\lim_{x \to \infty} \frac{x^2 - 3}{x^3} = 0</m>).</p></li>
+          <li><p><strong><m>x</m>-intercept (on <m>(0, \infty)</m>):</strong> <m>x^2 - 3 = 0 \implies \mathbf{x = \sqrt{3}}</m> (so <m>(\sqrt{3}, 0)</m>).</p></li>
+          <li><p><strong><m>y</m>-intercept:</strong> <strong>None</strong> (since <m>0</m> is not in the domain).</p></li>
+        </ul>
+      </p>
+      <p>
+        <term>Step 5:</term> Sketch the curve on the next page (using symmetry from Step 1 if applicable).
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 5 -->
+  <page>
+    <paragraphs xml:id="prob-symmetry-sketch-canvas-key">
+      <p>
+        <term>Problem 1c (Sketching Grid &amp; Multiple Choice)</term>
+      </p>
+      <p>
+        Recall the previous results on <m>(0, \infty)</m>:
+      </p>
+      <ul>
+        <li>
+          <p>
+            <em>Shape:</em> Increasing on <m>(0, 3)</m>, decreasing on <m>(3, \infty)</m> (local max at <m>x = 3</m>); concave down on <m>(0, \sqrt{18})</m>, concave up on <m>(\sqrt{18}, \infty)</m> (inflection point at <m>x = \sqrt{18}</m>).
+          </p>
+        </li>
+        <li>
+          <p>
+            <em>Asymptotes &amp; Intercepts:</em> Vertical at <m>x = 0</m>, horizontal at <m>y = 0</m>; <m>x</m>-intercept at <m>x = \sqrt{3}</m>, no <m>y</m>-intercept.
+          </p>
+        </li>
+      </ul>
+
+      <p>
+        <term>Step 5 Answer:</term> The correct graph is <strong>(D)</strong> (odd symmetry about the origin, vertical asymptote <m>x = 0</m>, horizontal asymptote <m>y = 0</m>, <m>x</m>-intercepts at <m>\pm\sqrt{3}</m>, local max at <m>(3, 2/9)</m>, and local min at <m>(-3, -2/9)</m>).
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 6 -->
+  <page>
+    <paragraphs xml:id="prob-even-derivative-is-odd-key">
+      <p>
+        <term>Problem 2:</term> Suppose <m>f(x)</m> is an even, differentiable function for all real numbers. Show that its derivative <m>f'(x)</m> is an odd function.
+      </p>
+      <p>
+        <strong>Proof:</strong> Since <m>f</m> is even, for all <m>x \in \mathbb{R}</m> we have:
+        <me>f(-x) = f(x).</me>
+        Differentiate both sides with respect to <m>x</m>, applying the Chain Rule on the left side:
+        <me>f'(-x) \cdot (-1) = f'(x) \implies -f'(-x) = f'(x) \implies \mathbf{f'(-x) = -f'(x)}.</me>
+        Since the domain of <m>f'</m> is all real numbers (symmetric about <m>0</m>) and <m>f'(-x) = -f'(x)</m>, <m>f'(x)</m> is an <strong>odd function</strong>.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-even-odd-classification-key">
+      <p>
+        <term>Problem 3 (Exercise):</term> For each function below:
+      </p>
+      <ol marker="(i)">
+        <li>
+          <p>Determine algebraically whether the function is <term>even</term>, <term>odd</term>, or <term>neither</term> by evaluating <m>f(-x)</m>.</p>
+        </li>
+        <li>
+          <p>Confirm your answer by using a Desmos demonstration by plotting <m>y = f(x)</m>, <m>y = -f(x)</m>, and <m>y = f(-x)</m>:</p>
+          <ul>
+            <li workspace="0.01in"><p>If <m>f(-x)</m> overlaps <m>f(x)</m>, the function is <term>even</term>.</p></li>
+            <li workspace="0.01in"><p>If <m>f(-x)</m> overlaps <m>-f(x)</m>, the function is <term>odd</term>.</p></li>
+            <li><p>If <m>f(-x)</m> overlaps neither curve, the function is <term>neither</term>.</p></li>
+          </ul>
+        </li>
+      </ol>
+
+      <p><term>Part I: Foundational Parent Functions</term></p>
+      <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
+        <stack>
+          <p><term>a)</term> <m>f(x) = x^2</m> — <strong>Even</strong></p>
+          <p><term>b)</term> <m>f(x) = x^3</m> — <strong>Odd</strong></p>
+          <p><term>c)</term> <m>f(x) = |x|</m> — <strong>Even</strong></p>
+          <p><term>d)</term> <m>f(x) = \sqrt[3]{x}</m> — <strong>Odd</strong></p>
+        </stack>
+        <stack>
+          <p><term>e)</term> <m>f(x) = \sin(x)</m> — <strong>Odd</strong></p>
+          <p><term>f)</term> <m>f(x) = \cos(x)</m> — <strong>Even</strong></p>
+          <p><term>g)</term> <m>f(x) = e^x</m> — <strong>Neither</strong></p>
+          <p><term>h)</term> <m>f(x) = \ln(x)</m> — <strong>Neither</strong> (domain <m>(0, \infty)</m> is not symmetric about <m>0</m>)</p>
+        </stack>
+      </sidebyside>
+
+      <p><term>Part II: Algebraic Combinations</term></p>
+      <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
+        <stack>
+          <p><term>i)</term> <m>f(x) = x^2 - 1</m> — <strong>Even</strong></p>
+          <p><term>j)</term> <m>f(x) = 3x^3 - 3x</m> — <strong>Odd</strong></p>
+          <p><term>k)</term> <m>f(x) = x^4 + x^5</m> — <strong>Neither</strong></p>
+          <p><term>l)</term> <m>f(x) = x|x|</m> — <strong>Odd</strong></p>
+          <p><term>m)</term> <m>f(x) = x^{2/3}</m> — <strong>Even</strong></p>
+          <p><term>n)</term> <m>f(x) = e^x + e^{-x}</m> — <strong>Even</strong></p>
+          <p><term>o)</term> <m>f(x) = \ln(x^2 + 1)</m> — <strong>Even</strong></p>
+        </stack>
+        <stack>
+          <p><term>p)</term> <m>\displaystyle f(x) = \ln\left(\frac{1+x}{1-x}\right)</m> — <strong>Odd</strong></p>
+          <p><term>q)</term> <m>f(x) = \tan(x)</m> — <strong>Odd</strong></p>
+          <p><term>r)</term> <m>f(x) = \sin(x) + 1</m> — <strong>Neither</strong></p>
+          <p><term>s)</term> <m>f(x) = x^2 \sin(x)</m> — <strong>Odd</strong></p>
+          <p><term>t)</term> <m>\displaystyle f(x) = \frac{2\sqrt[5]{x}}{\cos(x)}</m> — <strong>Odd</strong></p>
+          <p><term>u)</term> <m>\displaystyle f(x) = \frac{\cos(x) + \pi}{x^{2/3} + x^6}</m> — <strong>Even</strong></p>
+        </stack>
+      </sidebyside>
+    </paragraphs>
+  </page>
+</handout>

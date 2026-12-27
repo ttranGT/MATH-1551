@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-17-notes-key">
+  <title>Day 17: Section 3.7: Implicit Differentiation (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      <term>Last Time:</term> We learned how to differentiate trigonometric functions, and got a sneak peek of derivatives showing up in a non-mathematical context.
+    </p>
+    <p>
+      <term>Today:</term> We want to learn about implicit differentiation, how it's used, and how it helps us differentiate logarithmic functions.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="p-explicit-vs-implicit-intro-key">
+      <p workspace="0.08in">
+        <term>Explicit vs. Implicit Differentiation</term>
+      </p>
+      <ul>
+        <li workspace="0.15in">
+          <p>
+            <term>Explicit Function:</term> When an equation is solved for <m>y</m>, such as <m>y = f(x) = 2^x - x^2 + 1</m>, <m>y</m> is defined <strong>explicitly</strong> in terms of <m>x</m>, and we differentiate directly to find <m>\displaystyle \frac{dy}{dx}</m>. Indeed,
+          </p>
+          <p workspace="0.1in">
+            <m>\hspace{2in}\displaystyle \frac{dy}{dx} =</m> <strong><m>2^x \ln(2) - 2x</m></strong>
+          </p>
+        </li>
+        <li workspace="0.15in">
+          <p>
+            <term>Implicit Relation:</term> When <m>y</m> is not isolated, such as in <m>x^2 + y^2 = 25</m>, the equation defines <m>y</m> <strong>implicitly</strong> in terms of <m>x</m> (locally near a point). Finding <m>\displaystyle \frac{dy}{dx}</m> in this setting is called <strong>implicit differentiation</strong>.
+          </p>
+        </li>
+      </ul>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-circle-tangent-key">
+      <p workspace="0.08in">
+        <term>Problem 1</term>
+      </p>
+      <p workspace="0.08in">
+        Consider the circle <m>x^2 + y^2 = 25</m>, pictured below. Find the equation of the tangent line to the circle at the point <m>(4, -3)</m>.
+      </p>
+
+      <sidebyside widths="32% 64%" valign="top">
+        <image source="pictures/Circle-Implicit Diff.png">
+          <shortdescription>
+            Circle of radius 5 centered at the origin (x^2 + y^2 = 25) with the point (4, -3) marked in the fourth quadrant and its tangent line drawn.
+          </shortdescription>
+        </image>
+        <stack>
+          <ul>
+            <li>
+              <p>We can set up the equation using the point-slope formula:<br/>
+                <m>y - (-3) = m(x - 4) \implies \mathbf{y + 3 = m(x - 4)}</m>.
+              </p>
+            </li>
+            <li>
+              <p>
+                We <em>can</em> finish this problem using the tools we already have. The function that gives us the <em>lower</em> half of the circle is
+                <me>y = \mathbf{-\sqrt{25 - x^2}}.</me>
+                Using the Chain Rule to differentiate, we can then find the slope of the tangent line:
+                <me>y' = -\frac{1}{2}(25 - x^2)^{-1/2}(-2x) = \frac{x}{\sqrt{25 - x^2}}.</me>
+                At <m>x = 4</m>, the slope is <m>m = \dfrac{4}{\sqrt{25 - 16}} = \dfrac{4}{3}</m>, so the tangent line is <m>\mathbf{y = \dfrac{4}{3}(x - 4) - 3}</m> (or <m>y = \frac{4}{3}x - \frac{25}{3}</m>).
+              </p>
+            </li>
+          </ul>
+        </stack>
+      </sidebyside>
+
+      <ul>
+        <li>
+          <p>But is there an easier way?</p>
+        </li>
+      </ul>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="prob-circle-tangent-cont-key">
+      <p workspace="0.1in">
+        <term>Problem 1 (cont.)</term>
+      </p>
+      <p>
+        A circle is a simple, symmetric shape, so it would be nice if we could find a single equation for the slope of the tangent line at any point on the circle, <strong>without</strong> having to split it into top and bottom halves.
+      </p>
+      <p>
+        <strong>Implicit differentiation</strong> lets us do exactly that!
+      </p>
+      <p>
+        We can differentiate both sides of the equation <m>x^2 + y^2 = 25</m> with respect to <m>x</m>, remembering that because <m>y</m> is an <strong>implicit</strong> function of <m>x</m>, we must apply the <strong>Chain Rule</strong> whenever <m>y</m> acts as the <strong>inner</strong> function of a composition.
+        <md>
+          <mrow>\frac{d}{dx}(x^2 + y^2) \amp = \frac{d}{dx}(25)</mrow>
+          <mrow>2x + 2y\frac{dy}{dx} \amp = 0</mrow>
+          <mrow>\frac{dy}{dx} \amp = \mathbf{-\frac{x}{y}}.</mrow>
+        </md>
+      </p>
+      <p>
+        Now, by plugging in our point <m>(x, y) = (4, -3)</m>, we can quickly find the slope of the tangent line and complete the problem:
+        <me>m = \left.\frac{dy}{dx}\right|_{(4, -3)} = -\frac{4}{-3} = \mathbf{\frac{4}{3}}.</me>
+        Thus the tangent line is <m>y + 3 = \frac{4}{3}(x - 4)</m>, or <m>\mathbf{y = \frac{4}{3}x - \frac{25}{3}}</m>.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="p-implicit-differentiation-steps-key">
+      <p workspace="0.1in">
+        <term>Steps for Implicit Differentiation</term>
+      </p>
+      <p workspace="0.08in">
+        So the main takeaway of implicit differentiation is that it allows us to find <m>\dfrac{dy}{dx}</m> for an equation relating <m>x</m> and <m>y</m> without first solving explicitly for <m>y</m> in terms of <m>x</m>. We just need to follow these steps:
+      </p>
+      <p workspace="0.1in">
+        <term>Step 1:</term> Choose <strong>the variable</strong> to differentiate <em>with respect to</em>; that is, choose the independent variable (like <m>x</m>) that appears in the denominator of the derivative operator (like <m>\displaystyle \frac{d}{dx}</m>).
+      </p>
+      <p workspace="0.1in">
+        <term>Step 2:</term> Differentiate <strong>the entire equation</strong> (both sides!) with respect to the chosen independent variable. Apply standard derivative rules (Product, Quotient, Chain), treating every dependent variable (like <m>y</m>) as an <strong>implicit</strong> function and multiplying by its <strong>derivative (<m>\frac{dy}{dx}</m>)</strong> whenever it is differentiated.
+      </p>
+      <p workspace="0.08in">
+        Next, depending on what the problem asks for:
+      </p>
+      <ol marker="a)">
+        <li>
+          <p><term>General Derivative Expression:</term> Solve algebraically for the corresponding derivative (like <m>\displaystyle \frac{dy}{dx}</m>).</p>
+        </li>
+        <li>
+          <p><term>Slope at a Specific Point:</term> Substitute the given coordinates <m>(x, y)</m> into your equation from Step 2 and solve for the slope (you do not need to isolate <m>\displaystyle \frac{dy}{dx}</m> first!).</p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="prob-folium-of-descartes-key">
+      <p workspace="0.1in">
+        <term>Problem 2</term>
+      </p>
+      <sidebyside widths="36% 60%" valign="top">
+        <image source="pictures/Day_13.2.png">
+          <shortdescription>
+            Graph of the Folium of Descartes x^3 + y^3 = (9/2)xy showing its loop in the first quadrant and the point (1, 2) on the curve.
+          </shortdescription>
+        </image>
+        <stack>
+          <p>
+            The curve <m>\displaystyle x^3 + y^3 = \frac{9}{2}xy</m>, called the <em>Folium of Descartes</em>, was proposed by Descartes in 1638 to challenge his rival Fermat's tangent-line method—which Fermat solved anyway. Find the slope of the tangent line to this curve at <m>(1, 2)</m>.
+          </p>
+          <p>
+            <strong>Solution:</strong> Differentiate both sides with respect to <m>x</m> (using the Product Rule on the right side):
+            <me>3x^2 + 3y^2\frac{dy}{dx} = \frac{9}{2}\left(1 \cdot y + x\frac{dy}{dx}\right).</me>
+            Substitute <m>(x, y) = (1, 2)</m>:
+            <me>3(1)^2 + 3(2)^2\frac{dy}{dx} = \frac{9}{2}\left(2 + 1\cdot\frac{dy}{dx}\right)</me>
+            <me>3 + 12\frac{dy}{dx} = 9 + \frac{9}{2}\frac{dy}{dx}</me>
+            <me>\left(12 - \frac{9}{2}\right)\frac{dy}{dx} = 9 - 3 \implies \frac{15}{2}\frac{dy}{dx} = 6 \implies \mathbf{\frac{dy}{dx} = \frac{12}{15} = \frac{4}{5}}.</me>
+          </p>
+        </stack>
+      </sidebyside>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-log-derivative-proof-key">
+      <p workspace="0.1in">
+        <term>Problem 3</term>
+      </p>
+      <p workspace="0.06in">
+        The other thing implicit differentiation allows us to do is find the derivative of logarithmic functions.
+      </p>
+      <p workspace="0.06in">
+        For example: Find the derivative of <m>y = \log_2(x)</m>.
+      </p>
+      <p workspace="0.08in">
+        We don't have a rule for this yet, but we can rewrite it exponentially as <strong><m>2^y = x</m></strong>.
+      </p>
+      <p>
+        Now differentiate implicitly with respect to <m>x</m> on both sides!
+        <md>
+          <mrow>\frac{d}{dx}(2^y) \amp = \frac{d}{dx}(x)</mrow>
+          <mrow>2^y \ln(2) \cdot \frac{dy}{dx} \amp = 1</mrow>
+          <mrow>\frac{dy}{dx} \amp = \frac{1}{2^y \ln(2)} = \mathbf{\frac{1}{x \ln(2)}} \qquad (\text{since } 2^y = x).</mrow>
+        </md>
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="rule-logarithmic-derivatives-key">
+      <p workspace="0.1in">
+        <term>Derivatives and Properties of Logarithmic Functions</term>
+      </p>
+      <p workspace="0.08in">
+        The number <m>2</m> was not special here (but <m>e</m> is special): In general, for <m>0 \lt a</m>, where <m>a \neq 1</m>,
+        <me>\frac{d}{dx}\log_a(x) = \mathbf{\frac{1}{x \ln(a)}} \qquad \text{and} \qquad \frac{d}{dx}\ln(x) = \mathbf{\frac{1}{x}}.</me>
+      </p>
+      <p workspace="0.06in">
+        Since we are using logarithms, let's review a few key properties that help us rewrite logarithmic expressions:
+      </p>
+      <ul>
+        <li workspace="0.06in"><p><m>\log_a(bc) =</m> <strong><m>\log_a(b) + \log_a(c)</m></strong></p></li>
+        <li workspace="0.06in"><p><m>\displaystyle \log_a\left(\frac{b}{c}\right) =</m> <strong><m>\log_a(b) - \log_a(c)</m></strong></p></li>
+        <li><p>However, <m>\log_a(b \pm c) =</m> <strong>cannot be simplified!</strong></p></li>
+      </ul>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 4 -->
+  <page>
+    <paragraphs xml:id="prob-log-properties-differentiation-key">
+      <p workspace="0.1in">
+        <term>Problem 4</term>
+      </p>
+      <p workspace="0.08in">
+        Simplify the function using logarithmic properties before finding its derivative, assuming <m>x \gt 2</m>.
+        <me>f(x) = \ln\left(\frac{(x^2+1)(2x-3)}{x^3+x-10}\right).</me>
+      </p>
+      <p>
+        <strong>Solution:</strong> Expand the logarithm using the product and quotient rules for logs:
+        <me>f(x) = \ln(x^2 + 1) + \ln(2x - 3) - \ln(x^3 + x - 10).</me>
+        Now differentiate each term using <m>\dfrac{d}{dx}\ln(u) = \dfrac{u'}{u}</m>:
+        <me>f'(x) = \mathbf{\frac{2x}{x^2 + 1} + \frac{2}{2x - 3} - \frac{3x^2 + 1}{x^3 + x - 10}}.</me>
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-time-dependent-implicit-key">
+      <p workspace="0.1in">
+        <term>Problem 5 (Preview)</term>
+      </p>
+      <p workspace="0.08in">
+        One other huge reason we care about implicit differentiation is that it helps us explore situations where we have equations that model quantities that change over time.
+      </p>
+      <p workspace="0.1in">
+        Let's practice differentiating some of those functions today, and we'll see next time where they come from.
+      </p>
+      <ol marker="a)">
+        <li>
+          <p>
+            Differentiate both sides of the equation <m>\displaystyle V = \frac{3\pi}{25}\,h^3</m> with respect to <m>t</m>, where <m>V(t)</m> and <m>h(t)</m> are functions of <m>t</m>.
+          </p>
+          <p>
+            <strong>Solution:</strong>
+            <me>\frac{dV}{dt} = \frac{3\pi}{25}\left(3h^2\frac{dh}{dt}\right) = \mathbf{\frac{9\pi}{25}\,h^2\frac{dh}{dt}}.</me>
+          </p>
+        </li>
+        <li>
+          <p>
+            Find <m>\displaystyle \frac{d}{dt}\left(\tan(\theta) = \frac{300}{x}\right)</m>, where <m>\theta</m> and <m>x</m> are functions of <m>t</m>.
+          </p>
+          <p>
+            <strong>Solution:</strong> Rewrite the right side as <m>300x^{-1}</m> and differentiate both sides with respect to <m>t</m>:
+            <me>\mathbf{\sec^2(\theta)\frac{d\theta}{dt} = -\frac{300}{x^2}\frac{dx}{dt}}.</me>
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+</handout>

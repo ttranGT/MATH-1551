@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-20-notes-key">
+  <title>Day 20: Section 4.4b: Curve Sketching (Part I) (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      <term>Last Time:</term> We learned our last bit of differentiation theory: how to use logarithmic differentiation to tackle challenging functions, including inverse trigonometric functions.
+    </p>
+    <p>
+      <term>Today:</term> We cover derivatives of inverse trigonometric functions (refer to Day 19). We will then revisit concavity to study inflection points and review how to extract important features of graphs from first and second derivatives. Next week, we will also pick up another valuable tool: the idea of <em>symmetry</em>.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="prob-graph-matching-warmup-key">
+      <p>
+        <term>Problem 1 (Warm-Up):</term> Suppose you want to sketch the graph of a function <m>f(x)</m>. Match each mathematical property on the left with its corresponding graphical feature on the right.
+      </p>
+
+      <sidebyside widths="55% 41%" margins="1% 1%" valign="top">
+        <stack>
+          <p><term>Mathematical Property</term></p>
+          <ol marker="1.">
+            <li workspace="0.01in"><p>Point(s) <m>(x, y)</m> where <m>y = f(x) = 0</m> — <strong>D</strong></p></li>
+            <li workspace="0.01in"><p>The point <m>(x, y)</m> where <m>x = 0</m> and <m>y = f(0)</m> — <strong>B</strong></p></li>
+            <li workspace="0.01in"><p>Sign of <m>f'(x)</m> on an interval — <strong>E</strong></p></li>
+            <li workspace="0.01in"><p>Sign of <m>f''(x)</m> on an interval — <strong>A</strong></p></li>
+            <li workspace="0.01in"><p><m>\displaystyle\lim_{x \to a^+} f(x) = \pm\infty</m> or <m>\displaystyle\lim_{x \to a^-} f(x) = \pm\infty</m> — <strong>F</strong></p></li>
+            <li><p><m>\displaystyle\lim_{x \to \infty} f(x) = L</m> or <m>\displaystyle\lim_{x \to -\infty} f(x) = L</m> — <strong>C</strong></p></li>
+          </ol>
+        </stack>
+
+        <stack>
+          <p><term>Graphical Feature</term></p>
+          <ol marker="A.">
+            <li workspace="0.01in"><p>Concave Up / Concave Down</p></li>
+            <li workspace="0.01in"><p><m>y</m>-intercept</p></li>
+            <li workspace="0.01in"><p>Horizontal asymptote (<m>y = L</m>)</p></li>
+            <li workspace="0.01in"><p><m>x</m>-intercept(s) (root(s))</p></li>
+            <li workspace="0.01in"><p>Increasing / Decreasing</p></li>
+            <li><p>Vertical asymptote (<m>x = a</m>)</p></li>
+          </ol>
+        </stack>
+      </sidebyside>
+    </paragraphs>
+
+    <paragraphs xml:id="p-inflection-points-definition-key">
+      <p workspace="0.06in">
+        Also, the <strong>first</strong> derivative allows us to locate <strong>critical</strong> points<mdash/>the candidates for <strong>local</strong> extrema. We then classify each critical point as a local maximum, local minimum, or neither using the <strong>First or Second Derivative</strong> Test.
+      </p>
+      <p workspace="0.06in">
+        Now, the <strong>second</strong> derivative allows us to locate candidates for <strong>inflection</strong> points.
+      </p>
+      <p workspace="0.06in">
+        <term>Definition:</term> A point <m>\bigl(c, f(c)\bigr)</m> where the graph of <m>f(x)</m> has <strong>a unique tangent line</strong> and where <strong>the concavity changes</strong> is a <em>point of inflection</em>.
+      </p>
+      <p workspace="0.06in">
+        <term>Examples:</term>
+      </p>
+
+      <sidebyside widths="31% 31% 31%" margins="1% 1%" valign="top">
+        <image source="pictures/sec44bfa24pic2.png">
+          <shortdescription>
+            Example graph showing a smooth inflection point where concavity changes from concave down to concave up with a non-vertical tangent line.
+          </shortdescription>
+        </image>
+        <image source="pictures/sec44bfa24pic3.png">
+          <shortdescription>
+            Example graph showing an inflection point with a vertical tangent line where concavity changes across the point.
+          </shortdescription>
+        </image>
+        <image source="pictures/sec44pic3.jpeg">
+          <shortdescription>
+            Example graph showing a corner or cusp where concavity changes, illustrating a point that is not an inflection point because no unique tangent line exists.
+          </shortdescription>
+        </image>
+      </sidebyside>
+      <p>
+        <em>Note on the three examples above:</em> The first two are inflection points (unique non-vertical tangent line, and unique vertical tangent line, respectively). The third is <strong>not</strong> an inflection point because a corner/cusp has no unique tangent line.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="prob-identify-features-graphs-key">
+      <p workspace="0.06in">
+        <term>Problem 2:</term> In the graphs below, identify the critical points and points of inflection (as well as the roots) if they exist.
+      </p>
+
+      <sidebyside widths="35% 44%" margins="2% 2%" valign="top">
+        <image source="pictures/sec44pic7.png">
+          <shortdescription>
+            First curve-sketching graph for identifying roots, critical points, and points of inflection.
+          </shortdescription>
+        </image>
+        <image source="pictures/sec44sp26pic1.png">
+          <shortdescription>
+            Second curve-sketching graph for identifying roots, critical points, and points of inflection.
+          </shortdescription>
+        </image>
+      </sidebyside>
+      <p>
+        <em>Solution Guide (visual identification varies by exact image):</em>
+        <ul>
+          <li><p><strong>Roots (<m>x</m>-intercepts):</strong> Read off the <m>x</m>-values where each curve crosses or touches the <m>x</m>-axis.</p></li>
+          <li><p><strong>Critical points:</strong> Locate all interior <m>x</m>-values where the tangent line is horizontal (peaks, valleys, or flat ledges) or where the curve has a corner, cusp, or vertical tangent line.</p></li>
+          <li><p><strong>Points of inflection:</strong> Locate all points where the curve has a unique tangent line (not a corner/cusp or asymptote) and switches between concave up and concave down.</p></li>
+        </ul>
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="p-finding-inflection-points-steps-key">
+      <p workspace="0.06in">
+        While it can be helpful to start by identifying these features on a given graph, we usually want to describe them algebraically first, then use that knowledge to sketch a graph.
+      </p>
+      <p workspace="0.06in">
+        <term>Algebraic Steps for Finding Inflection Points</term>
+      </p>
+      <p workspace="0.06in">
+        By definition, a point <m>\bigl(c, f(c)\bigr)</m> where the graph of <m>f(x)</m> has a unique tangent line and where concavity changes is a <em>point of inflection</em>. Algebraically, to find the inflection points of a function, we follow these steps:
+      </p>
+      <p workspace="0.1in">
+        <term>Step 1:</term> Find all values <m>x = c</m> in the domain of <m>f</m> where <strong><m>f''(c) = 0</m></strong> or <strong><m>f''(c)</m> does not exist</strong>.
+      </p>
+      <p workspace="0.1in">
+        <term>Step 2:</term> Construct a sign chart for <strong><m>f''</m></strong> using these candidate points from Step 1.
+      </p>
+      <p workspace="0.1in">
+        <term>Step 3:</term> Identify points <m>x = c</m> where the sign of <strong><m>f''</m> changes</strong>.
+      </p>
+      <p>
+        <term>Step 4:</term> Confirm that either <m>f'(c)</m> <strong>exists</strong> or the graph has a vertical tangent line at <m>x = c</m> (i.e., <m>f</m> is continuous at <m>c</m> and the limit of <m>f'(x)</m> as <m>x</m> approaches <m>c</m> is infinite).
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="prob-quintic-workthrough-key">
+      <p workspace="0.06in">
+        <term>Problem 3:</term> Let <m>\displaystyle f(x) = \frac{1}{72}x^5 + \frac{5}{72}x^4 + 2</m>.
+      </p>
+
+      <ol marker="a)">
+        <li>
+          <p>What is the <m>y</m>-intercept of <m>f(x)</m>? Is it easy to find the <m>x</m>-intercept?</p>
+          <p>
+            <strong>Solution:</strong> The <m>y</m>-intercept is <m>f(0) = \mathbf{2}</m>, i.e., the point <m>\mathbf{(0, 2)}</m>. Finding the <m>x</m>-intercept requires solving <m>\frac{1}{72}x^5 + \frac{5}{72}x^4 + 2 = 0</m> (a degree-5 polynomial), which is <strong>not easy</strong> to solve algebraically.
+          </p>
+        </li>
+        <li>
+          <p><em>(Exercise)</em> What are the critical points of <m>f(x)</m>? On what intervals is <m>f(x)</m> increasing/decreasing? Identify any local extrema. Does it have any vertical or horizontal asymptotes?</p>
+          <p>
+            <strong>Solution:</strong> Differentiate:
+            <me>f'(x) = \frac{5}{72}x^4 + \frac{20}{72}x^3 = \frac{5}{72}x^3(x + 4).</me>
+            Setting <m>f'(x) = 0</m> gives critical points at <m>\mathbf{x = -4}</m> and <m>\mathbf{x = 0}</m> (defined everywhere since <m>f'</m> is a polynomial).
+            <ul>
+              <li><p><strong>Increasing:</strong> <m>(-\infty, -4)</m> and <m>(0, \infty)</m> (where <m>f'(x) \gt 0</m>).</p></li>
+              <li><p><strong>Decreasing:</strong> <m>(-4, 0)</m> (where <m>f'(x) \lt 0</m>).</p></li>
+              <li><p><strong>Local maximum:</strong> at <m>x = -4</m>, with <m>f(-4) = \dfrac{-1024 + 1280}{72} + 2 = \dfrac{256}{72} + 2 = \dfrac{32}{9} + \dfrac{18}{9} = \mathbf{\dfrac{50}{9}}</m>.</p></li>
+              <li><p><strong>Local minimum:</strong> at <m>x = 0</m>, with <m>f(0) = \mathbf{2}</m>.</p></li>
+              <li><p><strong>Asymptotes:</strong> <strong>None</strong> (polynomials have no vertical or horizontal asymptotes).</p></li>
+            </ul>
+          </p>
+        </li>
+        <li>
+          <p>On what intervals is <m>f(x)</m> concave up/down? Where are the inflection points?</p>
+          <p>
+            <strong>Solution:</strong> Find the second derivative:
+            <me>f''(x) = \frac{20}{72}x^3 + \frac{60}{72}x^2 = \frac{20}{72}x^2(x + 3) = \frac{5}{18}x^2(x + 3).</me>
+            Setting <m>f''(x) = 0</m> gives candidates <m>x = -3</m> and <m>x = 0</m>. Check the sign of <m>f''(x)</m> on each interval (noting <m>x^2 \geq 0</m> everywhere):
+            <ul>
+              <li><p>On <m>(-\infty, -3)</m>: test <m>x = -4 \implies f''(-4) = \frac{5}{18}(16)(-1) \lt 0</m> (<strong>concave down</strong>).</p></li>
+              <li><p>On <m>(-3, 0)</m>: test <m>x = -1 \implies f''(-1) = \frac{5}{18}(1)(2) \gt 0</m> (<strong>concave up</strong>).</p></li>
+              <li><p>On <m>(0, \infty)</m>: test <m>x = 1 \implies f''(1) = \frac{5}{18}(1)(4) \gt 0</m> (<strong>concave up</strong>).</p></li>
+            </ul>
+            Since <m>f''(x)</m> changes sign only at <m>x = -3</m> (and <m>f'(-3)</m> exists), there is <strong>one inflection point</strong> at <m>x = -3</m>:
+            <me>f(-3) = \frac{-243 + 405}{72} + 2 = \frac{162}{72} + 2 = \frac{9}{4} + \frac{8}{4} = \mathbf{\frac{17}{4}} = 4.25.</me>
+            <ul>
+              <li><p><strong>Concave up:</strong> <m>(-3, 0) \cup (0, \infty)</m> (or <m>(-3, \infty)</m>).</p></li>
+              <li><p><strong>Concave down:</strong> <m>(-\infty, -3)</m>.</p></li>
+              <li><p><strong>Inflection point:</strong> <m>\mathbf{\left(-3, \frac{17}{4}\right)}</m>.</p></li>
+            </ul>
+          </p>
+        </li>
+        <li>
+          <p workspace="0.06in"><term>(Preview)</term> Make a rough sketch of <m>f(x)</m> on <m>(-6, 4)</m>.</p>
+          <sidebyside widths="65% 32%" margins="1% 1%" valign="top">
+            <image source="pictures/sec44pic4.jpeg">
+              <shortdescription>
+                Coordinate grid on the interval (-6, 4) for sketching the graph of f(x) = (1/72)x^5 + (5/72)x^4 + 2.
+              </shortdescription>
+            </image>
+            <stack>
+              <p workspace="0.01in">Recall the previous results:</p>
+              <ul>
+                <li workspace="0.01in"><p><em>Increasing:</em> <m>(-\infty, -4) \cup (0, \infty)</m></p></li>
+                <li workspace="0.01in"><p><em>Decreasing:</em> <m>(-4, 0)</m></p></li>
+                <li workspace="0.01in"><p>Local max at <m>\displaystyle \left(-4, \frac{50}{9}\right)</m></p></li>
+                <li workspace="0.01in"><p>Local min at <m>(0, 2)</m></p></li>
+                <li workspace="0.01in"><p><em>Asymptotes:</em> None</p></li>
+                <li workspace="0.04in"><p>Concave up: <strong><m>(-3, \infty)</m></strong></p></li>
+                <li workspace="0.04in"><p>Concave down: <strong><m>(-\infty, -3)</m></strong></p></li>
+                <li><p>Inflection Point(s): <strong><m>\left(-3, \frac{17}{4}\right)</m></strong></p></li>
+              </ul>
+            </stack>
+          </sidebyside>
+        </li>
+        <li>
+          <p>Can you determine how many roots <m>f(x)</m> has?</p>
+          <p>
+            <strong>Solution:</strong> <strong>Yes!</strong> <m>f(x)</m> has <strong>exactly 1 real root</strong>.
+            On <m>[-4, \infty)</m>, the lowest point is the local minimum <m>f(0) = 2 \gt 0</m>, so <m>f(x)</m> never crosses the <m>x</m>-axis there. On <m>(-\infty, -4)</m>, <m>f(x)</m> is strictly increasing and continuous, with <m>\lim_{x \to -\infty} f(x) = -\infty</m> and <m>f(-4) = \frac{50}{9} \gt 0</m>. By the Intermediate Value Theorem and strict monotonicity, it crosses the <m>x</m>-axis <strong>once</strong> on <m>(-\infty, -4)</m>.
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+</handout>

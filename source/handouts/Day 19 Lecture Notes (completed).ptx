@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-19-notes-key">
+  <title>Day 19: Sections 3.8, 1.6, and 3.9: Logarithmic Differentiation and Derivatives of Inverse Trigonometric Functions (Preview) (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      <term>Last Time:</term> We used implicit differentiation to solve related rates problems.
+    </p>
+    <p>
+      <term>Today:</term> We wrap up related rates. We then introduce our final differentiation technique, <em>logarithmic differentiation</em>, and apply it to derive derivatives of <em>inverse trigonometric functions</em>.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="prob-warmup-exponents-key">
+      <p workspace="0.06in">
+        <term>Problem 1 (Warm-Up):</term> Find the following derivatives, if you can.
+      </p>
+
+      <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
+        <stack>
+          <p><term>a)</term> <m>\displaystyle \frac{d}{dx}(x^3) = \mathbf{3x^2}</m> (Power Rule)</p>
+          <p><term>c)</term> <m>\displaystyle \frac{d}{dx}(3^3) = \mathbf{0}</m> (Constant Rule)</p>
+        </stack>
+        <stack>
+          <p><term>b)</term> <m>\displaystyle \frac{d}{dx}(3^x) = \mathbf{3^x \ln(3)}</m> (Exponent Rule)</p>
+          <p><term>d)</term> <m>\displaystyle \frac{d}{dx}(x^x) =</m> <strong>Cannot use existing rules yet!</strong></p>
+        </stack>
+      </sidebyside>
+      <p>
+        So far, we have rules for only 3 of the 4 possible forms involving exponents. When the variable <m>x</m> appears in <strong>both</strong> the base and the exponent, none of our existing rules apply!
+      </p>
+      <p>
+        Logarithms are the key to bringing that variable exponent down. Recall that (for <m>b \gt 0</m>):
+        <me>\log_a(b^c) = \mathbf{c \log_a(b)}</me>
+        The power rule for logarithms allows us to rewrite <strong><m>\ln(x^x)</m></strong> as <strong><m>x\ln(x)</m></strong>—a product we already know how to differentiate!
+      </p>
+      <p>
+        Combining with implicit differentiation, lets us compute Problem 1-d). To organize the process, we outline the step-by-step strategy below:
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-log-diff-xx-key">
+      <p workspace="0.06in">
+        <term>Problem 2:</term> Find <m>\displaystyle \frac{d}{dx}(x^x)</m>.
+      </p>
+      <p>
+        <term>Step 1)</term> Let <strong><m>y</m></strong> <m>=</m> <strong><m>x^x</m></strong>. In this notation, our goal is to find <strong><m>\dfrac{dy}{dx}</m></strong>.
+      </p>
+      <p>
+        <term>Step 2)</term> Take the <strong><m>\ln</m></strong> of <strong>both</strong> sides and use the <strong>power rule for logs</strong>:
+        <me>\ln(y) = \ln(x^x) \implies \mathbf{\ln(y) = x\ln(x)}.</me>
+      </p>
+      <p>
+        <term>Step 3)</term> Differentiate <strong>both</strong> sides with respect to <strong><m>x</m></strong> using implicit differentiation and derivative rules:
+        <me>\frac{1}{y}\frac{dy}{dx} = 1 \cdot \ln(x) + x \cdot \frac{1}{x} \implies \mathbf{\frac{1}{y}\frac{dy}{dx} = \ln(x) + 1}.</me>
+      </p>
+      <p>
+        <term>Step 4)</term> Solve for <strong><m>\dfrac{dy}{dx}</m></strong> and substitute the original formula for <strong><m>y</m></strong> to eliminate <m>y</m> from your final answer:
+        <me>\frac{dy}{dx} = y\bigl(\ln(x) + 1\bigr) = \mathbf{x^x\bigl(\ln(x) + 1\bigr)}.</me>
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="p-log-diff-scope-key">
+      <p workspace="0.06in">
+        <term>Logarithmic Differentiation</term>
+      </p>
+      <p workspace="0.06in">
+        The process we just used is called <strong>logarithmic differentiation</strong>.
+      </p>
+      <ul>
+        <li workspace="0.06in">
+          <p>
+            <em>Scope:</em> It is an effective method for differentiating expressions with a variable in <strong>both</strong> the base and the exponent, and it can also be helpful in other complex differentiation problems.
+          </p>
+        </li>
+        <li workspace="0.06in">
+          <p>
+            <em>Limitation:</em> Recall that the domain of <m>\ln(x)</m> is <strong><m>(0, \infty)</m></strong>, so <m>\ln\bigl(f(x)\bigr)</m> is undefined whenever <m>f(x)</m> <strong><m>\leq 0</m></strong>. Therefore, logarithmic differentiation technically requires <m>f(x)</m> <strong><m>\gt 0</m></strong>.
+          </p>
+        </li>
+        <li workspace="0.08in">
+          <p>
+            <em>Context:</em> In this course, we will focus on domains where this condition holds, but it is important to keep this restriction in mind as you move forward in calculus.
+          </p>
+        </li>
+      </ul>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-log-diff-think-pair-share-key">
+      <p workspace="0.06in">
+        <term>Problem 3:</term> Find the derivative of <m>f(x) = (x^2 + 2^x)^{\tan(x)}</m>.
+      </p>
+      <p>
+        <term>Step 1)</term> Let <strong><m>y</m></strong> <m>=</m> <strong><m>(x^2 + 2^x)^{\tan(x)}</m></strong>. In this notation, our goal is to find <strong><m>\dfrac{dy}{dx}</m></strong>.
+      </p>
+      <p>
+        <term>Step 2)</term> Take the <strong>natural log (<m>\ln</m>)</strong> of <strong>both</strong> sides and use the <strong>power rule for logs</strong>:
+        <me>\ln(y) = \ln\!\left((x^2 + 2^x)^{\tan(x)}\right) \implies \mathbf{\ln(y) = \tan(x)\ln(x^2 + 2^x)}.</me>
+      </p>
+      <p>
+        <term>Step 3)</term> Differentiate <strong>both</strong> sides with respect to <strong><m>x</m></strong> using implicit differentiation and derivative rules:
+        <me>\mathbf{\frac{1}{y}\frac{dy}{dx} = \sec^2(x)\ln(x^2 + 2^x) + \tan(x)\cdot\frac{2x + 2^x\ln(2)}{x^2 + 2^x}}.</me>
+      </p>
+      <p>
+        <term>Step 4)</term> Solve for <strong><m>\dfrac{dy}{dx}</m></strong> and substitute the original formula for <strong><m>y</m></strong> to eliminate <m>y</m> from your final answer:
+        <me>\mathbf{\frac{dy}{dx} = (x^2 + 2^x)^{\tan(x)}\left[\sec^2(x)\ln(x^2 + 2^x) + \tan(x)\cdot\frac{2x + 2^x\ln(2)}{x^2 + 2^x}\right]}.</me>
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-log-diff-four-examples-intro-key">
+      <p workspace="0.06in">
+        While logarithmic differentiation is not mandatory for every problem, it can <strong>simplify</strong> our work significantly by using <strong>properties of logarithms</strong> to transform hard operations into easy ones:
+      </p>
+      <ul>
+        <li workspace="0.04in"><p><em>Products</em> <m>\longrightarrow</m> <em>Sums</em></p></li>
+        <li workspace="0.04in"><p><em>Quotients</em> <m>\longrightarrow</m> <em>Differences</em></p></li>
+        <li><p><em>Exponents</em> <m>\longrightarrow</m> <em>Factors</em></p></li>
+      </ul>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="prob-log-diff-four-examples-cont-key">
+      <p workspace="0.06in">
+        The logarithmic properties allow us to bypass tedious Product, Quotient, and Chain Rule algebra.
+      </p>
+      <p workspace="0.06in">
+        <term>Problem 4</term>
+      </p>
+      <p workspace="0.06in">
+        Use logarithmic differentiation to find the derivative of each of the following functions. Three of the four functions are assigned as exercises.
+      </p>
+
+      <ol marker="a)">
+        <li>
+          <p><m>\displaystyle y = \frac{x^5 \sqrt{x^2 + 1}}{(3x - 2)^4}</m></p>
+          <p>
+            <strong>Solution:</strong> Take <m>\ln</m> of both sides and expand:
+            <me>\ln(y) = 5\ln(x) + \frac{1}{2}\ln(x^2 + 1) - 4\ln(3x - 2).</me>
+            Differentiate implicitly with respect to <m>x</m>:
+            <me>\frac{1}{y}\frac{dy}{dx} = \frac{5}{x} + \frac{1}{2}\cdot\frac{2x}{x^2 + 1} - 4\cdot\frac{3}{3x - 2} = \frac{5}{x} + \frac{x}{x^2 + 1} - \frac{12}{3x - 2}.</me>
+            Solve for <m>\dfrac{dy}{dx}</m>:
+            <me>\mathbf{\frac{dy}{dx} = \frac{x^5 \sqrt{x^2 + 1}}{(3x - 2)^4}\left(\frac{5}{x} + \frac{x}{x^2 + 1} - \frac{12}{3x - 2}\right)}.</me>
+          </p>
+        </li>
+        <li>
+          <p><m>\displaystyle y = \sqrt{\frac{x(x + 3)}{(x^2 + 1)^3}}</m></p>
+          <p>
+            <strong>Solution:</strong> Rewrite the square root as the <m>\frac{1}{2}</m> power, take <m>\ln</m>, and expand:
+            <me>\ln(y) = \frac{1}{2}\bigl[\ln(x) + \ln(x + 3) - 3\ln(x^2 + 1)\bigr].</me>
+            Differentiate implicitly and solve for <m>\dfrac{dy}{dx}</m>:
+            <me>\mathbf{\frac{dy}{dx} = \frac{1}{2}\sqrt{\frac{x(x + 3)}{(x^2 + 1)^3}}\left(\frac{1}{x} + \frac{1}{x + 3} - \frac{6x}{x^2 + 1}\right)}.</me>
+          </p>
+        </li>
+        <li>
+          <p><m>y = x^4 e^{3x} \sin^2(x)</m></p>
+          <p>
+            <strong>Solution:</strong> Take <m>\ln</m> of both sides and expand (noting <m>\ln(e^{3x}) = 3x</m>):
+            <me>\ln(y) = 4\ln(x) + 3x + 2\ln\bigl(\sin(x)\bigr).</me>
+            Differentiate implicitly and solve for <m>\dfrac{dy}{dx}</m>:
+            <me>\mathbf{\frac{dy}{dx} = x^4 e^{3x}\sin^2(x)\left(\frac{4}{x} + 3 + \frac{2\cos(x)}{\sin(x)}\right)} = \mathbf{x^4 e^{3x}\sin^2(x)\left(\frac{4}{x} + 3 + 2\cot(x)\right)}.</me>
+          </p>
+        </li>
+        <li>
+          <p><m>y = 7^{\sqrt{x^3+14}}</m></p>
+          <p>
+            <strong>Solution:</strong> Take <m>\ln</m> of both sides:
+            <me>\ln(y) = \sqrt{x^3 + 14}\,\ln(7) = (x^3 + 14)^{1/2}\ln(7).</me>
+            Differentiate implicitly with respect to <m>x</m> and solve for <m>\dfrac{dy}{dx}</m>:
+            <me>\frac{1}{y}\frac{dy}{dx} = \ln(7)\cdot\frac{3x^2}{2\sqrt{x^3 + 14}} \implies \mathbf{\frac{dy}{dx} = 7^{\sqrt{x^3+14}}\cdot\frac{3x^2\ln(7)}{2\sqrt{x^3 + 14}}}.</me>
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 4 -->
+  <page>
+    <paragraphs xml:id="p-inv-trig-preview-key">
+      <p workspace="0.06in">
+        <term>(Preview) Inverse Trigonometric Functions</term>
+      </p>
+      <p workspace="0.06in">
+        Next, we recall the inverse trigonometric functions and use the idea of logarithmic differentiation to find their derivatives.
+      </p>
+
+      <sidebyside width="85%">
+        <image source="pictures/secs163839p1.png">
+          <shortdescription>
+            Graphs of the restricted sine, cosine, and tangent functions showing their one-to-one domains used to define inverse trigonometric functions.
+          </shortdescription>
+        </image>
+      </sidebyside>
+
+      <sidebyside width="85%">
+        <image source="pictures/secs163839p2.png">
+          <shortdescription>
+            Graphs of the inverse sine, inverse cosine, and inverse tangent functions showing their domains and ranges.
+          </shortdescription>
+        </image>
+      </sidebyside>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-inv-trig-values-key">
+      <p workspace="0.06in">
+        <term>Problem 5:</term> Find the following (sketching triangles may be helpful):
+      </p>
+
+      <sidebyside widths="46% 46%" margins="2% 2%" valign="top">
+        <p>
+          <term>a)</term> <m>\arcsin(1/2)</m><br/>
+          <strong>Solution:</strong> Find <m>\theta \in [-\pi/2, \pi/2]</m> with <m>\sin(\theta) = \frac{1}{2}</m>. Thus <m>\mathbf{\theta = \dfrac{\pi}{6}}</m>.
+        </p>
+        <p>
+          <term>b)</term> <em>(Exercise)</em> <m>\sin\bigl(\cos^{-1}(3/5)\bigr)</m><br/>
+          <strong>Solution:</strong> Let <m>\theta = \cos^{-1}(3/5)</m>, so <m>\cos(\theta) = \frac{3}{5}</m> in Quadrant I (adjacent <m>= 3</m>, hypotenuse <m>= 5</m>). By the Pythagorean theorem, opposite <m>= \sqrt{5^2 - 3^2} = 4</m>. Thus <m>\mathbf{\sin(\theta) = \dfrac{4}{5}}</m>.
+        </p>
+      </sidebyside>
+      <p>
+        This is another topic where a bit of Precalculus review might be helpful<mdash/>it's likely you've forgotten a few things, but we don't have time to review them all. Please feel free to review it on your own and reach out if you need help.
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 5 -->
+  <page>
+    <paragraphs xml:id="prob-inv-trig-derivatives-key">
+      <p workspace="0.06in">
+        <term>Problem 6 (Preview)</term>
+      </p>
+      <p workspace="0.06in">
+        Let's see how we can differentiate inverse trig functions <m>y</m> using the idea behind logarithmic differentiation:
+      </p>
+      <ul>
+        <li workspace="0.06in"><p><em>Apply an appropriate function to <m>y</m> to make differentiation easier!</em></p></li>
+      </ul>
+      <ol marker="a)">
+        <li>
+          <p>
+            Find <m>\displaystyle \frac{dy}{dx}</m> where <m>y = \arctan(x)</m>.
+          </p>
+          <p>
+            <strong>Solution:</strong> Apply <m>\tan</m> to both sides: <m>\tan(y) = x</m>. Differentiate implicitly with respect to <m>x</m>:
+            <me>\sec^2(y)\frac{dy}{dx} = 1 \implies \frac{dy}{dx} = \frac{1}{\sec^2(y)}.</me>
+            Using the right triangle with <m>\tan(y) = \dfrac{x}{1}</m> (opposite <m>= x</m>, adjacent <m>= 1</m>, hypotenuse <m>= \sqrt{1 + x^2}</m>), or the identity <m>\sec^2(y) = 1 + \tan^2(y) = 1 + x^2</m>, we substitute to get:
+            <me>\mathbf{\frac{dy}{dx} = \frac{1}{1 + x^2}}.</me>
+          </p>
+        </li>
+        <li>
+          <p><em>(Exercise)</em> Find the derivative of <m>\arcsin(x)</m>.</p>
+          <p>
+            <strong>Solution:</strong> Let <m>y = \arcsin(x)</m>, so <m>\sin(y) = x</m> with <m>y \in [-\pi/2, \pi/2]</m>. Differentiate implicitly with respect to <m>x</m>:
+            <me>\cos(y)\frac{dy}{dx} = 1 \implies \frac{dy}{dx} = \frac{1}{\cos(y)}.</me>
+            Since <m>\cos(y) \geq 0</m> on <m>[-\pi/2, \pi/2]</m> and <m>\sin^2(y) + \cos^2(y) = 1</m>, we have <m>\cos(y) = \sqrt{1 - \sin^2(y)} = \sqrt{1 - x^2}</m>. Therefore:
+            <me>\mathbf{\frac{dy}{dx} = \frac{1}{\sqrt{1 - x^2}}}.</me>
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+
+    <paragraphs xml:id="p-inv-trig-summary-table-key">
+      <p workspace="0.06in">
+        <term>Summary of Inverse Trigonometric Derivatives</term>
+      </p>
+      <p workspace="0.06in">
+        In summary, we have the following derivatives that we need to remember:
+      </p>
+
+      <tabular top="minor" left="minor" right="minor" bottom="minor">
+        <col width="35%" halign="center"/>
+        <col width="45%" halign="center"/>
+        <row bottom="minor">
+          <cell><m>f(x)</m></cell>
+          <cell><m>f'(x)</m></cell>
+        </row>
+        <row bottom="minor">
+          <cell><m>\arcsin(x)</m></cell>
+          <cell><m>\displaystyle \frac{1}{\sqrt{1-x^2}}</m></cell>
+        </row>
+        <row bottom="minor">
+          <cell><m>\arccos(x)</m></cell>
+          <cell><m>\displaystyle \frac{-1}{\sqrt{1-x^2}}</m></cell>
+        </row>
+        <row>
+          <cell><m>\arctan(x)</m></cell>
+          <cell><m>\displaystyle \frac{1}{1+x^2}</m></cell>
+        </row>
+      </tabular>
+    </paragraphs>
+  </page>
+</handout>

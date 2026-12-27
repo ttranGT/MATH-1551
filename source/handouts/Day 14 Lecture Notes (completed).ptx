@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<handout xml:id="day-14-notes-key">
+  <title>Day 14: Section 3.11: Linear Approximation (Completed Notes)</title>
+
+  <introduction>
+    <p>
+      <term>Last Time:</term> We finished our study of optimization, which is an application of derivatives.
+    </p>
+    <p>
+      <term>Today:</term> We continue our exploration of the applications of derivatives, focusing on tangent lines and their uses.
+    </p>
+  </introduction>
+
+  <!-- PAGE 1 -->
+  <page>
+    <paragraphs xml:id="p-linearization-intro-key">
+      <p workspace="0.1in">
+        At the beginning of the semester, our discovery of derivatives was motivated by the idea that we wanted <em>exact</em> instantaneous rates of change, not just approximations. Today we're going in the opposite direction: sometimes a careful estimate is sufficient and easier to compute.
+      </p>
+      <p workspace="0.2in">
+        <term>Goal:</term> Learn how to use derivatives to approximate a function <m>f</m> near a specific point <m>a</m>, using the technique of linearization.
+      </p>
+    </paragraphs>
+
+    <paragraphs xml:id="prob-tangent-line-equation-key">
+      <p workspace="0.1in">
+        <term>Problem 1</term>
+      </p>
+      <p workspace="0.08in">
+        Find the tangent line to <m>f(x)</m> at <m>\bigl(a, f(a)\bigr)</m>, assuming <m>f'(a)</m> exists.
+      </p>
+      <p>
+        <strong>Solution:</strong> The tangent line passes through the point <m>\bigl(a, f(a)\bigr)</m> and has slope <m>m = f'(a)</m>. Using the point-slope form of a line:
+        <me>y - f(a) = f'(a)(x - a) \implies \mathbf{y = f(a) + f'(a)(x - a)}.</me>
+      </p>
+      <sidebyside widths="50% 54%" margins="0% 0%" valign="middle">
+        <image source="pictures/sec311p2.png">
+          <shortdescription>
+            Graph of a smooth curve y = f(x) with its tangent line L(x) drawn at the point (a, f(a)), showing how L(x) approximates f(x) near x = a.
+          </shortdescription>
+        </image>
+      </sidebyside>
+      <p workspace="0.1in">
+        This general tangent line we've just found has a name:
+      </p>
+      <p workspace="0.1in">
+        <term>Definition:</term> If <m>f(x)</m> is differentiable at <m>x = a</m>, then the <strong>linearization</strong> of <m>f(x)</m> at <m>a</m> is the tangent line
+        <me>L(x) = \mathbf{f(a) + f'(a)(x - a)}.</me>
+      </p>
+      <p>
+        Knowing this equation is one of your important takeaways from today. You can use it to find <em>any</em> tangent line for the rest of the semester!
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 2 -->
+  <page>
+    <paragraphs xml:id="p-why-linearizations-key">
+      <p workspace="0.1in">
+        <term>Why Do We Care?</term>
+      </p>
+      <p workspace="0.1in">
+        Linearizations are useful in many contexts and fields. For example:
+      </p>
+      <ol marker="1.">
+        <li workspace="0.15in">
+          <p workspace="0.08in">
+            <term>Math:</term> If we don't have a general formula for <m>f(x)</m> but can find a tangent line, or have <m>f(x)</m> but evaluating it requires many calculations and we only need an approximation, we can use the fact that <m>f(x) \approx L(x)</m> as long as <m>x</m> and <m>a</m> are <strong>close</strong> together. That is, we have the useful <em>standard linear approximation</em> of <m>f</m> by <m>L</m>:
+            <me>f(x) \approx L(x) = \mathbf{f(a) + f'(a)(x - a)},</me>
+            where <m>x = a</m> is <em>the <strong>center</strong> of the approximation</em>.
+          </p>
+          <ul>
+            <li workspace="0.08in"><p>At <m>x = a</m>: <m>f(a)</m> <strong><m>=</m></strong> <m>L(a)</m>.</p></li>
+            <li workspace="0.08in"><p>The approximation is most accurate <strong>near</strong> the center.</p></li>
+            <li><p>When possible, the center is often chosen to make calculations simpler (for example, an integer or a point where <m>f(a)</m> is easy to compute without a calculator).</p></li>
+          </ul>
+        </li>
+        <li workspace="0.15in">
+          <p>
+            <term>Gaussian Optics:</term> We can use paraxial approximation (linear approximation applied to trig functions) to simplify parameters enough to make functionally useful imaging systems.
+          </p>
+        </li>
+        <li workspace="0.15in">
+          <p>
+            <term>Oscillation:</term> The mathematical expressions describing movement of pendulums that take local gravity into consideration are really complicated, but when the pendulum is only making small swings we can get <em>really</em> good approximations since the variation is so small. Linearization allows us to make those approximations, which helps pendulums practically be useful for things like keeping time.
+          </p>
+        </li>
+        <li>
+          <p>
+            <term>Electrical Resistivity:</term> Similarly, electrical resistivity (which depends on temperature) is difficult to calculate. In the case where temperature is well controlled, a simple linear approximation is quite sufficient and much easier.
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 3 -->
+  <page>
+    <paragraphs xml:id="prob-sqrt-linearization-key">
+      <p workspace="0.1in">
+        <term>Problem 2</term>
+      </p>
+      <p workspace="0.08in">
+        We'll focus on the first of these uses of linear approximation.
+      </p>
+      <ol marker="a)">
+        <li>
+          <p>Find the linearization <m>L(x)</m> of <m>f(x) = \sqrt{x}</m> with the center of approximation <m>4</m>.</p>
+          <p>
+            <strong>Solution:</strong> With <m>a = 4</m>:
+            <ul>
+              <li><p><m>f(4) = \sqrt{4} = 2</m>.</p></li>
+              <li><p><m>f'(x) = \dfrac{1}{2\sqrt{x}} \implies f'(4) = \dfrac{1}{2\sqrt{4}} = \dfrac{1}{4}</m>.</p></li>
+            </ul>
+            Therefore, the linearization is:
+            <me>L(x) = f(4) + f'(4)(x - 4) = \mathbf{2 + \frac{1}{4}(x - 4)} = \mathbf{\frac{1}{4}x + 1}.</me>
+          </p>
+        </li>
+        <li>
+          <p>Use your linearization to approximate <m>\sqrt{4.5}</m>. Note that <m>\sqrt{4.5} \approx 2.1213\ldots</m></p>
+          <p>
+            <strong>Solution:</strong>
+            <me>\sqrt{4.5} = f(4.5) \approx L(4.5) = 2 + \frac{1}{4}(4.5 - 4) = 2 + \frac{1}{4}(0.5) = 2 + 0.125 = \mathbf{2.125}.</me>
+          </p>
+        </li>
+        <li>
+          <p>Use Desmos, if necessary, to sketch a graph of <m>\sqrt{x}</m> and use it to explain what you're doing in parts (a) and (b).</p>
+          <p>
+            <strong>c-i)</strong> Is your approximation an overestimate or underestimate of <m>\sqrt{4.5}</m>? Why or why not?<br/>
+            <strong>Answer:</strong> It is an <strong>overestimate</strong>, because <m>2.125 \gt 2.1213\ldots</m> Graphically, the tangent line <m>L(x)</m> lies <strong>above</strong> the curve <m>f(x) = \sqrt{x}</m> near <m>x = 4</m> since <m>f(x)</m> is concave down.
+          </p>
+          <p>
+            <strong>c-ii)</strong> Is your linearization useful in approximating <m>\sqrt{25.5}</m>? Why or why not?<br/>
+            <strong>Answer:</strong> <strong>No.</strong> The value <m>x = 25.5</m> is too far from the center <m>a = 4</m>, so the tangent line has drifted far from the curve (<m>L(25.5) = 7.375</m> whereas <m>\sqrt{25.5} \approx 5.05</m>). A much better center would be <m>a = 25</m>.
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 4 -->
+  <page>
+    <paragraphs xml:id="p-concavity-and-estimates-key">
+      <p>
+        <term>Concavity and Over/Underestimates</term>
+      </p>
+      <p workspace="0.08in">
+        Let's take a quick detour based on this last question: we can always graph a function and its linearization to answer questions about what kind of estimate we've found. But there's a better way!
+      </p>
+      <p workspace="0.08in">
+        Remember that:
+      </p>
+      <ul>
+        <li workspace="0.08in">
+          <p>The first derivative <m>f'(x)</m> tells you whether <m>f(x)</m> is <strong>increasing</strong> or <strong>decreasing</strong>.</p>
+        </li>
+        <li workspace="0.12in">
+          <p>
+            The <strong>second</strong> derivative, <strong><m>f''(x)</m></strong>, tells you about the function's <em>concavity</em>, that is, which way the graph curves. This information also helps you decide whether the linearization <m>L(x)</m> is an under- or over-approximation of <m>f(x)</m>. In particular:
+          </p>
+          <p workspace="0.08in">
+            <strong>Case 1:</strong> If <m>f''(a) \gt 0</m>, <m>f</m> is <strong>concave up</strong>, and therefore <m>f(x) \gt L(x)</m> for <m>x</m> near <m>a</m>. In this case <m>L(x)</m> yields an <strong>underestimate</strong>.
+          </p>
+          <p workspace="0.08in">
+            <strong>Case 2:</strong> If <m>f''(a) \lt 0</m>, <m>f</m> is <strong>concave down</strong>, and therefore <m>f(x) \lt L(x)</m> for <m>x</m> near <m>a</m>. In this case <m>L(x)</m> yields an <strong>overestimate</strong>.
+          </p>
+          <p>
+            <strong>Case 3:</strong> If <m>f''(a) = 0</m>, we can't determine the concavity at <m>a</m> just from the second derivative. We'll need to use other tools to figure out what's happening.
+          </p>
+        </li>
+      </ul>
+      <p workspace="0.12in">
+        Let's not forget that <m>f''(x)</m> is the derivative of <m>f'(x)</m>, and so tells us something about whether <m>f'</m> is increasing or decreasing<mdash/>all three functions are closely related. Here's a helpful table to keep track!
+      </p>
+
+      <tabular top="minor" left="minor" right="minor" bottom="minor">
+        <col width="33%" halign="center"/>
+        <col width="33%" halign="center"/>
+        <col width="34%" halign="center"/>
+        <row bottom="minor">
+          <cell><m>f(x)</m></cell>
+          <cell><m>f'(x)</m></cell>
+          <cell><m>f''(x)</m></cell>
+        </row>
+        <row bottom="minor">
+          <cell>Positive/Negative</cell>
+          <cell>X</cell>
+          <cell>X</cell>
+        </row>
+        <row bottom="minor">
+          <cell>Increasing/Decreasing</cell>
+          <cell>Positive/Negative</cell>
+          <cell>X</cell>
+        </row>
+        <row bottom="minor">
+          <cell>Concave Up/Down</cell>
+          <cell>Increasing/Decreasing</cell>
+          <cell>Positive/Negative</cell>
+        </row>
+        <row bottom="minor">
+          <cell>X</cell>
+          <cell>Concave Up/Down</cell>
+          <cell>Increasing/Decreasing</cell>
+        </row>
+        <row>
+          <cell>X</cell>
+          <cell>X</cell>
+          <cell>Concave Up/Down</cell>
+        </row>
+      </tabular>
+
+      <p>
+        And so on<mdash/>to read this table, remember that the facts in each row are equivalent (X's stand for no relevant information).
+      </p>
+    </paragraphs>
+  </page>
+
+  <!-- PAGE 5 -->
+  <page>
+    <paragraphs xml:id="prob-fractional-power-linearization-key">
+      <p workspace="0.1in">
+        <term>Problem 3</term>
+      </p>
+      <p workspace="0.08in">
+        Answer the following:
+      </p>
+      <ol marker="a)">
+        <li>
+          <p workspace="0.08in">Find the linear approximation of <m>(8.01)^{4/3}</m>.</p>
+          <ol marker="i)">
+            <li>
+              <p>What is a good choice for the center of approximation <m>a</m>?</p>
+              <p><strong>Answer:</strong> <m>\mathbf{a = 8}</m> (since <m>8</m> is close to <m>8.01</m> and has an exact cube root, <m>8^{1/3} = 2</m>).</p>
+            </li>
+            <li>
+              <p>What function <m>f(x)</m> should you choose so that <m>f(8.01) = (8.01)^{4/3}</m>?</p>
+              <p><strong>Answer:</strong> <m>\mathbf{f(x) = x^{4/3}}</m>.</p>
+            </li>
+            <li>
+              <p><em>(Exercise)</em> Find the linearization <m>L(x)</m> of <m>f(x)</m> at <m>a</m>. <em>Hint: Use the formula for <m>L(x)</m>.</em></p>
+              <p>
+                <strong>Solution:</strong>
+                <ul>
+                  <li><p><m>f(8) = 8^{4/3} = (8^{1/3})^4 = 2^4 = 16</m>.</p></li>
+                  <li><p><m>f'(x) = \dfrac{4}{3}x^{1/3} \implies f'(8) = \dfrac{4}{3}(8^{1/3}) = \dfrac{4}{3}(2) = \dfrac{8}{3}</m>.</p></li>
+                </ul>
+                Therefore:
+                <me>L(x) = f(8) + f'(8)(x - 8) = \mathbf{16 + \frac{8}{3}(x - 8)}.</me>
+              </p>
+            </li>
+            <li>
+              <p><em>(Exercise)</em> Use <m>L(x)</m> to approximate <m>(8.01)^{4/3}</m>. <em>Hint: Recall that <m>f(x) \approx L(x)</m> for <m>x</m> near <m>a</m>.</em></p>
+              <p>
+                <strong>Solution:</strong>
+                <me>(8.01)^{4/3} \approx L(8.01) = 16 + \frac{8}{3}(8.01 - 8) = 16 + \frac{8}{3}(0.01) = 16 + \frac{0.08}{3} \approx \mathbf{16.0267}.</me>
+              </p>
+            </li>
+          </ol>
+        </li>
+        <li>
+          <p>
+            <em>(Exercise)</em> Use the second derivative to decide whether your estimate is an overestimate or underestimate. <em>Hint: Consider the sign of <m>f''(a)</m> and make a conclusion accordingly.</em>
+          </p>
+          <p>
+            <strong>Solution:</strong> Compute the second derivative:
+            <me>f''(x) = \frac{4}{3} \cdot \frac{1}{3} x^{-2/3} = \frac{4}{9 x^{2/3}}.</me>
+            At <m>a = 8</m>:
+            <me>f''(8) = \frac{4}{9(8^{2/3})} = \frac{4}{9(4)} = \frac{1}{9} \gt 0.</me>
+            Since <m>f''(8) \gt 0</m>, <m>f(x)</m> is <strong>concave up</strong> near <m>x = 8</m>, so the tangent line lies below the curve. Therefore, the estimate is an <strong>underestimate</strong>.
+          </p>
+        </li>
+      </ol>
+    </paragraphs>
+  </page>
+</handout>
