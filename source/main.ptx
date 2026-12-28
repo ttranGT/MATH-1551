@@ -18,6 +18,7 @@
 
       <!-- Course syllabus -->
       <xi:include href="./syllabus/homepagefa26.ptx" />
+      <xi:include href="./syllabus/homepage1499sp27.ptx" />
       <xi:include href="./syllabus/syllabus-fa26.ptx" />
       <xi:include href="./syllabus/syllabus-sp27.ptx" />
       <!-- Other documents could go here, like a schedule, project description, etc. -->
