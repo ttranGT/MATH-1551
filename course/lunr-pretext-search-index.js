@@ -379,6 +379,555 @@ var ptx_lunr_docs = [
   "body": "GT Student Resources: "
 },
 {
+  "id": "fa26-syllabus-math-1499",
+  "level": "1",
+  "url": "fa26-syllabus-math-1499.html",
+  "type": "Section",
+  "number": "",
+  "title": "MATH 1499 Syllabus: Support for Intro Calculus (Fall 2026)",
+  "body": " MATH 1499 Syllabus: Support for Intro Calculus (Fall 2026)    Course: MATH 1499, Support for Intro Calculus   Department: School of Mathematics, Georgia Institute of Technology  Welcome to MATH 1499! This course is designed to refresh your pre-calculus skills to support your study of differential calculus. All of our students play an important role in our educational mission. We hope that you will find this to be a useful, fundamental course for your future studies.  MATH 1499 is a coordinated course with a course coordinator. This means that all lectures use the same materials and calendar, and we also use versions of the same assessments.    General Course Information   Instructor Contact Information     Sections A01\/A02: Prof. Yanli Hao, yhao98@gatech.edu . Office Hours: TBD.      Course Websites   Course Information (required):  canvas.gatech.edu  Textbook\/Homework Access (required, access through Canvas):  mymathlab.com  Gradescope (required, access through Canvas):  gradescope.com  Online Discussions (highly recommended):  Piazza for MATH 1499 (TBD)     Course Description and Learning Outcomes  The purpose of this course is to support students in introductory Calculus classes by refreshing and enhancing their algebra and trigonometry skills. Specific objectives include:   Students will understand the idea of a function, and be able to graph, evaluate, and algebraically manipulate various types of functions.  Students will understand the basic transformations of graphing functions.  Graphs and applications will be applied to polynomial, rational, and transcendental functions, including exponential, logarithmic, and trigonometric functions.  Students will be able to use and apply the various properties of exponential, logarithmic, and trigonometric functions.     Required Course Materials   Textbook:  Algebra and Trigonometry with Interactive Assignments , 4th edition, by Kirk Trigsted.   MyMathLab Course Information: Reading interactive and homework assignments will be posted on MyMathLab (MML). You will need to purchase a code for MyMathLab in order to complete the online homework assignments. Log in from the Access Pearson tab on Canvas.  MyMathLab comes with an entire electronic version of the textbook; thus, it is not necessary to purchase a hardcopy of the text unless you prefer to do so. You may purchase a MyMathLab code either from the bookstore or online at pearsonhighered.com .    Course Organization   This course will consist of in-person, problem-based studios. You are expected to attend all scheduled sessions at all times.  As your instructor, my role is to facilitate the studios, coordinate our learning with the MATH 1551 instructor, provide you with ample assignments and assessments to gauge your understanding and knowledge of the subject matter, provide feedback on your performance, and be available for assistance when needed.  As students, you are expected to take your responsibility seriously, attend and participate in all of the class discussions, behave in a respectful manner to your instructor and fellow students at each class meeting, complete all assignments in a timely and professional manner, study the subject matter outside of class time, and ask for help when necessary.   Examinations will be administered in-person and on-campus only. Any requests for flexibility in the exam dates or modes will be denied. Exam make-ups will also be in-person and will only be provided for excused absences, and not for personal travel. No exceptions will be made to the in-person examination policy, so please be sure you will be present on campus for those dates.   Note on class modes and illness: The instructor hopes to provide an in-class experience for students as much as possible this semester. However, at times, it may be necessary for classes to move online due to illness or isolation of the instructor. We will notify students as soon as possible if any classes will meet online. We also strongly encourage students who are sick to stay home, so that we can safely continue to offer as many in-person events as possible. As class recordings are available to accommodate students who cannot physically attend class, please stay home if you are sick!     Course Requirements and Grading   Letter Grade Scale  Letter grades will be determined based on the following intervals. You are guaranteed a minimum of the following scale, but do not expect any deviation:   A: 90% and higher  B: 80% to less than 90%  C: 70% to less than 80%  D: 60% to less than 70%  F: below 60%     Final Average Calculation  Your final average will be computed as follows:   Homework (Interactive MML): 15%  Classwork (MML HW & Worksheets & Attendance): 35%  Quizzes (best 6 of 7): 50%     Description of Graded Components     Reading Interactive Assignments (15%): Homework will be assigned daily online on MyMathLab. Most of the daily homework will consist of reading interactive assignments to prepare for the next class lecture. Completing the reading interactive assignments is essential to class participation! At the end of the term, the lowest reading interactive assignment grade will be dropped. Reading interactive assignments will be due by 11:59 pm on the day before we begin a new topic in class. Please see the course schedule below for detailed due-date information.     Classwork (35%): Problem solving will be a large part of the class and counts for a major part of the grade. Classwork includes assignments on MyMathLab HW and attendance. MML HW classwork assignments that are not finished during class will be due by 11:59 pm before the next class meeting date. Please see the course schedule below for detailed due-date information. The lowest MML HW assignment grade will be dropped at the end of the term. For attendance, you have three unexcused absences, i.e., you earn the full attendance grade if you miss no more than three classes. If you must miss a class for an excused reason (illness, family emergencies), please be sure to notify your instructor immediately. A written excuse must be provided in order to make up the missed materials. Your final classwork score is the product of your overall MML HW assignment grade and your attendance grade.     Quizzes (50%): We will have seven 20-minute quizzes during the term. Quizzes will be administered during the second half of class on the following days: Sept. 8, Sept. 22, Oct. 8, Oct. 22, Nov. 5, Nov. 19, and Dec. 3. The lowest quiz grade will be dropped at the end of the term. No books, notes, calculators, cell phones, or other electronic devices are allowed during the quizzes.       Class Policies   In-Class Attendance and Classroom Conduct  You are expected to come prepared and actively participate in the class sessions. Short quizzes or pop quizzes may be used to take attendance starting in the second week of classes. In the event of an absence, you are responsible for all missed materials, assignments, and any additional announcements or schedule changes given in class.  Class disruptions of ANY kind will NOT be tolerated and may result in your removal from the classroom and\/or loss of participation points for that day. Please show courtesy to your fellow classmates and instructor or teaching assistant by adhering to the following class rules:   Come to class on time and stay for the entire class period.  Refrain from conversing with your fellow students.  Put away any other materials unrelated to the course.     Health-Related Considerations and Face Coverings   Health-Related Considerations: Please see information about health-related concerns at health.gatech.edu\/coronavirus\/students . In particular, all students are asked to perform a self-assessment prior to coming to campus each day. Please do not come to an in-person lecture or studio if you are sick.   Face Coverings: The University System of Georgia encourages people to wear masks based on their preference and assessment of personal risk. Thank you for respecting each individual's choice. Instructors or TAs at higher risk of illness may request that you wear a mask during in-person office hours. Please accommodate this request if you are able to do so. Your cooperation and understanding on this matter are much appreciated.    Netiquette and Group Work   Netiquette: Netiquette is the etiquette of online behavior. In all means of online communication, you will need to follow the same rules of behavior as you would in a face-to-face course when communicating with other students, teaching assistants, and instructors in the class. This means that you must show respect for others: negative personal comments are strictly prohibited. Unprofessional, abusive, or accusatory comments are not allowed on class websites, including but not limited to Piazza. Students may post anonymously to other classmates on our Piazza page; however, instructors always have student identifying information. We reserve the right to remove student comments when necessary and report inappropriate behavior to the Dean's office as a violation of the student code of conduct.   Group Work and Respecting Others: You may find yourself working in groups many times in this course, either during class sessions or studying with your peers. In all forms of group work, it is important to respect one another. Some examples of positive collaborative behavior include:   Allowing all group members to speak frequently. Please check in with each other to ensure that everyone is following along and has a chance to contribute.  Respecting everyone's unique identities.  Acknowledging that everyone in the group deserves credit for your final solutions.   If you are assigned to a group that does not follow these behaviors, or if you feel that you are not respected by your group, please let us know.    Recordings of Class Sessions and Required Permissions  Classes may not be recorded by students without the express consent of the instructor unless it is pursuant to an accommodation granted by the Office of Disability Services. Class recordings, lectures, presentations, and other materials posted on Canvas are for the sole purpose of educating the students currently enrolled in the course.   Students may not record or share the materials or recordings, including screen capturing or automated bots, unless the instructor gives permission.  For classes where participation is voluntary, students who participate with their camera engaged or utilize a profile image are agreeing to have their video or image recorded.  For classes requiring class participation, if students are identifiable by their names, facial images, voices, and\/or comments, written consent must be obtained before sharing the recording with persons outside of currently enrolled students in the class.     Academic Integrity  Students are expected to maintain the highest standards of academic integrity. All work submitted must be original and properly cited. Plagiarism, cheating, or any form of academic dishonesty will result in immediate consequences as outlined in the university's academic integrity policy.  All students are expected to comply with the Georgia Tech Honor Code, available at policylibrary.gatech.edu\/student-life\/academic-honor-code . Any evidence of cheating or other violations of the Georgia Tech Honor Code will be submitted directly to the Dean of Students. Cheating includes, but is not limited to:   Using a cell phone, calculator, books, or any form of notes on tests or quizzes.  Collaborating (verbally, non-verbally, or virtually) during a quiz or test.  Using any third-party websites (such as, but not limited to, ChatGPT, Wolfram Alpha, Symbolab, Integral-Calculator, Chegg, and CourseHero) to obtain answers to graded problems. THIS INCLUDES HOMEWORK.  Copying directly from any source, including friends, classmates, tutors, internet sources, or a solutions manual.  Allowing another person to copy your work.  Signing an attendance sheet for someone else, or having someone else sign an attendance sheet for you.  Taking a test or quiz in someone else's name, or having someone else take a test or quiz in your name.  Asking for a regrade of a paper that has been altered from its original form.  Using someone else's account to gain attendance or homework points for them, or asking someone else to use your account for any graded homework or attendance submission.   While students may collaborate on the weekly homework problems, any work turned in must be submitted individually by each student. Copying directly from any source is not allowed. No collaboration of any kind, whether verbal, non-verbal, electronic, or in-person, will be permitted on the class assessments.   Please note: If a student is found responsible for academic misconduct and assigned a grade of 0 on an assessment per the Office of Student Integrity, then that 0 grade must count in the final average and cannot be dropped .    Regrading of Papers and Missing\/Incorrect Grades   Regrading of Papers: If a problem on your paper has been graded in error, you must submit a regrade request through Gradescope no more than one week after the papers have been returned in class. Please note the following:   Please check the solutions before you submit a regrade request; if your work is incorrect, you may not be eligible for a regrade.  A regrade request should only be submitted if we made an error in the grading, which means you have done something CORRECT on your paper that has been marked as incorrect.  Regrades are NOT to be used to randomly ask for more partial credit or to argue with our grading rubric. Students who abuse this policy will have one point deducted from the assessment grade for each violation.  Papers submitted for regrades could be adjusted up or down, as we will need to regrade the entire problem.  If you only wish to know what you missed, or if you are not sure whether or not your work may qualify for a regrade, please see your instructor before submitting a regrade request.  Please keep your comments cordial and professional. We reserve the right to submit rude comments to the Dean's office as violations of the student code of conduct.    Missing\/Incorrect Grades: The one-week policy to ask for regrades applies to every score you may see in the gradebook, even if it was not graded via Gradescope. On Canvas, if your grade is not reported, that means we do not have a submission from you for that assignment. If your submission score is listed as 0 or is not posted on Canvas, you will also have one week after scores are posted or papers have been returned to report a missing grade. After that time, hard copies of the papers may be shredded, and any unreported submissions will be scored as a 0 . It is every student's obligation to check Canvas regularly and report grading errors promptly to their instructor.    Late Work and Make-Ups  Online homework will be accepted late, with a 20% deduction in the overall score for each day past the due date. If you will miss a deadline due to a university-sponsored event or athletics, please provide your instructor with the official documentation in advance.  In an emergency situation, a make-up assignment or due date extension may be allowed if your instructor is notified prior to the deadline or exam date and provided with a reasonable, written confirmation of your absence with a valid excuse (for example, illness, family emergencies, religious holidays, or institute-approved absences). Personal travel is not a valid reason for missing an assessment, so please plan any personal travel days around our scheduled exam dates.  Make-ups cannot be used to retake a quiz, and any student who has seen or taken the original quiz is not eligible to take a make-up. Makeups must be completed before the papers have been graded and returned to other students.   All makeup quizzes will be administered at 12:00 pm on the dates listed in the course schedule below as a standard makeup time for all students who have missed the same assessment. The location will be announced on Canvas.  If a student needs to miss multiple assessments and multiple make-up dates for non-academic reasons, they should instead discuss the possibilities of an incomplete or course withdrawal with their instructor.     Extra Credit Opportunity  We really value your input and feedback on this course as part of your active role in your education. If at least 70% of each lecture section fills out the CIOS survey by 5:00 pm on TBD, a 1% extra credit boost will be added to students' final course averages.    Accommodations for Students with Disabilities  Georgia Tech complies with the regulations of the Americans with Disabilities Act of 1990 and offers accommodations to students with disabilities. If you are in need of classroom or testing accommodations, please make an appointment with the Office of Disability Services to discuss the appropriate procedures. More information is available at disabilityservices.gatech.edu . Please also make an appointment with your instructor to discuss your accommodation, if necessary.   For students with accommodations for due date extensions, requests to extend the deadline must be submitted to the instructor BEFORE the assignment due date and completed within a reasonable time frame, which should be prior to the due date of the subsequent assignment.  For students with accommodations for flexible attendance, please note that as this course runs fully in-person, we are unable to approve requests for unlimited class absences, and class attendance and participation constitutes a major portion of the overall class grade.     Digital Learning Days, Calculators, and Announcements     Digital Learning Days: In cases where campus may be physically closed due to events such as inclement weather, a digital learning day may replace in-person classes. Should this event occur on a class day, then class will either be streamed live, or a recording will be posted for students to watch asynchronously. No lecture attendance or studio participation will be counted on a digital learning day and classwork points will be adjusted accordingly. If a digital learning day occurs on a quiz date, then the quiz will be rescheduled. The instructor reserves the right to consider many possible modes for rescheduling a missed assessment, including possible changes to the weightings of assignments if the assessment cannot be rescheduled.     Calculators: While you may need a calculator for help with some of the homework problems, the use of calculators is NOT ALLOWED on in-class assessments.     Announcements: You are responsible for obtaining any announcements or materials placed on the course Canvas pages. We also strongly encourage you to check announcements that may be posted on Piazza.       Tentative Course Schedule  Please use this as an approximate class schedule; section coverage may change depending on the flow of the course. Review days\/topics may be changed or cancelled in the event of campus closures.   Week 1: Jan. 11 Jan. 15    Tuesday, Jan. 12:   15-minute Syllabus and 35-minute pre-test.  Reading interactive assignments for Sections 3.1 3.2 due by 11:59 pm on Wednesday, Jan. 13.     Thursday, Jan. 14:   MML HW assignments for Sections 3.1 3.2 (Functions and graphs of functions).  MML HW assignments not completed in class are due by 11:59 pm on Tuesday, Jan. 19.       Week 2: Jan. 18 Jan. 22    Tuesday, Jan. 19:   Worksheet on Sections 3.1 3.2.  Reading interactive assignments for Sections 3.3 and 3.4 due by 11:59 pm on Wednesday, Jan. 20.     Thursday, Jan. 21:   MML HW assignments for Sections 3.3 3.4 (Graphing functions, Piecewise functions, and transformations).  MML HW assignments not completed in class are due by 11:59 pm on Monday, Jan. 25.       Week 3: Jan. 25 Jan. 29    Tuesday, Jan. 26:   First half of class: Worksheet on Sections 3.3 3.4.  Second half of class: 20-minute Quiz #1.  Reading interactive assignments for Sections 4.3 and 4.6 due by 11:59 pm on Wednesday, Jan. 27.     Thursday, Jan. 28:   MML HW assignments for Sections 4.3 and 4.6 (Graphing polynomial and rational functions).  MML HW assignments not completed in class are due by 11:59 pm on Monday, Feb. 1.  20-minute Makeup Quiz #1 at 12:00 pm (location announced on Canvas).       Week 4: Feb. 1 Feb. 5    Tuesday, Feb. 2:   Worksheet on Sections 4.3 and 4.6.  Reading interactive assignments for Sections 6.1 and 6.5 due by 11:59 pm on Wednesday, Feb. 3.     Thursday, Feb. 4:   MML HW assignments for Sections 6.1 and 6.5 (Angles and trig functions).  MML HW assignments not completed in class are due by 11:59 pm on Monday, Feb. 8.       Week 5: Feb. 8 Feb. 12    Tuesday, Feb. 9:   First half of class: Worksheet on Sections 6.1 and 6.5.  Second half of class: 20-minute Quiz #2.  Reading interactive assignment for Section 6.6 due by 11:59 pm on Wednesday, Feb. 10.     Thursday, Feb. 11:   MML HW assignment for Section 6.6 (The Unit Circle).  MML HW assignment not completed in class is due by 11:59 pm on Monday, Feb. 15.  20-minute Makeup Quiz #2 at 12:00 pm (location announced on Canvas).       Week 6: Feb. 15 Feb. 19    Tuesday, Feb. 16:   Worksheet on Section 6.6.  Reading interactive assignments for Sections 3.5 and 5.1 due by 11:59 pm on Wednesday, Feb. 17.     Thursday, Feb. 18:   MML HW assignments for Sections 3.5 and 5.1 (Composite Functions and Exponential Functions).  MML HW assignments not completed in class are due by 11:59 pm on Monday, Feb. 22.       Week 7: Feb. 22 Feb. 26    Tuesday, Feb. 23:   First half of class: Worksheet on Sections 3.5 and 5.1.  Second half of class: 20-minute Quiz #3.  Reading interactive assignment for Section 4.2 due at 11:59 pm on Wednesday, Feb. 24.     Thursday, Feb. 25:   MML HW assignment for Section 4.2 (Modeling Quadratic Functions).  MML HW assignment not completed in class is due by 11:59 pm on Monday, Mar. 1.  20-minute Makeup Quiz #3 at 12:00 pm (location announced on Canvas).       Week 8: Mar. 1 Mar. 5    Tuesday, Mar. 2:   Worksheet on Section 4.2.  Reading interactive assignments for Sections 5.2 and 5.3 due by 11:59 pm on Wednesday, Mar. 3.     Thursday, Mar. 4:   MML HW assignments for Sections 5.2 and 5.3 (Logarithmic Functions and Properties).  MML HW assignments not completed in class are due by 11:59 pm on Monday, Mar. 15.       Week 9: Mar. 8 Mar. 12   Spring Break No Classes     Week 10: Mar. 15 Mar. 19    Tuesday, Mar. 16:   First half of class: Worksheet on Sections 5.2 and 5.3.  Second half of class: 20-minute Quiz #4.  Reading interactive assignment for Section 7.1 due by 11:59 pm on Wednesday, Mar. 17.     Thursday, Mar. 18:   MML HW assignment for Section 7.1 (Graphs of Sines and Cosines).  MML HW assignment not completed in class is due by 11:59 pm on Monday, Mar. 22.  20-minute Makeup Quiz #4 at 12:00 pm (location announced on Canvas).       Week 11: Mar. 22 Mar. 26    Tuesday, Mar. 23:   Worksheet on Section 7.1.  Reading interactive assignment for Section 7.3 due by 11:59 pm on Wednesday, Mar. 24.     Thursday, Mar. 25:   MML HW assignment for Section 7.3 (Graphs of Other Trig Functions).  MML HW assignment not completed in class is due by 11:59 pm on Monday, Mar. 29.       Week 12: Mar. 29 Apr. 2    Tuesday, Mar. 30:   First half of class: Worksheet on Section 7.3.  Second half of class: 20-minute Quiz #5.  Reading interactive assignment for Section 7.4 due by 11:59 pm on Wednesday, Mar. 31.     Thursday, Apr. 1:   MML HW assignment for Section 7.4 (Inverse Trig Functions Part 1).  MML HW assignment not completed in class is due by 11:59 pm on Monday, Apr. 5.  20-minute Makeup Quiz #5 at 12:00 pm (location announced on Canvas).       Week 13: Apr. 5 Apr. 9    Tuesday, Apr. 6:   Worksheet on Section 7.4.  Reading interactive assignment for Section 3.6 due by 11:59 pm on Wednesday, Apr. 7.     Thursday, Apr. 8:   MML HW assignment for Section 3.6 (One-to-One and Inverse Functions).  MML HW assignment not completed in class is due by 11:59 pm on Monday, Apr. 12.       Week 14: Apr. 12 Apr. 16    Tuesday, Apr. 13:   First half of class: Worksheet on Section 3.6.  Second half of class: 20-minute Quiz #6.  Reading interactive assignment for Section 5.4 due at 11:59 pm on Wednesday, Apr. 14.     Thursday, Apr. 15:   MML HW assignment for Section 5.4 (Exponential and Logarithmic Equations).  MML HW assignment not completed in class is due by 11:59 pm on Monday, Apr. 19.  20-minute Makeup Quiz #6 at 12:00 pm (location announced on Canvas).       Week 15: Apr. 19 Apr. 23    Tuesday, Apr. 20:   Worksheet on Section 5.4.  Reading interactive assignment for Section 7.5 due by 11:59 pm on Wednesday, Apr. 21.     Thursday, Apr. 22:   First half of class: MML HW assignment for Section 7.5 (Inverse Trig Functions Part II).  Second half of class: 20-minute Quiz #7.  MML HW assignment not completed in class is due by 11:59 pm on Monday, Apr. 26.       Week 16: Apr. 26 Apr. 30    Tuesday, Apr. 27:   Q&A Review for MATH 1551 Final Exam.  20-minute Makeup Quiz #7 at 12:00 pm (location announced on Canvas).       "
+},
+{
+  "id": "fa26-syllabus-math-1499-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-syllabus-math-1499-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course: "
+},
+{
+  "id": "fa26-syllabus-math-1499-2-2",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-syllabus-math-1499-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Department: "
+},
+{
+  "id": "fa26-1499-instructor-contacts-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-instructor-contacts-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Sections A01\/A02: "
+},
+{
+  "id": "fa26-1499-course-websites-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-course-websites-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course Information (required): "
+},
+{
+  "id": "fa26-1499-course-websites-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-course-websites-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Textbook\/Homework Access (required, access through Canvas): "
+},
+{
+  "id": "fa26-1499-course-websites-2-3-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-course-websites-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Gradescope (required, access through Canvas): "
+},
+{
+  "id": "fa26-1499-course-websites-2-4-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-course-websites-2-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Online Discussions (highly recommended): "
+},
+{
+  "id": "fa26-1499-required-course-materials-2",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-required-course-materials-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Textbook: "
+},
+{
+  "id": "fa26-1499-required-course-materials-3",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-required-course-materials-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "MyMathLab Course Information: "
+},
+{
+  "id": "fa26-1499-course-organization-4",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-course-organization-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Note on class modes and illness: "
+},
+{
+  "id": "fa26-1499-letter-grade-intervals-3-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-letter-grade-intervals-3-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "A: "
+},
+{
+  "id": "fa26-1499-letter-grade-intervals-3-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-letter-grade-intervals-3-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "B: "
+},
+{
+  "id": "fa26-1499-letter-grade-intervals-3-3-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-letter-grade-intervals-3-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "C: "
+},
+{
+  "id": "fa26-1499-letter-grade-intervals-3-4-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-letter-grade-intervals-3-4-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "D: "
+},
+{
+  "id": "fa26-1499-letter-grade-intervals-3-5-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-letter-grade-intervals-3-5-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "F: "
+},
+{
+  "id": "fa26-1499-grading-weights-3-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-grading-weights-3-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Homework (Interactive MML): "
+},
+{
+  "id": "fa26-1499-grading-weights-3-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-grading-weights-3-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Classwork (MML HW & Worksheets & Attendance): "
+},
+{
+  "id": "fa26-1499-grading-weights-3-3-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-grading-weights-3-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Quizzes (best 6 of 7): "
+},
+{
+  "id": "fa26-1499-graded-components-description-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-graded-components-description-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Reading Interactive Assignments (15%): "
+},
+{
+  "id": "fa26-1499-graded-components-description-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-graded-components-description-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Classwork (35%): "
+},
+{
+  "id": "fa26-1499-graded-components-description-2-3-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-graded-components-description-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Quizzes (50%): "
+},
+{
+  "id": "fa26-1499-health-and-masks-2",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-health-and-masks-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Health-Related Considerations: "
+},
+{
+  "id": "fa26-1499-health-and-masks-3",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-health-and-masks-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Face Coverings: "
+},
+{
+  "id": "fa26-1499-netiquette-group-work-2",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-netiquette-group-work-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Netiquette: "
+},
+{
+  "id": "fa26-1499-netiquette-group-work-3",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-netiquette-group-work-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Group Work and Respecting Others: "
+},
+{
+  "id": "fa26-1499-academic-integrity-6",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-academic-integrity-6",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Please note: "
+},
+{
+  "id": "fa26-1499-regrading-and-missing-grades-2",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-regrading-and-missing-grades-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Regrading of Papers: "
+},
+{
+  "id": "fa26-1499-regrading-and-missing-grades-4",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-regrading-and-missing-grades-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Missing\/Incorrect Grades: "
+},
+{
+  "id": "fa26-1499-additional-policies-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-additional-policies-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Digital Learning Days: "
+},
+{
+  "id": "fa26-1499-additional-policies-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-additional-policies-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Calculators: "
+},
+{
+  "id": "fa26-1499-additional-policies-2-3-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#fa26-1499-additional-policies-2-3-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Announcements: "
+},
+{
+  "id": "sp27-1499-schedule-week-1-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-1-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tuesday, Jan. 12: "
+},
+{
+  "id": "sp27-1499-schedule-week-1-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-1-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Thursday, Jan. 14: "
+},
+{
+  "id": "sp27-1499-schedule-week-2-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-2-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tuesday, Jan. 19: "
+},
+{
+  "id": "sp27-1499-schedule-week-2-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-2-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Thursday, Jan. 21: "
+},
+{
+  "id": "sp27-1499-schedule-week-3-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-3-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tuesday, Jan. 26: "
+},
+{
+  "id": "sp27-1499-schedule-week-3-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-3-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Thursday, Jan. 28: "
+},
+{
+  "id": "sp27-1499-schedule-week-4-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-4-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tuesday, Feb. 2: "
+},
+{
+  "id": "sp27-1499-schedule-week-4-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-4-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Thursday, Feb. 4: "
+},
+{
+  "id": "sp27-1499-schedule-week-5-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-5-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tuesday, Feb. 9: "
+},
+{
+  "id": "sp27-1499-schedule-week-5-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-5-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Thursday, Feb. 11: "
+},
+{
+  "id": "sp27-1499-schedule-week-6-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-6-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tuesday, Feb. 16: "
+},
+{
+  "id": "sp27-1499-schedule-week-6-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-6-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Thursday, Feb. 18: "
+},
+{
+  "id": "sp27-1499-schedule-week-7-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-7-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tuesday, Feb. 23: "
+},
+{
+  "id": "sp27-1499-schedule-week-7-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-7-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Thursday, Feb. 25: "
+},
+{
+  "id": "sp27-1499-schedule-week-8-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-8-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tuesday, Mar. 2: "
+},
+{
+  "id": "sp27-1499-schedule-week-8-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-8-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Thursday, Mar. 4: "
+},
+{
+  "id": "sp27-1499-schedule-week-10-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-10-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tuesday, Mar. 16: "
+},
+{
+  "id": "sp27-1499-schedule-week-10-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-10-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Thursday, Mar. 18: "
+},
+{
+  "id": "sp27-1499-schedule-week-11-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-11-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tuesday, Mar. 23: "
+},
+{
+  "id": "sp27-1499-schedule-week-11-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-11-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Thursday, Mar. 25: "
+},
+{
+  "id": "sp27-1499-schedule-week-12-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-12-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tuesday, Mar. 30: "
+},
+{
+  "id": "sp27-1499-schedule-week-12-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-12-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Thursday, Apr. 1: "
+},
+{
+  "id": "sp27-1499-schedule-week-13-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-13-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tuesday, Apr. 6: "
+},
+{
+  "id": "sp27-1499-schedule-week-13-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-13-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Thursday, Apr. 8: "
+},
+{
+  "id": "sp27-1499-schedule-week-14-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-14-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tuesday, Apr. 13: "
+},
+{
+  "id": "sp27-1499-schedule-week-14-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-14-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Thursday, Apr. 15: "
+},
+{
+  "id": "sp27-1499-schedule-week-15-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-15-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tuesday, Apr. 20: "
+},
+{
+  "id": "sp27-1499-schedule-week-15-2-2-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-15-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Thursday, Apr. 22: "
+},
+{
+  "id": "sp27-1499-schedule-week-16-2-1-1",
+  "level": "2",
+  "url": "fa26-syllabus-math-1499.html#sp27-1499-schedule-week-16-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Tuesday, Apr. 27: "
+},
+{
   "id": "syllabus-fall-2026",
   "level": "1",
   "url": "syllabus-fall-2026.html",
