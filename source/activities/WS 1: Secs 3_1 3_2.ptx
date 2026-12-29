@@ -7,9 +7,6 @@
       <term>Course:</term> MATH 1499, Spring 2027
     </p>
     <p>
-      <term>Date:</term> Jan. 19, 2027
-    </p>
-    <p>
       <term>Print Your Name:</term> <fillin characters="30"/>
     </p>
   </introduction>
@@ -17,7 +14,7 @@
   <exercise xml:id="sp27-ws-3-1-3-2-ex-1" workspace="5cm">
     <statement>
       <p>
-        Find the domain of the function <m>y = \sqrt{\frac{x+2}{x-3}}</m>.
+        Find the domain of the function <m>y = \sqrt{\displaystyle\frac{x+2}{x-3}}</m>.
       </p>
     </statement>
   </exercise>
@@ -33,8 +30,8 @@
   <exercise xml:id="sp27-ws-3-1-3-2-ex-3" workspace="7cm">
     <statement>
       <p>
-        Let <m>f(x) = 1 + \frac{1}{x}</m> and <m>g(x) = \frac{x}{2+x}</m>.
-        Find the functions <m>f+g</m>, <m>fg</m>, and <m>\frac{f}{g}</m>, and determine the domain of each function.
+        Let <m>f(x) = 1 + \displaystyle\frac{1}{x}</m> and <m>g(x) = \displaystyle\frac{x}{2+x}</m>.
+        Find the functions <m>f+g</m>, <m>fg</m>, and <m>\displaystyle\frac{f}{g}</m>, and determine the domain of each function.
       </p>
     </statement>
   </exercise>
@@ -54,7 +51,7 @@
 
     <task xml:id="sp27-ws-3-1-3-2-ex-4b" workspace="6cm">
       <statement>
-        <me>f(x) = \frac{x^2 + 6x - 27}{x+3}</me>
+        <me>f(x) = \displaystyle\frac{x^2 + 6x - 27}{x+3}</me>
       </statement>
     </task>
 
