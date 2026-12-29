@@ -3700,6 +3700,69 @@ var ptx_lunr_docs = [
   "body": "  Determine whether each function is even, odd, or neither. Also find its - and -intercepts, if they exist.                  "
 },
 {
+  "id": "sp27-1499-ws-3-3-3-4",
+  "level": "1",
+  "url": "sp27-1499-ws-3-3-3-4.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "MATH 1499: Sections 3.3–3.4 Worksheet",
+  "body": " MATH 1499: Sections 3.3 3.4 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Sketch a graph of the function .      Sketch a graph of the function .       Sketch a graph of the function above.      Consider the function      Find the domain of .      Sketch a graph of . Find the range of .     "
+},
+{
+  "id": "sp27-1499-ws-3-3-3-4-2-1",
+  "level": "2",
+  "url": "sp27-1499-ws-3-3-3-4.html#sp27-1499-ws-3-3-3-4-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course: "
+},
+{
+  "id": "sp27-1499-ws-3-3-3-4-2-2",
+  "level": "2",
+  "url": "sp27-1499-ws-3-3-3-4.html#sp27-1499-ws-3-3-3-4-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Print Your Name: "
+},
+{
+  "id": "sp27-ws-3-3-3-4-ex-1",
+  "level": "2",
+  "url": "sp27-1499-ws-3-3-3-4.html#sp27-ws-3-3-3-4-ex-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Sketch a graph of the function .   "
+},
+{
+  "id": "sp27-ws-3-3-3-4-ex-2",
+  "level": "2",
+  "url": "sp27-1499-ws-3-3-3-4.html#sp27-ws-3-3-3-4-ex-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Sketch a graph of the function .   "
+},
+{
+  "id": "sp27-ws-3-3-3-4-ex-3",
+  "level": "2",
+  "url": "sp27-1499-ws-3-3-3-4.html#sp27-ws-3-3-3-4-ex-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "   Sketch a graph of the function above.   "
+},
+{
+  "id": "sp27-ws-3-3-3-4-ex-4",
+  "level": "2",
+  "url": "sp27-1499-ws-3-3-3-4.html#sp27-ws-3-3-3-4-ex-4",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Consider the function      Find the domain of .      Sketch a graph of . Find the range of .    "
+},
+{
   "id": "day-1-notes",
   "level": "1",
   "url": "day-1-notes.html",
