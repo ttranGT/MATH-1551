@@ -297,7 +297,7 @@
     </paragraphs>
   </subsection>
 
-  <subsection xml:id="sp27-1499-tentative-course-schedule">
+ <subsection xml:id="sp27-1499-tentative-course-schedule">
     <title>Tentative Course Schedule</title>
     <p>
       Please use this as an approximate class schedule; section coverage may change depending on the flow of the course. Review days/topics may be changed or cancelled in the event of campus closures.
@@ -310,7 +310,7 @@
           <p><term>Tuesday, Jan. 12:</term></p>
           <ul>
             <li><p>15-minute Syllabus and 35-minute pre-test.</p></li>
-            <li><p>Reading interactive assignments for Sections 3.1<ndash/>3.2 due by 11:59 pm on Wednesday, Jan. 13.</p></li>
+            <li><p>Reading interactive assignments for Sections 3.1<ndash/>3.2 are due by 11:59 pm on Wednesday, Jan. 13.</p></li>
           </ul>
         </li>
         <li>
@@ -330,13 +330,13 @@
           <p><term>Tuesday, Jan. 19:</term></p>
           <ul>
             <li><p>Worksheet on Sections 3.1<ndash/>3.2.</p></li>
-            <li><p>Reading interactive assignments for Sections 3.3 and 3.4 due by 11:59 pm on Wednesday, Jan. 20.</p></li>
+            <li><p>Reading interactive assignments for Sections 3.3 and 3.4 are due by 11:59 pm on Wednesday, Jan. 20.</p></li>
           </ul>
         </li>
         <li>
           <p><term>Thursday, Jan. 21:</term></p>
           <ul>
-            <li><p>MML HW assignments for Sections 3.3<ndash/>3.4 (Graphing functions, Piecewise functions, and transformations).</p></li>
+            <li><p>MML HW assignments for Sections 3.3<ndash/>3.4 (Graphing functions, piecewise functions, and transformations).</p></li>
             <li><p>MML HW assignments not completed in class are due by 11:59 pm on Monday, Jan. 25.</p></li>
           </ul>
         </li>
@@ -351,7 +351,7 @@
           <ul>
             <li><p>First half of class: Worksheet on Sections 3.3<ndash/>3.4.</p></li>
             <li><p>Second half of class: 20-minute Quiz #1.</p></li>
-            <li><p>Reading interactive assignments for Sections 4.3 and 4.6 due by 11:59 pm on Wednesday, Jan. 27.</p></li>
+            <li><p>Reading interactive assignments for Sections 4.3 and 4.6 are due by 11:59 pm on Wednesday, Jan. 27.</p></li>
           </ul>
         </li>
         <li>
@@ -372,7 +372,7 @@
           <p><term>Tuesday, Feb. 2:</term></p>
           <ul>
             <li><p>Worksheet on Sections 4.3 and 4.6.</p></li>
-            <li><p>Reading interactive assignments for Sections 6.1 and 6.5 due by 11:59 pm on Wednesday, Feb. 3.</p></li>
+            <li><p>Reading interactive assignments for Sections 6.1 and 6.5 are due by 11:59 pm on Wednesday, Feb. 3.</p></li>
           </ul>
         </li>
         <li>
@@ -393,7 +393,7 @@
           <ul>
             <li><p>First half of class: Worksheet on Sections 6.1 and 6.5.</p></li>
             <li><p>Second half of class: 20-minute Quiz #2.</p></li>
-            <li><p>Reading interactive assignment for Section 6.6 due by 11:59 pm on Wednesday, Feb. 10.</p></li>
+            <li><p>Reading interactive assignment for Section 6.6 is due by 11:59 pm on Wednesday, Feb. 10.</p></li>
           </ul>
         </li>
         <li>
@@ -414,7 +414,7 @@
           <p><term>Tuesday, Feb. 16:</term></p>
           <ul>
             <li><p>Worksheet on Section 6.6.</p></li>
-            <li><p>Reading interactive assignments for Sections 3.5 and 5.1 due by 11:59 pm on Wednesday, Feb. 17.</p></li>
+            <li><p>Reading interactive assignments for Sections 3.5 and 5.1 are due by 11:59 pm on Wednesday, Feb. 17.</p></li>
           </ul>
         </li>
         <li>
@@ -435,7 +435,7 @@
           <ul>
             <li><p>First half of class: Worksheet on Sections 3.5 and 5.1.</p></li>
             <li><p>Second half of class: 20-minute Quiz #3.</p></li>
-            <li><p>Reading interactive assignment for Section 4.2 due at 11:59 pm on Wednesday, Feb. 24.</p></li>
+            <li><p>Reading interactive assignment for Section 4.2 is due by 11:59 pm on Wednesday, Feb. 24.</p></li>
           </ul>
         </li>
         <li>
@@ -456,14 +456,14 @@
           <p><term>Tuesday, Mar. 2:</term></p>
           <ul>
             <li><p>Worksheet on Section 4.2.</p></li>
-            <li><p>Reading interactive assignments for Sections 5.2 and 5.3 due by 11:59 pm on Wednesday, Mar. 3.</p></li>
+            <li><p>Reading interactive assignment for Section 3.6 is due by 11:59 pm on Wednesday, Mar. 3.</p></li>
           </ul>
         </li>
         <li>
           <p><term>Thursday, Mar. 4:</term></p>
           <ul>
-            <li><p>MML HW assignments for Sections 5.2 and 5.3 (Logarithmic Functions and Properties).</p></li>
-            <li><p>MML HW assignments not completed in class are due by 11:59 pm on Monday, Mar. 15.</p></li>
+            <li><p>MML HW assignment for Section 3.6 (One-to-One and Inverse Functions).</p></li>
+            <li><p>MML HW assignment not completed in class is due by 11:59 pm on Monday, Mar. 15.</p></li>
           </ul>
         </li>
       </ul>
@@ -472,7 +472,7 @@
     <paragraphs xml:id="sp27-1499-schedule-week-9">
       <title>Week 9: Mar. 8 <ndash/> Mar. 12</title>
       <ul>
-        <li><p>Spring Break <ndash/> No Classes</p></li>
+        <li><p>Spring Break <ndash/> No Classes.</p></li>
       </ul>
     </paragraphs>
 
@@ -482,16 +482,16 @@
         <li>
           <p><term>Tuesday, Mar. 16:</term></p>
           <ul>
-            <li><p>First half of class: Worksheet on Sections 5.2 and 5.3.</p></li>
+            <li><p>First half of class: Worksheet on Section 3.6.</p></li>
             <li><p>Second half of class: 20-minute Quiz #4.</p></li>
-            <li><p>Reading interactive assignment for Section 7.1 due by 11:59 pm on Wednesday, Mar. 17.</p></li>
+            <li><p>Reading interactive assignments for Sections 5.2 and 5.3 are due by 11:59 pm on Wednesday, Mar. 17.</p></li>
           </ul>
         </li>
         <li>
           <p><term>Thursday, Mar. 18:</term></p>
           <ul>
-            <li><p>MML HW assignment for Section 7.1 (Graphs of Sines and Cosines).</p></li>
-            <li><p>MML HW assignment not completed in class is due by 11:59 pm on Monday, Mar. 22.</p></li>
+            <li><p>MML HW assignments for Sections 5.2 and 5.3 (Logarithmic Functions and Properties).</p></li>
+            <li><p>MML HW assignments not completed in class are due by 11:59 pm on Monday, Mar. 22.</p></li>
             <li><p>20-minute Makeup Quiz #4 at 12:00 pm (location announced on Canvas).</p></li>
           </ul>
         </li>
@@ -504,14 +504,14 @@
         <li>
           <p><term>Tuesday, Mar. 23:</term></p>
           <ul>
-            <li><p>Worksheet on Section 7.1.</p></li>
-            <li><p>Reading interactive assignment for Section 7.3 due by 11:59 pm on Wednesday, Mar. 24.</p></li>
+            <li><p>Worksheet on Sections 5.2 and 5.3.</p></li>
+            <li><p>Reading interactive assignment for Section 8.1 is due by 11:59 pm on Wednesday, Mar. 24.</p></li>
           </ul>
         </li>
         <li>
           <p><term>Thursday, Mar. 25:</term></p>
           <ul>
-            <li><p>MML HW assignment for Section 7.3 (Graphs of Other Trig Functions).</p></li>
+            <li><p>MML HW assignment for Section 8.1 (Trig Identities).</p></li>
             <li><p>MML HW assignment not completed in class is due by 11:59 pm on Monday, Mar. 29.</p></li>
           </ul>
         </li>
@@ -524,16 +524,16 @@
         <li>
           <p><term>Tuesday, Mar. 30:</term></p>
           <ul>
-            <li><p>First half of class: Worksheet on Section 7.3.</p></li>
+            <li><p>First half of class: Worksheet on Section 8.1.</p></li>
             <li><p>Second half of class: 20-minute Quiz #5.</p></li>
-            <li><p>Reading interactive assignment for Section 7.4 due by 11:59 pm on Wednesday, Mar. 31.</p></li>
+            <li><p>Reading interactive assignments for Sections 7.1 and 7.3 are due by 11:59 pm on Wednesday, Mar. 31.</p></li>
           </ul>
         </li>
         <li>
           <p><term>Thursday, Apr. 1:</term></p>
           <ul>
-            <li><p>MML HW assignment for Section 7.4 (Inverse Trig Functions Part 1).</p></li>
-            <li><p>MML HW assignment not completed in class is due by 11:59 pm on Monday, Apr. 5.</p></li>
+            <li><p>MML HW assignments for Sections 7.1 and 7.3 (Inverse Trig Functions Parts 1 and 2).</p></li>
+            <li><p>MML HW assignments not completed in class are due by 11:59 pm on Monday, Apr. 5.</p></li>
             <li><p>20-minute Makeup Quiz #5 at 12:00 pm (location announced on Canvas).</p></li>
           </ul>
         </li>
@@ -546,14 +546,14 @@
         <li>
           <p><term>Tuesday, Apr. 6:</term></p>
           <ul>
-            <li><p>Worksheet on Section 7.4.</p></li>
-            <li><p>Reading interactive assignment for Section 3.6 due by 11:59 pm on Wednesday, Apr. 7.</p></li>
+            <li><p>Worksheet on Sections 7.1 and 7.3.</p></li>
+            <li><p>Reading interactive assignment for Section 7.4 is due by 11:59 pm on Wednesday, Apr. 7.</p></li>
           </ul>
         </li>
         <li>
           <p><term>Thursday, Apr. 8:</term></p>
           <ul>
-            <li><p>MML HW assignment for Section 3.6 (One-to-One and Inverse Functions).</p></li>
+            <li><p>MML HW assignment for Section 7.4 (Inverse Trig Functions Part I).</p></li>
             <li><p>MML HW assignment not completed in class is due by 11:59 pm on Monday, Apr. 12.</p></li>
           </ul>
         </li>
@@ -566,9 +566,9 @@
         <li>
           <p><term>Tuesday, Apr. 13:</term></p>
           <ul>
-            <li><p>First half of class: Worksheet on Section 3.6.</p></li>
+            <li><p>First half of class: Worksheet on Section 7.4.</p></li>
             <li><p>Second half of class: 20-minute Quiz #6.</p></li>
-            <li><p>Reading interactive assignment for Section 5.4 due at 11:59 pm on Wednesday, Apr. 14.</p></li>
+            <li><p>Reading interactive assignment for Section 5.4 is due by 11:59 pm on Wednesday, Apr. 14.</p></li>
           </ul>
         </li>
         <li>
@@ -589,7 +589,7 @@
           <p><term>Tuesday, Apr. 20:</term></p>
           <ul>
             <li><p>Worksheet on Section 5.4.</p></li>
-            <li><p>Reading interactive assignment for Section 7.5 due by 11:59 pm on Wednesday, Apr. 21.</p></li>
+            <li><p>Reading interactive assignment for Section 7.5 is due by 11:59 pm on Wednesday, Apr. 21.</p></li>
           </ul>
         </li>
         <li>
