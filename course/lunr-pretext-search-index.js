@@ -3637,6 +3637,78 @@ var ptx_lunr_docs = [
   "body": " Worksheet 11: Sections 4.2b and 4.8: Mean Value Theorem and Antiderivatives    Problem 1  Decide whether the MVT applies to each of the following functions over the specified interval. Be sure to justify your answer!  If the MVT does apply, find the value(s) guaranteed by the theorem, that is, the value(s) where     a)  on    b)  on      Problem 2  Answer the following questions for each graph below:     Graph (a) showing a continuous piecewise linear function on [-1, 1] with a sharp corner at (0, 0.2) connecting (-1, 0.6) and (1, 1.4), along with a dashed red secant line between the endpoints.     a-i) Does the Mean Value Theorem apply here? Why or why not?   a-ii) Does hold anywhere in ? If so, for how many values of ?     Graph (b) showing a continuous curve on [-1, 1] composed of a parabola from (-1, 1.2) to (0, 0.2) and a line segment to (1, 0.6) with a corner at x = 0, along with a dashed red secant line.     b-i) Does the Mean Value Theorem apply here? Why or why not?   b-ii) Does hold anywhere in ? If so, for how many values of ?       Graph (c) showing a smooth concave-down parabola connecting (-1, 0.4) and (1, 1.2) with one tangent parallel to the dashed red secant line.     c-i) Does the Mean Value Theorem apply here? Why or why not?   c-ii) Does hold anywhere in ? If so, for how many values of ?     Graph (d) showing a smooth cubic-like curve connecting (-1, 0.4) and (1, 1.2) with two tangents parallel to the dashed red secant line.     d-i) Does the Mean Value Theorem apply here? Why or why not?   d-ii) Does hold anywhere in ? If so, for how many values of ?        Problem 3  Assume that is an antiderivative of and is an antiderivative of . Let be an arbitrary constant. Answer the following statements as True or False.    is also an antiderivative of .    is also an antiderivative of .    The most general antiderivative of is .          , where is a constant.      Problem 4  Suppose a ball is thrown downward from the top of a building with acceleration , initial velocity , and initial height . Find and . Include units in your answers.    Problem 5  Compute the following antiderivatives.    . Select one of the options below.           . Choose one of the options below.           . Choose one of the options below.               Additional Practice Problems (to be completed outside of studio)    Problem 6  Answer the following questions for each graph below:     Graph (e) showing a piecewise linear function on [-1, 1] with a jump discontinuity at x = 0 from (0, 1.3) to (0, 0.9), along with a dashed red secant line between (-1, 0.4) and (1, 1.2).     e-i) Does the Mean Value Theorem apply here? Why or why not?   e-ii) Does hold anywhere in ? If so, for how many values of ?     Graph (f) showing a discontinuous piecewise function on [-1, 1] with removable endpoint discontinuity at (-1, 0.4) and jump discontinuity at x = 0, along with a dashed red secant line between (-1, 0.4) and (1, 1.2).     f-i) Does the Mean Value Theorem apply here? Why or why not?   f-ii) Does hold anywhere in ? If so, for how many values of ?      Problem 7  Decide whether each of the following statements is true or false.   Remember: a logical statement is only true if it is ALWAYS true; if it is ever false, the implication is false.     If is not continuous over , then there is no value in where .    If is differentiable everywhere, then there is at least one value in where .    If is continuous on and differentiable on , then there is exactly one value in where .    If is not differentiable over , then there is at least one value in where .      Problem 8  Decide whether the MVT applies to each of the following functions over the specified interval. Be sure to justify your answer!  If the MVT does apply, find the value(s) guaranteed by the theorem, that is, the value(s) where      a)  on    c)  on      b)  on    d)  on       Problem 9  Compute the following antiderivatives.    . Select one of the options below.           . Select one of the options below.           . Select one of the options below.             "
 },
 {
+  "id": "sp27-1499-ws-3-1-3-2",
+  "level": "1",
+  "url": "sp27-1499-ws-3-1-3-2.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "MATH 1499: Sections 3.1–3.2 Worksheet",
+  "body": " MATH 1499: Sections 3.1 3.2 Worksheet    Course: MATH 1499, Spring 2027   Date: Jan. 19, 2027   Print Your Name:       Find the domain of the function .      Find the domain and range of the function .      Let and . Find the functions , , and , and determine the domain of each function.      Determine whether each function is even, odd, or neither. Also find its - and -intercepts, if they exist.                   "
+},
+{
+  "id": "sp27-1499-ws-3-1-3-2-2-1",
+  "level": "2",
+  "url": "sp27-1499-ws-3-1-3-2.html#sp27-1499-ws-3-1-3-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course: "
+},
+{
+  "id": "sp27-1499-ws-3-1-3-2-2-2",
+  "level": "2",
+  "url": "sp27-1499-ws-3-1-3-2.html#sp27-1499-ws-3-1-3-2-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Date: "
+},
+{
+  "id": "sp27-1499-ws-3-1-3-2-2-3",
+  "level": "2",
+  "url": "sp27-1499-ws-3-1-3-2.html#sp27-1499-ws-3-1-3-2-2-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Print Your Name: "
+},
+{
+  "id": "sp27-ws-3-1-3-2-ex-1",
+  "level": "2",
+  "url": "sp27-1499-ws-3-1-3-2.html#sp27-ws-3-1-3-2-ex-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find the domain of the function .   "
+},
+{
+  "id": "sp27-ws-3-1-3-2-ex-2",
+  "level": "2",
+  "url": "sp27-1499-ws-3-1-3-2.html#sp27-ws-3-1-3-2-ex-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Find the domain and range of the function .   "
+},
+{
+  "id": "sp27-ws-3-1-3-2-ex-3",
+  "level": "2",
+  "url": "sp27-1499-ws-3-1-3-2.html#sp27-ws-3-1-3-2-ex-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Let and . Find the functions , , and , and determine the domain of each function.   "
+},
+{
+  "id": "sp27-ws-3-1-3-2-ex-4",
+  "level": "2",
+  "url": "sp27-1499-ws-3-1-3-2.html#sp27-ws-3-1-3-2-ex-4",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Determine whether each function is even, odd, or neither. Also find its - and -intercepts, if they exist.                  "
+},
+{
   "id": "day-1-notes",
   "level": "1",
   "url": "day-1-notes.html",
