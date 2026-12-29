@@ -3643,7 +3643,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "MATH 1499: Sections 3.1–3.2 Worksheet",
-  "body": " MATH 1499: Sections 3.1 3.2 Worksheet    Course: MATH 1499, Spring 2027   Date: Jan. 19, 2027   Print Your Name:       Find the domain of the function .      Find the domain and range of the function .      Let and . Find the functions , , and , and determine the domain of each function.      Determine whether each function is even, odd, or neither. Also find its - and -intercepts, if they exist.                   "
+  "body": " MATH 1499: Sections 3.1 3.2 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Find the domain of the function .      Find the domain and range of the function .      Let and . Find the functions , , and , and determine the domain of each function.      Determine whether each function is even, odd, or neither. Also find its - and -intercepts, if they exist.                   "
 },
 {
   "id": "sp27-1499-ws-3-1-3-2-2-1",
@@ -3658,15 +3658,6 @@ var ptx_lunr_docs = [
   "id": "sp27-1499-ws-3-1-3-2-2-2",
   "level": "2",
   "url": "sp27-1499-ws-3-1-3-2.html#sp27-1499-ws-3-1-3-2-2-2",
-  "type": "Paragraph (with a defined term)",
-  "number": "",
-  "title": "",
-  "body": "Date: "
-},
-{
-  "id": "sp27-1499-ws-3-1-3-2-2-3",
-  "level": "2",
-  "url": "sp27-1499-ws-3-1-3-2.html#sp27-1499-ws-3-1-3-2-2-3",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
