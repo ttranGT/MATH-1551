@@ -104,6 +104,10 @@
     <paragraphs xml:id="sp27-graded-components-description">
       <title>Description of Graded Components</title>
       <ul>
+      <li>
+          <p>
+            <term>Attendance and Midterm Surveys (3%):</term> Starting from the second week of classes, lecture attendance will be checked using short Canvas quizzes. There are also three midterm wrapper quizzes, which will be available once each midterm grade is posted on Canvas. </p>
+        </li>
         <li>
           <p>
             <term>WeBWork Homework (10%):</term> There are 174 homework points available this semester; earning 157 (90%) will result in 100% credit for the homework portion of the course grade. Students can earn up to 105% as their final homework score (by earning at least 165 points).
@@ -229,7 +233,10 @@
         A make-up assessment will be offered only in the event of an excused absence. In such cases, students must notify their instructor or the course coordinator (not the TA) as soon as possible, regardless of the availability of supporting documentation.
       </p>
       <ul>
-        <li>
+      <li>
+          <p>
+            <term>Lecture Attendance:</term> The attendance grade for each lecture is posted on Canvas once the attendance quiz closes after class. Missing grades are recorded as "-" or 0. Students have 48 hours from the time each lecture's grade is posted to request any changes to a missing grade. Once that 48-hour deadline passes, no requests will be considered for any reason.     </p>  </li>
+      <li>
           <p>
             <term>WeBWork:</term> All students are strongly encouraged to do their homework in advance. Due to the flexibility already given by the extended window students will have to complete these assignments and the extra problems available beyond the number required, there will be no extensions or makeups on the online homework, except under extreme circumstances such as long-term hospitalization, multi-day travel for athletes, or ODS accommodations for extended deadlines.
           </p>
@@ -340,9 +347,8 @@
         </li>
         <li>
           <p>
-            <term>Missing/Incorrect Grades:</term> The one-week policy to ask for regrades applies to <em>every</em> score you may see in the gradebook, even if it was not graded via Gradescope. On Canvas, if your grade is not reported, that means we do not have a submission from you for that assignment. If your submission score is listed as <q>0</q> or is not posted on Canvas (<q>-</q>), you will also have one week after scores are posted or papers have been returned to report a missing grade. After that time, hard copies of the papers may be shredded, and any unreported submissions will be scored as a <q>0</q> at the end of the term. It is every student's obligation to check Canvas regularly and report grading errors promptly to their instructor. A missed studio participation quiz (<q>-</q>) may be recorded as a <q>0</q> for tracking purposes toward the three allowed absences. However, these three studio absence zeros will be dropped when calculating the final quiz average.
-          </p>
-        </li>
+            Except for lecture attendance grades, the one-week policy to ask for regrades applies to every score you may see in the gradebook once it is posted on Canvas, even if it was not graded via Gradescope. For lecture attendance, grades are posted on Canvas once the attendance quiz closes after class, and missing grades are recorded as <q>-</q> or <q>0</q>. Students have 48 hours from the time each lecture's grade is posted to request any changes to a missing grade; once that 48-hour deadline passes, no requests will be considered for any reason. On Canvas, if your grade is not reported, that means we do not have a submission from you for that assignment. If your submission score is listed as <q>0</q> or is not posted on Canvas (<q>-</q>), you will also have one week after scores are posted or papers have been returned to report a missing grade. After that time, hard copies of the papers may be shredded, and any unreported submissions will be scored as a <q>0</q> at the end of the term. It is every student's obligation to check Canvas regularly and report grading errors promptly to their instructor. A missed studio participation quiz (<q>-</q>) may be recorded as a <q>0</q> for tracking purposes toward the three allowed absences. However, these three studio absence zeros will be dropped when calculating the final quiz average.  </p>
+</li>
         <li>
           <p>
             <term>Statement of Intent for Inclusivity:</term> As members of the Georgia Tech community, we are committed to creating a learning environment in which all our students feel safe and included. Because we are individuals with varying needs, we are reliant on your feedback to achieve this goal. To that end, we invite you to engage in dialogue with us about the things we can stop, start, and continue doing to make our classroom an environment in which every student feels valued and can engage actively in our learning community.
