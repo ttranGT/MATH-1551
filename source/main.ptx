@@ -61,6 +61,7 @@
               <xi:include href="./activities/worksheet10.ptx"/>
               <xi:include href="./activities/worksheet11.ptx"/> 
                <xi:include href="./activities/WS 1: Secs 3_1 3_2.ptx"/>
+               <xi:include href="./activities/WS 2: Secs 3_3 3_4.ptx"/>
 
       <!-- Add more xi:include files here to include them in the main course -->
     </chapter>
