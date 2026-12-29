@@ -9460,6 +9460,231 @@ var ptx_lunr_docs = [
   "body": "The Chain Rule for three nested functions: "
 },
 {
+  "id": "day-10-notes-key",
+  "level": "1",
+  "url": "day-10-notes-key.html",
+  "type": "Handout",
+  "number": "",
+  "title": "Day 10: Sections 3.3b and 4.1a: Derivative Rules (Part II) and Introduction to Absolute and Local Extrema (Completed Notes)",
+  "body": " Day 10: Sections 3.3b and 4.1a: Derivative Rules (Part II) and Introduction to Absolute and Local Extrema (Completed Notes)    Last Time: We started looking at some derivative rules to help us take derivatives without the limit definition. In particular, we talked about the following rules:   The Power Rule:   . The Constant Rule:   .   The Constant Multiple Rule:   .   The Sum\/Difference Rules:   .   The Exponent Rule:   . Particularly,  .   The Chain Rule: Suppose and are both differentiable functions. Then  .  By applying the Chain Rule twice, we obtain    Today: We want to talk about our other two big rules, the Product Rule and the Quotient Rule, and do some more practice using rules in combination. We will also begin exploring applications of derivatives, starting with absolute and local extrema.       The Product Rule and the Quotient Rule   We want to know how to differentiate products of functions, i.e., functions like .  Recall that products represent areas; suppose our functions and give the side lengths of the inner rectangle below:    Geometric area diagram showing a rectangle of side lengths f and g expanded by delta f and delta g to illustrate the Product Rule.     The Product Rule:     .        Problem 1   Find , given that .   Solution: Rewrite as and apply the Product Rule (noting that is a constant):      The Quotient Rule   The Product Rule also tells us how to deal with quotients of functions! Suppose we want to find when . We don't know how to do this yet, but we do know how to find the derivative of :   Now we can rearrange our terms to solve for ! Dividing both sides by gives:   The Quotient Rule: Where , we have  .     Problem 2   Find .   Solution: Rewrite and (note that is a constant, so its derivative is ). Apply the Quotient Rule:         Differentiation Strategy   To finish up derivative rules, let's spend some time talking about strategy and doing a few more examples. Here are some strategy points to remember:    Always start by identifying the structure of the function you want to differentiate. Is it a product? Composition? Quotient? Are there multiple things happening? Making a plan will give you a direction.    While differentiating, always work from the outside in !    Stay really organized. Color code, put things in boxes, take derivatives of pieces of the function before plugging them into the big formula , whatever works for you! Just make sure your work is clear to anyone who looks at it.    Make sure all parentheses (grouping symbols) are correctly placed, as they affect the meaning of the expression. Penalties apply to quizzes and exams.       Problem 3   Now we can practice the Derivative Rules we've studied with the following functions. For each function, identify the rules to apply, in order. Feel free to work out the details and double-check against the provided answers.       Two big rules: Quotient Rule and Product Rule    Answer:  .          Problem 3 (cont.)        Two big rules: Product Rule and Chain Rule    Answer:  .     (Exercise)    Two big rules: Chain Rule and Product Rule    Answer:  .     (Exercise)    Two big rules: Quotient Rule and Chain Rule    Answer:  .     Note: To find the derivative of , we have options here! We can also use the Product Rule and Chain Rule only, without using the Quotient Rule.        (Preview) Next, we explore how derivatives can be used to determine the absolute\/local maxima\/minima of a function.  We use the word extremum to refer to a maximum or minimum without specifying which it is.  Latin lesson of the day: For the words maximum,  minimum, and extremum, the ending -um is singular and the ending -a (for example, minima ) is plural.   Definition: A function has an absolute\/global maximum (minimum) value at if is the largest (smallest) value of anywhere in the (given) domain of .  That is,     has an absolute\/global max imum value at if   for all in the (given) domain of  .  Graphically, this is the highest point on the graph over its (given) domain .     has an absolute\/global min imum value at if   for all in the (given) domain of  .  Graphically, this is the lowest point on the graph over its (given) domain .       Problem 4    Note: This problem has three parts. For each part, two of the graphs are assigned as exercises.    For each graph, does have an absolute minimum and an absolute maximum on ? If so, where?    Series of four graphs on the interval from a to b showing different endpoint behaviors, interior peaks, valleys, and discontinuities for analyzing extrema.     Solution guide: On the closed interval , check the highest and lowest solid points (including endpoints and ). If a graph has an open hole where its highest or lowest value would be (discontinuous), that extremum does not exist.    For each graph, does have an absolute minimum and an absolute maximum on ? If so, where?    Series of four graphs on the open interval (a, b) showing different endpoint behaviors, interior peaks, valleys, and discontinuities for analyzing extrema.     Solution guide: On the open interval , the endpoints and are excluded . Any extremum that occurred only at an endpoint on no longer exists on ; only interior peaks and valleys can be absolute extrema.          Notes     Finding the absolute maximum or minimum of a function can be a difficult task, especially algebraically.    Recall that derivatives only tell us about the local behavior of a function at a point , so we cannot use them alone to find the absolute\/global extrema of a function.    However, derivatives are very useful in finding local extrema, so this is often a great way to start.       Definition: A local maximum (minimum) point is a point which is at least as high ( low ) as the points nearby .  That is,     has a local maximum value at if    for in some small open interval containing  (or a half-open interval, if is an endpoint of a closed or half-open interval domain).  Graphically, this corresponds to the highest point inside a tall, narrow rectangle \/ box that contains the point (or has it on its boundary).     has a local minimum value at if    for in some small open interval containing  (or a half-open interval, if is an endpoint of a closed or half-open interval domain).  Graphically, this corresponds to the lowest point inside a tall, narrow rectangle \/ box that contains the point (or has it on its boundary).     Note: Absolute\/global extrema are also local extrema, but the reverse is not necessarily true.     Problem 4 (cont.)    iii) For each graph, mark the points that are local maxima and local minima on the interval .    Series of four graphs on the interval [a, b] for marking all local maxima and local minima.     Solution guide: Mark every interior peak (or sharp upward corner) as a local maximum , every interior valley (or sharp downward corner) as a local minimum , and check each included endpoint and against nearby points inside .    "
+},
+{
+  "id": "day-10-notes-key-2-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#day-10-notes-key-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Last Time: "
+},
+{
+  "id": "day-10-notes-key-2-2",
+  "level": "2",
+  "url": "day-10-notes-key.html#day-10-notes-key-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Power Rule: The Constant Rule: "
+},
+{
+  "id": "day-10-notes-key-2-3",
+  "level": "2",
+  "url": "day-10-notes-key.html#day-10-notes-key-2-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Constant Multiple Rule: "
+},
+{
+  "id": "day-10-notes-key-2-4",
+  "level": "2",
+  "url": "day-10-notes-key.html#day-10-notes-key-2-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Sum\/Difference Rules: "
+},
+{
+  "id": "day-10-notes-key-2-5",
+  "level": "2",
+  "url": "day-10-notes-key.html#day-10-notes-key-2-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Exponent Rule: "
+},
+{
+  "id": "day-10-notes-key-2-6",
+  "level": "2",
+  "url": "day-10-notes-key.html#day-10-notes-key-2-6",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Chain Rule: "
+},
+{
+  "id": "day-10-notes-key-2-8",
+  "level": "2",
+  "url": "day-10-notes-key.html#day-10-notes-key-2-8",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Today: "
+},
+{
+  "id": "rule-product-rule-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#rule-product-rule-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Product Rule and the Quotient Rule "
+},
+{
+  "id": "rule-product-rule-key-5",
+  "level": "2",
+  "url": "day-10-notes-key.html#rule-product-rule-key-5",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Product Rule: "
+},
+{
+  "id": "prob-product-rule-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#prob-product-rule-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 1 "
+},
+{
+  "id": "rule-quotient-rule-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#rule-quotient-rule-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Quotient Rule "
+},
+{
+  "id": "rule-quotient-rule-key-4",
+  "level": "2",
+  "url": "day-10-notes-key.html#rule-quotient-rule-key-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "The Quotient Rule: "
+},
+{
+  "id": "prob-quotient-rule-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#prob-quotient-rule-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 2 "
+},
+{
+  "id": "p-differentiation-strategy-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#p-differentiation-strategy-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Differentiation Strategy "
+},
+{
+  "id": "prob-derivative-rules-practice-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#prob-derivative-rules-practice-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 "
+},
+{
+  "id": "prob-derivative-rules-practice-cont-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#prob-derivative-rules-practice-cont-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 3 (cont.) "
+},
+{
+  "id": "prob-derivative-rules-practice-cont-key-3",
+  "level": "2",
+  "url": "day-10-notes-key.html#prob-derivative-rules-practice-cont-key-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Note: "
+},
+{
+  "id": "def-absolute-extrema-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#def-absolute-extrema-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "(Preview) "
+},
+{
+  "id": "def-absolute-extrema-key-4",
+  "level": "2",
+  "url": "day-10-notes-key.html#def-absolute-extrema-key-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Definition: "
+},
+{
+  "id": "prob-extrema-graphs-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#prob-extrema-graphs-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 "
+},
+{
+  "id": "p-day10-notes-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#p-day10-notes-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Notes "
+},
+{
+  "id": "def-local-extrema-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#def-local-extrema-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Definition: "
+},
+{
+  "id": "def-local-extrema-key-4",
+  "level": "2",
+  "url": "day-10-notes-key.html#def-local-extrema-key-4",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Note: "
+},
+{
+  "id": "prob-extrema-graphs-cont-key-1",
+  "level": "2",
+  "url": "day-10-notes-key.html#prob-extrema-graphs-cont-key-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Problem 4 (cont.) "
+},
+{
   "id": "day-11-notes-key",
   "level": "1",
   "url": "day-11-notes-key.html",
