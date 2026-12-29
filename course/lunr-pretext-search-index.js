@@ -3763,6 +3763,78 @@ var ptx_lunr_docs = [
   "body": "  Consider the function      Find the domain of .      Sketch a graph of . Find the range of .    "
 },
 {
+  "id": "sp27-1499-ws-4-3-4-6",
+  "level": "1",
+  "url": "sp27-1499-ws-4-3-4-6.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "MATH 1499: Sections 4.3 and 4.6 Worksheet",
+  "body": " MATH 1499: Sections 4.3 and 4.6 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Find the vertex, -intercepts, and -intercept of .      Consider the polynomial function .     Find the intercepts of .      Using intercepts and end behavior, sketch the graph of .   Blank Cartesian coordinate grid for sketching the graph of f(x) = x^3 - 4x^2 - x + 4.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the polynomial function.         Consider the rational function      Find the domain of .      Find all the intercepts.      Find the vertical and horizontal asymptotes.       Consider the rational function      Find all the intercepts.      Find the vertical and horizontal asymptotes.      Roughly sketch the graph of .       Consider the rational function   Sketch the graph of using transformations. Label the vertical and horizontal asymptotes.   Blank Cartesian coordinate grid for sketching the graph of f(x) = -1\/(x-2)^2 + 4 and labeling its asymptotes.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the rational function and labeling its vertical and horizontal asymptotes.      "
+},
+{
+  "id": "sp27-1499-ws-4-3-4-6-2-1",
+  "level": "2",
+  "url": "sp27-1499-ws-4-3-4-6.html#sp27-1499-ws-4-3-4-6-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course: "
+},
+{
+  "id": "sp27-1499-ws-4-3-4-6-2-2",
+  "level": "2",
+  "url": "sp27-1499-ws-4-3-4-6.html#sp27-1499-ws-4-3-4-6-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Print Your Name: "
+},
+{
+  "id": "sp27-ws-4-3-4-6-ex-1",
+  "level": "2",
+  "url": "sp27-1499-ws-4-3-4-6.html#sp27-ws-4-3-4-6-ex-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find the vertex, -intercepts, and -intercept of .   "
+},
+{
+  "id": "sp27-ws-4-3-4-6-ex-2",
+  "level": "2",
+  "url": "sp27-1499-ws-4-3-4-6.html#sp27-ws-4-3-4-6-ex-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Consider the polynomial function .     Find the intercepts of .      Using intercepts and end behavior, sketch the graph of .   Blank Cartesian coordinate grid for sketching the graph of f(x) = x^3 - 4x^2 - x + 4.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the polynomial function.      "
+},
+{
+  "id": "sp27-ws-4-3-4-6-ex-3",
+  "level": "2",
+  "url": "sp27-1499-ws-4-3-4-6.html#sp27-ws-4-3-4-6-ex-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Consider the rational function      Find the domain of .      Find all the intercepts.      Find the vertical and horizontal asymptotes.    "
+},
+{
+  "id": "sp27-ws-4-3-4-6-ex-4",
+  "level": "2",
+  "url": "sp27-1499-ws-4-3-4-6.html#sp27-ws-4-3-4-6-ex-4",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Consider the rational function      Find all the intercepts.      Find the vertical and horizontal asymptotes.      Roughly sketch the graph of .    "
+},
+{
+  "id": "sp27-ws-4-3-4-6-ex-5",
+  "level": "2",
+  "url": "sp27-1499-ws-4-3-4-6.html#sp27-ws-4-3-4-6-ex-5",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  Consider the rational function   Sketch the graph of using transformations. Label the vertical and horizontal asymptotes.   Blank Cartesian coordinate grid for sketching the graph of f(x) = -1\/(x-2)^2 + 4 and labeling its asymptotes.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the rational function and labeling its vertical and horizontal asymptotes.     "
+},
+{
   "id": "day-1-notes",
   "level": "1",
   "url": "day-1-notes.html",
