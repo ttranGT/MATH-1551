@@ -41,7 +41,7 @@
         Fill in the blanks on the unit circle with the corresponding angle measures and coordinates.
         <em>Hint: Symmetry may be helpful after completing the first quadrant.</em>
       </p>
-      <image source="theunitcircle.png" width="60%">
+      <image source="pictures\theunitcircle.png" width="60%">
         <shortdescription>A blank unit circle diagram with empty spaces for angle measures and coordinates.</shortdescription>
         <description>
           <p>A diagram of the unit circle centered at the origin on a Cartesian coordinate plane, showing terminal rays at standard angles in all four quadrants with blank spaces to fill in the angle measures in degrees and radians as well as the corresponding (x, y) coordinates.</p>

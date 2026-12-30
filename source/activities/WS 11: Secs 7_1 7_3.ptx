@@ -360,7 +360,7 @@
         <p>
           The graph of <m>f(x)</m> on <m>[-3\pi, 3\pi]</m> is given below. Draw <m>g(x)</m> on the same grid. Label the exact coordinates of at least three points in one cycle of <m>g(x)</m>.
         </p>
-        <image source="cos &amp; sec graph.png" width="85%">
+        <image source="pictures/cos sec graph.png" width="85%">
           <shortdescription>Graph of f(x) = cos(2x - pi/2) on [-3pi, 3pi] for sketching g(x) = sec(2x - pi/2).</shortdescription>
           <description>
             <p>A Cartesian coordinate plane showing the graph of the cosine function f(x) = cos(2x - pi/2) on the interval [-3pi, 3pi], provided as a guide for sketching its reciprocal function g(x) = sec(2x - pi/2).</p>
