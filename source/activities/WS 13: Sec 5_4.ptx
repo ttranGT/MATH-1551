@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="sp27-1499-ws-5-4">
+  <title>MATH 1499: Section 5.4 Worksheet</title>
+
+  <introduction>
+    <p>
+      <term>Course:</term> MATH 1499, Spring 2027
+    </p>
+    <p>
+      <term>Print Your Name:</term> <fillin characters="30"/>
+    </p>
+  </introduction>
+
+  <exercise xml:id="sp27-ws-5-4-ex-1">
+    <introduction>
+      <p>
+        Solve the following exponential equations.
+      </p>
+    </introduction>
+
+    <task xml:id="sp27-ws-5-4-ex-1a" workspace="3cm">
+      <statement>
+        <p>
+          <m>9^{(2x+1)} = \left(\displaystyle\frac{1}{27}\right)^{(3-x)}</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-5-4-ex-1b" workspace="3cm">
+      <statement>
+        <p>
+          <m>4^{x^2} = 16^{(x+4)}</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-5-4-ex-1c" workspace="3cm">
+      <statement>
+        <p>
+          <m>7^{2x+3} = \left(\displaystyle\frac{1}{3}\right)^{x-2}</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-5-4-ex-1d" workspace="3cm">
+      <statement>
+        <p>
+          <m>5^{(x^2+2x)} = 25^{(2x-1)}</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-5-4-ex-1e" workspace="3cm">
+      <statement>
+        <p>
+          <m>e^{(3x+2)} = 5</m>
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-5-4-ex-2">
+    <introduction>
+      <p>
+        Solve the following logarithmic equations.
+      </p>
+    </introduction>
+
+    <task xml:id="sp27-ws-5-4-ex-2a" workspace="3cm">
+      <statement>
+        <p>
+          <m>2\log_{7}(10-x) = \log_{7}(81)</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-5-4-ex-2b" workspace="3cm">
+      <statement>
+        <p>
+          <m>\log_{3}(x+3) + \log_{3}(x-5) = 2</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-5-4-ex-2c" workspace="3cm">
+      <statement>
+        <p>
+          <m>\ln(2x+1) - \ln(x-3) = 3</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-5-4-ex-2d" workspace="3cm">
+      <statement>
+        <p>
+          <m>(\ln x)^3 = 4\ln x</m>
+        </p>
+        <p>
+          <em>Hint: Let <m>y = \ln x</m> and solve for <m>y</m>. Then for each solution of <m>y</m>, solve back for <m>x</m>.</em>
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-5-4-ex-3" workspace="4cm">
+    <statement>
+      <p>
+        Solve for <m>y</m> as a function of <m>x</m>:
+      </p>
+      <me>\ln y = \ln x - \ln(x^2 y) - 2\ln(y).</me>
+    </statement>
+  </exercise>
+</worksheet>

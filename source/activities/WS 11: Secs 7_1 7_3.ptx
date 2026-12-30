@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="sp27-1499-ws-7-1-7-3">
+  <title>MATH 1499: Sections 7.1 and 7.3 Worksheet</title>
+
+  <introduction>
+    <p>
+      <term>Course:</term> MATH 1499, Spring 2027
+    </p>
+    <p>
+      <term>Print Your Name:</term> <fillin characters="30"/>
+    </p>
+  </introduction>
+
+  <exercise xml:id="sp27-ws-7-1-7-3-ex-1">
+    <introduction>
+      <p>
+        Match each graph (A<ndash/>D) with its corresponding function below. Briefly justify each match using at least one key feature (for example, <m>y</m>-intercept, asymptotes, period, or increasing/decreasing behavior).
+      </p>
+
+      <sidebyside widths="46% 46%" margins="2%" valign="top">
+        <figure xml:id="sp27-ws-7-1-7-3-graph-a">
+          <caption>Graph A</caption>
+          <image>
+            <shortdescription>Periodic wave oscillating between -1 and 1 with y-intercept at (0, 1) and x-intercepts at -pi/2 and pi/2.</shortdescription>
+            <latex-image>
+              \begin{tikzpicture}
+              \begin{axis}[
+                  width=7cm, height=4.5cm,
+                  axis lines=middle,
+                  xmin=-4.2, xmax=4.2,
+                  ymin=-2.2, ymax=2.2,
+                  xtick={-3.14159, -1.5708, 1.5708, 3.14159},
+                  xticklabels={$-\pi$, $-\frac{\pi}{2}$, $\frac{\pi}{2}$, $\pi$},
+                  ytick={-1, 1},
+                  tick label style={font=\scriptsize},
+                  grid=major,
+                  grid style={dashed, gray!30},
+                  samples=100,
+                  domain=-4:4,
+                  no markers
+              ]
+              \addplot[thick, blue] {cos(deg(x))};
+              \end{axis}
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+        </figure>
+
+        <figure xml:id="sp27-ws-7-1-7-3-graph-b">
+          <caption>Graph B</caption>
+          <image>
+            <shortdescription>Increasing periodic curve passing through the origin (0, 0) with vertical asymptotes at x = -pi/2 and x = pi/2.</shortdescription>
+            <latex-image>
+              \begin{tikzpicture}
+              \begin{axis}[
+                  width=7cm, height=4.5cm,
+                  axis lines=middle,
+                  xmin=-4.2, xmax=4.2,
+                  ymin=-4, ymax=4,
+                  xtick={-3.14159, -1.5708, 1.5708, 3.14159},
+                  xticklabels={$-\pi$, $-\frac{\pi}{2}$, $\frac{\pi}{2}$, $\pi$},
+                  ytick={-2, 2},
+                  tick label style={font=\scriptsize},
+                  grid=major,
+                  grid style={dashed, gray!30},
+                  samples=100,
+                  restrict y to domain=-5:5,
+                  no markers
+              ]
+              \addplot[thick, blue, domain=-1.45:1.45] {tan(deg(x))};
+              \addplot[thick, blue, domain=-4:-1.7] {tan(deg(x))};
+              \addplot[thick, blue, domain=1.7:4] {tan(deg(x))};
+              \draw[dashed, red!70] (axis cs:-1.5708,-4) -- (axis cs:-1.5708,4);
+              \draw[dashed, red!70] (axis cs:1.5708,-4) -- (axis cs:1.5708,4);
+              \end{axis}
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+        </figure>
+      </sidebyside>
+
+      <sidebyside widths="46% 46%" margins="2%" valign="top">
+        <figure xml:id="sp27-ws-7-1-7-3-graph-c">
+          <caption>Graph C</caption>
+          <image>
+            <shortdescription>Decreasing periodic curve with vertical asymptotes at x = -pi, x = 0, and x = pi, and x-intercepts at -pi/2 and pi/2.</shortdescription>
+            <latex-image>
+              \begin{tikzpicture}
+              \begin{axis}[
+                  width=7cm, height=4.5cm,
+                  axis lines=middle,
+                  xmin=-4.2, xmax=4.2,
+                  ymin=-4, ymax=4,
+                  xtick={-3.14159, -1.5708, 1.5708, 3.14159},
+                  xticklabels={$-\pi$, $-\frac{\pi}{2}$, $\frac{\pi}{2}$, $\pi$},
+                  ytick={-2, 2},
+                  tick label style={font=\scriptsize},
+                  grid=major,
+                  grid style={dashed, gray!30},
+                  samples=100,
+                  restrict y to domain=-5:5,
+                  no markers
+              ]
+              \addplot[thick, blue, domain=-3.0:-0.15] {cot(deg(x))};
+              \addplot[thick, blue, domain=0.15:3.0] {cot(deg(x))};
+              \draw[dashed, red!70] (axis cs:-3.14159,-4) -- (axis cs:-3.14159,4);
+              \draw[dashed, red!70] (axis cs:3.14159,-4) -- (axis cs:3.14159,4);
+              \end{axis}
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+        </figure>
+
+        <figure xml:id="sp27-ws-7-1-7-3-graph-d">
+          <caption>Graph D</caption>
+          <image>
+            <shortdescription>Periodic wave oscillating between -1 and 1 passing through the origin (0, 0) with x-intercepts at -pi, 0, and pi.</shortdescription>
+            <latex-image>
+              \begin{tikzpicture}
+              \begin{axis}[
+                  width=7cm, height=4.5cm,
+                  axis lines=middle,
+                  xmin=-4.2, xmax=4.2,
+                  ymin=-2.2, ymax=2.2,
+                  xtick={-3.14159, -1.5708, 1.5708, 3.14159},
+                  xticklabels={$-\pi$, $-\frac{\pi}{2}$, $\frac{\pi}{2}$, $\pi$},
+                  ytick={-1, 1},
+                  tick label style={font=\scriptsize},
+                  grid=major,
+                  grid style={dashed, gray!30},
+                  samples=100,
+                  domain=-4:4,
+                  no markers
+              ]
+              \addplot[thick, blue] {sin(deg(x))};
+              \end{axis}
+              \end{tikzpicture}
+            </latex-image>
+          </image>
+        </figure>
+      </sidebyside>
+    </introduction>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-1a" workspace="1cm">
+      <statement>
+        <p>
+          <m>f(x) = \sin(x)</m> <nbsp/> Match: <fillin characters="6"/>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-1b" workspace="1cm">
+      <statement>
+        <p>
+          <m>g(x) = \cos(x)</m> <nbsp/> Match: <fillin characters="6"/>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-1c" workspace="1cm">
+      <statement>
+        <p>
+          <m>h(x) = \tan(x)</m> <nbsp/> Match: <fillin characters="6"/>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-1d" workspace="1cm">
+      <statement>
+        <p>
+          <m>k(x) = \cot(x)</m> <nbsp/> Match: <fillin characters="6"/>
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-7-1-7-3-ex-2">
+    <task xml:id="sp27-ws-7-1-7-3-ex-2a" workspace="2cm">
+      <statement>
+        <p>
+          Find the set of all zeros of <m>f(x) = 3\sin(2x)</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-2b" workspace="2cm">
+      <statement>
+        <p>
+          Find the set of all zeros of <m>f(x) = 2\cos\left(\displaystyle\frac{1}{2}x\right)</m>.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-7-1-7-3-ex-3">
+    <introduction>
+      <p>
+        Consider the function:
+      </p>
+      <me>f(x) = 3\sin\left(\displaystyle\frac{1}{3}x\right).</me>
+    </introduction>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-3a" workspace="2cm">
+      <statement>
+        <p>
+          Find the period, amplitude, and range of <m>f(x)</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-3b">
+      <statement>
+        <p>
+          Sketch a graph of the function. Label at least four points clearly on your graph.
+        </p>
+        <image source="blank trig graph.png" width="90%">
+          <shortdescription>Blank trigonometric coordinate grid for sketching f(x) = 3 sin((1/3)x).</shortdescription>
+          <description>
+            <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the sine function and labeling at least four points.</p>
+          </description>
+        </image>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-7-1-7-3-ex-4">
+    <introduction>
+      <p>
+        Consider the function:
+      </p>
+      <me>f(x) = 2\cos\left(2x - \displaystyle\frac{\pi}{4}\right).</me>
+    </introduction>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-4a" workspace="2cm">
+      <statement>
+        <p>
+          Find the period, amplitude, and range of <m>f(x)</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-4b" workspace="2cm">
+      <statement>
+        <p>
+          Is <m>f</m> even, odd, or neither?
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-4c" workspace="2cm">
+      <statement>
+        <p>
+          On the interval <m>[-\pi, \pi]</m>, where is <m>f</m> increasing? Where is it decreasing?
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-4d">
+      <statement>
+        <p>
+          Sketch a graph of the function. Label at least four points clearly on your graph.
+        </p>
+        <image source="blank trig graph.png" width="90%">
+          <shortdescription>Blank trigonometric coordinate grid for sketching f(x) = 2 cos(2x - pi/4).</shortdescription>
+          <description>
+            <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the cosine function and labeling at least four points.</p>
+          </description>
+        </image>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-7-1-7-3-ex-5">
+    <introduction>
+      <p>
+        Let
+      </p>
+      <me>f(x) = -2\cot(2x + \pi) + 1.</me>
+    </introduction>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-5a" workspace="2.5cm">
+      <statement>
+        <p>
+          Find the domain and asymptotes of <m>f(x)</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-5b" workspace="2cm">
+      <statement>
+        <p>
+          Find the period of <m>f(x)</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-5c" workspace="2cm">
+      <statement>
+        <p>
+          Find the principal cycle of <m>f(x)</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-5d" workspace="2.5cm">
+      <statement>
+        <p>
+          Find the centerpoint and the two halfway points of the principal cycle of <m>f(x)</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-5e">
+      <statement>
+        <p>
+          Sketch <m>f(x)</m> on <m>[-2\pi, 2\pi]</m>.
+        </p>
+        <image source="blank_graph2.png" width="90%">
+          <shortdescription>Blank Cartesian coordinate grid for sketching f(x) = -2 cot(2x + pi) + 1 on [-2pi, 2pi].</shortdescription>
+          <description>
+            <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the cotangent function on the interval [-2pi, 2pi].</p>
+          </description>
+        </image>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-5f" workspace="2cm">
+      <statement>
+        <p>
+          Is <m>f(x)</m> even, odd, or neither?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-7-1-7-3-ex-6">
+    <introduction>
+      <p>
+        Let
+      </p>
+      <me>g(x) = 2\tan\left(x - \displaystyle\frac{\pi}{2}\right).</me>
+    </introduction>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-6a" workspace="3cm">
+      <statement>
+        <p>
+          Find all zeros of <m>g(x)</m> in the interval <m>[-2\pi, 2\pi]</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-6b">
+      <statement>
+        <p>
+          Sketch <m>g(x)</m> on <m>[-2\pi, 2\pi]</m>.
+        </p>
+        <image source="blank_graph2.png" width="85%">
+          <shortdescription>Blank Cartesian coordinate grid for sketching g(x) = 2 tan(x - pi/2) on [-2pi, 2pi].</shortdescription>
+          <description>
+            <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the tangent function on the interval [-2pi, 2pi].</p>
+          </description>
+        </image>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-7-1-7-3-ex-7">
+    <introduction>
+      <p>
+        Let
+      </p>
+      <me>
+        f(x) = \cos\left(2x - \displaystyle\frac{\pi}{2}\right), \quad
+        g(x) = \sec\left(2x - \displaystyle\frac{\pi}{2}\right).
+      </me>
+    </introduction>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-7a">
+      <statement>
+        <p>
+          The graph of <m>f(x)</m> on <m>[-3\pi, 3\pi]</m> is given below. Draw <m>g(x)</m> on the same grid. Label the exact coordinates of at least three points in one cycle of <m>g(x)</m>.
+        </p>
+        <image source="cos &amp; sec graph.png" width="85%">
+          <shortdescription>Graph of f(x) = cos(2x - pi/2) on [-3pi, 3pi] for sketching g(x) = sec(2x - pi/2).</shortdescription>
+          <description>
+            <p>A Cartesian coordinate plane showing the graph of the cosine function f(x) = cos(2x - pi/2) on the interval [-3pi, 3pi], provided as a guide for sketching its reciprocal function g(x) = sec(2x - pi/2).</p>
+          </description>
+        </image>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-1-7-3-ex-7b" workspace="3cm">
+      <statement>
+        <p>
+          What is the domain of <m>g(x)</m>?
+        </p>
+      </statement>
+    </task>
+  </exercise>
+</worksheet>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="sp27-1499-ws-7-4">
+  <title>MATH 1499: Section 7.4 Worksheet</title>
+
+  <introduction>
+    <p>
+      <term>Course:</term> MATH 1499, Spring 2027
+    </p>
+    <p>
+      <term>Print Your Name:</term> <fillin characters="30"/>
+    </p>
+  </introduction>
+
+  <exercise xml:id="sp27-ws-7-4-ex-1">
+    <introduction>
+      <p>
+        Evaluate each of the expressions below if possible. If not possible, write <q>undefined.</q>
+      </p>
+    </introduction>
+
+    <task xml:id="sp27-ws-7-4-ex-1a" workspace="2cm">
+      <statement>
+        <p>
+          <m>\sin^{-1}(1)</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-4-ex-1b" workspace="2cm">
+      <statement>
+        <p>
+          <m>\sin^{-1}\left(-\displaystyle\frac{\sqrt{3}}{2}\right)</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-4-ex-1c" workspace="2cm">
+      <statement>
+        <p>
+          <m>\tan^{-1}(-1)</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-4-ex-1d" workspace="2cm">
+      <statement>
+        <p>
+          <m>\cos^{-1}(2)</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-4-ex-1e" workspace="2cm">
+      <statement>
+        <p>
+          <m>\cos^{-1}(0)</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-4-ex-1f" workspace="2cm">
+      <statement>
+        <p>
+          <m>\tan^{-1}(\sqrt{3})</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-4-ex-1g" workspace="2cm">
+      <statement>
+        <p>
+          <m>\sin^{-1}\left(\sin\left(\displaystyle\frac{5\pi}{4}\right)\right)</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-4-ex-1h" workspace="2cm">
+      <statement>
+        <p>
+          <m>\sin\left(\sin^{-1}\left(\displaystyle\frac{5\pi}{4}\right)\right)</m>
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-7-4-ex-2" workspace="3cm">
+    <statement>
+      <p>
+        Sketch the graph of <m>f(x) = 3\sin^{-1}\left(\displaystyle\frac{x}{2}\right) + 1</m>. What are the domain and range of <m>f</m>?
+      </p>
+      <image source="blank_graph2.png" width="40%">
+        <shortdescription>Blank Cartesian coordinate grid for sketching f(x) = 3 sin^{-1}(x/2) + 1.</shortdescription>
+        <description>
+          <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the transformed inverse sine function.</p>
+        </description>
+      </image>
+    </statement>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-7-4-ex-3" workspace="3cm">
+    <statement>
+      <p>
+        Sketch the graph of <m>f(x) = 2\tan^{-1}(x) - 2</m>. What are the domain and range of <m>f</m>? What are its asymptotes?
+      </p>
+      <image source="blank_graph2.png" width="40%">
+        <shortdescription>Blank Cartesian coordinate grid for sketching f(x) = 2 tan^{-1}(x) - 2.</shortdescription>
+        <description>
+          <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the transformed inverse tangent function and its horizontal asymptotes.</p>
+        </description>
+      </image>
+    </statement>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-7-4-ex-4">
+    <introduction>
+      <p>
+        Compute the following:
+      </p>
+    </introduction>
+
+    <task xml:id="sp27-ws-7-4-ex-4a" workspace="4cm">
+      <statement>
+        <p>
+          <m>\sec(\tan^{-1}(5))</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-7-4-ex-4b" workspace="3cm">
+      <statement>
+        <p>
+          <m>\cot\left(\sin^{-1}\left(\displaystyle\frac{-4}{5}\right)\right)</m>
+        </p>
+      </statement>
+    </task>
+  </exercise>
+</worksheet>

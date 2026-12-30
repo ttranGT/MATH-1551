@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="sp27-1499-ws-8-1">
+  <title>MATH 1499: Section 8.1 Worksheet</title>
+
+  <introduction>
+    <p>
+      <term>Course:</term> MATH 1499, Spring 2027
+    </p>
+    <p>
+      <term>Print Your Name:</term> <fillin characters="30"/>
+    </p>
+  </introduction>
+
+  <exercise xml:id="sp27-ws-8-1-ex-1">
+    <introduction>
+      <p>
+        Fill in the blanks with the corresponding trigonometric identities.
+      </p>
+    </introduction>
+
+    <task xml:id="sp27-ws-8-1-ex-1a">
+      <statement>
+        <p>
+          <term>Quotient identities:</term>
+        </p>
+        <p>
+          <m>\tan(x) =</m> <fillin characters="12"/>,
+          <m>\cot(x) =</m> <fillin characters="12"/>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-8-1-ex-1b">
+      <statement>
+        <p>
+          <term>Reciprocal identities:</term>
+        </p>
+        <p>
+          <m>\csc(x) =</m> <fillin characters="12"/>,
+          <m>\sec(x) =</m> <fillin characters="12"/>,
+          <m>\cot(x) =</m> <fillin characters="12"/>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-8-1-ex-1c">
+      <statement>
+        <p>
+          <term>Pythagorean identities:</term>
+        </p>
+        <p>
+          <m>\sin^2(x) + \cos^2(x) =</m> <fillin characters="10"/>,
+          <m>1 + \tan^2(x) =</m> <fillin characters="10"/>,
+          <m>1 + \cot^2(x) =</m> <fillin characters="10"/>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-8-1-ex-1d">
+      <statement>
+        <p>
+          <term>Even and odd identities:</term>
+        </p>
+        <p>
+          <m>\sin(-x) =</m> <fillin characters="10"/>,
+          <m>\cos(-x) =</m> <fillin characters="10"/>,
+          <m>\tan(-x) =</m> <fillin characters="10"/>
+        </p>
+        <p>
+          <m>\csc(-x) =</m> <fillin characters="10"/>,
+          <m>\sec(-x) =</m> <fillin characters="10"/>,
+          <m>\cot(-x) =</m> <fillin characters="10"/>
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-8-1-ex-2">
+    <introduction>
+      <p>
+        Verify the following trigonometric identities:
+      </p>
+    </introduction>
+
+    <task xml:id="sp27-ws-8-1-ex-2a" workspace="2.5cm">
+      <statement>
+        <p>
+          <m>\sin(x)\csc(x) - \sin^2(x) = \cos^2(x)</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-8-1-ex-2b" workspace="2.5cm">
+      <statement>
+        <p>
+          <m>\sec^2(x) - \cos(x)\sec(x) = \tan^2(x)</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-8-1-ex-2c" workspace="2.5cm">
+      <statement>
+        <p>
+          <m>\csc^2(x) - \tan(x)\cot(x) = \cot^2(x)</m>
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-8-1-ex-3">
+    <introduction>
+      <p>
+        Verify the following trigonometric identities:
+      </p>
+    </introduction>
+
+    <task xml:id="sp27-ws-8-1-ex-3a" workspace="3cm">
+      <statement>
+        <p>
+          <m>\displaystyle\frac{\sec(x)\csc(x)}{\tan(x)} = \csc^2(x)</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-8-1-ex-3b" workspace="3cm">
+      <statement>
+        <p>
+          <m>\displaystyle\frac{\tan(x)\sec(x)}{\sin(x)} = \sec^2(x)</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-8-1-ex-3c" workspace="3cm">
+      <statement>
+        <p>
+          <m>\displaystyle\frac{\cot(x)\csc(x)}{\cos(x)} = \csc^2(x)</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-8-1-ex-3d" workspace="3cm">
+      <statement>
+        <p>
+          <m>\displaystyle\frac{\sin(-\theta)}{-\csc\theta} - \cos(-\theta)\sec\theta = -\cos^2\theta</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-8-1-ex-3e" workspace="3cm">
+      <statement>
+        <p>
+          <m>\displaystyle\frac{\sec(-\theta)}{\cos\theta} + \tan(-\theta)\cot\theta = \tan^2\theta</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-8-1-ex-3f" workspace="3cm">
+      <statement>
+        <p>
+          <m>\displaystyle\frac{\csc(-\theta)}{-\sin\theta} + \cot(-\theta)\tan\theta = \cot^2\theta</m>
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-8-1-ex-4">
+    <introduction>
+      <p>
+        Verify the following trigonometric identities:
+      </p>
+    </introduction>
+
+    <task xml:id="sp27-ws-8-1-ex-4a" workspace="4cm">
+      <statement>
+        <p>
+          <m>\displaystyle\frac{\cot(x)}{\csc(x) - 1} - \displaystyle\frac{\cot(x)}{\csc(x) + 1} = 2\tan(x)</m>
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-8-1-ex-4b" workspace="4cm">
+      <statement>
+        <p>
+          <m>\displaystyle\frac{\tan(x)}{\sec(x) - 1} - \displaystyle\frac{\tan(x)}{\sec(x) + 1} = 2\cot(x)</m>
+        </p>
+      </statement>
+    </task>
+  </exercise>
+</worksheet>
