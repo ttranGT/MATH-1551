@@ -3835,6 +3835,411 @@ var ptx_lunr_docs = [
   "body": "  Consider the rational function   Sketch the graph of using transformations. Label the vertical and horizontal asymptotes.   Blank Cartesian coordinate grid for sketching the graph of f(x) = -1\/(x-2)^2 + 4 and labeling its asymptotes.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the rational function and labeling its vertical and horizontal asymptotes.     "
 },
 {
+  "id": "sp27-1499-ws-6-1-6-5",
+  "level": "1",
+  "url": "sp27-1499-ws-6-1-6-5.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "MATH 1499: Sections 6.1 and 6.5 Worksheet",
+  "body": " MATH 1499: Sections 6.1 and 6.5 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Consider the angle rad.     Convert to degrees.      Name the quadrant in which lies and draw it in standard form.      Find the reference angle for .      Calculate the values of all six trigonometric functions, without using a calculator.       The point lies on the terminal side of an angle . Find the exact values of the six trigonometric functions of , without using a calculator.      Suppose , where . Find the exact values of and without using a calculator.    "
+},
+{
+  "id": "sp27-1499-ws-6-1-6-5-2-1",
+  "level": "2",
+  "url": "sp27-1499-ws-6-1-6-5.html#sp27-1499-ws-6-1-6-5-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course: "
+},
+{
+  "id": "sp27-1499-ws-6-1-6-5-2-2",
+  "level": "2",
+  "url": "sp27-1499-ws-6-1-6-5.html#sp27-1499-ws-6-1-6-5-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Print Your Name: "
+},
+{
+  "id": "sp27-ws-6-1-6-5-ex-1",
+  "level": "2",
+  "url": "sp27-1499-ws-6-1-6-5.html#sp27-ws-6-1-6-5-ex-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Consider the angle rad.     Convert to degrees.      Name the quadrant in which lies and draw it in standard form.      Find the reference angle for .      Calculate the values of all six trigonometric functions, without using a calculator.    "
+},
+{
+  "id": "sp27-ws-6-1-6-5-ex-2",
+  "level": "2",
+  "url": "sp27-1499-ws-6-1-6-5.html#sp27-ws-6-1-6-5-ex-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The point lies on the terminal side of an angle . Find the exact values of the six trigonometric functions of , without using a calculator.   "
+},
+{
+  "id": "sp27-ws-6-1-6-5-ex-3",
+  "level": "2",
+  "url": "sp27-1499-ws-6-1-6-5.html#sp27-ws-6-1-6-5-ex-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Suppose , where . Find the exact values of and without using a calculator.   "
+},
+{
+  "id": "sp27-1499-ws-6-6",
+  "level": "1",
+  "url": "sp27-1499-ws-6-6.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "MATH 1499: Section 6.6 Worksheet",
+  "body": " MATH 1499: Section 6.6 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       The point lies on the graph of the unit circle and corresponds to a real number . Find the exact values of the six trigonometric functions of .      Determine the missing coordinate of the point that lies on the graph of the unit circle in quadrant IV. Then, if this point corresponds to an angle , find the exact values of the six trigonometric functions of .      Use the unit circle to determine the value of and .      Fill in the blanks on the unit circle with the corresponding angle measures and coordinates. Hint: Symmetry may be helpful after completing the first quadrant.    A blank unit circle diagram with empty spaces for angle measures and coordinates.   A diagram of the unit circle centered at the origin on a Cartesian coordinate plane, showing terminal rays at standard angles in all four quadrants with blank spaces to fill in the angle measures in degrees and radians as well as the corresponding (x, y) coordinates.        The unit circle is given by   Find the functions and that represent the upper and lower halves of the unit circle, respectively, and state their domains.      Suppose and .     Determine the quadrant containing the corresponding point on the unit circle. Explain your reasoning.      Find the coordinates of that point and the exact values of all six trigonometric functions of .     "
+},
+{
+  "id": "sp27-1499-ws-6-6-2-1",
+  "level": "2",
+  "url": "sp27-1499-ws-6-6.html#sp27-1499-ws-6-6-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course: "
+},
+{
+  "id": "sp27-1499-ws-6-6-2-2",
+  "level": "2",
+  "url": "sp27-1499-ws-6-6.html#sp27-1499-ws-6-6-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Print Your Name: "
+},
+{
+  "id": "sp27-ws-6-6-ex-1",
+  "level": "2",
+  "url": "sp27-1499-ws-6-6.html#sp27-ws-6-6-ex-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  The point lies on the graph of the unit circle and corresponds to a real number . Find the exact values of the six trigonometric functions of .   "
+},
+{
+  "id": "sp27-ws-6-6-ex-2",
+  "level": "2",
+  "url": "sp27-1499-ws-6-6.html#sp27-ws-6-6-ex-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Determine the missing coordinate of the point that lies on the graph of the unit circle in quadrant IV. Then, if this point corresponds to an angle , find the exact values of the six trigonometric functions of .   "
+},
+{
+  "id": "sp27-ws-6-6-ex-3",
+  "level": "2",
+  "url": "sp27-1499-ws-6-6.html#sp27-ws-6-6-ex-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Use the unit circle to determine the value of and .   "
+},
+{
+  "id": "sp27-ws-6-6-ex-4",
+  "level": "2",
+  "url": "sp27-1499-ws-6-6.html#sp27-ws-6-6-ex-4",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Fill in the blanks on the unit circle with the corresponding angle measures and coordinates. Hint: Symmetry may be helpful after completing the first quadrant.    A blank unit circle diagram with empty spaces for angle measures and coordinates.   A diagram of the unit circle centered at the origin on a Cartesian coordinate plane, showing terminal rays at standard angles in all four quadrants with blank spaces to fill in the angle measures in degrees and radians as well as the corresponding (x, y) coordinates.     "
+},
+{
+  "id": "sp27-ws-6-6-ex-5",
+  "level": "2",
+  "url": "sp27-1499-ws-6-6.html#sp27-ws-6-6-ex-5",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  The unit circle is given by   Find the functions and that represent the upper and lower halves of the unit circle, respectively, and state their domains.   "
+},
+{
+  "id": "sp27-ws-6-6-ex-6",
+  "level": "2",
+  "url": "sp27-1499-ws-6-6.html#sp27-ws-6-6-ex-6",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  Suppose and .     Determine the quadrant containing the corresponding point on the unit circle. Explain your reasoning.      Find the coordinates of that point and the exact values of all six trigonometric functions of .    "
+},
+{
+  "id": "sp27-1499-ws-3-5-5-1",
+  "level": "1",
+  "url": "sp27-1499-ws-3-5-5-1.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "MATH 1499: Sections 3.5 and 5.1 Worksheet",
+  "body": " MATH 1499: Sections 3.5 and 5.1 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Use the graph to evaluate each expression, or state that it is undefined.   Graph of two functions f and g on a Cartesian coordinate plane.   A coordinate plane showing the graphs of the functions f and g. Update this description with the exact points, shapes, or coordinates of f and g so screen-reader users can read the values needed for parts (a) through (e).                                 Let and let .     Find and .      Find the domains of each of the functions in part (a).       Let and .     Find the domain of .      Find the domain of .       Solve the following equations.                    Sketch a graph of the function .    "
+},
+{
+  "id": "sp27-1499-ws-3-5-5-1-2-1",
+  "level": "2",
+  "url": "sp27-1499-ws-3-5-5-1.html#sp27-1499-ws-3-5-5-1-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course: "
+},
+{
+  "id": "sp27-1499-ws-3-5-5-1-2-2",
+  "level": "2",
+  "url": "sp27-1499-ws-3-5-5-1.html#sp27-1499-ws-3-5-5-1-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Print Your Name: "
+},
+{
+  "id": "sp27-ws-3-5-5-1-ex-1",
+  "level": "2",
+  "url": "sp27-1499-ws-3-5-5-1.html#sp27-ws-3-5-5-1-ex-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Use the graph to evaluate each expression, or state that it is undefined.   Graph of two functions f and g on a Cartesian coordinate plane.   A coordinate plane showing the graphs of the functions f and g. Update this description with the exact points, shapes, or coordinates of f and g so screen-reader users can read the values needed for parts (a) through (e).                              "
+},
+{
+  "id": "sp27-ws-3-5-5-1-ex-2",
+  "level": "2",
+  "url": "sp27-1499-ws-3-5-5-1.html#sp27-ws-3-5-5-1-ex-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Let and let .     Find and .      Find the domains of each of the functions in part (a).    "
+},
+{
+  "id": "sp27-ws-3-5-5-1-ex-3",
+  "level": "2",
+  "url": "sp27-1499-ws-3-5-5-1.html#sp27-ws-3-5-5-1-ex-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Let and .     Find the domain of .      Find the domain of .    "
+},
+{
+  "id": "sp27-ws-3-5-5-1-ex-4",
+  "level": "2",
+  "url": "sp27-1499-ws-3-5-5-1.html#sp27-ws-3-5-5-1-ex-4",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Solve the following equations.                 "
+},
+{
+  "id": "sp27-ws-3-5-5-1-ex-5",
+  "level": "2",
+  "url": "sp27-1499-ws-3-5-5-1.html#sp27-ws-3-5-5-1-ex-5",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  Sketch a graph of the function .   "
+},
+{
+  "id": "sp27-1499-ws-4-2",
+  "level": "1",
+  "url": "sp27-1499-ws-4-2.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "MATH 1499: Section 4.2 Worksheet",
+  "body": " MATH 1499: Section 4.2 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Find the vertex and sketch a graph of the function below.       Find an equation for the quadratic function with vertex at that passes through the point .   Hint: Write the function as and solve for , , and using the given information.       A company that produces items has a cost function of dollars. The demand function is given by .     Find expressions for the revenue and profit functions.      Determine the maximum profit.       A ball is thrown upwards and its height at time seconds can be modeled by the function   How long does it take for the ball to reach its maximum height? What is its maximum height?      A rectangle has a perimeter of feet.     Find an equation for the area of the rectangle as a function of the width.      Find the dimensions of the rectangle with the largest area.     "
+},
+{
+  "id": "sp27-1499-ws-4-2-2-1",
+  "level": "2",
+  "url": "sp27-1499-ws-4-2.html#sp27-1499-ws-4-2-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course: "
+},
+{
+  "id": "sp27-1499-ws-4-2-2-2",
+  "level": "2",
+  "url": "sp27-1499-ws-4-2.html#sp27-1499-ws-4-2-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Print Your Name: "
+},
+{
+  "id": "sp27-ws-4-2-ex-1",
+  "level": "2",
+  "url": "sp27-1499-ws-4-2.html#sp27-ws-4-2-ex-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find the vertex and sketch a graph of the function below.    "
+},
+{
+  "id": "sp27-ws-4-2-ex-2",
+  "level": "2",
+  "url": "sp27-1499-ws-4-2.html#sp27-ws-4-2-ex-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Find an equation for the quadratic function with vertex at that passes through the point .   Hint: Write the function as and solve for , , and using the given information.    "
+},
+{
+  "id": "sp27-ws-4-2-ex-3",
+  "level": "2",
+  "url": "sp27-1499-ws-4-2.html#sp27-ws-4-2-ex-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  A company that produces items has a cost function of dollars. The demand function is given by .     Find expressions for the revenue and profit functions.      Determine the maximum profit.    "
+},
+{
+  "id": "sp27-ws-4-2-ex-4",
+  "level": "2",
+  "url": "sp27-1499-ws-4-2.html#sp27-ws-4-2-ex-4",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  A ball is thrown upwards and its height at time seconds can be modeled by the function   How long does it take for the ball to reach its maximum height? What is its maximum height?   "
+},
+{
+  "id": "sp27-ws-4-2-ex-5",
+  "level": "2",
+  "url": "sp27-1499-ws-4-2.html#sp27-ws-4-2-ex-5",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  A rectangle has a perimeter of feet.     Find an equation for the area of the rectangle as a function of the width.      Find the dimensions of the rectangle with the largest area.    "
+},
+{
+  "id": "sp27-1499-ws-3-6",
+  "level": "1",
+  "url": "sp27-1499-ws-3-6.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "MATH 1499: Section 3.6 Worksheet",
+  "body": " MATH 1499: Section 3.6 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Find the inverse for each function below. Then, find the domain and range of the inverse function. Plot both and on the grid provided.         Blank Cartesian coordinate grid for plotting f(x) = 1\/(x+1) and its inverse.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for plotting f(x) and f^{-1}(x).            Blank Cartesian coordinate grid for plotting f(x) = 2^{-x} + 1 and its inverse.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for plotting f(x) and f^{-1}(x).         Determine an interval where the function is one-to-one. Then find the inverse function, , on that interval.      To find the inverse of a composite function, we use the formula:   Use this formula to determine for the functions and . What is the domain of ?    "
+},
+{
+  "id": "sp27-1499-ws-3-6-2-1",
+  "level": "2",
+  "url": "sp27-1499-ws-3-6.html#sp27-1499-ws-3-6-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course: "
+},
+{
+  "id": "sp27-1499-ws-3-6-2-2",
+  "level": "2",
+  "url": "sp27-1499-ws-3-6.html#sp27-1499-ws-3-6-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Print Your Name: "
+},
+{
+  "id": "sp27-ws-3-6-ex-1",
+  "level": "2",
+  "url": "sp27-1499-ws-3-6.html#sp27-ws-3-6-ex-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find the inverse for each function below. Then, find the domain and range of the inverse function. Plot both and on the grid provided.         Blank Cartesian coordinate grid for plotting f(x) = 1\/(x+1) and its inverse.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for plotting f(x) and f^{-1}(x).            Blank Cartesian coordinate grid for plotting f(x) = 2^{-x} + 1 and its inverse.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for plotting f(x) and f^{-1}(x).      "
+},
+{
+  "id": "sp27-ws-3-6-ex-2",
+  "level": "2",
+  "url": "sp27-1499-ws-3-6.html#sp27-ws-3-6-ex-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Determine an interval where the function is one-to-one. Then find the inverse function, , on that interval.   "
+},
+{
+  "id": "sp27-ws-3-6-ex-3",
+  "level": "2",
+  "url": "sp27-1499-ws-3-6.html#sp27-ws-3-6-ex-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  To find the inverse of a composite function, we use the formula:   Use this formula to determine for the functions and . What is the domain of ?   "
+},
+{
+  "id": "sp27-1499-ws-5-2-5-3",
+  "level": "1",
+  "url": "sp27-1499-ws-5-2-5-3.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "MATH 1499: Sections 5.2 and 5.3 Worksheet",
+  "body": " MATH 1499: Sections 5.2 and 5.3 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Expand the expression .      Rewrite the expression using a single logarithm with base :       Find the domain of       Solve for :       Consider the function      Find the domain of .      Find the vertical asymptote(s) of .      Use transformations to sketch the graph of .   Hint: Rewrite the function with log base .      "
+},
+{
+  "id": "sp27-1499-ws-5-2-5-3-2-1",
+  "level": "2",
+  "url": "sp27-1499-ws-5-2-5-3.html#sp27-1499-ws-5-2-5-3-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course: "
+},
+{
+  "id": "sp27-1499-ws-5-2-5-3-2-2",
+  "level": "2",
+  "url": "sp27-1499-ws-5-2-5-3.html#sp27-1499-ws-5-2-5-3-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Print Your Name: "
+},
+{
+  "id": "sp27-ws-5-2-5-3-ex-1",
+  "level": "2",
+  "url": "sp27-1499-ws-5-2-5-3.html#sp27-ws-5-2-5-3-ex-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Expand the expression .   "
+},
+{
+  "id": "sp27-ws-5-2-5-3-ex-2",
+  "level": "2",
+  "url": "sp27-1499-ws-5-2-5-3.html#sp27-ws-5-2-5-3-ex-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Rewrite the expression using a single logarithm with base :    "
+},
+{
+  "id": "sp27-ws-5-2-5-3-ex-3",
+  "level": "2",
+  "url": "sp27-1499-ws-5-2-5-3.html#sp27-ws-5-2-5-3-ex-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Find the domain of    "
+},
+{
+  "id": "sp27-ws-5-2-5-3-ex-4",
+  "level": "2",
+  "url": "sp27-1499-ws-5-2-5-3.html#sp27-ws-5-2-5-3-ex-4",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Solve for :    "
+},
+{
+  "id": "sp27-ws-5-2-5-3-ex-5",
+  "level": "2",
+  "url": "sp27-1499-ws-5-2-5-3.html#sp27-ws-5-2-5-3-ex-5",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  Consider the function      Find the domain of .      Find the vertical asymptote(s) of .      Use transformations to sketch the graph of .   Hint: Rewrite the function with log base .     "
+},
+{
   "id": "day-1-notes",
   "level": "1",
   "url": "day-1-notes.html",
