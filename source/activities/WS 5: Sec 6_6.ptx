@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="sp27-1499-ws-6-6">
+  <title>MATH 1499: Section 6.6 Worksheet</title>
+
+  <introduction>
+    <p>
+      <term>Course:</term> MATH 1499, Spring 2027
+    </p>
+    <p>
+      <term>Print Your Name:</term> <fillin characters="30"/>
+    </p>
+  </introduction>
+
+  <exercise xml:id="sp27-ws-6-6-ex-1" workspace="3cm">
+    <statement>
+      <p>
+        The point <m>\left(\displaystyle\frac{-\sqrt{2}}{2}, \displaystyle\frac{\sqrt{2}}{2}\right)</m> lies on the graph of the unit circle and corresponds to a real number <m>\theta</m>. Find the exact values of the six trigonometric functions of <m>\theta</m>.
+      </p>
+    </statement>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-6-6-ex-2" workspace="3cm">
+    <statement>
+      <p>
+        Determine the missing coordinate of the point <m>\left(\displaystyle\frac{1}{4}, y\right)</m> that lies on the graph of the unit circle in quadrant IV. Then, if this point corresponds to an angle <m>\theta</m>, find the exact values of the six trigonometric functions of <m>\theta</m>.
+      </p>
+    </statement>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-6-6-ex-3" workspace="3cm">
+    <statement>
+      <p>
+        Use the unit circle to determine the value of <m>\tan\left(\displaystyle\frac{2\pi}{3}\right)</m> and <m>\sec(-150^{\circ})</m>.
+      </p>
+    </statement>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-6-6-ex-4" workspace="1cm">
+    <statement>
+      <p>
+        Fill in the blanks on the unit circle with the corresponding angle measures and coordinates.
+        <em>Hint: Symmetry may be helpful after completing the first quadrant.</em>
+      </p>
+      <image source="theunitcircle.png" width="60%">
+        <shortdescription>A blank unit circle diagram with empty spaces for angle measures and coordinates.</shortdescription>
+        <description>
+          <p>A diagram of the unit circle centered at the origin on a Cartesian coordinate plane, showing terminal rays at standard angles in all four quadrants with blank spaces to fill in the angle measures in degrees and radians as well as the corresponding (x, y) coordinates.</p>
+        </description>
+      </image>
+    </statement>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-6-6-ex-5" workspace="3cm">
+    <statement>
+      <p>
+        The unit circle is given by
+      </p>
+      <me>x^2 + y^2 = 1.</me>
+      <p>
+        Find the functions <m>f(x)</m> and <m>g(x)</m> that represent the upper and lower halves of the unit circle, respectively, and state their domains.
+      </p>
+    </statement>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-6-6-ex-6">
+    <introduction>
+      <p>
+        Suppose <m>\tan\theta = -2</m> and <m>\sin\theta &gt; 0</m>.
+      </p>
+    </introduction>
+
+    <task xml:id="sp27-ws-6-6-ex-6a" workspace="3cm">
+      <statement>
+        <p>
+          Determine the quadrant containing the corresponding point on the unit circle. Explain your reasoning.
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-6-6-ex-6b" workspace="3cm">
+      <statement>
+        <p>
+          Find the coordinates of that point and the exact values of all six trigonometric functions of <m>\theta</m>.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+</worksheet>

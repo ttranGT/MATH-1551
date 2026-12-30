@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="sp27-1499-ws-4-2">
+  <title>MATH 1499: Section 4.2 Worksheet</title>
+
+  <introduction>
+    <p>
+      <term>Course:</term> MATH 1499, Spring 2027
+    </p>
+    <p>
+      <term>Print Your Name:</term> <fillin characters="30"/>
+    </p>
+  </introduction>
+
+  <exercise xml:id="sp27-ws-4-2-ex-1" workspace="3cm">
+    <statement>
+      <p>
+        Find the vertex and sketch a graph of the function below.
+      </p>
+      <me>f(x) = 2x^2 + 8x + 3</me>
+    </statement>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-4-2-ex-2" workspace="4cm">
+    <statement>
+      <p>
+        Find an equation for the quadratic function with vertex at <m>(-3, 4)</m> that passes through the point <m>(-4, 7)</m>.
+      </p>
+      <p>
+        <em>Hint: Write the function as <m>a(x - h)^2 + k</m> and solve for <m>a</m>, <m>h</m>, and <m>k</m> using the given information.</em>
+      </p>
+    </statement>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-4-2-ex-3">
+    <introduction>
+      <p>
+        A company that produces <m>x</m> items has a cost function of <m>C(x) = 50 + 2x</m> dollars. The demand function is given by <m>p = 100 - x</m>.
+      </p>
+    </introduction>
+
+    <task xml:id="sp27-ws-4-2-ex-3a" workspace="2.5cm">
+      <statement>
+        <p>
+          Find expressions for the revenue and profit functions.
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-4-2-ex-3b" workspace="2.5cm">
+      <statement>
+        <p>
+          Determine the maximum profit.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-4-2-ex-4" workspace="4cm">
+    <statement>
+      <p>
+        A ball is thrown upwards and its height at time <m>t</m> seconds can be modeled by the function
+      </p>
+      <me>h(t) = -4.9t^2 + 98t + 50.</me>
+      <p>
+        How long does it take for the ball to reach its maximum height? What is its maximum height?
+      </p>
+    </statement>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-4-2-ex-5">
+    <introduction>
+      <p>
+        A rectangle has a perimeter of <m>12</m> feet.
+      </p>
+    </introduction>
+
+    <task xml:id="sp27-ws-4-2-ex-5a" workspace="4cm">
+      <statement>
+        <p>
+          Find an equation for the area of the rectangle as a function of the width.
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-4-2-ex-5b" workspace="4cm">
+      <statement>
+        <p>
+          Find the dimensions of the rectangle with the largest area.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+</worksheet>

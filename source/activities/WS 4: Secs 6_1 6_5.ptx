@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="sp27-1499-ws-6-1-6-5">
+  <title>MATH 1499: Sections 6.1 and 6.5 Worksheet</title>
+
+  <introduction>
+    <p>
+      <term>Course:</term> MATH 1499, Spring 2027
+    </p>
+    <p>
+      <term>Print Your Name:</term> <fillin characters="30"/>
+    </p>
+  </introduction>
+
+  <exercise xml:id="sp27-ws-6-1-6-5-ex-1">
+    <introduction>
+      <p>
+        Consider the angle <m>\theta = \displaystyle\frac{7\pi}{6}</m> rad.
+      </p>
+    </introduction>
+
+    <task xml:id="sp27-ws-6-1-6-5-ex-1a" workspace="2.5cm">
+      <statement>
+        <p>
+          Convert <m>\theta</m> to degrees.
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-6-1-6-5-ex-1b" workspace="2.5cm">
+      <statement>
+        <p>
+          Name the quadrant in which <m>\theta</m> lies and draw it in standard form.
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-6-1-6-5-ex-1c" workspace="2.5cm">
+      <statement>
+        <p>
+          Find the reference angle for <m>\theta</m>.
+        </p>
+      </statement>
+    </task>
+
+    <task xml:id="sp27-ws-6-1-6-5-ex-1d" workspace="3.5cm">
+      <statement>
+        <p>
+          Calculate the values of all six trigonometric functions, without using a calculator.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-6-1-6-5-ex-2" workspace="9.5cm">
+    <statement>
+      <p>
+        The point <m>(5, -5)</m> lies on the terminal side of an angle <m>\theta</m>. Find the exact values of the six trigonometric functions of <m>\theta</m>, without using a calculator.
+      </p>
+    </statement>
+  </exercise>
+
+  <exercise xml:id="sp27-ws-6-1-6-5-ex-3" workspace="6cm">
+    <statement>
+      <p>
+        Suppose <m>\sin(\theta) = \displaystyle\frac{5}{13}</m>, where <m>\displaystyle\frac{\pi}{2} \le \theta \le \pi</m>. Find the exact values of <m>\cos(\theta)</m> and <m>\tan(\theta)</m> without using a calculator.
+      </p>
+    </statement>
+  </exercise>
+</worksheet>
