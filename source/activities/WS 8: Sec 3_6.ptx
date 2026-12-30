@@ -23,12 +23,7 @@
         <p>
           <m>f(x) = \displaystyle\frac{1}{x+1}</m>
         </p>
-        <image source="blank_graph2.png" width="40%">
-          <shortdescription>Blank Cartesian coordinate grid for plotting f(x) = 1/(x+1) and its inverse.</shortdescription>
-          <description>
-            <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for plotting f(x) and f^{-1}(x).</p>
-          </description>
-        </image>
+       
       </statement>
     </task>
 
@@ -37,12 +32,7 @@
         <p>
           <m>f(x) = 2^{-x} + 1</m>
         </p>
-        <image source="blank_graph2.png" width="40%">
-          <shortdescription>Blank Cartesian coordinate grid for plotting f(x) = 2^{-x} + 1 and its inverse.</shortdescription>
-          <description>
-            <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for plotting f(x) and f^{-1}(x).</p>
-          </description>
-        </image>
+    
       </statement>
     </task>
   </exercise>

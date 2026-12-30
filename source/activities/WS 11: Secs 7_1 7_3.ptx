@@ -213,12 +213,7 @@
         <p>
           Sketch a graph of the function. Label at least four points clearly on your graph.
         </p>
-        <image source="blank trig graph.png" width="90%">
-          <shortdescription>Blank trigonometric coordinate grid for sketching f(x) = 3 sin((1/3)x).</shortdescription>
-          <description>
-            <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the sine function and labeling at least four points.</p>
-          </description>
-        </image>
+       
       </statement>
     </task>
   </exercise>
@@ -260,12 +255,7 @@
         <p>
           Sketch a graph of the function. Label at least four points clearly on your graph.
         </p>
-        <image source="blank trig graph.png" width="90%">
-          <shortdescription>Blank trigonometric coordinate grid for sketching f(x) = 2 cos(2x - pi/4).</shortdescription>
-          <description>
-            <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the cosine function and labeling at least four points.</p>
-          </description>
-        </image>
+       
       </statement>
     </task>
   </exercise>
@@ -315,12 +305,7 @@
         <p>
           Sketch <m>f(x)</m> on <m>[-2\pi, 2\pi]</m>.
         </p>
-        <image source="blank_graph2.png" width="90%">
-          <shortdescription>Blank Cartesian coordinate grid for sketching f(x) = -2 cot(2x + pi) + 1 on [-2pi, 2pi].</shortdescription>
-          <description>
-            <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the cotangent function on the interval [-2pi, 2pi].</p>
-          </description>
-        </image>
+        
       </statement>
     </task>
 
@@ -354,12 +339,7 @@
         <p>
           Sketch <m>g(x)</m> on <m>[-2\pi, 2\pi]</m>.
         </p>
-        <image source="blank_graph2.png" width="85%">
-          <shortdescription>Blank Cartesian coordinate grid for sketching g(x) = 2 tan(x - pi/2) on [-2pi, 2pi].</shortdescription>
-          <description>
-            <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the tangent function on the interval [-2pi, 2pi].</p>
-          </description>
-        </image>
+       
       </statement>
     </task>
   </exercise>

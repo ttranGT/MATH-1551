@@ -39,12 +39,7 @@
         <p>
           Using intercepts and end behavior, sketch the graph of <m>f(x)</m>.
         </p>
-        <image source="blank_graph.pdf" width="50%">
-          <shortdescription>Blank Cartesian coordinate grid for sketching the graph of f(x) = x^3 - 4x^2 - x + 4.</shortdescription>
-          <description>
-            <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the polynomial function.</p>
-          </description>
-        </image>
+        
       </statement>
     </task>
   </exercise>
@@ -124,12 +119,7 @@
       <p>
         Sketch the graph of <m>f</m> using transformations. Label the vertical and horizontal asymptotes.
       </p>
-      <image source="blank_graph.pdf" width="48%">
-        <shortdescription>Blank Cartesian coordinate grid for sketching the graph of f(x) = -1/(x-2)^2 + 4 and labeling its asymptotes.</shortdescription>
-        <description>
-          <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the rational function and labeling its vertical and horizontal asymptotes.</p>
-        </description>
-      </image>
+      
     </statement>
   </exercise>
 </worksheet>

@@ -88,12 +88,7 @@
       <p>
         Sketch the graph of <m>f(x) = 3\sin^{-1}\left(\displaystyle\frac{x}{2}\right) + 1</m>. What are the domain and range of <m>f</m>?
       </p>
-      <image source="blank_graph2.png" width="40%">
-        <shortdescription>Blank Cartesian coordinate grid for sketching f(x) = 3 sin^{-1}(x/2) + 1.</shortdescription>
-        <description>
-          <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the transformed inverse sine function.</p>
-        </description>
-      </image>
+      
     </statement>
   </exercise>
 
@@ -102,12 +97,7 @@
       <p>
         Sketch the graph of <m>f(x) = 2\tan^{-1}(x) - 2</m>. What are the domain and range of <m>f</m>? What are its asymptotes?
       </p>
-      <image source="blank_graph2.png" width="40%">
-        <shortdescription>Blank Cartesian coordinate grid for sketching f(x) = 2 tan^{-1}(x) - 2.</shortdescription>
-        <description>
-          <p>A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the transformed inverse tangent function and its horizontal asymptotes.</p>
-        </description>
-      </image>
+     
     </statement>
   </exercise>
 
