@@ -4240,6 +4240,276 @@ var ptx_lunr_docs = [
   "body": "  Consider the function      Find the domain of .      Find the vertical asymptote(s) of .      Use transformations to sketch the graph of .   Hint: Rewrite the function with log base .     "
 },
 {
+  "id": "sp27-1499-ws-8-1",
+  "level": "1",
+  "url": "sp27-1499-ws-8-1.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "MATH 1499: Section 8.1 Worksheet",
+  "body": " MATH 1499: Section 8.1 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Fill in the blanks with the corresponding trigonometric identities.      Quotient identities:     ,         Reciprocal identities:     ,  ,         Pythagorean identities:     ,  ,         Even and odd identities:     ,  ,      ,  ,         Verify the following trigonometric identities:                           Verify the following trigonometric identities:                                                Verify the following trigonometric identities:                  "
+},
+{
+  "id": "sp27-1499-ws-8-1-2-1",
+  "level": "2",
+  "url": "sp27-1499-ws-8-1.html#sp27-1499-ws-8-1-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course: "
+},
+{
+  "id": "sp27-1499-ws-8-1-2-2",
+  "level": "2",
+  "url": "sp27-1499-ws-8-1.html#sp27-1499-ws-8-1-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Print Your Name: "
+},
+{
+  "id": "sp27-ws-8-1-ex-1",
+  "level": "2",
+  "url": "sp27-1499-ws-8-1.html#sp27-ws-8-1-ex-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Fill in the blanks with the corresponding trigonometric identities.      Quotient identities:     ,         Reciprocal identities:     ,  ,         Pythagorean identities:     ,  ,         Even and odd identities:     ,  ,      ,  ,      "
+},
+{
+  "id": "sp27-ws-8-1-ex-2",
+  "level": "2",
+  "url": "sp27-1499-ws-8-1.html#sp27-ws-8-1-ex-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Verify the following trigonometric identities:                        "
+},
+{
+  "id": "sp27-ws-8-1-ex-3",
+  "level": "2",
+  "url": "sp27-1499-ws-8-1.html#sp27-ws-8-1-ex-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Verify the following trigonometric identities:                                             "
+},
+{
+  "id": "sp27-ws-8-1-ex-4",
+  "level": "2",
+  "url": "sp27-1499-ws-8-1.html#sp27-ws-8-1-ex-4",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Verify the following trigonometric identities:                 "
+},
+{
+  "id": "sp27-1499-ws-7-1-7-3",
+  "level": "1",
+  "url": "sp27-1499-ws-7-1-7-3.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "MATH 1499: Sections 7.1 and 7.3 Worksheet",
+  "body": " MATH 1499: Sections 7.1 and 7.3 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Match each graph (A D) with its corresponding function below. Briefly justify each match using at least one key feature (for example, -intercept, asymptotes, period, or increasing\/decreasing behavior).    Graph A   Periodic wave oscillating between -1 and 1 with y-intercept at (0, 1) and x-intercepts at -pi\/2 and pi\/2.      Graph B   Increasing periodic curve passing through the origin (0, 0) with vertical asymptotes at x = -pi\/2 and x = pi\/2.        Graph C   Decreasing periodic curve with vertical asymptotes at x = -pi, x = 0, and x = pi, and x-intercepts at -pi\/2 and pi\/2.      Graph D   Periodic wave oscillating between -1 and 1 passing through the origin (0, 0) with x-intercepts at -pi, 0, and pi.           Match:         Match:         Match:         Match:         Find the set of all zeros of .      Find the set of all zeros of .       Consider the function:      Find the period, amplitude, and range of .      Sketch a graph of the function. Label at least four points clearly on your graph.   Blank trigonometric coordinate grid for sketching f(x) = 3 sin((1\/3)x).   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the sine function and labeling at least four points.         Consider the function:      Find the period, amplitude, and range of .      Is even, odd, or neither?      On the interval , where is increasing? Where is it decreasing?      Sketch a graph of the function. Label at least four points clearly on your graph.   Blank trigonometric coordinate grid for sketching f(x) = 2 cos(2x - pi\/4).   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the cosine function and labeling at least four points.         Let      Find the domain and asymptotes of .      Find the period of .      Find the principal cycle of .      Find the centerpoint and the two halfway points of the principal cycle of .      Sketch on .   Blank Cartesian coordinate grid for sketching f(x) = -2 cot(2x + pi) + 1 on [-2pi, 2pi].   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the cotangent function on the interval [-2pi, 2pi].        Is even, odd, or neither?       Let      Find all zeros of in the interval .      Sketch on .   Blank Cartesian coordinate grid for sketching g(x) = 2 tan(x - pi\/2) on [-2pi, 2pi].   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the tangent function on the interval [-2pi, 2pi].         Let      The graph of on is given below. Draw on the same grid. Label the exact coordinates of at least three points in one cycle of .   Graph of f(x) = cos(2x - pi\/2) on [-3pi, 3pi] for sketching g(x) = sec(2x - pi\/2).   A Cartesian coordinate plane showing the graph of the cosine function f(x) = cos(2x - pi\/2) on the interval [-3pi, 3pi], provided as a guide for sketching its reciprocal function g(x) = sec(2x - pi\/2).        What is the domain of ?     "
+},
+{
+  "id": "sp27-1499-ws-7-1-7-3-2-1",
+  "level": "2",
+  "url": "sp27-1499-ws-7-1-7-3.html#sp27-1499-ws-7-1-7-3-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course: "
+},
+{
+  "id": "sp27-1499-ws-7-1-7-3-2-2",
+  "level": "2",
+  "url": "sp27-1499-ws-7-1-7-3.html#sp27-1499-ws-7-1-7-3-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Print Your Name: "
+},
+{
+  "id": "sp27-ws-7-1-7-3-ex-1",
+  "level": "2",
+  "url": "sp27-1499-ws-7-1-7-3.html#sp27-ws-7-1-7-3-ex-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Match each graph (A D) with its corresponding function below. Briefly justify each match using at least one key feature (for example, -intercept, asymptotes, period, or increasing\/decreasing behavior).    Graph A   Periodic wave oscillating between -1 and 1 with y-intercept at (0, 1) and x-intercepts at -pi\/2 and pi\/2.      Graph B   Increasing periodic curve passing through the origin (0, 0) with vertical asymptotes at x = -pi\/2 and x = pi\/2.        Graph C   Decreasing periodic curve with vertical asymptotes at x = -pi, x = 0, and x = pi, and x-intercepts at -pi\/2 and pi\/2.      Graph D   Periodic wave oscillating between -1 and 1 passing through the origin (0, 0) with x-intercepts at -pi, 0, and pi.           Match:         Match:         Match:         Match:     "
+},
+{
+  "id": "sp27-ws-7-1-7-3-ex-2",
+  "level": "2",
+  "url": "sp27-1499-ws-7-1-7-3.html#sp27-ws-7-1-7-3-ex-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "   Find the set of all zeros of .      Find the set of all zeros of .    "
+},
+{
+  "id": "sp27-ws-7-1-7-3-ex-3",
+  "level": "2",
+  "url": "sp27-1499-ws-7-1-7-3.html#sp27-ws-7-1-7-3-ex-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Consider the function:      Find the period, amplitude, and range of .      Sketch a graph of the function. Label at least four points clearly on your graph.   Blank trigonometric coordinate grid for sketching f(x) = 3 sin((1\/3)x).   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the sine function and labeling at least four points.      "
+},
+{
+  "id": "sp27-ws-7-1-7-3-ex-4",
+  "level": "2",
+  "url": "sp27-1499-ws-7-1-7-3.html#sp27-ws-7-1-7-3-ex-4",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Consider the function:      Find the period, amplitude, and range of .      Is even, odd, or neither?      On the interval , where is increasing? Where is it decreasing?      Sketch a graph of the function. Label at least four points clearly on your graph.   Blank trigonometric coordinate grid for sketching f(x) = 2 cos(2x - pi\/4).   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the cosine function and labeling at least four points.      "
+},
+{
+  "id": "sp27-ws-7-1-7-3-ex-5",
+  "level": "2",
+  "url": "sp27-1499-ws-7-1-7-3.html#sp27-ws-7-1-7-3-ex-5",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  Let      Find the domain and asymptotes of .      Find the period of .      Find the principal cycle of .      Find the centerpoint and the two halfway points of the principal cycle of .      Sketch on .   Blank Cartesian coordinate grid for sketching f(x) = -2 cot(2x + pi) + 1 on [-2pi, 2pi].   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the cotangent function on the interval [-2pi, 2pi].        Is even, odd, or neither?    "
+},
+{
+  "id": "sp27-ws-7-1-7-3-ex-6",
+  "level": "2",
+  "url": "sp27-1499-ws-7-1-7-3.html#sp27-ws-7-1-7-3-ex-6",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  Let      Find all zeros of in the interval .      Sketch on .   Blank Cartesian coordinate grid for sketching g(x) = 2 tan(x - pi\/2) on [-2pi, 2pi].   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the tangent function on the interval [-2pi, 2pi].      "
+},
+{
+  "id": "sp27-ws-7-1-7-3-ex-7",
+  "level": "2",
+  "url": "sp27-1499-ws-7-1-7-3.html#sp27-ws-7-1-7-3-ex-7",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  Let      The graph of on is given below. Draw on the same grid. Label the exact coordinates of at least three points in one cycle of .   Graph of f(x) = cos(2x - pi\/2) on [-3pi, 3pi] for sketching g(x) = sec(2x - pi\/2).   A Cartesian coordinate plane showing the graph of the cosine function f(x) = cos(2x - pi\/2) on the interval [-3pi, 3pi], provided as a guide for sketching its reciprocal function g(x) = sec(2x - pi\/2).        What is the domain of ?    "
+},
+{
+  "id": "sp27-1499-ws-7-4",
+  "level": "1",
+  "url": "sp27-1499-ws-7-4.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "MATH 1499: Section 7.4 Worksheet",
+  "body": " MATH 1499: Section 7.4 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Evaluate each of the expressions below if possible. If not possible, write undefined.                                                               Sketch the graph of . What are the domain and range of ?   Blank Cartesian coordinate grid for sketching f(x) = 3 sin^{-1}(x\/2) + 1.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the transformed inverse sine function.        Sketch the graph of . What are the domain and range of ? What are its asymptotes?   Blank Cartesian coordinate grid for sketching f(x) = 2 tan^{-1}(x) - 2.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the transformed inverse tangent function and its horizontal asymptotes.        Compute the following:                  "
+},
+{
+  "id": "sp27-1499-ws-7-4-2-1",
+  "level": "2",
+  "url": "sp27-1499-ws-7-4.html#sp27-1499-ws-7-4-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course: "
+},
+{
+  "id": "sp27-1499-ws-7-4-2-2",
+  "level": "2",
+  "url": "sp27-1499-ws-7-4.html#sp27-1499-ws-7-4-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Print Your Name: "
+},
+{
+  "id": "sp27-ws-7-4-ex-1",
+  "level": "2",
+  "url": "sp27-1499-ws-7-4.html#sp27-ws-7-4-ex-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Evaluate each of the expressions below if possible. If not possible, write undefined.                                                            "
+},
+{
+  "id": "sp27-ws-7-4-ex-2",
+  "level": "2",
+  "url": "sp27-1499-ws-7-4.html#sp27-ws-7-4-ex-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Sketch the graph of . What are the domain and range of ?   Blank Cartesian coordinate grid for sketching f(x) = 3 sin^{-1}(x\/2) + 1.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the transformed inverse sine function.     "
+},
+{
+  "id": "sp27-ws-7-4-ex-3",
+  "level": "2",
+  "url": "sp27-1499-ws-7-4.html#sp27-ws-7-4-ex-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Sketch the graph of . What are the domain and range of ? What are its asymptotes?   Blank Cartesian coordinate grid for sketching f(x) = 2 tan^{-1}(x) - 2.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the transformed inverse tangent function and its horizontal asymptotes.     "
+},
+{
+  "id": "sp27-ws-7-4-ex-4",
+  "level": "2",
+  "url": "sp27-1499-ws-7-4.html#sp27-ws-7-4-ex-4",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Compute the following:                 "
+},
+{
+  "id": "sp27-1499-ws-5-4",
+  "level": "1",
+  "url": "sp27-1499-ws-5-4.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "MATH 1499: Section 5.4 Worksheet",
+  "body": " MATH 1499: Section 5.4 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Solve the following exponential equations.                                         Solve the following logarithmic equations.                              Hint: Let and solve for . Then for each solution of , solve back for .        Solve for as a function of :     "
+},
+{
+  "id": "sp27-1499-ws-5-4-2-1",
+  "level": "2",
+  "url": "sp27-1499-ws-5-4.html#sp27-1499-ws-5-4-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Course: "
+},
+{
+  "id": "sp27-1499-ws-5-4-2-2",
+  "level": "2",
+  "url": "sp27-1499-ws-5-4.html#sp27-1499-ws-5-4-2-2",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "Print Your Name: "
+},
+{
+  "id": "sp27-ws-5-4-ex-1",
+  "level": "2",
+  "url": "sp27-1499-ws-5-4.html#sp27-ws-5-4-ex-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Solve the following exponential equations.                                      "
+},
+{
+  "id": "sp27-ws-5-4-ex-2",
+  "level": "2",
+  "url": "sp27-1499-ws-5-4.html#sp27-ws-5-4-ex-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Solve the following logarithmic equations.                              Hint: Let and solve for . Then for each solution of , solve back for .     "
+},
+{
+  "id": "sp27-ws-5-4-ex-3",
+  "level": "2",
+  "url": "sp27-1499-ws-5-4.html#sp27-ws-5-4-ex-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Solve for as a function of :    "
+},
+{
   "id": "day-1-notes",
   "level": "1",
   "url": "day-1-notes.html",
