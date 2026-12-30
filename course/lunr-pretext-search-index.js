@@ -3769,7 +3769,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "MATH 1499: Sections 4.3 and 4.6 Worksheet",
-  "body": " MATH 1499: Sections 4.3 and 4.6 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Find the vertex, -intercepts, and -intercept of .      Consider the polynomial function .     Find the intercepts of .      Using intercepts and end behavior, sketch the graph of .   Blank Cartesian coordinate grid for sketching the graph of f(x) = x^3 - 4x^2 - x + 4.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the polynomial function.         Consider the rational function      Find the domain of .      Find all the intercepts.      Find the vertical and horizontal asymptotes.       Consider the rational function      Find all the intercepts.      Find the vertical and horizontal asymptotes.      Roughly sketch the graph of .       Consider the rational function   Sketch the graph of using transformations. Label the vertical and horizontal asymptotes.   Blank Cartesian coordinate grid for sketching the graph of f(x) = -1\/(x-2)^2 + 4 and labeling its asymptotes.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the rational function and labeling its vertical and horizontal asymptotes.      "
+  "body": " MATH 1499: Sections 4.3 and 4.6 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Find the vertex, -intercepts, and -intercept of .      Consider the polynomial function .     Find the intercepts of .      Using intercepts and end behavior, sketch the graph of .       Consider the rational function      Find the domain of .      Find all the intercepts.      Find the vertical and horizontal asymptotes.       Consider the rational function      Find all the intercepts.      Find the vertical and horizontal asymptotes.      Roughly sketch the graph of .       Consider the rational function   Sketch the graph of using transformations. Label the vertical and horizontal asymptotes.    "
 },
 {
   "id": "sp27-1499-ws-4-3-4-6-2-1",
@@ -3805,7 +3805,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  Consider the polynomial function .     Find the intercepts of .      Using intercepts and end behavior, sketch the graph of .   Blank Cartesian coordinate grid for sketching the graph of f(x) = x^3 - 4x^2 - x + 4.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the polynomial function.      "
+  "body": "  Consider the polynomial function .     Find the intercepts of .      Using intercepts and end behavior, sketch the graph of .    "
 },
 {
   "id": "sp27-ws-4-3-4-6-ex-3",
@@ -3832,7 +3832,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "5",
   "title": "",
-  "body": "  Consider the rational function   Sketch the graph of using transformations. Label the vertical and horizontal asymptotes.   Blank Cartesian coordinate grid for sketching the graph of f(x) = -1\/(x-2)^2 + 4 and labeling its asymptotes.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the rational function and labeling its vertical and horizontal asymptotes.     "
+  "body": "  Consider the rational function   Sketch the graph of using transformations. Label the vertical and horizontal asymptotes.   "
 },
 {
   "id": "sp27-1499-ws-6-1-6-5",
@@ -4120,7 +4120,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "MATH 1499: Section 3.6 Worksheet",
-  "body": " MATH 1499: Section 3.6 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Find the inverse for each function below. Then, find the domain and range of the inverse function. Plot both and on the grid provided.         Blank Cartesian coordinate grid for plotting f(x) = 1\/(x+1) and its inverse.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for plotting f(x) and f^{-1}(x).            Blank Cartesian coordinate grid for plotting f(x) = 2^{-x} + 1 and its inverse.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for plotting f(x) and f^{-1}(x).         Determine an interval where the function is one-to-one. Then find the inverse function, , on that interval.      To find the inverse of a composite function, we use the formula:   Use this formula to determine for the functions and . What is the domain of ?    "
+  "body": " MATH 1499: Section 3.6 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Find the inverse for each function below. Then, find the domain and range of the inverse function. Plot both and on the grid provided.                    Determine an interval where the function is one-to-one. Then find the inverse function, , on that interval.      To find the inverse of a composite function, we use the formula:   Use this formula to determine for the functions and . What is the domain of ?    "
 },
 {
   "id": "sp27-1499-ws-3-6-2-1",
@@ -4147,7 +4147,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  Find the inverse for each function below. Then, find the domain and range of the inverse function. Plot both and on the grid provided.         Blank Cartesian coordinate grid for plotting f(x) = 1\/(x+1) and its inverse.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for plotting f(x) and f^{-1}(x).            Blank Cartesian coordinate grid for plotting f(x) = 2^{-x} + 1 and its inverse.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for plotting f(x) and f^{-1}(x).      "
+  "body": "  Find the inverse for each function below. Then, find the domain and range of the inverse function. Plot both and on the grid provided.                 "
 },
 {
   "id": "sp27-ws-3-6-ex-2",
@@ -4309,7 +4309,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "MATH 1499: Sections 7.1 and 7.3 Worksheet",
-  "body": " MATH 1499: Sections 7.1 and 7.3 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Match each graph (A D) with its corresponding function below. Briefly justify each match using at least one key feature (for example, -intercept, asymptotes, period, or increasing\/decreasing behavior).    Graph A   Periodic wave oscillating between -1 and 1 with y-intercept at (0, 1) and x-intercepts at -pi\/2 and pi\/2.      Graph B   Increasing periodic curve passing through the origin (0, 0) with vertical asymptotes at x = -pi\/2 and x = pi\/2.        Graph C   Decreasing periodic curve with vertical asymptotes at x = -pi, x = 0, and x = pi, and x-intercepts at -pi\/2 and pi\/2.      Graph D   Periodic wave oscillating between -1 and 1 passing through the origin (0, 0) with x-intercepts at -pi, 0, and pi.           Match:         Match:         Match:         Match:         Find the set of all zeros of .      Find the set of all zeros of .       Consider the function:      Find the period, amplitude, and range of .      Sketch a graph of the function. Label at least four points clearly on your graph.   Blank trigonometric coordinate grid for sketching f(x) = 3 sin((1\/3)x).   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the sine function and labeling at least four points.         Consider the function:      Find the period, amplitude, and range of .      Is even, odd, or neither?      On the interval , where is increasing? Where is it decreasing?      Sketch a graph of the function. Label at least four points clearly on your graph.   Blank trigonometric coordinate grid for sketching f(x) = 2 cos(2x - pi\/4).   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the cosine function and labeling at least four points.         Let      Find the domain and asymptotes of .      Find the period of .      Find the principal cycle of .      Find the centerpoint and the two halfway points of the principal cycle of .      Sketch on .   Blank Cartesian coordinate grid for sketching f(x) = -2 cot(2x + pi) + 1 on [-2pi, 2pi].   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the cotangent function on the interval [-2pi, 2pi].        Is even, odd, or neither?       Let      Find all zeros of in the interval .      Sketch on .   Blank Cartesian coordinate grid for sketching g(x) = 2 tan(x - pi\/2) on [-2pi, 2pi].   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the tangent function on the interval [-2pi, 2pi].         Let      The graph of on is given below. Draw on the same grid. Label the exact coordinates of at least three points in one cycle of .   Graph of f(x) = cos(2x - pi\/2) on [-3pi, 3pi] for sketching g(x) = sec(2x - pi\/2).   A Cartesian coordinate plane showing the graph of the cosine function f(x) = cos(2x - pi\/2) on the interval [-3pi, 3pi], provided as a guide for sketching its reciprocal function g(x) = sec(2x - pi\/2).        What is the domain of ?     "
+  "body": " MATH 1499: Sections 7.1 and 7.3 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Match each graph (A D) with its corresponding function below. Briefly justify each match using at least one key feature (for example, -intercept, asymptotes, period, or increasing\/decreasing behavior).    Graph A   Periodic wave oscillating between -1 and 1 with y-intercept at (0, 1) and x-intercepts at -pi\/2 and pi\/2.      Graph B   Increasing periodic curve passing through the origin (0, 0) with vertical asymptotes at x = -pi\/2 and x = pi\/2.        Graph C   Decreasing periodic curve with vertical asymptotes at x = -pi, x = 0, and x = pi, and x-intercepts at -pi\/2 and pi\/2.      Graph D   Periodic wave oscillating between -1 and 1 passing through the origin (0, 0) with x-intercepts at -pi, 0, and pi.           Match:         Match:         Match:         Match:         Find the set of all zeros of .      Find the set of all zeros of .       Consider the function:      Find the period, amplitude, and range of .      Sketch a graph of the function. Label at least four points clearly on your graph.       Consider the function:      Find the period, amplitude, and range of .      Is even, odd, or neither?      On the interval , where is increasing? Where is it decreasing?      Sketch a graph of the function. Label at least four points clearly on your graph.       Let      Find the domain and asymptotes of .      Find the period of .      Find the principal cycle of .      Find the centerpoint and the two halfway points of the principal cycle of .      Sketch on .      Is even, odd, or neither?       Let      Find all zeros of in the interval .      Sketch on .       Let      The graph of on is given below. Draw on the same grid. Label the exact coordinates of at least three points in one cycle of .   Graph of f(x) = cos(2x - pi\/2) on [-3pi, 3pi] for sketching g(x) = sec(2x - pi\/2).   A Cartesian coordinate plane showing the graph of the cosine function f(x) = cos(2x - pi\/2) on the interval [-3pi, 3pi], provided as a guide for sketching its reciprocal function g(x) = sec(2x - pi\/2).        What is the domain of ?     "
 },
 {
   "id": "sp27-1499-ws-7-1-7-3-2-1",
@@ -4354,7 +4354,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "",
-  "body": "  Consider the function:      Find the period, amplitude, and range of .      Sketch a graph of the function. Label at least four points clearly on your graph.   Blank trigonometric coordinate grid for sketching f(x) = 3 sin((1\/3)x).   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the sine function and labeling at least four points.      "
+  "body": "  Consider the function:      Find the period, amplitude, and range of .      Sketch a graph of the function. Label at least four points clearly on your graph.    "
 },
 {
   "id": "sp27-ws-7-1-7-3-ex-4",
@@ -4363,7 +4363,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "4",
   "title": "",
-  "body": "  Consider the function:      Find the period, amplitude, and range of .      Is even, odd, or neither?      On the interval , where is increasing? Where is it decreasing?      Sketch a graph of the function. Label at least four points clearly on your graph.   Blank trigonometric coordinate grid for sketching f(x) = 2 cos(2x - pi\/4).   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the cosine function and labeling at least four points.      "
+  "body": "  Consider the function:      Find the period, amplitude, and range of .      Is even, odd, or neither?      On the interval , where is increasing? Where is it decreasing?      Sketch a graph of the function. Label at least four points clearly on your graph.    "
 },
 {
   "id": "sp27-ws-7-1-7-3-ex-5",
@@ -4372,7 +4372,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "5",
   "title": "",
-  "body": "  Let      Find the domain and asymptotes of .      Find the period of .      Find the principal cycle of .      Find the centerpoint and the two halfway points of the principal cycle of .      Sketch on .   Blank Cartesian coordinate grid for sketching f(x) = -2 cot(2x + pi) + 1 on [-2pi, 2pi].   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the cotangent function on the interval [-2pi, 2pi].        Is even, odd, or neither?    "
+  "body": "  Let      Find the domain and asymptotes of .      Find the period of .      Find the principal cycle of .      Find the centerpoint and the two halfway points of the principal cycle of .      Sketch on .      Is even, odd, or neither?    "
 },
 {
   "id": "sp27-ws-7-1-7-3-ex-6",
@@ -4381,7 +4381,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "6",
   "title": "",
-  "body": "  Let      Find all zeros of in the interval .      Sketch on .   Blank Cartesian coordinate grid for sketching g(x) = 2 tan(x - pi\/2) on [-2pi, 2pi].   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the tangent function on the interval [-2pi, 2pi].      "
+  "body": "  Let      Find all zeros of in the interval .      Sketch on .    "
 },
 {
   "id": "sp27-ws-7-1-7-3-ex-7",
@@ -4399,7 +4399,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "MATH 1499: Section 7.4 Worksheet",
-  "body": " MATH 1499: Section 7.4 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Evaluate each of the expressions below if possible. If not possible, write undefined.                                                               Sketch the graph of . What are the domain and range of ?   Blank Cartesian coordinate grid for sketching f(x) = 3 sin^{-1}(x\/2) + 1.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the transformed inverse sine function.        Sketch the graph of . What are the domain and range of ? What are its asymptotes?   Blank Cartesian coordinate grid for sketching f(x) = 2 tan^{-1}(x) - 2.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the transformed inverse tangent function and its horizontal asymptotes.        Compute the following:                  "
+  "body": " MATH 1499: Section 7.4 Worksheet    Course: MATH 1499, Spring 2027   Print Your Name:       Evaluate each of the expressions below if possible. If not possible, write undefined.                                                               Sketch the graph of . What are the domain and range of ?      Sketch the graph of . What are the domain and range of ? What are its asymptotes?      Compute the following:                  "
 },
 {
   "id": "sp27-1499-ws-7-4-2-1",
@@ -4435,7 +4435,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "2",
   "title": "",
-  "body": "  Sketch the graph of . What are the domain and range of ?   Blank Cartesian coordinate grid for sketching f(x) = 3 sin^{-1}(x\/2) + 1.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the transformed inverse sine function.     "
+  "body": "  Sketch the graph of . What are the domain and range of ?   "
 },
 {
   "id": "sp27-ws-7-4-ex-3",
@@ -4444,7 +4444,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "3",
   "title": "",
-  "body": "  Sketch the graph of . What are the domain and range of ? What are its asymptotes?   Blank Cartesian coordinate grid for sketching f(x) = 2 tan^{-1}(x) - 2.   A blank Cartesian coordinate plane with labeled x- and y-axes and grid lines for sketching the transformed inverse tangent function and its horizontal asymptotes.     "
+  "body": "  Sketch the graph of . What are the domain and range of ? What are its asymptotes?   "
 },
 {
   "id": "sp27-ws-7-4-ex-4",
